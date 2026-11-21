@@ -106,9 +106,9 @@ main {
 }
 
 .subtitle {
-  max-width: 36rem;
+  max-width: 32ch;
   margin: 1.5rem auto 0;
-  padding: 0 1.2rem;
+  padding: 0 1.25rem;
   color: var(--muted);
   font-size: 1.05rem;
   letter-spacing: 0.02em;
