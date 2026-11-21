@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Submit Your Story — FACTS MATTER</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <header class="mast">
+    <a class="wordmark" href="/">Facts <span>Matter</span></a>
+    <a class="mast-link" href="/submit">Submit</a>
+  </header>
+
+  <main class="form-wrap">
+    <p class="kicker">06</p>
+    <h1>Submit Your Story</h1>
+    <p class="lead">Name, contact, a brief account, and any supporting file.</p>
+
+    <div id="flash" class="flash" hidden>Received. We will review what you sent.</div>
+
+    <form action="https://formsubmit.co/brad@salisroofing.com" method="POST" enctype="multipart/form-data">
+      <input type="hidden" name="_subject" value="FACTS MATTER — story submission">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://facts-matter.vercel.app/submit?sent=1">
+      <input type="text" name="_honey" style="display:none">
+
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required autocomplete="name">
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required autocomplete="email">
+
+      <label for="description">Brief description</label>
+      <textarea id="description" name="description" required maxlength="4000"></textarea>
+
+      <label for="file">File upload</label>
+      <input id="file" name="attachment" type="file" accept=".pdf,.png,.jpg,.jpeg,.webp,.mp3,.mp4,.txt,.zip">
+      <span class="file-note">Optional. PDF, image, audio, or zip. Keep under 5 MB for this form.</span>
+
+      <button type="submit">Send</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>All documents on this site are public records, court filings, or lawfully obtained recordings.</p>
+    <p><a href="mailto:brad@salisroofing.com">brad@salisroofing.com</a></p>
+  </footer>
+  <script src="/js/site.js"></script>
+</body>
+</html>
