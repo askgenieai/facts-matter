@@ -98,10 +98,11 @@ main {
 .hero h1 {
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(3rem, 9vw, 6.4rem);
-  letter-spacing: 0.08em;
+  font-size: clamp(2.15rem, 8vw, 6.4rem);
+  letter-spacing: 0.06em;
   line-height: 0.95;
   margin: 0;
+  white-space: nowrap;
 }
 
 .subtitle {
@@ -336,8 +337,8 @@ button:hover,
   }
 
   .hero h1 {
-    font-size: 2.55rem;
-    letter-spacing: 0.04em;
+    font-size: 2.05rem;
+    letter-spacing: 0.02em;
   }
 
   .doors {
