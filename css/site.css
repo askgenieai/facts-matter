@@ -108,6 +108,7 @@ main {
 .subtitle {
   max-width: 36rem;
   margin: 1.5rem auto 0;
+  padding: 0 1.2rem;
   color: var(--muted);
   font-size: 1.05rem;
   letter-spacing: 0.02em;
@@ -339,6 +340,10 @@ button:hover,
   .hero h1 {
     font-size: 2.05rem;
     letter-spacing: 0.02em;
+  }
+
+  .subtitle {
+    font-size: 0.92rem;
   }
 
   .doors {
