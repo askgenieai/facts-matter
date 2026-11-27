@@ -1,6 +1,6 @@
 {
   "heading": "Defective assignments — PMG LLC to PMG Fund 1",
-  "note": "Recorded county instruments. PDFs load in the next pass. Labels are county instrument numbers from the public record.",
+  "note": "Thirty-six recorded PMG LLC → PMG Fund 1 self-deals (Dallas 33, Denton 3). Carol L. Ussery signs both sides. Click an instrument number to download the clerk PDF.",
   "items": [
     { "county": "Dallas", "number": "202400198093" },
     { "county": "Dallas", "number": "202400214223" },
@@ -36,6 +36,7 @@
     { "county": "Dallas", "number": "202600170506" },
     { "county": "Dallas", "number": "202600195713" },
     { "county": "Denton", "number": "2025-10846" },
-    { "county": "Denton", "number": "2025-27075" }
+    { "county": "Denton", "number": "2025-27075" },
+    { "county": "Denton", "number": "2026-77650" }
   ]
 }

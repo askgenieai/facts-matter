@@ -10,6 +10,7 @@ const site = readJson("content/site.json");
 const assignments = readJson("content/assignments.json");
 const players = readJson("content/players.json");
 const cases = readJson("content/cases.json");
+const patterns = readJson("content/patterns.json");
 let documents = { docs: [] };
 try {
   documents = readJson("content/documents.json");
@@ -137,7 +138,10 @@ const CAROL_DOORS = [
   { href: "sec-form-d/", title: "SEC Form D", summary: "Fund I Form D / D/A: $0 sold, 0 investors, against assigned volume." },
   { href: "double-selling/", title: "Double-selling", summary: "Zamora, Angon, Fuentes — the same paper assigned more than once." },
   { href: "triple-stacking/", title: "Triple-stacking", summary: "Vallejo — three layers on one file." },
-  { href: "name-swapping/", title: "Name-swapping", summary: "Carcamo — identity movement on the recorded chain." }
+  { href: "name-swapping/", title: "Name-swapping", summary: "Carcamo — identity movement on the recorded chain." },
+  { href: "sn-self-dealing/", title: "SN self-dealing", summary: "SN Servicing assignments with the same hand on both sides." },
+  { href: "notary/", title: "Notary defects", summary: "Wrong-county acknowledgments and blank notary blocks that still recorded." },
+  { href: "corrections/", title: "Correction agreements", summary: "HSTX / CarolCorp / PMG correction affidavits on the recorded chain." }
 ];
 
 const UWM_DOORS = [
@@ -304,7 +308,7 @@ add(
       )
       .join("")}</tbody>
   </table></div>
-  <p class="note">Thirty-five PMG LLC → PMG Fund 1 self-deals are listed from the recorded set (Dallas 33, Denton 2). Name-swap, double-sale, and triple-stack examples have their own doors. Folder: files/carolcorp/assignments/.</p>`,
+  <p class="note">Thirty-six PMG LLC → PMG Fund 1 self-deals (Dallas 33, Denton 3). Name-swap, double-sale, and triple-stack examples have their own doors. Folder: files/carolcorp/assignments/.</p>`,
   "36 defective assignments, Dallas and Denton."
 );
 
@@ -332,36 +336,73 @@ add(
   "PMG Fund I SEC Form D discrepancy."
 );
 
-function patternPage(slug, title, lede, folder) {
+function hrefForNumber(number) {
+  const live = (documents.docs || []).find((d) => d.filename.includes(number) || d.path.includes(number));
+  return live ? live.href : null;
+}
+
+function patternPage(slug, spec, folder) {
+  const groups = (spec.groups || [])
+    .map((g) => {
+      const rows = g.items
+        .map((it) => {
+          const href = hrefForNumber(it.number);
+          const file = href
+            ? `<a href="../../${esc(href)}" download>${esc(it.label)}</a>`
+            : `<span class="status">PDF forthcoming</span>`;
+          return `<tr><td>${esc(it.number)}</td><td>${file}</td></tr>`;
+        })
+        .join("");
+      return `<section class="panel"><h2>${esc(g.name)}</h2><p class="prose">${esc(g.note)}</p>
+      <div class="table-wrap"><table><thead><tr><th>Instrument</th><th>File</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
+    })
+    .join("");
   add(
     `carolcorp/${slug}/index.html`,
     "../../",
-    title,
+    spec.title,
     "carolcorp",
-    [{ href: "carolcorp/", label: "CarolCorp" }, { label: title }],
-    `${pageHeader("CarolCorp", title, lede)}
+    [{ href: "carolcorp/", label: "CarolCorp" }, { label: spec.title }],
+    `${pageHeader("CarolCorp", spec.title, spec.lede)}
+    ${groups}
     ${placeholderFolder("../../", folder, "Evidence files")}`,
-    title
+    spec.title
   );
 }
 
-patternPage(
-  "double-selling",
-  "Double-selling — Zamora, Angon, Fuentes",
-  "The same recorded obligation assigned more than once. Public-record faces for Zamora, Angon, and Fuentes load in this folder.",
-  "carolcorp/double-selling/"
+patternPage("double-selling", patterns["double-selling"], "carolcorp/double-selling/");
+patternPage("triple-stacking", patterns["triple-stacking"], "carolcorp/triple-stacking/");
+patternPage("name-swapping", patterns["name-swapping"], "carolcorp/name-swapping/");
+
+add(
+  "carolcorp/sn-self-dealing/index.html",
+  "../../",
+  "SN self-dealing",
+  "carolcorp",
+  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "SN self-dealing" }],
+  `${pageHeader("CarolCorp", "SN Servicing self-dealing", "Recorded assignments where SN Servicing appears on both sides of the transfer.")}
+  ${placeholderFolder("../../", "carolcorp/sn-self-dealing/", "SN self-dealing PDFs")}`,
+  "SN Servicing self-dealing assignments."
 );
-patternPage(
-  "triple-stacking",
-  "Triple-stacking — Vallejo",
-  "Three recorded layers on one Vallejo file. Faces load in this folder.",
-  "carolcorp/triple-stacking/"
+add(
+  "carolcorp/notary/index.html",
+  "../../",
+  "Notary defects",
+  "carolcorp",
+  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "Notary defects" }],
+  `${pageHeader("CarolCorp", "Notary defects", "Wrong-county acknowledgments and blank notary blocks that the clerk still recorded.")}
+  ${placeholderFolder("../../", "carolcorp/notary/", "Notary PDFs")}`,
+  "Notary defects on CarolCorp paper."
 );
-patternPage(
-  "name-swapping",
-  "Name-swapping — Carcamo",
-  "Identity movement on the recorded chain. Carcamo faces load in this folder.",
-  "carolcorp/name-swapping/"
+add(
+  "carolcorp/corrections/index.html",
+  "../../",
+  "Correction agreements",
+  "carolcorp",
+  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "Correction agreements" }],
+  `${pageHeader("CarolCorp", "Correction agreements", "HSTX, CarolCorp, and PMG correction affidavits on the recorded chain.")}
+  ${placeholderFolder("../../", "carolcorp/corrections/", "Correction PDFs")}`,
+  "Correction agreements on the CarolCorp chain."
 );
 
 add(
@@ -582,7 +623,7 @@ add(
   <section class="panel">
     <h2>CarolCorp in one page</h2>
     <div class="prose">
-      <p>Private Mortgage Group, LLC assigned recorded Texas paper into PMG Fund I, LLC. Carol L. Ussery appears on both sides of those assignments. Fund I’s SEC Form D still prints $0 sold and 0 investors. Downstream names include SN Servicing, substitute trustees, and HOInvest400. The recorded set on this site starts with 35 self-dealing assignments (Dallas 33, Denton 2), plus double-sale, triple-stack, and name-swap examples.</p>
+      <p>Private Mortgage Group, LLC assigned recorded Texas paper into PMG Fund I, LLC. Carol L. Ussery appears on both sides of those assignments. Fund I’s SEC Form D still prints $0 sold and 0 investors. Downstream names include SN Servicing, substitute trustees, and HOInvest400. This site publishes 36 self-dealing assignments (Dallas 33, Denton 3), plus double-sale, triple-stack, and name-swap examples. The full county-instrument pull (1,727 recordings) and 268 foreclosure appointments are produced on request.</p>
     </div>
   </section>
   <section class="panel">

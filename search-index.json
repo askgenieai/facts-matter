@@ -21,7 +21,7 @@
     "title": "36 assignments",
     "href": "./carolcorp/assignments/",
     "blurb": "Dallas and Denton self-dealing assignments. One-click PDFs when loaded.",
-    "hay": "36 assignments dallas and denton self-dealing assignments. one-click pdfs when loaded. 202400198093 202400214223 202400214224 202400223442 202400229836 202400229844 202400237717 202400237718 202500008403 202500008716 202500034988 202500043336 202500047911 202500059220 202500077703 202500082565 202500082906 202500093123 202500104854 202500116486 202500131190 202500137193 202500141753 202500173122 202500227485 202600035972 202600035973 202600035974 202600064799 202600109521 202600136330 202600170506 202600195713 2025-10846 2025-27075"
+    "hay": "36 assignments dallas and denton self-dealing assignments. one-click pdfs when loaded. 202400198093 202400214223 202400214224 202400223442 202400229836 202400229844 202400237717 202400237718 202500008403 202500008716 202500034988 202500043336 202500047911 202500059220 202500077703 202500082565 202500082906 202500093123 202500104854 202500116486 202500131190 202500137193 202500141753 202500173122 202500227485 202600035972 202600035973 202600035974 202600064799 202600109521 202600136330 202600170506 202600195713 2025-10846 2025-27075 2026-77650"
   },
   {
     "title": "SOS filings",
@@ -52,6 +52,24 @@
     "href": "./carolcorp/name-swapping/",
     "blurb": "Carcamo — identity movement on the recorded chain.",
     "hay": "name-swapping carcamo — identity movement on the recorded chain. carcamo"
+  },
+  {
+    "title": "SN self-dealing",
+    "href": "./carolcorp/sn-self-dealing/",
+    "blurb": "SN Servicing assignments with the same hand on both sides.",
+    "hay": "sn self-dealing sn servicing assignments with the same hand on both sides."
+  },
+  {
+    "title": "Notary defects",
+    "href": "./carolcorp/notary/",
+    "blurb": "Wrong-county acknowledgments and blank notary blocks that still recorded.",
+    "hay": "notary defects wrong-county acknowledgments and blank notary blocks that still recorded."
+  },
+  {
+    "title": "Correction agreements",
+    "href": "./carolcorp/corrections/",
+    "blurb": "HSTX / CarolCorp / PMG correction affidavits on the recorded chain.",
+    "hay": "correction agreements hstx / carolcorp / pmg correction affidavits on the recorded chain."
   },
   {
     "title": "United Wholesale Mortgage",
@@ -202,5 +220,1433 @@
     "href": "./lawsuits/rocket/",
     "blurb": "To be posted when the clerk assigns a number — To be posted",
     "hay": "sykes v. rocket mortgage to be posted when the clerk assigns a number — to be posted to be posted when the clerk assigns a number to be posted"
+  },
+  {
+    "title": "Dallas-202400198093-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202400198093-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202400198093-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202400198093-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202400214223-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202400214223-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202400214223-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202400214223-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202400214224-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202400214224-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202400214224-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202400214224-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202400223442-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202400223442-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202400229836-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202400229836-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202400229836-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202400229836-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202400229844-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202400229844-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202400229844-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202400229844-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202400237717-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202400237717-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202400237717-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202400237717-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202400237718-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202400237718-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202400237718-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202400237718-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500008403-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500008403-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500008403-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500008403-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500008716-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500008716-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500008716-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500008716-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500034988-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500034988-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500034988-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500034988-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500043336-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500043336-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500043336-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500043336-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500047911-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500047911-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500047911-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500047911-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500059220-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500059220-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500059220-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500059220-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500077703-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500077703-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500077703-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500077703-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500082565-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500082565-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500082565-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500082565-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500082906-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500082906-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500082906-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500082906-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500093123-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500093123-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500093123-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500093123-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500104854-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500104854-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500104854-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500104854-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500116486-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500116486-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500116486-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500116486-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500131190-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500131190-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500131190-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500131190-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500137193-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500137193-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500137193-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500137193-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500141753-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500141753-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500141753-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500141753-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500173122-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500173122-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500173122-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500173122-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500227485-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202500227485-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202500227485-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202500227485-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202600035972-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202600035972-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202600035972-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202600035972-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202600035973-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202600035973-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202600035973-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202600035973-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202600035974-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202600035974-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202600035974-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202600035974-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202600064799-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202600064799-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202600064799-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202600064799-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202600109521-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202600109521-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202600109521-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202600109521-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202600136330-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202600136330-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202600136330-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202600136330-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202600170506-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202600170506-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202600170506-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202600170506-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202600195713-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Dallas-202600195713-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "dallas-202600195713-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments dallas-202600195713-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Denton-2025-10846-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Denton-2025-10846-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "denton-2025-10846-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments denton-2025-10846-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Denton-2025-27075-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Denton-2025-27075-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "denton-2025-27075-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments denton-2025-27075-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Denton-2026-77650-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
+    "href": "./files/carolcorp/assignments/Denton-2026-77650-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / assignments",
+    "hay": "denton-2026-77650-pmg-llc-to-pmg-fund-1-self-dealing-assignment carolcorp / assignments denton-2026-77650-pmg-llc-to-pmg-fund-1-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "39-times-they-tried-to-fix-their-own-paperwork",
+    "href": "./files/carolcorp/corrections/39-times-they-tried-to-fix-their-own-paperwork.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "39-times-they-tried-to-fix-their-own-paperwork carolcorp / corrections 39-times-they-tried-to-fix-their-own-paperwork.pdf"
+  },
+  {
+    "title": "Dallas-201900213845-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-201900213845-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-201900213845-hstx-correction-agreement carolcorp / corrections dallas-201900213845-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-201900336869-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-201900336869-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-201900336869-hstx-correction-agreement carolcorp / corrections dallas-201900336869-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202000010687-CarolCorp-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202000010687-CarolCorp-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202000010687-carolcorp-correction-agreement carolcorp / corrections dallas-202000010687-carolcorp-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202000109772-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202000109772-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202000109772-hstx-correction-agreement carolcorp / corrections dallas-202000109772-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202000328307-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202000328307-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202000328307-hstx-correction-agreement carolcorp / corrections dallas-202000328307-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100019231-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100019231-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100019231-hstx-correction-agreement carolcorp / corrections dallas-202100019231-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100028103-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100028103-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100028103-hstx-correction-agreement carolcorp / corrections dallas-202100028103-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100038056-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100038056-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100038056-hstx-correction-agreement carolcorp / corrections dallas-202100038056-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100073321-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100073321-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100073321-hstx-correction-agreement carolcorp / corrections dallas-202100073321-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100140068-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100140068-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100140068-hstx-correction-agreement carolcorp / corrections dallas-202100140068-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100171612-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100171612-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100171612-hstx-correction-agreement carolcorp / corrections dallas-202100171612-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100172182-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100172182-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100172182-hstx-correction-agreement carolcorp / corrections dallas-202100172182-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100172247-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100172247-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100172247-hstx-correction-agreement carolcorp / corrections dallas-202100172247-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100175795-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100175795-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100175795-hstx-correction-agreement carolcorp / corrections dallas-202100175795-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100179052-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100179052-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100179052-hstx-correction-agreement carolcorp / corrections dallas-202100179052-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100192491-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100192491-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100192491-hstx-correction-agreement carolcorp / corrections dallas-202100192491-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100252378-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100252378-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100252378-hstx-correction-agreement carolcorp / corrections dallas-202100252378-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100252379-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100252379-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100252379-hstx-correction-agreement carolcorp / corrections dallas-202100252379-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100285398-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100285398-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100285398-hstx-correction-agreement carolcorp / corrections dallas-202100285398-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100304736-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100304736-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100304736-hstx-correction-agreement carolcorp / corrections dallas-202100304736-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100311694-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100311694-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100311694-hstx-correction-agreement carolcorp / corrections dallas-202100311694-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100316759-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100316759-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100316759-hstx-correction-agreement carolcorp / corrections dallas-202100316759-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100380079-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100380079-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100380079-hstx-correction-agreement carolcorp / corrections dallas-202100380079-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100380080-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100380080-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100380080-hstx-correction-agreement carolcorp / corrections dallas-202100380080-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100380568-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100380568-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100380568-hstx-correction-agreement carolcorp / corrections dallas-202100380568-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202100380569-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202100380569-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202100380569-hstx-correction-agreement carolcorp / corrections dallas-202100380569-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202200157318-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202200157318-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202200157318-hstx-correction-agreement carolcorp / corrections dallas-202200157318-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202200213112-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202200213112-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202200213112-hstx-correction-agreement carolcorp / corrections dallas-202200213112-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202200213331-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202200213331-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202200213331-hstx-correction-agreement carolcorp / corrections dallas-202200213331-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202200225046-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202200225046-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202200225046-hstx-correction-agreement carolcorp / corrections dallas-202200225046-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202200225047-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202200225047-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202200225047-hstx-correction-agreement carolcorp / corrections dallas-202200225047-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202300014262-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202300014262-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202300014262-hstx-correction-agreement carolcorp / corrections dallas-202300014262-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202300021169-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202300021169-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202300021169-hstx-correction-agreement carolcorp / corrections dallas-202300021169-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202300060814-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202300060814-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202300060814-hstx-correction-agreement carolcorp / corrections dallas-202300060814-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202300151469-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202300151469-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202300151469-hstx-correction-agreement carolcorp / corrections dallas-202300151469-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202400081530-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202400081530-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202400081530-hstx-correction-agreement carolcorp / corrections dallas-202400081530-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202400081935-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202400081935-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202400081935-hstx-correction-agreement carolcorp / corrections dallas-202400081935-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202400251617-HSTX-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202400251617-HSTX-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202400251617-hstx-correction-agreement carolcorp / corrections dallas-202400251617-hstx-correction-agreement.pdf"
+  },
+  {
+    "title": "Dallas-202600109521-PMG-correction-agreement",
+    "href": "./files/carolcorp/corrections/Dallas-202600109521-PMG-correction-agreement.pdf",
+    "blurb": "carolcorp / corrections",
+    "hay": "dallas-202600109521-pmg-correction-agreement carolcorp / corrections dallas-202600109521-pmg-correction-agreement.pdf"
+  },
+  {
+    "title": "00 INDEX Active Cases",
+    "href": "./files/carolcorp/court/00_INDEX_Active_Cases.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "00 index active cases carolcorp / court 00_index_active_cases.pdf"
+  },
+  {
+    "title": "202000258521-MODIFICATION",
+    "href": "./files/carolcorp/court/202000258521-MODIFICATION.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "202000258521-modification carolcorp / court 202000258521-modification.pdf"
+  },
+  {
+    "title": "202300044934-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE",
+    "href": "./files/carolcorp/court/202300044934-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "202300044934-appointment-of-trustee-substitute-trustee carolcorp / court 202300044934-appointment-of-trustee-substitute-trustee.pdf"
+  },
+  {
+    "title": "AndersonVela Juarez WDTX 2025",
+    "href": "./files/carolcorp/court/AndersonVela_Juarez_WDTX_2025.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "andersonvela juarez wdtx 2025 carolcorp / court andersonvela_juarez_wdtx_2025.pdf"
+  },
+  {
+    "title": "AndersonVela Lopez RICO SDTX 2026",
+    "href": "./files/carolcorp/court/AndersonVela_Lopez_RICO_SDTX_2026.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "andersonvela lopez rico sdtx 2026 carolcorp / court andersonvela_lopez_rico_sdtx_2026.pdf"
+  },
+  {
+    "title": "Arkley BofA NDCal 2010",
+    "href": "./files/carolcorp/court/Arkley_BofA_NDCal_2010.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "arkley bofa ndcal 2010 carolcorp / court arkley_bofa_ndcal_2010.pdf"
+  },
+  {
+    "title": "Arkley Reeves NDIll 2025",
+    "href": "./files/carolcorp/court/Arkley_Reeves_NDIll_2025.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "arkley reeves ndill 2025 carolcorp / court arkley_reeves_ndill_2025.pdf"
+  },
+  {
+    "title": "CarolCorp PublicRecord Sweep 2026",
+    "href": "./files/carolcorp/court/CarolCorp_PublicRecord_Sweep_2026.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "carolcorp publicrecord sweep 2026 carolcorp / court carolcorp_publicrecord_sweep_2026.pdf"
+  },
+  {
+    "title": "CarolCorp-crime-labeled-exhibits",
+    "href": "./files/carolcorp/court/CarolCorp-crime-labeled-exhibits.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "carolcorp-crime-labeled-exhibits carolcorp / court carolcorp-crime-labeled-exhibits.pdf"
+  },
+  {
+    "title": "CarolCorp-origination",
+    "href": "./files/carolcorp/court/CarolCorp-origination.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "carolcorp-origination carolcorp / court carolcorp-origination.pdf"
+  },
+  {
+    "title": "CarolCorp-prior-lien",
+    "href": "./files/carolcorp/court/CarolCorp-prior-lien.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "carolcorp-prior-lien carolcorp / court carolcorp-prior-lien.pdf"
+  },
+  {
+    "title": "CarolCorp-wet-ink-note-trace",
+    "href": "./files/carolcorp/court/CarolCorp-wet-ink-note-trace.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "carolcorp-wet-ink-note-trace carolcorp / court carolcorp-wet-ink-note-trace.pdf"
+  },
+  {
+    "title": "CarolCorp-wire-fraud-section",
+    "href": "./files/carolcorp/court/CarolCorp-wire-fraud-section.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "carolcorp-wire-fraud-section carolcorp / court carolcorp-wire-fraud-section.pdf"
+  },
+  {
+    "title": "DEFECTIVE-RELEASE-Dallas-202100293843-FBLIC",
+    "href": "./files/carolcorp/court/DEFECTIVE-RELEASE-Dallas-202100293843-FBLIC.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "defective-release-dallas-202100293843-fblic carolcorp / court defective-release-dallas-202100293843-fblic.pdf"
+  },
+  {
+    "title": "Failure-of-consideration",
+    "href": "./files/carolcorp/court/Failure-of-consideration.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "failure-of-consideration carolcorp / court failure-of-consideration.pdf"
+  },
+  {
+    "title": "FBLIC MissouriDOI Exam 2022",
+    "href": "./files/carolcorp/court/FBLIC_MissouriDOI_Exam_2022.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "fblic missouridoi exam 2022 carolcorp / court fblic_missouridoi_exam_2022.pdf"
+  },
+  {
+    "title": "FirstTrinity DragonForce Claim 2026",
+    "href": "./files/carolcorp/court/FirstTrinity_DragonForce_Claim_2026.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "firsttrinity dragonforce claim 2026 carolcorp / court firsttrinity_dragonforce_claim_2026.pdf"
+  },
+  {
+    "title": "FirstTrinity MassOCABR DataBreach 2026",
+    "href": "./files/carolcorp/court/FirstTrinity_MassOCABR_DataBreach_2026.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "firsttrinity massocabr databreach 2026 carolcorp / court firsttrinity_massocabr_databreach_2026.pdf"
+  },
+  {
+    "title": "HOInvest400 PublicRecord Sweep 2026",
+    "href": "./files/carolcorp/court/HOInvest400_PublicRecord_Sweep_2026.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "hoinvest400 publicrecord sweep 2026 carolcorp / court hoinvest400_publicrecord_sweep_2026.pdf"
+  },
+  {
+    "title": "HSTXTitle Lloyd Dallas 2023",
+    "href": "./files/carolcorp/court/HSTXTitle_Lloyd_Dallas_2023.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "hstxtitle lloyd dallas 2023 carolcorp / court hstxtitle_lloyd_dallas_2023.pdf"
+  },
+  {
+    "title": "HSTXTitle TDI Consent 2024-8452",
+    "href": "./files/carolcorp/court/HSTXTitle_TDI_Consent_2024-8452.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "hstxtitle tdi consent 2024-8452 carolcorp / court hstxtitle_tdi_consent_2024-8452.pdf"
+  },
+  {
+    "title": "ICM AvailHolding AD1 2026",
+    "href": "./files/carolcorp/court/ICM_AvailHolding_AD1_2026.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "icm availholding ad1 2026 carolcorp / court icm_availholding_ad1_2026.pdf"
+  },
+  {
+    "title": "ICM AvailHolding NYSup 2024",
+    "href": "./files/carolcorp/court/ICM_AvailHolding_NYSup_2024.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "icm availholding nysup 2024 carolcorp / court icm_availholding_nysup_2024.pdf"
+  },
+  {
+    "title": "Note-is-the-product",
+    "href": "./files/carolcorp/court/Note-is-the-product.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "note-is-the-product carolcorp / court note-is-the-product.pdf"
+  },
+  {
+    "title": "Paid-in-full-lien-still-on-house",
+    "href": "./files/carolcorp/court/Paid-in-full-lien-still-on-house.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "paid-in-full-lien-still-on-house carolcorp / court paid-in-full-lien-still-on-house.pdf"
+  },
+  {
+    "title": "PMG PublicRecord Sweep 2026",
+    "href": "./files/carolcorp/court/PMG_PublicRecord_Sweep_2026.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "pmg publicrecord sweep 2026 carolcorp / court pmg_publicrecord_sweep_2026.pdf"
+  },
+  {
+    "title": "PrestigeDefault Riley NDTX 2026",
+    "href": "./files/carolcorp/court/PrestigeDefault_Riley_NDTX_2026.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "prestigedefault riley ndtx 2026 carolcorp / court prestigedefault_riley_ndtx_2026.pdf"
+  },
+  {
+    "title": "PrestigeDefault White 9thCir 2026",
+    "href": "./files/carolcorp/court/PrestigeDefault_White_9thCir_2026.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "prestigedefault white 9thcir 2026 carolcorp / court prestigedefault_white_9thcir_2026.pdf"
+  },
+  {
+    "title": "Previous-owners-three-roles",
+    "href": "./files/carolcorp/court/Previous-owners-three-roles.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "previous-owners-three-roles carolcorp / court previous-owners-three-roles.pdf"
+  },
+  {
+    "title": "SN-payments-forensic-decode",
+    "href": "./files/carolcorp/court/SN-payments-forensic-decode.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "sn-payments-forensic-decode carolcorp / court sn-payments-forensic-decode.pdf"
+  },
+  {
+    "title": "SNServicing Bradford 5thCir 2026",
+    "href": "./files/carolcorp/court/SNServicing_Bradford_5thCir_2026.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "snservicing bradford 5thcir 2026 carolcorp / court snservicing_bradford_5thcir_2026.pdf"
+  },
+  {
+    "title": "SNServicing CFPB Complaints 2026",
+    "href": "./files/carolcorp/court/SNServicing_CFPB_Complaints_2026.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "snservicing cfpb complaints 2026 carolcorp / court snservicing_cfpb_complaints_2026.pdf"
+  },
+  {
+    "title": "SNServicing Gregg FDCPA Class 2025",
+    "href": "./files/carolcorp/court/SNServicing_Gregg_FDCPA_Class_2025.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "snservicing gregg fdcpa class 2025 carolcorp / court snservicing_gregg_fdcpa_class_2025.pdf"
+  },
+  {
+    "title": "SNServicing HUD MRB 17-2021-MR 2018",
+    "href": "./files/carolcorp/court/SNServicing_HUD_MRB_17-2021-MR_2018.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "snservicing hud mrb 17-2021-mr 2018 carolcorp / court snservicing_hud_mrb_17-2021-mr_2018.pdf"
+  },
+  {
+    "title": "SNServicing HUD MRB 20-20007-MR 2020",
+    "href": "./files/carolcorp/court/SNServicing_HUD_MRB_20-20007-MR_2020.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "snservicing hud mrb 20-20007-mr 2020 carolcorp / court snservicing_hud_mrb_20-20007-mr_2020.pdf"
+  },
+  {
+    "title": "SNServicing HUD MRB 22-2040-MR 2022",
+    "href": "./files/carolcorp/court/SNServicing_HUD_MRB_22-2040-MR_2022.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "snservicing hud mrb 22-2040-mr 2022 carolcorp / court snservicing_hud_mrb_22-2040-mr_2022.pdf"
+  },
+  {
+    "title": "SNServicing Koontz 4thCir 2025",
+    "href": "./files/carolcorp/court/SNServicing_Koontz_4thCir_2025.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "snservicing koontz 4thcir 2025 carolcorp / court snservicing_koontz_4thcir_2025.pdf"
+  },
+  {
+    "title": "SNServicing NYDFS ConsentOrder 2019",
+    "href": "./files/carolcorp/court/SNServicing_NYDFS_ConsentOrder_2019.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "snservicing nydfs consentorder 2019 carolcorp / court snservicing_nydfs_consentorder_2019.pdf"
+  },
+  {
+    "title": "SNServicing Pyke FDCPA 2023",
+    "href": "./files/carolcorp/court/SNServicing_Pyke_FDCPA_2023.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "snservicing pyke fdcpa 2023 carolcorp / court snservicing_pyke_fdcpa_2023.pdf"
+  },
+  {
+    "title": "Title-chain-and-lien-fraud",
+    "href": "./files/carolcorp/court/Title-chain-and-lien-fraud.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "title-chain-and-lien-fraud carolcorp / court title-chain-and-lien-fraud.pdf"
+  },
+  {
+    "title": "Title-chain-defects-one-page",
+    "href": "./files/carolcorp/court/Title-chain-defects-one-page.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "title-chain-defects-one-page carolcorp / court title-chain-defects-one-page.pdf"
+  },
+  {
+    "title": "Title-chain-defects-TOP1",
+    "href": "./files/carolcorp/court/Title-chain-defects-TOP1.pdf",
+    "blurb": "carolcorp / court",
+    "hay": "title-chain-defects-top1 carolcorp / court title-chain-defects-top1.pdf"
+  },
+  {
+    "title": "Dallas-202500093123-Angon-PMG-to-Fund-1-assignment",
+    "href": "./files/carolcorp/double-selling/Dallas-202500093123-Angon-PMG-to-Fund-1-assignment.pdf",
+    "blurb": "carolcorp / double-selling",
+    "hay": "dallas-202500093123-angon-pmg-to-fund-1-assignment carolcorp / double-selling dallas-202500093123-angon-pmg-to-fund-1-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500152479-Angon-PMG-to-Advanta-IRA-assignment",
+    "href": "./files/carolcorp/double-selling/Dallas-202500152479-Angon-PMG-to-Advanta-IRA-assignment.pdf",
+    "blurb": "carolcorp / double-selling",
+    "hay": "dallas-202500152479-angon-pmg-to-advanta-ira-assignment carolcorp / double-selling dallas-202500152479-angon-pmg-to-advanta-ira-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500227453-Fuentes-PMG-to-FNBA-same-day-assignment",
+    "href": "./files/carolcorp/double-selling/Dallas-202500227453-Fuentes-PMG-to-FNBA-same-day-assignment.pdf",
+    "blurb": "carolcorp / double-selling",
+    "hay": "dallas-202500227453-fuentes-pmg-to-fnba-same-day-assignment carolcorp / double-selling dallas-202500227453-fuentes-pmg-to-fnba-same-day-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500227485-Fuentes-PMG-to-Fund-1-assignment",
+    "href": "./files/carolcorp/double-selling/Dallas-202500227485-Fuentes-PMG-to-Fund-1-assignment.pdf",
+    "blurb": "carolcorp / double-selling",
+    "hay": "dallas-202500227485-fuentes-pmg-to-fund-1-assignment carolcorp / double-selling dallas-202500227485-fuentes-pmg-to-fund-1-assignment.pdf"
+  },
+  {
+    "title": "Denton-2025-27075-Zamora-PMG-to-Fund-1-assignment",
+    "href": "./files/carolcorp/double-selling/Denton-2025-27075-Zamora-PMG-to-Fund-1-assignment.pdf",
+    "blurb": "carolcorp / double-selling",
+    "hay": "denton-2025-27075-zamora-pmg-to-fund-1-assignment carolcorp / double-selling denton-2025-27075-zamora-pmg-to-fund-1-assignment.pdf"
+  },
+  {
+    "title": "Denton-2026-11460-Zamora-Ussery-Member-to-PMG-Fund-1-assignment",
+    "href": "./files/carolcorp/double-selling/Denton-2026-11460-Zamora-Ussery-Member-to-PMG-Fund-1-assignment.pdf",
+    "blurb": "carolcorp / double-selling",
+    "hay": "denton-2026-11460-zamora-ussery-member-to-pmg-fund-1-assignment carolcorp / double-selling denton-2026-11460-zamora-ussery-member-to-pmg-fund-1-assignment.pdf"
+  },
+  {
+    "title": "Denton-2026-11461-Zamora-Ussery-Member-to-US-Bank-Trust-assignment",
+    "href": "./files/carolcorp/double-selling/Denton-2026-11461-Zamora-Ussery-Member-to-US-Bank-Trust-assignment.pdf",
+    "blurb": "carolcorp / double-selling",
+    "hay": "denton-2026-11461-zamora-ussery-member-to-us-bank-trust-assignment carolcorp / double-selling denton-2026-11461-zamora-ussery-member-to-us-bank-trust-assignment.pdf"
+  },
+  {
+    "title": "201600008999-APPOINTMENT-OF-SUBSTITUTE-TRUST",
+    "href": "./files/carolcorp/name-swapping/201600008999-APPOINTMENT-OF-SUBSTITUTE-TRUST.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "201600008999-appointment-of-substitute-trust carolcorp / name-swapping 201600008999-appointment-of-substitute-trust.pdf"
+  },
+  {
+    "title": "201600092666-DEED",
+    "href": "./files/carolcorp/name-swapping/201600092666-DEED.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "201600092666-deed carolcorp / name-swapping 201600092666-deed.pdf"
+  },
+  {
+    "title": "201600094665-APPOINTMENT-OF-SUBSTITUTE-TRUST",
+    "href": "./files/carolcorp/name-swapping/201600094665-APPOINTMENT-OF-SUBSTITUTE-TRUST.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "201600094665-appointment-of-substitute-trust carolcorp / name-swapping 201600094665-appointment-of-substitute-trust.pdf"
+  },
+  {
+    "title": "201800065508-APPOINTMENT-OF-SUBSTITUTE-TRUST",
+    "href": "./files/carolcorp/name-swapping/201800065508-APPOINTMENT-OF-SUBSTITUTE-TRUST.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "201800065508-appointment-of-substitute-trust carolcorp / name-swapping 201800065508-appointment-of-substitute-trust.pdf"
+  },
+  {
+    "title": "201800082768-DEED",
+    "href": "./files/carolcorp/name-swapping/201800082768-DEED.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "201800082768-deed carolcorp / name-swapping 201800082768-deed.pdf"
+  },
+  {
+    "title": "201800086946-APPOINTMENT-OF-SUBSTITUTE-TRUST",
+    "href": "./files/carolcorp/name-swapping/201800086946-APPOINTMENT-OF-SUBSTITUTE-TRUST.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "201800086946-appointment-of-substitute-trust carolcorp / name-swapping 201800086946-appointment-of-substitute-trust.pdf"
+  },
+  {
+    "title": "2022-53156-WARRANTY-DEED",
+    "href": "./files/carolcorp/name-swapping/2022-53156-WARRANTY-DEED.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "2022-53156-warranty-deed carolcorp / name-swapping 2022-53156-warranty-deed.pdf"
+  },
+  {
+    "title": "2022000117342-DEED",
+    "href": "./files/carolcorp/name-swapping/2022000117342-DEED.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "2022000117342-deed carolcorp / name-swapping 2022000117342-deed.pdf"
+  },
+  {
+    "title": "2022000177506-REMOVAL-&-APPOINTMENT",
+    "href": "./files/carolcorp/name-swapping/2022000177506-REMOVAL-&-APPOINTMENT.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "2022000177506-removal-&-appointment carolcorp / name-swapping 2022000177506-removal-&-appointment.pdf"
+  },
+  {
+    "title": "2023000025625-APPOINTMENT",
+    "href": "./files/carolcorp/name-swapping/2023000025625-APPOINTMENT.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "2023000025625-appointment carolcorp / name-swapping 2023000025625-appointment.pdf"
+  },
+  {
+    "title": "2024-63640-WARRANTY-DEED",
+    "href": "./files/carolcorp/name-swapping/2024-63640-WARRANTY-DEED.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "2024-63640-warranty-deed carolcorp / name-swapping 2024-63640-warranty-deed.pdf"
+  },
+  {
+    "title": "202500166914-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE",
+    "href": "./files/carolcorp/name-swapping/202500166914-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "202500166914-appointment-of-trustee-substitute-trustee carolcorp / name-swapping 202500166914-appointment-of-trustee-substitute-trustee.pdf"
+  },
+  {
+    "title": "202500212331-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE",
+    "href": "./files/carolcorp/name-swapping/202500212331-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "202500212331-appointment-of-trustee-substitute-trustee carolcorp / name-swapping 202500212331-appointment-of-trustee-substitute-trustee.pdf"
+  },
+  {
+    "title": "202600027434-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE",
+    "href": "./files/carolcorp/name-swapping/202600027434-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "202600027434-appointment-of-trustee-substitute-trustee carolcorp / name-swapping 202600027434-appointment-of-trustee-substitute-trustee.pdf"
+  },
+  {
+    "title": "Dallas-202500043336-Aguilera-PMG-to-Fund-1-assignment",
+    "href": "./files/carolcorp/name-swapping/Dallas-202500043336-Aguilera-PMG-to-Fund-1-assignment.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "dallas-202500043336-aguilera-pmg-to-fund-1-assignment carolcorp / name-swapping dallas-202500043336-aguilera-pmg-to-fund-1-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202600136330-Carcamo-name-on-Aguilera-legal-assignment",
+    "href": "./files/carolcorp/name-swapping/Dallas-202600136330-Carcamo-name-on-Aguilera-legal-assignment.pdf",
+    "blurb": "carolcorp / name-swapping",
+    "hay": "dallas-202600136330-carcamo-name-on-aguilera-legal-assignment carolcorp / name-swapping dallas-202600136330-carcamo-name-on-aguilera-legal-assignment.pdf"
+  },
+  {
+    "title": "20080155834-APPOINTMENT-OF-SUBSTITUTE-TRUST",
+    "href": "./files/carolcorp/notary/20080155834-APPOINTMENT-OF-SUBSTITUTE-TRUST.pdf",
+    "blurb": "carolcorp / notary",
+    "hay": "20080155834-appointment-of-substitute-trust carolcorp / notary 20080155834-appointment-of-substitute-trust.pdf"
+  },
+  {
+    "title": "2017-145240-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE",
+    "href": "./files/carolcorp/notary/2017-145240-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE.pdf",
+    "blurb": "carolcorp / notary",
+    "hay": "2017-145240-appointment-of-trustee-substitute-trustee carolcorp / notary 2017-145240-appointment-of-trustee-substitute-trustee.pdf"
+  },
+  {
+    "title": "201900037161-APPOINTMENT-OF-SUBSTITUTE-TRUST",
+    "href": "./files/carolcorp/notary/201900037161-APPOINTMENT-OF-SUBSTITUTE-TRUST.pdf",
+    "blurb": "carolcorp / notary",
+    "hay": "201900037161-appointment-of-substitute-trust carolcorp / notary 201900037161-appointment-of-substitute-trust.pdf"
+  },
+  {
+    "title": "202300044934-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE",
+    "href": "./files/carolcorp/notary/202300044934-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE.pdf",
+    "blurb": "carolcorp / notary",
+    "hay": "202300044934-appointment-of-trustee-substitute-trustee carolcorp / notary 202300044934-appointment-of-trustee-substitute-trustee.pdf"
+  },
+  {
+    "title": "202300127968-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE",
+    "href": "./files/carolcorp/notary/202300127968-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE.pdf",
+    "blurb": "carolcorp / notary",
+    "hay": "202300127968-appointment-of-trustee-substitute-trustee carolcorp / notary 202300127968-appointment-of-trustee-substitute-trustee.pdf"
+  },
+  {
+    "title": "CarolCorp-crime-ring-map",
+    "href": "./files/carolcorp/players/CarolCorp-crime-ring-map.pdf",
+    "blurb": "carolcorp / players",
+    "hay": "carolcorp-crime-ring-map carolcorp / players carolcorp-crime-ring-map.pdf"
+  },
+  {
+    "title": "CarolCorp-enterprise-dossier",
+    "href": "./files/carolcorp/players/CarolCorp-enterprise-dossier.pdf",
+    "blurb": "carolcorp / players",
+    "hay": "carolcorp-enterprise-dossier carolcorp / players carolcorp-enterprise-dossier.pdf"
+  },
+  {
+    "title": "Mike-Shasteen-messages",
+    "href": "./files/carolcorp/players/Mike-Shasteen-messages.pdf",
+    "blurb": "carolcorp / players",
+    "hay": "mike-shasteen-messages carolcorp / players mike-shasteen-messages.pdf"
+  },
+  {
+    "title": "Shasteen-texts",
+    "href": "./files/carolcorp/players/Shasteen-texts.pdf",
+    "blurb": "carolcorp / players",
+    "hay": "shasteen-texts carolcorp / players shasteen-texts.pdf"
+  },
+  {
+    "title": "CarolCorp-pipeline-data-sheet.xlsx",
+    "href": "./files/carolcorp/scheme/CarolCorp-pipeline-data-sheet.xlsx",
+    "blurb": "carolcorp / scheme",
+    "hay": "carolcorp-pipeline-data-sheet.xlsx carolcorp / scheme carolcorp-pipeline-data-sheet.xlsx"
+  },
+  {
+    "title": "CarolCorp-scheme-map",
+    "href": "./files/carolcorp/scheme/CarolCorp-scheme-map.pdf",
+    "blurb": "carolcorp / scheme",
+    "hay": "carolcorp-scheme-map carolcorp / scheme carolcorp-scheme-map.pdf"
+  },
+  {
+    "title": "Scheme-switch-sworn-record",
+    "href": "./files/carolcorp/scheme/Scheme-switch-sworn-record.pdf",
+    "blurb": "carolcorp / scheme",
+    "hay": "scheme-switch-sworn-record carolcorp / scheme scheme-switch-sworn-record.pdf"
+  },
+  {
+    "title": "2023-03-30 Wayback PMG Investors 7to9pct",
+    "href": "./files/carolcorp/sec/2023-03-30_Wayback_PMG_Investors_7to9pct.pdf",
+    "blurb": "carolcorp / sec",
+    "hay": "2023-03-30 wayback pmg investors 7to9pct carolcorp / sec 2023-03-30_wayback_pmg_investors_7to9pct.pdf"
+  },
+  {
+    "title": "2023-05-08 SEC PMG Fund I Form D",
+    "href": "./files/carolcorp/sec/2023-05-08_SEC_PMG_Fund_I_Form_D.pdf",
+    "blurb": "carolcorp / sec",
+    "hay": "2023-05-08 sec pmg fund i form d carolcorp / sec 2023-05-08_sec_pmg_fund_i_form_d.pdf"
+  },
+  {
+    "title": "2023-05-18 PMG Fund I Webinar Deck",
+    "href": "./files/carolcorp/sec/2023-05-18_PMG_Fund_I_Webinar_Deck.pdf",
+    "blurb": "carolcorp / sec",
+    "hay": "2023-05-18 pmg fund i webinar deck carolcorp / sec 2023-05-18_pmg_fund_i_webinar_deck.pdf"
+  },
+  {
+    "title": "2023-09-24 Wayback PMG Investors 10to11pct",
+    "href": "./files/carolcorp/sec/2023-09-24_Wayback_PMG_Investors_10to11pct.pdf",
+    "blurb": "carolcorp / sec",
+    "hay": "2023-09-24 wayback pmg investors 10to11pct carolcorp / sec 2023-09-24_wayback_pmg_investors_10to11pct.pdf"
+  },
+  {
+    "title": "2024-04-08 SEC PMG Fund I Form DA",
+    "href": "./files/carolcorp/sec/2024-04-08_SEC_PMG_Fund_I_Form_DA.pdf",
+    "blurb": "carolcorp / sec",
+    "hay": "2024-04-08 sec pmg fund i form da carolcorp / sec 2024-04-08_sec_pmg_fund_i_form_da.pdf"
+  },
+  {
+    "title": "Collin-2023000118973-SN-Servicing-self-dealing-assignment",
+    "href": "./files/carolcorp/sn-self-dealing/Collin-2023000118973-SN-Servicing-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / sn-self-dealing",
+    "hay": "collin-2023000118973-sn-servicing-self-dealing-assignment carolcorp / sn-self-dealing collin-2023000118973-sn-servicing-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-201700176496-SN-Servicing-self-dealing-assignment",
+    "href": "./files/carolcorp/sn-self-dealing/Dallas-201700176496-SN-Servicing-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / sn-self-dealing",
+    "hay": "dallas-201700176496-sn-servicing-self-dealing-assignment carolcorp / sn-self-dealing dallas-201700176496-sn-servicing-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202000258521-SN-Servicing-self-dealing-assignment",
+    "href": "./files/carolcorp/sn-self-dealing/Dallas-202000258521-SN-Servicing-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / sn-self-dealing",
+    "hay": "dallas-202000258521-sn-servicing-self-dealing-assignment carolcorp / sn-self-dealing dallas-202000258521-sn-servicing-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202100140026-SN-Servicing-self-dealing-assignment",
+    "href": "./files/carolcorp/sn-self-dealing/Dallas-202100140026-SN-Servicing-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / sn-self-dealing",
+    "hay": "dallas-202100140026-sn-servicing-self-dealing-assignment carolcorp / sn-self-dealing dallas-202100140026-sn-servicing-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202100250276-SN-Servicing-self-dealing-assignment",
+    "href": "./files/carolcorp/sn-self-dealing/Dallas-202100250276-SN-Servicing-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / sn-self-dealing",
+    "hay": "dallas-202100250276-sn-servicing-self-dealing-assignment carolcorp / sn-self-dealing dallas-202100250276-sn-servicing-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202100300661-SN-Servicing-self-dealing-assignment",
+    "href": "./files/carolcorp/sn-self-dealing/Dallas-202100300661-SN-Servicing-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / sn-self-dealing",
+    "hay": "dallas-202100300661-sn-servicing-self-dealing-assignment carolcorp / sn-self-dealing dallas-202100300661-sn-servicing-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202100319020-SN-Servicing-self-dealing-assignment",
+    "href": "./files/carolcorp/sn-self-dealing/Dallas-202100319020-SN-Servicing-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / sn-self-dealing",
+    "hay": "dallas-202100319020-sn-servicing-self-dealing-assignment carolcorp / sn-self-dealing dallas-202100319020-sn-servicing-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202100319047-SN-Servicing-self-dealing-assignment",
+    "href": "./files/carolcorp/sn-self-dealing/Dallas-202100319047-SN-Servicing-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / sn-self-dealing",
+    "hay": "dallas-202100319047-sn-servicing-self-dealing-assignment carolcorp / sn-self-dealing dallas-202100319047-sn-servicing-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202300218893-SN-Servicing-self-dealing-assignment",
+    "href": "./files/carolcorp/sn-self-dealing/Dallas-202300218893-SN-Servicing-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / sn-self-dealing",
+    "hay": "dallas-202300218893-sn-servicing-self-dealing-assignment carolcorp / sn-self-dealing dallas-202300218893-sn-servicing-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202400096240-SN-Servicing-self-dealing-assignment",
+    "href": "./files/carolcorp/sn-self-dealing/Dallas-202400096240-SN-Servicing-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / sn-self-dealing",
+    "hay": "dallas-202400096240-sn-servicing-self-dealing-assignment carolcorp / sn-self-dealing dallas-202400096240-sn-servicing-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202400096244-SN-Servicing-self-dealing-assignment",
+    "href": "./files/carolcorp/sn-self-dealing/Dallas-202400096244-SN-Servicing-self-dealing-assignment.pdf",
+    "blurb": "carolcorp / sn-self-dealing",
+    "hay": "dallas-202400096244-sn-servicing-self-dealing-assignment carolcorp / sn-self-dealing dallas-202400096244-sn-servicing-self-dealing-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202400223442-Vallejo-first-PMG-to-Fund-1-assignment",
+    "href": "./files/carolcorp/triple-stacking/Dallas-202400223442-Vallejo-first-PMG-to-Fund-1-assignment.pdf",
+    "blurb": "carolcorp / triple-stacking",
+    "hay": "dallas-202400223442-vallejo-first-pmg-to-fund-1-assignment carolcorp / triple-stacking dallas-202400223442-vallejo-first-pmg-to-fund-1-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202500047911-Vallejo-second-PMG-to-Fund-1-assignment",
+    "href": "./files/carolcorp/triple-stacking/Dallas-202500047911-Vallejo-second-PMG-to-Fund-1-assignment.pdf",
+    "blurb": "carolcorp / triple-stacking",
+    "hay": "dallas-202500047911-vallejo-second-pmg-to-fund-1-assignment carolcorp / triple-stacking dallas-202500047911-vallejo-second-pmg-to-fund-1-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202600106645-Vallejo-cancellation-of-first-assignment",
+    "href": "./files/carolcorp/triple-stacking/Dallas-202600106645-Vallejo-cancellation-of-first-assignment.pdf",
+    "blurb": "carolcorp / triple-stacking",
+    "hay": "dallas-202600106645-vallejo-cancellation-of-first-assignment carolcorp / triple-stacking dallas-202600106645-vallejo-cancellation-of-first-assignment.pdf"
+  },
+  {
+    "title": "Dallas-202600109521-Vallejo-correction-of-first-assignment",
+    "href": "./files/carolcorp/triple-stacking/Dallas-202600109521-Vallejo-correction-of-first-assignment.pdf",
+    "blurb": "carolcorp / triple-stacking",
+    "hay": "dallas-202600109521-vallejo-correction-of-first-assignment carolcorp / triple-stacking dallas-202600109521-vallejo-correction-of-first-assignment.pdf"
+  },
+  {
+    "title": "Sykes-v-CarolCorp-damages-petition",
+    "href": "./files/lawsuits/adversary-carolcorp/Sykes-v-CarolCorp-damages-petition.pdf",
+    "blurb": "lawsuits / adversary-carolcorp",
+    "hay": "sykes-v-carolcorp-damages-petition lawsuits / adversary-carolcorp sykes-v-carolcorp-damages-petition.pdf"
+  },
+  {
+    "title": "Argument-index",
+    "href": "./files/lawsuits/ndtx-03913/Argument-index.pdf",
+    "blurb": "lawsuits / ndtx-03913",
+    "hay": "argument-index lawsuits / ndtx-03913 argument-index.pdf"
+  },
+  {
+    "title": "Complaint-recite",
+    "href": "./files/lawsuits/ndtx-03913/Complaint-recite.pdf",
+    "blurb": "lawsuits / ndtx-03913",
+    "hay": "complaint-recite lawsuits / ndtx-03913 complaint-recite.pdf"
+  },
+  {
+    "title": "Narrative-bridge",
+    "href": "./files/lawsuits/ndtx-03913/Narrative-bridge.pdf",
+    "blurb": "lawsuits / ndtx-03913",
+    "hay": "narrative-bridge lawsuits / ndtx-03913 narrative-bridge.pdf"
+  },
+  {
+    "title": "Served-and-ran",
+    "href": "./files/lawsuits/ndtx-03913/Served-and-ran.pdf",
+    "blurb": "lawsuits / ndtx-03913",
+    "hay": "served-and-ran lawsuits / ndtx-03913 served-and-ran.pdf"
+  },
+  {
+    "title": "Sykes-v-UWM-NDTX-3-26-cv-03913-S-complaint",
+    "href": "./files/lawsuits/ndtx-03913/Sykes-v-UWM-NDTX-3-26-cv-03913-S-complaint.pdf",
+    "blurb": "lawsuits / ndtx-03913",
+    "hay": "sykes-v-uwm-ndtx-3-26-cv-03913-s-complaint lawsuits / ndtx-03913 sykes-v-uwm-ndtx-3-26-cv-03913-s-complaint.pdf"
+  },
+  {
+    "title": "01 DOJ-EDTX Collin County Man Sentenced Mortgage Fraud Scheme-1",
+    "href": "./files/press/01_DOJ-EDTX_Collin_County_Man_Sentenced_Mortgage_Fraud_Scheme-1.pdf",
+    "blurb": "press / 01_DOJ-EDTX_Collin_County_Man_Sentenced_Mortgage_Fraud_Scheme-1.pdf",
+    "hay": "01 doj-edtx collin county man sentenced mortgage fraud scheme-1 press / 01_doj-edtx_collin_county_man_sentenced_mortgage_fraud_scheme-1.pdf 01_doj-edtx_collin_county_man_sentenced_mortgage_fraud_scheme-1.pdf"
+  },
+  {
+    "title": "01 Texas Statewide Fraud Task Force",
+    "href": "./files/press/01_Texas_Statewide_Fraud_Task_Force.pdf",
+    "blurb": "press / 01_Texas_Statewide_Fraud_Task_Force.pdf",
+    "hay": "01 texas statewide fraud task force press / 01_texas_statewide_fraud_task_force.pdf 01_texas_statewide_fraud_task_force.pdf"
+  },
+  {
+    "title": "02 DOJ-NDTX Defendants Sentenced Mortgage Fraud Scheme",
+    "href": "./files/press/02_DOJ-NDTX_Defendants_Sentenced_Mortgage_Fraud_Scheme.pdf",
+    "blurb": "press / 02_DOJ-NDTX_Defendants_Sentenced_Mortgage_Fraud_Scheme.pdf",
+    "hay": "02 doj-ndtx defendants sentenced mortgage fraud scheme press / 02_doj-ndtx_defendants_sentenced_mortgage_fraud_scheme.pdf 02_doj-ndtx_defendants_sentenced_mortgage_fraud_scheme.pdf"
+  },
+  {
+    "title": "02 Lantana Couple Denton Mortgage Fraud",
+    "href": "./files/press/02_Lantana_Couple_Denton_Mortgage_Fraud.pdf",
+    "blurb": "press / 02_Lantana_Couple_Denton_Mortgage_Fraud.pdf",
+    "hay": "02 lantana couple denton mortgage fraud press / 02_lantana_couple_denton_mortgage_fraud.pdf 02_lantana_couple_denton_mortgage_fraud.pdf"
+  },
+  {
+    "title": "03 DOJ-SDTX Seven Sentenced Federal Prison Mortgage Fraud",
+    "href": "./files/press/03_DOJ-SDTX_Seven_Sentenced_Federal_Prison_Mortgage_Fraud.pdf",
+    "blurb": "press / 03_DOJ-SDTX_Seven_Sentenced_Federal_Prison_Mortgage_Fraud.pdf",
+    "hay": "03 doj-sdtx seven sentenced federal prison mortgage fraud press / 03_doj-sdtx_seven_sentenced_federal_prison_mortgage_fraud.pdf 03_doj-sdtx_seven_sentenced_federal_prison_mortgage_fraud.pdf"
+  },
+  {
+    "title": "03 Plano Women EDTX Mortgage Fraud",
+    "href": "./files/press/03_Plano_Women_EDTX_Mortgage_Fraud.pdf",
+    "blurb": "press / 03_Plano_Women_EDTX_Mortgage_Fraud.pdf",
+    "hay": "03 plano women edtx mortgage fraud press / 03_plano_women_edtx_mortgage_fraud.pdf 03_plano_women_edtx_mortgage_fraud.pdf"
+  },
+  {
+    "title": "04 DOJ-EDTX Texans Sentenced East Texas Mortgage Fraud Conspiracy",
+    "href": "./files/press/04_DOJ-EDTX_Texans_Sentenced_East_Texas_Mortgage_Fraud_Conspiracy.pdf",
+    "blurb": "press / 04_DOJ-EDTX_Texans_Sentenced_East_Texas_Mortgage_Fraud_Conspiracy.pdf",
+    "hay": "04 doj-edtx texans sentenced east texas mortgage fraud conspiracy press / 04_doj-edtx_texans_sentenced_east_texas_mortgage_fraud_conspiracy.pdf 04_doj-edtx_texans_sentenced_east_texas_mortgage_fraud_conspiracy.pdf"
+  },
+  {
+    "title": "04 Moshe Levi Carrollton Deed Fraud",
+    "href": "./files/press/04_Moshe_Levi_Carrollton_Deed_Fraud.pdf",
+    "blurb": "press / 04_Moshe_Levi_Carrollton_Deed_Fraud.pdf",
+    "hay": "04 moshe levi carrollton deed fraud press / 04_moshe_levi_carrollton_deed_fraud.pdf 04_moshe_levi_carrollton_deed_fraud.pdf"
+  },
+  {
+    "title": "05 DOJ-EDTX Parker County Woman Sentenced Mortgage Fraud",
+    "href": "./files/press/05_DOJ-EDTX_Parker_County_Woman_Sentenced_Mortgage_Fraud.pdf",
+    "blurb": "press / 05_DOJ-EDTX_Parker_County_Woman_Sentenced_Mortgage_Fraud.pdf",
+    "hay": "05 doj-edtx parker county woman sentenced mortgage fraud press / 05_doj-edtx_parker_county_woman_sentenced_mortgage_fraud.pdf 05_doj-edtx_parker_county_woman_sentenced_mortgage_fraud.pdf"
+  },
+  {
+    "title": "05 NDTX 7.3M Mortgage Indictment",
+    "href": "./files/press/05_NDTX_7.3M_Mortgage_Indictment.pdf",
+    "blurb": "press / 05_NDTX_7.3M_Mortgage_Indictment.pdf",
+    "hay": "05 ndtx 7.3m mortgage indictment press / 05_ndtx_7.3m_mortgage_indictment.pdf 05_ndtx_7.3m_mortgage_indictment.pdf"
+  },
+  {
+    "title": "06 DOJ National Fraud Division",
+    "href": "./files/press/06_DOJ_National_Fraud_Division.pdf",
+    "blurb": "press / 06_DOJ_National_Fraud_Division.pdf",
+    "hay": "06 doj national fraud division press / 06_doj_national_fraud_division.pdf 06_doj_national_fraud_division.pdf"
+  },
+  {
+    "title": "06 DOJ-SDTX Dallas Man Heads Prison Deed Fraud Scheme",
+    "href": "./files/press/06_DOJ-SDTX_Dallas_Man_Heads_Prison_Deed_Fraud_Scheme.pdf",
+    "blurb": "press / 06_DOJ-SDTX_Dallas_Man_Heads_Prison_Deed_Fraud_Scheme.pdf",
+    "hay": "06 doj-sdtx dallas man heads prison deed fraud scheme press / 06_doj-sdtx_dallas_man_heads_prison_deed_fraud_scheme.pdf 06_doj-sdtx_dallas_man_heads_prison_deed_fraud_scheme.pdf"
+  },
+  {
+    "title": "07 DOJ-OPA LPS Executive Sentenced Five Years",
+    "href": "./files/press/07_DOJ-OPA_LPS_Executive_Sentenced_Five_Years.pdf",
+    "blurb": "press / 07_DOJ-OPA_LPS_Executive_Sentenced_Five_Years.pdf",
+    "hay": "07 doj-opa lps executive sentenced five years press / 07_doj-opa_lps_executive_sentenced_five_years.pdf 07_doj-opa_lps_executive_sentenced_five_years.pdf"
+  },
+  {
+    "title": "08 DOJ-WDTN Notary Sentenced 57 Months Real Estate Fraud",
+    "href": "./files/press/08_DOJ-WDTN_Notary_Sentenced_57_Months_Real_Estate_Fraud.pdf",
+    "blurb": "press / 08_DOJ-WDTN_Notary_Sentenced_57_Months_Real_Estate_Fraud.pdf",
+    "hay": "08 doj-wdtn notary sentenced 57 months real estate fraud press / 08_doj-wdtn_notary_sentenced_57_months_real_estate_fraud.pdf 08_doj-wdtn_notary_sentenced_57_months_real_estate_fraud.pdf"
+  },
+  {
+    "title": "09 DOJ-SDFL Former Mortgage Title Agent Sentenced Jade",
+    "href": "./files/press/09_DOJ-SDFL_Former_Mortgage_Title_Agent_Sentenced_Jade.pdf",
+    "blurb": "press / 09_DOJ-SDFL_Former_Mortgage_Title_Agent_Sentenced_Jade.pdf",
+    "hay": "09 doj-sdfl former mortgage title agent sentenced jade press / 09_doj-sdfl_former_mortgage_title_agent_sentenced_jade.pdf 09_doj-sdfl_former_mortgage_title_agent_sentenced_jade.pdf"
+  },
+  {
+    "title": "10 DOJ-DC Settlement Agent Sentenced Six Years",
+    "href": "./files/press/10_DOJ-DC_Settlement_Agent_Sentenced_Six_Years.pdf",
+    "blurb": "press / 10_DOJ-DC_Settlement_Agent_Sentenced_Six_Years.pdf",
+    "hay": "10 doj-dc settlement agent sentenced six years press / 10_doj-dc_settlement_agent_sentenced_six_years.pdf 10_doj-dc_settlement_agent_sentenced_six_years.pdf"
+  },
+  {
+    "title": "11 DOJ-MD Title Company Manager Sentenced 48 Million",
+    "href": "./files/press/11_DOJ-MD_Title_Company_Manager_Sentenced_48_Million.pdf",
+    "blurb": "press / 11_DOJ-MD_Title_Company_Manager_Sentenced_48_Million.pdf",
+    "hay": "11 doj-md title company manager sentenced 48 million press / 11_doj-md_title_company_manager_sentenced_48_million.pdf 11_doj-md_title_company_manager_sentenced_48_million.pdf"
+  },
+  {
+    "title": "12 DOJ-OPA Real Estate Developer Sentenced 121 Months Securities Fraud",
+    "href": "./files/press/12_DOJ-OPA_Real_Estate_Developer_Sentenced_121_Months_Securities_Fraud.pdf",
+    "blurb": "press / 12_DOJ-OPA_Real_Estate_Developer_Sentenced_121_Months_Securities_Fraud.pdf",
+    "hay": "12 doj-opa real estate developer sentenced 121 months securities fraud press / 12_doj-opa_real_estate_developer_sentenced_121_months_securities_fraud.pdf 12_doj-opa_real_estate_developer_sentenced_121_months_securities_fraud.pdf"
+  },
+  {
+    "title": "13 FBI-Sacramento Last Defendant Sentenced Unregistered Securities",
+    "href": "./files/press/13_FBI-Sacramento_Last_Defendant_Sentenced_Unregistered_Securities.pdf",
+    "blurb": "press / 13_FBI-Sacramento_Last_Defendant_Sentenced_Unregistered_Securities.pdf",
+    "hay": "13 fbi-sacramento last defendant sentenced unregistered securities press / 13_fbi-sacramento_last_defendant_sentenced_unregistered_securities.pdf 13_fbi-sacramento_last_defendant_sentenced_unregistered_securities.pdf"
+  },
+  {
+    "title": "14 DOJ-EDTX Collin County Man Sentenced Mortgage Fraud Scheme",
+    "href": "./files/press/14_DOJ-EDTX_Collin_County_Man_Sentenced_Mortgage_Fraud_Scheme.pdf",
+    "blurb": "press / 14_DOJ-EDTX_Collin_County_Man_Sentenced_Mortgage_Fraud_Scheme.pdf",
+    "hay": "14 doj-edtx collin county man sentenced mortgage fraud scheme press / 14_doj-edtx_collin_county_man_sentenced_mortgage_fraud_scheme.pdf 14_doj-edtx_collin_county_man_sentenced_mortgage_fraud_scheme.pdf"
+  },
+  {
+    "title": "15 DOJ-NJ Real Estate Investor Sentenced 50 Months 230 Million",
+    "href": "./files/press/15_DOJ-NJ_Real_Estate_Investor_Sentenced_50_Months_230_Million.pdf",
+    "blurb": "press / 15_DOJ-NJ_Real_Estate_Investor_Sentenced_50_Months_230_Million.pdf",
+    "hay": "15 doj-nj real estate investor sentenced 50 months 230 million press / 15_doj-nj_real_estate_investor_sentenced_50_months_230_million.pdf 15_doj-nj_real_estate_investor_sentenced_50_months_230_million.pdf"
+  },
+  {
+    "title": "16 DOJ Lorraine Brown DocX Sentencing",
+    "href": "./files/press/16_DOJ_Lorraine_Brown_DocX_Sentencing.pdf",
+    "blurb": "press / 16_DOJ_Lorraine_Brown_DocX_Sentencing.pdf",
+    "hay": "16 doj lorraine brown docx sentencing press / 16_doj_lorraine_brown_docx_sentencing.pdf 16_doj_lorraine_brown_docx_sentencing.pdf"
+  },
+  {
+    "title": "17 DOJ Lacie Devine Plea",
+    "href": "./files/press/17_DOJ_Lacie_Devine_Plea.pdf",
+    "blurb": "press / 17_DOJ_Lacie_Devine_Plea.pdf",
+    "hay": "17 doj lacie devine plea press / 17_doj_lacie_devine_plea.pdf 17_doj_lacie_devine_plea.pdf"
+  },
+  {
+    "title": "18 DOJ Robert Shapiro Woodbridge Sentencing",
+    "href": "./files/press/18_DOJ_Robert_Shapiro_Woodbridge_Sentencing.pdf",
+    "blurb": "press / 18_DOJ_Robert_Shapiro_Woodbridge_Sentencing.pdf",
+    "hay": "18 doj robert shapiro woodbridge sentencing press / 18_doj_robert_shapiro_woodbridge_sentencing.pdf 18_doj_robert_shapiro_woodbridge_sentencing.pdf"
+  },
+  {
+    "title": "19 DOJ Clarence Roland III Sentencing",
+    "href": "./files/press/19_DOJ_Clarence_Roland_III_Sentencing.pdf",
+    "blurb": "press / 19_DOJ_Clarence_Roland_III_Sentencing.pdf",
+    "hay": "19 doj clarence roland iii sentencing press / 19_doj_clarence_roland_iii_sentencing.pdf 19_doj_clarence_roland_iii_sentencing.pdf"
+  },
+  {
+    "title": "20 SEC Pedram Mehrian SLIG LR-25858",
+    "href": "./files/press/20_SEC_Pedram_Mehrian_SLIG_LR-25858.pdf",
+    "blurb": "press / 20_SEC_Pedram_Mehrian_SLIG_LR-25858.pdf",
+    "hay": "20 sec pedram mehrian slig lr-25858 press / 20_sec_pedram_mehrian_slig_lr-25858.pdf 20_sec_pedram_mehrian_slig_lr-25858.pdf"
+  },
+  {
+    "title": "21 DOJ Mayela Saby Cantu Sentencing",
+    "href": "./files/press/21_DOJ_Mayela_Saby_Cantu_Sentencing.pdf",
+    "blurb": "press / 21_DOJ_Mayela_Saby_Cantu_Sentencing.pdf",
+    "hay": "21 doj mayela saby cantu sentencing press / 21_doj_mayela_saby_cantu_sentencing.pdf 21_doj_mayela_saby_cantu_sentencing.pdf"
+  },
+  {
+    "title": "22 DOJ Shaneika Seymore Sentencing",
+    "href": "./files/press/22_DOJ_Shaneika_Seymore_Sentencing.pdf",
+    "blurb": "press / 22_DOJ_Shaneika_Seymore_Sentencing.pdf",
+    "hay": "22 doj shaneika seymore sentencing press / 22_doj_shaneika_seymore_sentencing.pdf 22_doj_shaneika_seymore_sentencing.pdf"
+  },
+  {
+    "title": "Agency-complaints-filed",
+    "href": "./files/press/Agency-complaints-filed.pdf",
+    "blurb": "press / Agency-complaints-filed.pdf",
+    "hay": "agency-complaints-filed press / agency-complaints-filed.pdf agency-complaints-filed.pdf"
+  },
+  {
+    "title": "Agency-submission-complete",
+    "href": "./files/press/Agency-submission-complete.pdf",
+    "blurb": "press / Agency-submission-complete.pdf",
+    "hay": "agency-submission-complete press / agency-submission-complete.pdf agency-submission-complete.pdf"
+  },
+  {
+    "title": "California-DRE-Complaint",
+    "href": "./files/press/California-DRE-Complaint.pdf",
+    "blurb": "press / California-DRE-Complaint.pdf",
+    "hay": "california-dre-complaint press / california-dre-complaint.pdf california-dre-complaint.pdf"
+  },
+  {
+    "title": "Collin-County-DA-Referral",
+    "href": "./files/press/Collin-County-DA-Referral.pdf",
+    "blurb": "press / Collin-County-DA-Referral.pdf",
+    "hay": "collin-county-da-referral press / collin-county-da-referral.pdf collin-county-da-referral.pdf"
+  },
+  {
+    "title": "Dallas-County-DA-Referral",
+    "href": "./files/press/Dallas-County-DA-Referral.pdf",
+    "blurb": "press / Dallas-County-DA-Referral.pdf",
+    "hay": "dallas-county-da-referral press / dallas-county-da-referral.pdf dallas-county-da-referral.pdf"
+  },
+  {
+    "title": "Denton-County-DA-Referral",
+    "href": "./files/press/Denton-County-DA-Referral.pdf",
+    "blurb": "press / Denton-County-DA-Referral.pdf",
+    "hay": "denton-county-da-referral press / denton-county-da-referral.pdf denton-county-da-referral.pdf"
+  },
+  {
+    "title": "DOJ-Antitrust-Referral",
+    "href": "./files/press/DOJ-Antitrust-Referral.pdf",
+    "blurb": "press / DOJ-Antitrust-Referral.pdf",
+    "hay": "doj-antitrust-referral press / doj-antitrust-referral.pdf doj-antitrust-referral.pdf"
+  },
+  {
+    "title": "DOJ-whistleblower-receipt",
+    "href": "./files/press/DOJ-whistleblower-receipt.pdf",
+    "blurb": "press / DOJ-whistleblower-receipt.pdf",
+    "hay": "doj-whistleblower-receipt press / doj-whistleblower-receipt.pdf doj-whistleblower-receipt.pdf"
+  },
+  {
+    "title": "FBI-Dallas-Criminal-Referral",
+    "href": "./files/press/FBI-Dallas-Criminal-Referral.pdf",
+    "blurb": "press / FBI-Dallas-Criminal-Referral.pdf",
+    "hay": "fbi-dallas-criminal-referral press / fbi-dallas-criminal-referral.pdf fbi-dallas-criminal-referral.pdf"
+  },
+  {
+    "title": "Headlines-they-thought-nobody-would-find-out",
+    "href": "./files/press/Headlines-they-thought-nobody-would-find-out.pdf",
+    "blurb": "press / Headlines-they-thought-nobody-would-find-out.pdf",
+    "hay": "headlines-they-thought-nobody-would-find-out press / headlines-they-thought-nobody-would-find-out.pdf headlines-they-thought-nobody-would-find-out.pdf"
+  },
+  {
+    "title": "HUD-OIG-confirmation-2026-10-31.png",
+    "href": "./files/press/HUD-OIG-confirmation-2026-10-31.png",
+    "blurb": "press / HUD-OIG-confirmation-2026-10-31.png",
+    "hay": "hud-oig-confirmation-2026-10-31.png press / hud-oig-confirmation-2026-10-31.png hud-oig-confirmation-2026-10-31.png"
+  },
+  {
+    "title": "IC3-complaint-submitted",
+    "href": "./files/press/IC3-complaint-submitted.pdf",
+    "blurb": "press / IC3-complaint-submitted.pdf",
+    "hay": "ic3-complaint-submitted press / ic3-complaint-submitted.pdf ic3-complaint-submitted.pdf"
+  },
+  {
+    "title": "OCC-Complaint-US-Bank-Trustee",
+    "href": "./files/press/OCC-Complaint-US-Bank-Trustee.pdf",
+    "blurb": "press / OCC-Complaint-US-Bank-Trustee.pdf",
+    "hay": "occ-complaint-us-bank-trustee press / occ-complaint-us-bank-trustee.pdf occ-complaint-us-bank-trustee.pdf"
+  },
+  {
+    "title": "SEC-Fort-Worth-Referral",
+    "href": "./files/press/SEC-Fort-Worth-Referral.pdf",
+    "blurb": "press / SEC-Fort-Worth-Referral.pdf",
+    "hay": "sec-fort-worth-referral press / sec-fort-worth-referral.pdf sec-fort-worth-referral.pdf"
+  },
+  {
+    "title": "Texas-AG-Consumer-Protection",
+    "href": "./files/press/Texas-AG-Consumer-Protection.pdf",
+    "blurb": "press / Texas-AG-Consumer-Protection.pdf",
+    "hay": "texas-ag-consumer-protection press / texas-ag-consumer-protection.pdf texas-ag-consumer-protection.pdf"
+  },
+  {
+    "title": "What-they-did-vs-what-others-went-to-prison-for",
+    "href": "./files/press/What-they-did-vs-what-others-went-to-prison-for.pdf",
+    "blurb": "press / What-they-did-vs-what-others-went-to-prison-for.pdf",
+    "hay": "what-they-did-vs-what-others-went-to-prison-for press / what-they-did-vs-what-others-went-to-prison-for.pdf what-they-did-vs-what-others-went-to-prison-for.pdf"
+  },
+  {
+    "title": "UWM-second-lien",
+    "href": "./files/rocket/closing/UWM-second-lien.pdf",
+    "blurb": "rocket / closing",
+    "hay": "uwm-second-lien rocket / closing uwm-second-lien.pdf"
+  },
+  {
+    "title": "Escrow-fraud-exhibit",
+    "href": "./files/uwm/escrow/Escrow-fraud-exhibit.pdf",
+    "blurb": "uwm / escrow",
+    "hay": "escrow-fraud-exhibit uwm / escrow escrow-fraud-exhibit.pdf"
+  },
+  {
+    "title": "Ghost-stamp-decode",
+    "href": "./files/uwm/ghost-stamps/Ghost-stamp-decode.pdf",
+    "blurb": "uwm / ghost-stamps",
+    "hay": "ghost-stamp-decode uwm / ghost-stamps ghost-stamp-decode.pdf"
+  },
+  {
+    "title": "Ghost-stamps-cover",
+    "href": "./files/uwm/ghost-stamps/Ghost-stamps-cover.pdf",
+    "blurb": "uwm / ghost-stamps",
+    "hay": "ghost-stamps-cover uwm / ghost-stamps ghost-stamps-cover.pdf"
+  },
+  {
+    "title": "Million-dollar-exhibit",
+    "href": "./files/uwm/ghost-stamps/Million-dollar-exhibit.pdf",
+    "blurb": "uwm / ghost-stamps",
+    "hay": "million-dollar-exhibit uwm / ghost-stamps million-dollar-exhibit.pdf"
+  },
+  {
+    "title": "Wet-ink-note-trace",
+    "href": "./files/uwm/ghost-stamps/Wet-ink-note-trace.pdf",
+    "blurb": "uwm / ghost-stamps",
+    "hay": "wet-ink-note-trace uwm / ghost-stamps wet-ink-note-trace.pdf"
+  },
+  {
+    "title": "Dead-trust-billing-statements",
+    "href": "./files/uwm/manufactured-defaults/Dead-trust-billing-statements.pdf",
+    "blurb": "uwm / manufactured-defaults",
+    "hay": "dead-trust-billing-statements uwm / manufactured-defaults dead-trust-billing-statements.pdf"
+  },
+  {
+    "title": "Payment-trace-book",
+    "href": "./files/uwm/payment-theft/Payment-trace-book.pdf",
+    "blurb": "uwm / payment-theft",
+    "hay": "payment-trace-book uwm / payment-theft payment-trace-book.pdf"
+  },
+  {
+    "title": "Stolen-payment",
+    "href": "./files/uwm/payment-theft/Stolen-payment.pdf",
+    "blurb": "uwm / payment-theft",
+    "hay": "stolen-payment uwm / payment-theft stolen-payment.pdf"
+  },
+  {
+    "title": "Batch-crimes",
+    "href": "./files/uwm/securitization/Batch-crimes.pdf",
+    "blurb": "uwm / securitization",
+    "hay": "batch-crimes uwm / securitization batch-crimes.pdf"
+  },
+  {
+    "title": "EX33-3-SEMT2013-3-Cenlar-WW8",
+    "href": "./files/uwm/securitization/EX33-3-SEMT2013-3-Cenlar-WW8.pdf",
+    "blurb": "uwm / securitization",
+    "hay": "ex33-3-semt2013-3-cenlar-ww8 uwm / securitization ex33-3-semt2013-3-cenlar-ww8.pdf"
+  },
+  {
+    "title": "Failure-of-consideration-SEC-trust-pages",
+    "href": "./files/uwm/securitization/Failure-of-consideration-SEC-trust-pages.pdf",
+    "blurb": "uwm / securitization",
+    "hay": "failure-of-consideration-sec-trust-pages uwm / securitization failure-of-consideration-sec-trust-pages.pdf"
+  },
+  {
+    "title": "MERS-transfer-chain",
+    "href": "./files/uwm/securitization/MERS-transfer-chain.pdf",
+    "blurb": "uwm / securitization",
+    "hay": "mers-transfer-chain uwm / securitization mers-transfer-chain.pdf"
+  },
+  {
+    "title": "Pool-836-letter-markup",
+    "href": "./files/uwm/securitization/Pool-836-letter-markup.pdf",
+    "blurb": "uwm / securitization",
+    "hay": "pool-836-letter-markup uwm / securitization pool-836-letter-markup.pdf"
+  },
+  {
+    "title": "WW-investor-codes",
+    "href": "./files/uwm/securitization/WW-investor-codes.pdf",
+    "blurb": "uwm / securitization",
+    "hay": "ww-investor-codes uwm / securitization ww-investor-codes.pdf"
   }
 ]
