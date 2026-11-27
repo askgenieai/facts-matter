@@ -1,0 +1,17 @@
+{
+  "title": "FACTS MATTER",
+  "tagline": "Public evidence archive",
+  "description": "A public evidence hub of recorded instruments, court filings, and corporate records.",
+  "contact": "Brad@salisroofing.com",
+  "tips": "factsmatter.tips@gmail.com",
+  "canonical": "https://askgenieai.github.io/facts-matter/",
+  "disclaimer": "This archive publishes public records, court filings, and lawfully obtained documents. It is not legal advice. It is not an offer to settle.",
+  "nav": [
+    { "id": "carolcorp", "href": "carolcorp/", "label": "CarolCorp" },
+    { "id": "uwm", "href": "uwm/", "label": "UWM" },
+    { "id": "rocket", "href": "rocket/", "label": "Rocket" },
+    { "id": "homeowners", "href": "homeowners/", "label": "Homeowners" },
+    { "id": "lawsuits", "href": "lawsuits/", "label": "Lawsuits" },
+    { "id": "press", "href": "press/", "label": "Press / LE" }
+  ]
+}

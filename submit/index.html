@@ -1,55 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-root="../">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Submit Your Story — FACTS MATTER</title>
-  <meta name="description" content="A public record of judicial and financial accountability.">
+  <title>Submit a record — FACTS MATTER</title>
+  <meta name="description" content="Submit a public record.">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/site.css?v=5">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="../css/site.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="mast">
-    <a class="wordmark" href="../">Facts <span>Matter</span></a>
-    <a class="mast-link" href="./">Submit</a>
+    <a class="wordmark" href="../">Facts Matter</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav">
+      <a href="../carolcorp/">CarolCorp</a>
+      <a href="../uwm/">UWM</a>
+      <a href="../rocket/">Rocket</a>
+      <a href="../homeowners/">Homeowners</a>
+      <a href="../lawsuits/">Lawsuits</a>
+      <a href="../press/">Press / LE</a>
+      <form class="search-form" action="../search/" method="get" role="search">
+        <input type="search" name="q" placeholder="Search" aria-label="Search the archive">
+        <button type="submit">Search</button>
+      </form>
+    </nav>
   </header>
-
-  <main class="form-wrap">
-    <p class="kicker">06</p>
-    <h1>Submit Your Story</h1>
-    <p class="lead">Name, contact, a brief account, and any supporting file.</p>
-
-    <div id="flash" class="flash" hidden>Received. We will review what you sent.</div>
-
-    <form action="https://formsubmit.co/factsmatter.tips@gmail.com" method="POST" enctype="multipart/form-data">
-      <input type="hidden" name="_subject" value="FACTS MATTER — story submission">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://askgenieai.github.io/facts-matter/submit/?sent=1">
-      <input type="text" name="_honey" style="display:none">
-
-      <label for="name">Name</label>
-      <input id="name" name="name" type="text" required autocomplete="name">
-
-      <label for="email">Email</label>
-      <input id="email" name="email" type="email" required autocomplete="email">
-
-      <label for="description">Brief description</label>
-      <textarea id="description" name="description" required maxlength="4000"></textarea>
-
-      <label for="file">File upload</label>
-      <input id="file" name="attachment" type="file" accept=".pdf,.png,.jpg,.jpeg,.webp,.mp3,.mp4,.txt,.zip">
-      <span class="file-note">Optional. PDF, image, audio, or zip. Keep under 5 MB for this form.</span>
-
-      <button type="submit">Send</button>
-    </form>
+  <main id="main">
+    <div class="wrap">
+      <p class="crumb"><a href="../">Home</a> / Submit</p>
+      <section class="hero">
+    <p class="kicker">Archive</p>
+    <h1>Submit a record</h1>
+    <p class="lede">Send a public record or a first-person account. Do not send Social Security numbers, medical files, or bank passwords.</p>
+  </section>
+  <p class="flash" id="flash" hidden>Received. Thank you.</p>
+  <form action="https://formsubmit.co/factsmatter.tips@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="FACTS MATTER submission">
+    <input type="hidden" name="_next" value="https://askgenieai.github.io/facts-matter/submit/?sent=1">
+    <input type="hidden" name="_captcha" value="false">
+    <label for="name">Name</label>
+    <input id="name" name="name" type="text" required>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required>
+    <label for="location">County / city</label>
+    <input id="location" name="location" type="text">
+    <label for="message">What happened. Stick to facts you can document.</label>
+    <textarea id="message" name="message" required></textarea>
+    <button class="btn" type="submit">Send</button>
+  </form>
+  <p class="empty">Press and law enforcement: Brad@salisroofing.com</p>
+    </div>
   </main>
-
   <footer class="site-footer">
-    <p>All documents on this site are public records, court filings, or lawfully obtained recordings.</p>
-    <p><a href="mailto:factsmatter.tips@gmail.com">factsmatter.tips@gmail.com</a></p>
+    <p>This archive publishes public records, court filings, and lawfully obtained documents. It is not legal advice. It is not an offer to settle.</p>
+    <p><a href="mailto:Brad@salisroofing.com">Brad@salisroofing.com</a></p>
   </footer>
   <script src="../js/site.js"></script>
 </body>

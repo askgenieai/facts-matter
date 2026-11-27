@@ -1,7 +1,85 @@
 (function () {
+  var mast = document.querySelector(".mast");
+  var toggle = document.querySelector(".nav-toggle");
+  if (toggle && mast) {
+    toggle.addEventListener("click", function () {
+      var open = mast.classList.toggle("nav-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+
   var params = new URLSearchParams(window.location.search);
   if (params.get("sent") === "1") {
     var box = document.getElementById("flash");
     if (box) box.hidden = false;
   }
+
+  var form = document.getElementById("archive-search");
+  var out = document.getElementById("search-results");
+  if (!form || !out) return;
+
+  var root = document.documentElement.getAttribute("data-root") || "./";
+  var input = form.querySelector("input[name='q']");
+
+  function render(items, q) {
+    if (!q) {
+      out.innerHTML = "<p class='empty'>Type an address, a name, an instrument number, or a case number.</p>";
+      return;
+    }
+    if (!items.length) {
+      out.innerHTML = "<p class='empty'>No matches for “" + escapeHtml(q) + "”.</p>";
+      return;
+    }
+    out.innerHTML = items
+      .map(function (item) {
+        var href = item.href || "";
+        if (!/^https?:/i.test(href)) href = root + href.replace(/^\.\//, "");
+        return (
+          "<li><a href='" +
+          escapeHtml(href) +
+          "'>" +
+          escapeHtml(item.title) +
+          "</a><p>" +
+          escapeHtml(item.blurb) +
+          "</p></li>"
+        );
+      })
+      .join("");
+  }
+
+  function escapeHtml(s) {
+    return String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function match(index, q) {
+    var n = q.toLowerCase().trim();
+    if (!n) return [];
+    return index.filter(function (item) {
+      return (item.hay || "").indexOf(n) !== -1;
+    });
+  }
+
+  fetch(root + "search-index.json")
+    .then(function (r) { return r.json(); })
+    .then(function (index) {
+      var q = (params.get("q") || "").trim();
+      if (input && q) input.value = q;
+      render(match(index, q), q);
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var next = (input.value || "").trim();
+        var url = new URL(window.location.href);
+        if (next) url.searchParams.set("q", next);
+        else url.searchParams.delete("q");
+        history.replaceState(null, "", url);
+        render(match(index, next), next);
+      });
+    })
+    .catch(function () {
+      out.innerHTML = "<p class='empty'>Search index is not available yet.</p>";
+    });
 })();

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search — FACTS MATTER</title>
+  <meta name="description" content="Search the FACTS MATTER archive.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <a class="wordmark" href="../">Facts Matter</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav">
+      <a href="../carolcorp/">CarolCorp</a>
+      <a href="../uwm/">UWM</a>
+      <a href="../rocket/">Rocket</a>
+      <a href="../homeowners/">Homeowners</a>
+      <a href="../lawsuits/">Lawsuits</a>
+      <a href="../press/">Press / LE</a>
+      <form class="search-form" action="../search/" method="get" role="search">
+        <input type="search" name="q" placeholder="Search" aria-label="Search the archive">
+        <button type="submit">Search</button>
+      </form>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <p class="crumb"><a href="../">Home</a> / Search</p>
+      <section class="hero">
+    <p class="kicker">Archive</p>
+    <h1>Search</h1>
+    <p class="lede">Find a property by address, a person by name, an instrument by number, or a case by caption.</p>
+  </section>
+  <form id="archive-search" class="search-form" method="get" action="./" role="search" style="margin-bottom:1.5rem">
+    <input type="search" name="q" placeholder="Name, address, instrument, case" aria-label="Search query" style="width:min(100%,24rem)">
+    <button type="submit">Search</button>
+  </form>
+  <ul class="search-results" id="search-results"></ul>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>This archive publishes public records, court filings, and lawfully obtained documents. It is not legal advice. It is not an offer to settle.</p>
+    <p><a href="mailto:Brad@salisroofing.com">Brad@salisroofing.com</a></p>
+  </footer>
+  <script src="../js/site.js"></script>
+</body>
+</html>

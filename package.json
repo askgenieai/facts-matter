@@ -1,0 +1,10 @@
+{
+  "name": "facts-matter",
+  "private": true,
+  "description": "FACTS MATTER public evidence archive",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "index-files": "node scripts/index-files.mjs",
+    "rebuild": "node scripts/index-files.mjs && node scripts/build.mjs"
+  }
+}

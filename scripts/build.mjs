@@ -1,0 +1,733 @@
+#!/usr/bin/env node
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const readJson = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
+
+const site = readJson("content/site.json");
+const assignments = readJson("content/assignments.json");
+const players = readJson("content/players.json");
+const cases = readJson("content/cases.json");
+let documents = { docs: [] };
+try {
+  documents = readJson("content/documents.json");
+} catch {
+  documents = { docs: [] };
+}
+
+function esc(s) {
+  return String(s ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function docsFor(prefix) {
+  return (documents.docs || []).filter((d) => d.path.startsWith(prefix));
+}
+
+function docList(items, emptyText) {
+  if (!items.length) {
+    return `<p class="empty">${esc(emptyText)}</p>`;
+  }
+  return `<ul class="docs">${items
+    .map(
+      (d) => `<li>
+      <div><strong>${esc(d.label)}</strong><span class="meta">${esc(d.type || d.meta || "")}${d.filename ? " · " + esc(d.filename) : ""}</span></div>
+      ${d.href ? `<a class="btn ghost" href="${esc(d.root || "")}${esc(d.href)}" download>Download</a>` : `<span class="status">${esc(d.status || "PDF forthcoming")}</span>`}
+    </li>`
+    )
+    .join("")}</ul>`;
+}
+
+function doorGrid(doors, root) {
+  return `<section class="doors" aria-label="Sections">${doors
+    .map(
+      (d, i) => `<a class="door" href="${esc(root)}${esc(d.href)}">
+      <span class="door-num">${String(i + 1).padStart(2, "0")}</span>
+      <div><h2>${esc(d.title)}</h2><p>${esc(d.summary)}</p></div>
+    </a>`
+    )
+    .join("")}</section>`;
+}
+
+function schemeSvg() {
+  return `<div class="scheme" role="img" aria-label="CarolCorp assignment pipeline">
+  <div class="flow">
+    <div class="box"><strong>CarolCorp / PMG LLC</strong><span>Originating entity. Carol L. Ussery signs.</span></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="box"><strong>Self-dealing assignment</strong><span>Same hand on both sides of the recorded transfer.</span></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="box"><strong>PMG Fund I, LLC</strong><span>Assignee. SEC Form D: $0 sold, 0 investors.</span></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="box"><strong>SN Servicing / trustees</strong><span>Collection, substitute trustee, foreclosure mill.</span></div>
+  </div>
+  <p class="empty" style="margin:1rem 0 0">Recorded Dallas and Denton assignments sit in the Assignments door. SOS filings and the Form D discrepancy have their own doors.</p>
+</div>`;
+}
+
+function layout({ root, title, description, current, crumb, body }) {
+  const nav = site.nav
+    .map((n) => {
+      const href = root + n.href;
+      const cur = current === n.id ? ' aria-current="page"' : "";
+      return `<a href="${esc(href)}"${cur}>${esc(n.label)}</a>`;
+    })
+    .join("\n      ");
+  return `<!DOCTYPE html>
+<html lang="en" data-root="${esc(root)}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(title)} — FACTS MATTER</title>
+  <meta name="description" content="${esc(description || site.description)}">
+  <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="${esc(root)}css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <a class="wordmark" href="${esc(root)}">Facts Matter</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav">
+      ${nav}
+      <form class="search-form" action="${esc(root)}search/" method="get" role="search">
+        <input type="search" name="q" placeholder="Search" aria-label="Search the archive">
+        <button type="submit">Search</button>
+      </form>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      ${crumb || ""}
+      ${body}
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>${esc(site.disclaimer)}</p>
+    <p><a href="mailto:${esc(site.contact)}">${esc(site.contact)}</a></p>
+  </footer>
+  <script src="${esc(root)}js/site.js"></script>
+</body>
+</html>
+`;
+}
+
+function crumb(root, parts) {
+  const bits = [`<a href="${esc(root)}">Home</a>`];
+  let href = root;
+  for (const p of parts) {
+    if (p.href) {
+      href = root + p.href;
+      bits.push(`<a href="${esc(href)}">${esc(p.label)}</a>`);
+    } else bits.push(esc(p.label));
+  }
+  return `<p class="crumb">${bits.join(" / ")}</p>`;
+}
+
+const CAROL_DOORS = [
+  { href: "scheme/", title: "Scheme map", summary: "The pipeline from CarolCorp / PMG LLC into PMG Fund 1 and the servicing mill." },
+  { href: "players/", title: "Players", summary: "Every named person and entity with a role on the public record." },
+  { href: "assignments/", title: "36 assignments", summary: "Dallas and Denton self-dealing assignments. One-click PDFs when loaded." },
+  { href: "sos/", title: "SOS filings", summary: "Texas Secretary of State records for each entity." },
+  { href: "sec-form-d/", title: "SEC Form D", summary: "Fund I Form D / D/A: $0 sold, 0 investors, against assigned volume." },
+  { href: "double-selling/", title: "Double-selling", summary: "Zamora, Angon, Fuentes — the same paper assigned more than once." },
+  { href: "triple-stacking/", title: "Triple-stacking", summary: "Vallejo — three layers on one file." },
+  { href: "name-swapping/", title: "Name-swapping", summary: "Carcamo — identity movement on the recorded chain." }
+];
+
+const UWM_DOORS = [
+  { href: "ghost-stamps/", title: "Ghost stamps", summary: "Endorsement stamps that do not belong on the instrument." },
+  { href: "escrow/", title: "Escrow", summary: "Escrow analyses, surplus, and short-pays." },
+  { href: "payment-theft/", title: "Payment theft", summary: "Payments that left the homeowner and did not credit the file." },
+  { href: "manufactured-defaults/", title: "Manufactured defaults", summary: "Default notices built on a file that was being paid." },
+  { href: "transfer-of-lien/", title: "Blank Transfer of Lien", summary: "Transfer of Lien with blanks still on the face." },
+  { href: "securitization/", title: "RCKT 2025-CES1", summary: "Securitization into RCKT MORTGAGE TRUST 2025-CES1." }
+];
+
+const ROCKET_DOORS = [
+  { href: "closing/", title: "Closing documents", summary: "Closing-file defects on the second-lien instrument." },
+  { href: "constitutional/", title: "Constitutional issues", summary: "Constitutional claims reserved for this door." },
+  { href: "securitization/", title: "Securitization without notice", summary: "Transfer into a trust without notice to the homeowner." }
+];
+
+const HOME_DOORS = [
+  { href: "check-title/", title: "Check your title", summary: "County clerk links and a plain-language search path." },
+  { href: "defective-assignment/", title: "What a defective assignment looks like", summary: "How to read the face of a recorded assignment." },
+  { href: "what-to-do/", title: "What to do", summary: "A step-by-step path. Not legal advice." },
+  { href: "templates/", title: "Templates", summary: "QWR, AG, NMLS, notary, quiet title — files added later." },
+  { href: "ask-ai/", title: "What to ask AI", summary: "Prompts a homeowner can use on their own documents." }
+];
+
+function placeholderFolder(root, folder, label) {
+  const live = docsFor(folder).map((d) => ({ ...d, root, type: d.type }));
+  return `<section class="panel">
+    <h2>${esc(label)}</h2>
+    ${docList(live, "Folder is ready. PDFs load in the next pass. Drop files into files/" + folder + " and rebuild.")}
+  </section>`;
+}
+
+function pageHeader(kicker, title, lede) {
+  return `<section class="hero">
+    <p class="kicker">${esc(kicker)}</p>
+    <h1>${esc(title)}</h1>
+    <p class="lede">${esc(lede)}</p>
+  </section>`;
+}
+
+const pages = [];
+
+function add(file, root, title, current, crumbs, body, description) {
+  pages.push({
+    file,
+    html: layout({
+      root,
+      title,
+      description,
+      current,
+      crumb: crumb(root, crumbs),
+      body
+    })
+  });
+}
+
+// Home
+pages.push({
+  file: "index.html",
+  html: layout({
+    root: "./",
+    title: "Public evidence archive",
+    current: "",
+    body: `${pageHeader("Public evidence archive", "FACTS MATTER", "Recorded instruments, court filings, and corporate records, organized by door. Click in. Read the file. Click back out.")}
+    ${doorGrid(
+      [
+        { href: "carolcorp/", title: "CarolCorp Enterprise", summary: "Scheme map, named players, 36 assignments, SOS, Form D, double-selling, triple-stacking, name-swapping." },
+        { href: "uwm/", title: "United Wholesale Mortgage", summary: "Ghost stamps, escrow, payment theft, manufactured defaults, blank Transfer of Lien, RCKT 2025-CES1." },
+        { href: "rocket/", title: "Rocket Mortgage", summary: "Closing-file defects, constitutional claims, securitization without notice." },
+        { href: "homeowners/", title: "Homeowners", summary: "How to check a title, how to read a bad assignment, what to do, templates, AI prompts." },
+        { href: "lawsuits/", title: "Filed lawsuits", summary: "Each case: number, court, status, next date, complaint PDF." },
+        { href: "press/", title: "Press / Law Enforcement", summary: "One-page summaries. Evidence on request. Brad@salisroofing.com." }
+      ],
+      "./"
+    )}
+    <section class="panel">
+      <h2>How this archive works</h2>
+      <div class="prose">
+        <p>Each name in the top menu is a door. Inside that door are only the files for that subject. New doors can be added without rebuilding the rest of the site.</p>
+        <p>Documents download in one click once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
+      </div>
+    </section>`
+  })
+});
+
+add(
+  "carolcorp/index.html",
+  "../",
+  "CarolCorp Enterprise",
+  "carolcorp",
+  [{ label: "CarolCorp Enterprise" }],
+  `${pageHeader("01", "CarolCorp Enterprise", "A recorded pipeline: CarolCorp and Private Mortgage Group, LLC assign into PMG Fund I, LLC. The same hand often signs both sides. Servicing and foreclosure shops sit downstream.")}
+  ${doorGrid(CAROL_DOORS, "")}
+  ${placeholderFolder("../", "carolcorp/", "Files in this door")}`,
+  "CarolCorp enterprise evidence: scheme, players, assignments, SOS, Form D."
+);
+
+add(
+  "carolcorp/scheme/index.html",
+  "../../",
+  "Scheme map",
+  "carolcorp",
+  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "Scheme map" }],
+  `${pageHeader("CarolCorp", "Scheme map", "Visual pipeline of the recorded assignment mill.")}
+  ${schemeSvg()}
+  ${placeholderFolder("../../", "carolcorp/scheme/", "Scheme documents")}`,
+  "CarolCorp scheme map."
+);
+
+add(
+  "carolcorp/players/index.html",
+  "../../",
+  "Players",
+  "carolcorp",
+  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "Players" }],
+  `${pageHeader("CarolCorp", "Players", players.note)}
+  <div class="table-wrap"><table>
+    <thead><tr><th>Name</th><th>Role</th></tr></thead>
+    <tbody>${players.people
+      .map((p) => `<tr><td>${esc(p.name)}</td><td>${esc(p.role)}</td></tr>`)
+      .join("")}</tbody>
+  </table></div>
+  ${placeholderFolder("../../", "carolcorp/players/", "Player documents")}`,
+  "Named players in the CarolCorp enterprise."
+);
+
+const assignRows = assignments.items.map((a, i) => {
+  const live = docsFor("carolcorp/assignments/").find(
+    (d) => d.filename.includes(a.number) || d.filename.includes(a.number.replace(/-/g, ""))
+  );
+  return {
+    n: String(i + 1).padStart(2, "0"),
+    county: a.county,
+    number: a.number,
+    label: `${a.county} instrument ${a.number}`,
+    href: live ? live.href : null,
+    status: live ? null : "PDF forthcoming",
+    filename: live ? live.filename : `SELFDEALING_${a.county}_${a.number}_PMG.pdf`
+  };
+});
+
+add(
+  "carolcorp/assignments/index.html",
+  "../../",
+  "Defective assignments",
+  "carolcorp",
+  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "Assignments" }],
+  `${pageHeader("CarolCorp", "Defective assignments", assignments.note)}
+  <div class="table-wrap"><table>
+    <thead><tr><th>#</th><th>County</th><th>Instrument</th><th>File</th></tr></thead>
+    <tbody>${assignRows
+      .map(
+        (r) => `<tr>
+        <td>${esc(r.n)}</td>
+        <td>${esc(r.county)}</td>
+        <td>${esc(r.number)}</td>
+        <td>${
+          r.href
+            ? `<a href="../../${esc(r.href)}" download>${esc(r.label)}</a>`
+            : `<span class="status">PDF forthcoming</span>`
+        }</td>
+      </tr>`
+      )
+      .join("")}</tbody>
+  </table></div>
+  <p class="note">Thirty-five PMG LLC → PMG Fund 1 self-deals are listed from the recorded set (Dallas 33, Denton 2). Name-swap, double-sale, and triple-stack examples have their own doors. Folder: files/carolcorp/assignments/.</p>`,
+  "36 defective assignments, Dallas and Denton."
+);
+
+add(
+  "carolcorp/sos/index.html",
+  "../../",
+  "SOS filings",
+  "carolcorp",
+  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "SOS filings" }],
+  `${pageHeader("CarolCorp", "Texas Secretary of State filings", "Entity records for CarolCorp, Inc., Private Mortgage Group, LLC, PMG Fund I, LLC, and related names.")}
+  <p class="prose"><a href="https://www.sos.state.tx.us/corp/sosda/index.shtml">Texas SOSDirect</a></p>
+  ${placeholderFolder("../../", "carolcorp/sos/", "SOS PDFs")}`,
+  "Texas SOS filings for CarolCorp entities."
+);
+
+add(
+  "carolcorp/sec-form-d/index.html",
+  "../../",
+  "SEC Form D",
+  "carolcorp",
+  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "SEC Form D" }],
+  `${pageHeader("CarolCorp", "SEC Form D discrepancy", "PMG FUND I, LLC, CIK 0001974172, EIN 92-2649997, SEC file 021-481155. Form D filed May 8, 2023 and Form D/A filed April 8, 2024 both claim Rule 506(b), a $30,000,000 offering, $0 sold, first sale yet to occur, and 0 investors. Recorded assignments into that fund document millions of dollars of paper.")}
+  <p class="prose"><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001974172">EDGAR — PMG Fund I, LLC</a></p>
+  ${placeholderFolder("../../", "carolcorp/sec/", "SEC PDFs")}`,
+  "PMG Fund I SEC Form D discrepancy."
+);
+
+function patternPage(slug, title, lede, folder) {
+  add(
+    `carolcorp/${slug}/index.html`,
+    "../../",
+    title,
+    "carolcorp",
+    [{ href: "carolcorp/", label: "CarolCorp" }, { label: title }],
+    `${pageHeader("CarolCorp", title, lede)}
+    ${placeholderFolder("../../", folder, "Evidence files")}`,
+    title
+  );
+}
+
+patternPage(
+  "double-selling",
+  "Double-selling — Zamora, Angon, Fuentes",
+  "The same recorded obligation assigned more than once. Public-record faces for Zamora, Angon, and Fuentes load in this folder.",
+  "carolcorp/double-selling/"
+);
+patternPage(
+  "triple-stacking",
+  "Triple-stacking — Vallejo",
+  "Three recorded layers on one Vallejo file. Faces load in this folder.",
+  "carolcorp/triple-stacking/"
+);
+patternPage(
+  "name-swapping",
+  "Name-swapping — Carcamo",
+  "Identity movement on the recorded chain. Carcamo faces load in this folder.",
+  "carolcorp/name-swapping/"
+);
+
+add(
+  "uwm/index.html",
+  "../",
+  "United Wholesale Mortgage",
+  "uwm",
+  [{ label: "United Wholesale Mortgage" }],
+  `${pageHeader("02", "United Wholesale Mortgage", "Structure is up. Evidence for each subject loads into its own folder. This door is the first-lien file at 10018 Church Road and the related federal and Dallas County cases.")}
+  ${doorGrid(UWM_DOORS, "")}
+  ${placeholderFolder("../", "uwm/", "Files in this door")}`,
+  "United Wholesale Mortgage evidence hub."
+);
+
+for (const d of UWM_DOORS) {
+  const folder = "uwm/" + d.href.replace(/\/$/, "") + "/";
+  add(
+    `uwm/${d.href}index.html`,
+    "../../",
+    d.title,
+    "uwm",
+    [{ href: "uwm/", label: "UWM" }, { label: d.title }],
+    `${pageHeader("UWM", d.title, d.summary + " Folder is ready. PDFs load next.")}
+    ${placeholderFolder("../../", folder, "Documents")}`,
+    d.title
+  );
+}
+
+add(
+  "rocket/index.html",
+  "../",
+  "Rocket Mortgage",
+  "rocket",
+  [{ label: "Rocket Mortgage" }],
+  `${pageHeader("03", "Rocket Mortgage", "Second-lien file. Structure is up. Do not mix this instrument with the CarolCorp chain or the UWM first-lien file.")}
+  ${doorGrid(ROCKET_DOORS, "")}
+  ${placeholderFolder("../", "rocket/", "Files in this door")}`,
+  "Rocket Mortgage evidence hub."
+);
+
+for (const d of ROCKET_DOORS) {
+  const folder = "rocket/" + d.href.replace(/\/$/, "") + "/";
+  add(
+    `rocket/${d.href}index.html`,
+    "../../",
+    d.title,
+    "rocket",
+    [{ href: "rocket/", label: "Rocket" }, { label: d.title }],
+    `${pageHeader("Rocket", d.title, d.summary + " Folder is ready. PDFs load next.")}
+    ${placeholderFolder("../../", folder, "Documents")}`,
+    d.title
+  );
+}
+
+add(
+  "homeowners/index.html",
+  "../",
+  "Homeowners",
+  "homeowners",
+  [{ label: "Homeowners" }],
+  `${pageHeader("04", "Is your property in this pipeline?", "This page does not list households to contact. It shows how to pull your own recorded chain and how to read a defective assignment. Nothing here is legal advice.")}
+  ${doorGrid(HOME_DOORS, "")}`,
+  "Homeowner guide to checking title and defective assignments."
+);
+
+add(
+  "homeowners/check-title/index.html",
+  "../../",
+  "Check your title",
+  "homeowners",
+  [{ href: "homeowners/", label: "Homeowners" }, { label: "Check your title" }],
+  `${pageHeader("Homeowners", "How to check your title", "County clerks keep the official images. Search grantor, grantee, and address. Pull the deed of trust and every later assignment and release.")}
+  <div class="prose">
+    <p class="links">
+      <a href="https://dallas.tx.publicsearch.us/">Dallas County clerk search</a>
+      <a href="https://www.collincountytx.gov/County-Clerk">Collin County Clerk</a>
+      <a href="https://denton.tx.publicsearch.us/">Denton County clerk search</a>
+      <a href="https://tarrant.tx.publicsearch.us/">Tarrant County clerk search</a>
+      <a href="https://www.tsl.texas.gov/arc/local/countyclerks">Texas county clerk directory</a>
+    </p>
+    <ol class="steps">
+      <li>Write the street address and the legal description (lot, block, addition) from a tax card or a prior deed.</li>
+      <li>Open the clerk search for the county where the house sits. A Dallas house can still have a Denton assignment — search both if names cross counties.</li>
+      <li>Search the homeowner name as grantor and as grantee. Then search Private Mortgage Group, CarolCorp, PMG Fund, SN Servicing, and the substitute trustee.</li>
+      <li>Download the deed of trust, each assignment, each appointment of substitute trustee, and any release. Keep the instrument number on the filename.</li>
+      <li>Read who signed as assignor and who signed as assignee. If it is the same person, that is a self-dealing face.</li>
+    </ol>
+  </div>`,
+  "How to check a Texas property title."
+);
+
+add(
+  "homeowners/defective-assignment/index.html",
+  "../../",
+  "Defective assignment",
+  "homeowners",
+  [{ href: "homeowners/", label: "Homeowners" }, { label: "Defective assignment" }],
+  `${pageHeader("Homeowners", "What a defective assignment looks like", "Plain language. Look at the face of the recorded page, not a summary.")}
+  <div class="prose">
+    <ul>
+      <li><strong>Same person both sides.</strong> The assignor block and the assignee block are signed by one human for two entities (example: Carol L. Ussery for PMG LLC and for PMG Fund 1).</li>
+      <li><strong>Blank notary.</strong> The acknowledgment block is empty, or the notary county does not match the notary’s commission, and the clerk still recorded it.</li>
+      <li><strong>Name swap.</strong> The homeowner name, the spouse name, or the entity name changes between the deed of trust and a later assignment without a recorded correction that actually fixes it.</li>
+      <li><strong>Double assignment.</strong> Two recorded assignments of the same deed of trust, to different vehicles, both still live.</li>
+      <li><strong>Wrong account on a release.</strong> A release prints an account number that belongs to a different house.</li>
+    </ul>
+    <p>Examples from this archive live under CarolCorp → Assignments, Double-selling, Triple-stacking, and Name-swapping.</p>
+  </div>`,
+  "How to recognize a defective assignment."
+);
+
+add(
+  "homeowners/what-to-do/index.html",
+  "../../",
+  "What to do",
+  "homeowners",
+  [{ href: "homeowners/", label: "Homeowners" }, { label: "What to do" }],
+  `${pageHeader("Homeowners", "What to do", "Information, not legal advice. A lawyer licensed in your state should review your chain before you file anything.")}
+  <ol class="steps">
+    <li>Save PDFs of every instrument you pulled. Do not rely on the clerk viewer staying up.</li>
+    <li>Write a one-page timeline: origination date, each assignment, each notice, each payment you can prove.</li>
+    <li>Send a Qualified Written Request to the servicer. Keep the send receipt. Template loads in Templates.</li>
+    <li>If a notary block is false, the state notary complaint office can take the face of the page. Template loads in Templates.</li>
+    <li>Texas homeowners can complain to the Office of the Attorney General and, for originators, NMLS. Templates load in Templates.</li>
+    <li>Quiet title is a lawsuit. Do not file a petition off a blank form without a lawyer or a full reading of your chain.</li>
+    <li>If you want this archive to hold your public-record faces, email <a href="mailto:${esc(site.tips)}">${esc(site.tips)}</a>. Do not send Social Security numbers or bank logins.</li>
+  </ol>`,
+  "Step-by-step path after a defective assignment."
+);
+
+add(
+  "homeowners/templates/index.html",
+  "../../",
+  "Templates",
+  "homeowners",
+  [{ href: "homeowners/", label: "Homeowners" }, { label: "Templates" }],
+  `${pageHeader("Homeowners", "Downloadable templates", "Forms will sit in this folder. Nothing is loaded yet.")}
+  <ul class="docs">
+    <li><div><strong>Qualified Written Request</strong><span class="meta">Servicer — RESPA</span></div><span class="status">Template forthcoming</span></li>
+    <li><div><strong>Attorney General complaint</strong><span class="meta">Texas OAG</span></div><span class="status">Template forthcoming</span></li>
+    <li><div><strong>NMLS complaint</strong><span class="meta">Originator / servicer</span></div><span class="status">Template forthcoming</span></li>
+    <li><div><strong>Notary complaint</strong><span class="meta">State notary section</span></div><span class="status">Template forthcoming</span></li>
+    <li><div><strong>Quiet title petition</strong><span class="meta">Court — use with counsel</span></div><span class="status">Template forthcoming</span></li>
+  </ul>
+  ${placeholderFolder("../../", "homeowners/templates/", "Uploaded templates")}`,
+  "Homeowner templates."
+);
+
+add(
+  "homeowners/ask-ai/index.html",
+  "../../",
+  "What to ask AI",
+  "homeowners",
+  [{ href: "homeowners/", label: "Homeowners" }, { label: "Ask AI" }],
+  `${pageHeader("Homeowners", "What to ask AI", "Paste these prompts with your own PDFs. Tell the model to quote the page, not to invent a statute or a dollar figure.")}
+  <div class="prompt"><h3>Read this assignment</h3><p>Here is a recorded assignment PDF. Quote the assignor name, assignee name, instrument number, date, notary name, and notary county exactly as printed. Say if the same person signed for both entities. Do not guess missing blanks. List every blank line on the notary block.</p></div>
+  <div class="prompt"><h3>Build my chain</h3><p>Here are PDFs of a deed of trust and later assignments. Build a table: date, instrument number, from, to, signers. Flag any second assignment of the same deed of trust. Flag any release that prints a different account number than the deed of trust.</p></div>
+  <div class="prompt"><h3>Compare two faces</h3><p>Here are two assignments. Quote every place the homeowner name, property legal description, or instrument number differs. Do not paraphrase.</p></div>
+  <div class="prompt"><h3>Stay inside the page</h3><p>Only use words that appear on these PDFs. If a fact is not printed, write NOT ON PAGE. Do not add case law unless I paste the opinion.</p></div>`,
+  "AI prompts for reading mortgage documents."
+);
+
+add(
+  "lawsuits/index.html",
+  "../",
+  "Filed lawsuits",
+  "lawsuits",
+  [{ label: "Filed lawsuits" }],
+  `${pageHeader("05", "Filed lawsuits", "Each case is its own door. Complaint PDFs load into the matching folder. Cause numbers are taken from the clerk, not invented.")}
+  ${doorGrid(
+    cases.cases.map((c) => ({
+      href: c.id + "/",
+      title: c.number,
+      summary: c.title
+    })),
+    ""
+  )}`,
+  "Filed lawsuits and docket status."
+);
+
+for (const c of cases.cases) {
+  add(
+    `lawsuits/${c.id}/index.html`,
+    "../../",
+    c.title,
+    "lawsuits",
+    [{ href: "lawsuits/", label: "Lawsuits" }, { label: c.number }],
+    `${pageHeader(c.number, c.title, c.summary)}
+    <div class="table-wrap"><table>
+      <tbody>
+        <tr><th>Case number</th><td>${esc(c.number)}</td></tr>
+        <tr><th>Court</th><td>${esc(c.court)}</td></tr>
+        <tr><th>Judge</th><td>${esc(c.judge)}</td></tr>
+        <tr><th>Filed</th><td>${esc(c.filed)}</td></tr>
+        <tr><th>Status</th><td>${esc(c.status)}</td></tr>
+        <tr><th>Next</th><td>${esc(c.next)}</td></tr>
+      </tbody>
+    </table></div>
+    ${placeholderFolder("../../", "lawsuits/" + c.folder + "/", "Complaint and docket PDFs")}`,
+    c.title
+  );
+}
+
+add(
+  "press/index.html",
+  "../",
+  "Press / Law Enforcement",
+  "press",
+  [{ label: "Press / Law Enforcement" }],
+  `${pageHeader("06", "Press / Law Enforcement", "One-page summaries. Full evidence is available on request. Do not treat this page as a settlement communication.")}
+  <section class="panel">
+    <h2>Contact</h2>
+    <div class="prose">
+      <p>Bradley Patrick Sykes<br>10018 Church Road, Dallas, Texas 75238<br><a href="mailto:${esc(site.contact)}">${esc(site.contact)}</a></p>
+      <p>Evidence packets are produced on request. Name the door (CarolCorp, UWM, Rocket, or a case number).</p>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>CarolCorp in one page</h2>
+    <div class="prose">
+      <p>Private Mortgage Group, LLC assigned recorded Texas paper into PMG Fund I, LLC. Carol L. Ussery appears on both sides of those assignments. Fund I’s SEC Form D still prints $0 sold and 0 investors. Downstream names include SN Servicing, substitute trustees, and HOInvest400. The recorded set on this site starts with 35 self-dealing assignments (Dallas 33, Denton 2), plus double-sale, triple-stack, and name-swap examples.</p>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>United Wholesale Mortgage in one page</h2>
+    <div class="prose">
+      <p>Federal case 3:26-cv-03913-S (N.D. Tex.), Dallas County DC-26-22025, and adversary 26-03117-swe. Subject folders are ready for ghost stamps, escrow, payment theft, manufactured defaults, a blank Transfer of Lien, and securitization into RCKT MORTGAGE TRUST 2025-CES1. Files load next.</p>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>Rocket Mortgage in one page</h2>
+    <div class="prose">
+      <p>Second-lien file, kept separate from CarolCorp and from the UWM first-lien case. Folders are ready for closing-document defects, constitutional claims, and securitization without notice. Docket number posts when the clerk assigns it.</p>
+    </div>
+  </section>
+  ${placeholderFolder("../", "press/", "One-page PDFs")}`,
+  "Press and law-enforcement summaries."
+);
+
+add(
+  "search/index.html",
+  "../",
+  "Search",
+  "",
+  [{ label: "Search" }],
+  `${pageHeader("Archive", "Search", "Find a property by address, a person by name, an instrument by number, or a case by caption.")}
+  <form id="archive-search" class="search-form" method="get" action="./" role="search" style="margin-bottom:1.5rem">
+    <input type="search" name="q" placeholder="Name, address, instrument, case" aria-label="Search query" style="width:min(100%,24rem)">
+    <button type="submit">Search</button>
+  </form>
+  <ul class="search-results" id="search-results"></ul>`,
+  "Search the FACTS MATTER archive."
+);
+
+add(
+  "submit/index.html",
+  "../",
+  "Submit a record",
+  "",
+  [{ label: "Submit" }],
+  `${pageHeader("Archive", "Submit a record", "Send a public record or a first-person account. Do not send Social Security numbers, medical files, or bank passwords.")}
+  <p class="flash" id="flash" hidden>Received. Thank you.</p>
+  <form action="https://formsubmit.co/${esc(site.tips)}" method="POST">
+    <input type="hidden" name="_subject" value="FACTS MATTER submission">
+    <input type="hidden" name="_next" value="${esc(site.canonical)}submit/?sent=1">
+    <input type="hidden" name="_captcha" value="false">
+    <label for="name">Name</label>
+    <input id="name" name="name" type="text" required>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required>
+    <label for="location">County / city</label>
+    <input id="location" name="location" type="text">
+    <label for="message">What happened. Stick to facts you can document.</label>
+    <textarea id="message" name="message" required></textarea>
+    <button class="btn" type="submit">Send</button>
+  </form>
+  <p class="empty">Press and law enforcement: ${esc(site.contact)}</p>`,
+  "Submit a public record."
+);
+
+const redirects = [
+  ["pride-over-people", "Pride Over People", "../carolcorp/"],
+  ["the-machine", "The Machine", "../uwm/"],
+  ["the-chain", "The Chain", "../carolcorp/scheme/"],
+  ["the-receipts", "The Receipts", "../carolcorp/assignments/"],
+  ["how-to-check-your-judge", "How to Check Your Judge", "../homeowners/"]
+];
+for (const [slug, title, to] of redirects) {
+  add(
+    `${slug}/index.html`,
+    "../",
+    title,
+    "",
+    [{ label: title }],
+    `${pageHeader("Moved", title, "This door was rebuilt into the evidence archive.")}
+    <p><a class="btn" href="${esc(to)}">Open the current door</a></p>`,
+    title
+  );
+}
+
+const searchIndex = [];
+function pushIdx(title, href, blurb, extra) {
+  searchIndex.push({
+    title,
+    href,
+    blurb,
+    hay: [title, blurb, extra].filter(Boolean).join(" ").toLowerCase()
+  });
+}
+
+pushIdx("CarolCorp Enterprise", "./carolcorp/", "Scheme, players, assignments, SOS, Form D.", "ussery pmg fund duffy");
+for (const d of CAROL_DOORS) {
+  const extra =
+    d.href === "players/"
+      ? players.people.map((p) => p.name).join(" ")
+      : d.href === "assignments/"
+        ? assignments.items.map((a) => a.number).join(" ")
+        : d.href === "sec-form-d/"
+          ? "0001974172 021-481155"
+          : d.href === "double-selling/"
+            ? "zamora angon fuentes"
+            : d.href === "triple-stacking/"
+              ? "vallejo"
+              : d.href === "name-swapping/"
+                ? "carcamo"
+                : "";
+  pushIdx(d.title, "./carolcorp/" + d.href, d.summary, extra);
+}
+pushIdx("United Wholesale Mortgage", "./uwm/", "First-lien evidence hub.", "ghost stamp escrow rckt 2025 ces1 0168805869 10018 church");
+for (const d of UWM_DOORS) pushIdx(d.title, "./uwm/" + d.href, d.summary, "uwm");
+pushIdx("Rocket Mortgage", "./rocket/", "Second-lien evidence hub.", "rocket 3553072950");
+for (const d of ROCKET_DOORS) pushIdx(d.title, "./rocket/" + d.href, d.summary, "rocket");
+pushIdx("Homeowners", "./homeowners/", "Check title and read assignments.", "clerk dallas denton collin");
+for (const d of HOME_DOORS) pushIdx(d.title, "./homeowners/" + d.href, d.summary, "homeowner title assignment");
+pushIdx("Press / Law Enforcement", "./press/", "One-page summaries.", site.contact);
+pushIdx("SOS filings", "./carolcorp/sos/", "Texas Secretary of State records.", "sosdirect carolcorp pmg");
+for (const c of cases.cases) {
+  pushIdx(c.title, "./lawsuits/" + c.id + "/", c.number + " — " + c.court, c.number + " " + c.judge);
+}
+for (const d of documents.docs || []) {
+  pushIdx(d.label, "./" + d.href, d.section + " / " + d.type, d.filename);
+}
+
+fs.writeFileSync(path.join(ROOT, "search-index.json"), JSON.stringify(searchIndex, null, 2));
+
+pages.push({
+  file: "404.html",
+  html: layout({
+    root: "./",
+    title: "Not found",
+    current: "",
+    body: `${pageHeader("404", "Page not found", "That door is not in this archive.")}
+    <p><a class="btn" href="./">Back to the doors</a></p>`
+  })
+});
+
+for (const p of pages) {
+  const dest = path.join(ROOT, p.file);
+  fs.mkdirSync(path.dirname(dest), { recursive: true });
+  fs.writeFileSync(dest, p.html);
+}
+
+fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");
+fs.writeFileSync(
+  path.join(ROOT, "robots.txt"),
+  "User-agent: *\nAllow: /\nSitemap: https://askgenieai.github.io/facts-matter/\n"
+);
+
+console.log(`Wrote ${pages.length} pages and ${searchIndex.length} search records.`);

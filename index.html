@@ -1,79 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-root="./">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FACTS MATTER</title>
-  <meta name="description" content="A public record of judicial and financial accountability.">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css?v=5">
+  <title>Public evidence archive — FACTS MATTER</title>
+  <meta name="description" content="A public evidence hub of recorded instruments, court filings, and corporate records.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="./css/site.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="mast">
-    <a class="wordmark" href="./">Facts <span>Matter</span></a>
-    <a class="mast-link" href="submit/">Submit</a>
+    <a class="wordmark" href="./">Facts Matter</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav">
+      <a href="./carolcorp/">CarolCorp</a>
+      <a href="./uwm/">UWM</a>
+      <a href="./rocket/">Rocket</a>
+      <a href="./homeowners/">Homeowners</a>
+      <a href="./lawsuits/">Lawsuits</a>
+      <a href="./press/">Press / LE</a>
+      <form class="search-form" action="./search/" method="get" role="search">
+        <input type="search" name="q" placeholder="Search" aria-label="Search the archive">
+        <button type="submit">Search</button>
+      </form>
+    </nav>
   </header>
-
-  <main>
-    <section class="hero">
-      <p class="kicker">Public Record Archive</p>
-      <h1>FACTS MATTER</h1>
-      <p class="subtitle">A Public Record of Judicial and Financial Accountability</p>
-      <hr class="rule">
+  <main id="main">
+    <div class="wrap">
+      
+      <section class="hero">
+    <p class="kicker">Public evidence archive</p>
+    <h1>FACTS MATTER</h1>
+    <p class="lede">Recorded instruments, court filings, and corporate records, organized by door. Click in. Read the file. Click back out.</p>
+  </section>
+    <section class="doors" aria-label="Sections"><a class="door" href="./carolcorp/">
+      <span class="door-num">01</span>
+      <div><h2>CarolCorp Enterprise</h2><p>Scheme map, named players, 36 assignments, SOS, Form D, double-selling, triple-stacking, name-swapping.</p></div>
+    </a><a class="door" href="./uwm/">
+      <span class="door-num">02</span>
+      <div><h2>United Wholesale Mortgage</h2><p>Ghost stamps, escrow, payment theft, manufactured defaults, blank Transfer of Lien, RCKT 2025-CES1.</p></div>
+    </a><a class="door" href="./rocket/">
+      <span class="door-num">03</span>
+      <div><h2>Rocket Mortgage</h2><p>Closing-file defects, constitutional claims, securitization without notice.</p></div>
+    </a><a class="door" href="./homeowners/">
+      <span class="door-num">04</span>
+      <div><h2>Homeowners</h2><p>How to check a title, how to read a bad assignment, what to do, templates, AI prompts.</p></div>
+    </a><a class="door" href="./lawsuits/">
+      <span class="door-num">05</span>
+      <div><h2>Filed lawsuits</h2><p>Each case: number, court, status, next date, complaint PDF.</p></div>
+    </a><a class="door" href="./press/">
+      <span class="door-num">06</span>
+      <div><h2>Press / Law Enforcement</h2><p>One-page summaries. Evidence on request. Brad@salisroofing.com.</p></div>
+    </a></section>
+    <section class="panel">
+      <h2>How this archive works</h2>
+      <div class="prose">
+        <p>Each name in the top menu is a door. Inside that door are only the files for that subject. New doors can be added without rebuilding the rest of the site.</p>
+        <p>Documents download in one click once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
+      </div>
     </section>
-
-    <section class="doors" aria-label="Archive sections">
-      <a class="door" href="pride-over-people/">
-        <span class="door-num">01</span>
-        <div>
-          <h2>Pride Over People</h2>
-          <p>Story coming soon</p>
-        </div>
-      </a>
-      <a class="door" href="the-machine/">
-        <span class="door-num">02</span>
-        <div>
-          <h2>The Machine</h2>
-          <p>Mortgage servicer evidence coming soon</p>
-        </div>
-      </a>
-      <a class="door" href="the-chain/">
-        <span class="door-num">03</span>
-        <div>
-          <h2>The Chain</h2>
-          <p>Securitization map coming soon</p>
-        </div>
-      </a>
-      <a class="door" href="the-receipts/">
-        <span class="door-num">04</span>
-        <div>
-          <h2>The Receipts</h2>
-          <p>Document library coming soon</p>
-        </div>
-      </a>
-      <a class="door" href="how-to-check-your-judge/">
-        <span class="door-num">05</span>
-        <div>
-          <h2>How to Check Your Judge</h2>
-          <p>Citizen’s guide coming soon</p>
-        </div>
-      </a>
-      <a class="door" href="submit/">
-        <span class="door-num">06</span>
-        <div>
-          <h2>Submit Your Story</h2>
-          <p>Send a record. Name the facts.</p>
-        </div>
-      </a>
-    </section>
+    </div>
   </main>
-
   <footer class="site-footer">
-    <p>All documents on this site are public records, court filings, or lawfully obtained recordings.</p>
-    <p><a href="mailto:factsmatter.tips@gmail.com">factsmatter.tips@gmail.com</a></p>
+    <p>This archive publishes public records, court filings, and lawfully obtained documents. It is not legal advice. It is not an offer to settle.</p>
+    <p><a href="mailto:Brad@salisroofing.com">Brad@salisroofing.com</a></p>
   </footer>
+  <script src="./js/site.js"></script>
 </body>
 </html>

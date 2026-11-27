@@ -1,0 +1,76 @@
+{
+  "cases": [
+    {
+      "id": "ndtx-03913",
+      "title": "Sykes v. United Wholesale Mortgage, LLC, et al.",
+      "number": "3:26-cv-03913-S",
+      "court": "U.S. District Court, Northern District of Texas, Dallas Division",
+      "judge": "Judge Karen Gren Scholer",
+      "filed": "November 6, 2026",
+      "status": "Open",
+      "next": "See docket",
+      "folder": "ndtx-03913",
+      "summary": "Federal civil action on the first-lien file at 10018 Church Road, Dallas, Texas 75238. Ghost stamps, escrow, payment trace, and securitization evidence belong in the UWM door. Complaint PDF loads next."
+    },
+    {
+      "id": "dc-26-22025",
+      "title": "Sykes v. United Wholesale Mortgage, LLC, Cenlar FSB, and Black, Mann & Graham, L.L.P.",
+      "number": "DC-26-22025",
+      "court": "191st Judicial District Court, Dallas County, Texas",
+      "judge": "Judge Gena Slaughter",
+      "filed": "October 19, 2026",
+      "status": "Open. All three defendants have answered. Contested.",
+      "next": "Non-jury trial February 15, 2027, 9:30 a.m. Verified response to BMG’s Tex. Prop. Code § 51.007(b) denial due December 16, 2026.",
+      "folder": "dc-26-22025",
+      "summary": "Dallas County contract action. Citations served October 2026. Petition PDF loads next."
+    },
+    {
+      "id": "adversary-uwm",
+      "title": "Sykes v. United Wholesale Mortgage (adversary)",
+      "number": "26-03117-swe",
+      "court": "U.S. Bankruptcy Court, Northern District of Texas, Dallas",
+      "judge": "Judge Scott W. Everett",
+      "filed": "2026",
+      "status": "Open",
+      "next": "See adversary docket",
+      "folder": "adversary-uwm",
+      "summary": "Bankruptcy adversary on the first-lien file. Lien-strip motion practice is on this docket. Complaint PDF loads next."
+    },
+    {
+      "id": "adversary-carolcorp",
+      "title": "Sykes v. CarolCorp, Inc., et al. (adversary)",
+      "number": "26-03120-swe",
+      "court": "U.S. Bankruptcy Court, Northern District of Texas, Dallas",
+      "judge": "Judge Scott W. Everett",
+      "filed": "November 6, 2026",
+      "status": "Open",
+      "next": "See adversary docket",
+      "folder": "adversary-carolcorp",
+      "summary": "Quiet-title / void-lien adversary on the CarolCorp instrument at 10018 Church Road. Filed complaint is 27 pages. PDF loads next."
+    },
+    {
+      "id": "chapter-13",
+      "title": "In re Bradley Patrick Sykes",
+      "number": "26-35398-mvl13",
+      "court": "U.S. Bankruptcy Court, Northern District of Texas, Dallas",
+      "judge": "Judge Michelle V. Larson",
+      "filed": "November 23, 2026",
+      "status": "Open. Automatic stay in effect.",
+      "next": "See bankruptcy docket",
+      "folder": "chapter-13",
+      "summary": "Chapter 13 case. Court notice of filing is the stay notice served on utilities and creditors. PDF loads next."
+    },
+    {
+      "id": "rocket",
+      "title": "Sykes v. Rocket Mortgage",
+      "number": "To be posted when the clerk assigns a number",
+      "court": "To be posted",
+      "judge": "To be posted",
+      "filed": "Submitted",
+      "status": "Placeholder — docket details load with the complaint PDF.",
+      "next": "To be posted",
+      "folder": "rocket",
+      "summary": "Second-lien file. Closing-document, constitutional, and securitization-without-notice evidence belongs in the Rocket door. Do not mix this file with the CarolCorp instrument."
+    }
+  ]
+}
