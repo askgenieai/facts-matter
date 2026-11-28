@@ -70,6 +70,15 @@ function docList(items, emptyText) {
     .join("")}</ul>`;
 }
 
+function publicFileHref(root, href) {
+  if (!href) return "";
+  if (href.startsWith("files/carolcorp/county/")) {
+    const encoded = href.split("/").map(encodeURIComponent).join("/");
+    return "https://raw.githubusercontent.com/askgenieai/facts-matter/main/" + encoded;
+  }
+  return `${root || ""}${href}`;
+}
+
 function wallList(items, root) {
   if (!items.length) return `<p class="empty">No files in this shelf.</p>`;
   return `<ul class="docs wall-docs">${items
@@ -78,8 +87,9 @@ function wallList(items, root) {
         .filter(Boolean)
         .join(" ")
         .toLowerCase();
+      const href = publicFileHref(root, d.href);
       const btn = d.href
-        ? `<a class="btn ghost" href="${esc(root)}${esc(d.href)}" download>Download</a>`
+        ? `<a class="btn ghost" href="${esc(href)}" ${href.startsWith("http") ? "target=\"_blank\" rel=\"noopener\"" : "download"}>Download</a>`
         : `<span class="status">${esc(d.status || "PDF forthcoming")}</span>`;
       const meta = [d.county, d.number].filter(Boolean).join(" · ");
       return `<li data-hay="${esc(hay)}">
@@ -971,7 +981,10 @@ for (const c of cases.cases) {
   pushIdx(c.title, "./lawsuits/" + c.id + "/", c.number + " — " + c.court, c.number + " " + c.judge);
 }
 for (const d of documents.docs || []) {
-  pushIdx(d.label, "./" + d.href, d.section + " / " + d.type, d.filename);
+  const href = (d.href || "").startsWith("files/carolcorp/county/")
+    ? publicFileHref("", d.href)
+    : "./" + d.href;
+  pushIdx(d.label, href, d.section + " / " + d.type, d.filename);
 }
 
 fs.writeFileSync(path.join(ROOT, "search-index.json"), JSON.stringify(searchIndex, null, 2));
