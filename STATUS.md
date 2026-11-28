@@ -3,7 +3,7 @@
 Update this file every session. The next session should be able to act from this page alone.
 
 Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 404 as of 2026-11-28 16:58 CST**. `github.com/askgenieai/facts-matter` and `api.github.com/users/askgenieai` also 404. Local tree has the homepage ticker + command-center theme. Do not treat the Pages URL as live until it returns HTTP 200.  
-HEAD when last updated: local `main` after ticker/overhaul commit (2026-11-28 16:58 CST). Confirm SHA after commit.  
+HEAD when last updated: `4c1682f` (homepage ticker + command-center overhaul) 2026-11-28 16:58 CST.  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves).
 
 ## Front page
