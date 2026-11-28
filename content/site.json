@@ -8,7 +8,7 @@
   "disclaimer": "This archive publishes public records, court filings, and lawfully obtained documents. It is not legal advice. It is not an offer to settle.",
   "nav": [
     { "id": "carolcorp", "href": "carolcorp/", "label": "CarolCorp" },
-    { "id": "uwm", "href": "uwm/", "label": "UWM", "locked": true },
+    { "id": "uwm", "href": "uwm/", "label": "UWM" },
     { "id": "rocket", "href": "rocket/", "label": "Rocket", "locked": true },
     { "id": "lawsuits", "href": "lawsuits/", "label": "Lawsuits", "locked": true },
     { "id": "press", "href": "press/", "label": "Press / LE", "locked": true }

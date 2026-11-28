@@ -27,6 +27,7 @@ jobs:
           sparse-checkout: |
             /*
             !/files/carolcorp/county
+            !/files/uwm
       - name: Assemble Pages tree
         run: |
           mkdir -p _site
@@ -37,6 +38,7 @@ jobs:
             --exclude 'scripts/' \
             --exclude 'content/' \
             --exclude 'files/carolcorp/county/' \
+            --exclude 'files/uwm/' \
             --exclude '_site/' \
             ./ _site/
           test -f _site/.nojekyll

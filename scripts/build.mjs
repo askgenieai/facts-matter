@@ -23,6 +23,12 @@ try {
 } catch {
   wall = { groups: [], missing: [] };
 }
+let uwmWall = { groups: [] };
+try {
+  uwmWall = readJson("content/uwm-wall.json");
+} catch {
+  uwmWall = { groups: [] };
+}
 let homeownerList = { people: [] };
 try {
   homeownerList = readJson("content/homeowners.json");
@@ -72,7 +78,7 @@ function docList(items, emptyText) {
 
 function publicFileHref(root, href) {
   if (!href) return "";
-  if (href.startsWith("files/carolcorp/county/")) {
+  if (href.startsWith("files/carolcorp/county/") || href.startsWith("files/uwm/")) {
     const encoded = href.split("/").map(encodeURIComponent).join("/");
     return "https://raw.githubusercontent.com/askgenieai/facts-matter/main/" + encoded;
   }
@@ -158,6 +164,64 @@ function wallHtml(root) {
 
 function shareUrlFor(id) {
   return `${site.canonical}carolcorp/?h=${encodeURIComponent(id)}#find-your-name`;
+}
+
+function uwmWallHtml(root) {
+  const groups = uwmWall.groups || [];
+  const total = groups.reduce((n, g) => n + (g.items || []).length, 0);
+  const filters = `<div class="wall-bar">
+    <div class="wall-filters" role="toolbar" aria-label="Filter the wall">
+      <button type="button" class="chip is-on" data-wall="all">All <span class="n">${total}</span></button>
+      ${groups
+        .map(
+          (g) =>
+            `<button type="button" class="chip" data-wall="${esc(g.id)}">${esc(g.title)} <span class="n">${(g.items || []).length}</span></button>`
+        )
+        .join("")}
+    </div>
+    <form class="wall-search" role="search" onsubmit="return false">
+      <input type="search" id="wall-q" placeholder="Filter by filename or folder" aria-label="Filter this wall">
+    </form>
+  </div>`;
+  const body = groups
+    .map(
+      (g) => `<section class="wall-group" id="${esc(g.id)}" data-group="${esc(g.id)}">
+      <h2>${esc(g.title)} <span class="count">${(g.items || []).length}</span></h2>
+      <p class="lede-inline">${esc(g.lede || "")}</p>
+      ${uwmShelfBody(g, root)}
+    </section>`
+    )
+    .join("");
+  return filters + body;
+}
+
+function uwmShelfBody(group, root) {
+  const items = group.items || [];
+  const buckets = new Map();
+  for (const it of items) {
+    const k = it.subdir || "";
+    if (!buckets.has(k)) buckets.set(k, []);
+    buckets.get(k).push(it);
+  }
+  const keys = [...buckets.keys()].sort((a, b) => a.localeCompare(b));
+  if (keys.length <= 1) return wallList(items, root);
+  return keys
+    .map((k) => {
+      const arr = buckets.get(k);
+      const title = k || "Root";
+      return `<div class="folder-group">
+      <h3>${esc(title)} <span class="count">${arr.length}</span></h3>
+      ${wallList(arr, root)}
+    </div>`;
+    })
+    .join("");
+}
+
+function uwmJump(groups) {
+  if (!groups.length) return "";
+  return `<p class="section-jump">${groups
+    .map((g) => `<a href="${esc(g.id)}/">${esc(g.title)}</a>`)
+    .join(" · ")}</p>`;
 }
 
 const FOLDER_KIND_ORDER = [
@@ -454,7 +518,7 @@ const CAROL_DOORS = [
   { href: "corrections/", title: "Correction agreements", summary: "HSTX / CarolCorp / PMG correction affidavits on the recorded chain." }
 ];
 
-const UWM_DOORS = [
+const UWM_LEGACY_DOORS = [
   { href: "ghost-stamps/", title: "Ghost stamps", summary: "Endorsement stamps that do not belong on the instrument." },
   { href: "escrow/", title: "Escrow", summary: "Escrow analyses, surplus, and short-pays." },
   { href: "payment-theft/", title: "Payment theft", summary: "Payments that left the homeowner and did not credit the file." },
@@ -462,6 +526,12 @@ const UWM_DOORS = [
   { href: "transfer-of-lien/", title: "Blank Transfer of Lien", summary: "Transfer of Lien with blanks still on the face." },
   { href: "securitization/", title: "RCKT 2025-CES1", summary: "Securitization into RCKT MORTGAGE TRUST 2025-CES1." }
 ];
+
+const UWM_EVIDENCE_DOORS = (uwmWall.groups || []).map((g) => ({
+  href: g.id + "/",
+  title: g.title,
+  summary: g.lede || ""
+}));
 
 const ROCKET_DOORS = [
   { href: "closing/", title: "Closing documents", summary: "Closing-file defects on the second-lien instrument." },
@@ -550,7 +620,7 @@ pages.push({
     ${doorGrid(
       [
         { href: "carolcorp/", title: "CarolCorp Enterprise", summary: "Find your name inside the recorded paper. One wall: 36 self-deals, ICM, FBLIC, HOInvest400, double-selling, triple-stacking, Form D. Every document downloads in one click." },
-        { href: "uwm/", title: "United Wholesale Mortgage", summary: "Ghost stamps, escrow, payment theft, manufactured defaults, blank Transfer of Lien, RCKT 2025-CES1.", locked: true },
+        { href: "uwm/", title: "United Wholesale Mortgage", summary: "Money, title, letters, SEC, BMG, Cenlar, McCarthy Holthus, nationwide filings. Court cover sheets off these public files." },
         { href: "rocket/", title: "Rocket Mortgage", summary: "Closing-file defects, constitutional claims, securitization without notice.", locked: true },
         { href: "carolcorp/#find-your-name", title: "Homeowners", summary: "Walk into CarolCorp. Search your name. Open the folder of instruments on your property. Copy a link and send it." },
         { href: "lawsuits/", title: "Filed lawsuits", summary: "Each case: number, court, status, next date, complaint PDF.", locked: true },
@@ -561,7 +631,7 @@ pages.push({
     <section class="panel">
       <h2>How this archive works</h2>
       <div class="prose">
-        <p>CarolCorp is open. A homeowner walks into that door, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. UWM, Rocket, Lawsuits, and Press / Law Enforcement are visible and stay locked until those files are published.</p>
+        <p>CarolCorp is open. A homeowner walks into that door, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. UWM is open: money, title, letters, SEC, BMG, Cenlar, and nationwide filings, with court cover sheets removed. Rocket, Lawsuits, and Press / Law Enforcement stay locked until those files are published.</p>
         <p>Documents download in one click once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
       </div>
     </section>`
@@ -791,13 +861,40 @@ add(
   "United Wholesale Mortgage",
   "uwm",
   [{ label: "United Wholesale Mortgage" }],
-  `${pageHeader("02", "United Wholesale Mortgage", "Structure is up. Evidence for each subject loads into its own folder. This door is the first-lien file at 10018 Church Road and the related federal and Dallas County cases.")}
-  ${doorGrid(UWM_DOORS, "")}
-  ${placeholderFolder("../", "uwm/", "Files in this door")}`,
+  `${pageHeader("02", "United Wholesale Mortgage", "Public-record exhibits on the first-lien file at 10018 Church Road, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
+  ${uwmJump(uwmWall.groups || [])}
+  ${doorGrid(UWM_EVIDENCE_DOORS, "")}
+  <section id="evidence-wall">
+    <h2 class="wall-heading">Evidence wall</h2>
+    <p class="lede-inline">Each shelf is a folder from the Dallas evidence tree. Open a door or filter the wall. One click downloads the file.</p>
+    ${uwmWallHtml("../")}
+  </section>`,
   "United Wholesale Mortgage evidence hub."
 );
 
-for (const d of UWM_DOORS) {
+for (const g of uwmWall.groups || []) {
+  const n = (g.items || []).length;
+  add(
+    `uwm/${g.id}/index.html`,
+    "../../",
+    g.title,
+    "uwm",
+    [{ href: "uwm/", label: "UWM" }, { label: g.title }],
+    `${pageHeader("UWM", g.title, g.lede || "")}
+    <div class="wall-bar">
+      <form class="wall-search" role="search" onsubmit="return false">
+        <input type="search" id="wall-q" placeholder="Filter this shelf" aria-label="Filter this shelf">
+      </form>
+    </div>
+    <section class="wall-group" data-group="${esc(g.id)}">
+      <p class="lede-inline">${n} file${n === 1 ? "" : "s"}</p>
+      ${uwmShelfBody(g, "../../")}
+    </section>`,
+    g.title
+  );
+}
+
+for (const d of UWM_LEGACY_DOORS) {
   const folder = "uwm/" + d.href.replace(/\/$/, "") + "/";
   add(
     `uwm/${d.href}index.html`,
@@ -805,7 +902,7 @@ for (const d of UWM_DOORS) {
     d.title,
     "uwm",
     [{ href: "uwm/", label: "UWM" }, { label: d.title }],
-    `${pageHeader("UWM", d.title, d.summary + " Folder is ready. PDFs load next.")}
+    `${pageHeader("UWM", d.title, d.summary)}
     ${placeholderFolder("../../", folder, "Documents")}`,
     d.title
   );
@@ -1010,7 +1107,7 @@ add(
   <section class="panel">
     <h2>United Wholesale Mortgage in one page</h2>
     <div class="prose">
-      <p>Federal case 3:26-cv-03913-S (N.D. Tex.), Dallas County DC-26-22025, and adversary 26-03117-swe. Subject folders are ready for ghost stamps, escrow, payment theft, manufactured defaults, a blank Transfer of Lien, and securitization into RCKT MORTGAGE TRUST 2025-CES1. Files load next.</p>
+      <p>Federal case 3:26-cv-03913-S (N.D. Tex.), Dallas County DC-26-22025, and adversary 26-03117-swe. The UWM door holds money, title, letters, SEC and federal-agency exhibits, Schneider, BMG, Cenlar, McCarthy Holthus, and nationwide filings. Court cover sheets are off the public PDFs.</p>
     </div>
   </section>
   <section class="panel">
@@ -1115,8 +1212,9 @@ for (const d of CAROL_DOORS) {
                 : "";
   pushIdx(d.title, "./carolcorp/" + d.href, d.summary, extra);
 }
-pushIdx("United Wholesale Mortgage", "./uwm/", "First-lien evidence hub.", "ghost stamp escrow rckt 2025 ces1 0168805869 10018 church");
-for (const d of UWM_DOORS) pushIdx(d.title, "./uwm/" + d.href, d.summary, "uwm");
+pushIdx("United Wholesale Mortgage", "./uwm/", "First-lien evidence hub.", "ghost stamp escrow rckt 2025 ces1 0168805869 10018 church dc-26-22025 bmg cenlar");
+for (const d of UWM_EVIDENCE_DOORS) pushIdx(d.title, "./uwm/" + d.href, d.summary, "uwm");
+for (const d of UWM_LEGACY_DOORS) pushIdx(d.title, "./uwm/" + d.href, d.summary, "uwm");
 pushIdx("Rocket Mortgage", "./rocket/", "Second-lien evidence hub.", "rocket 3553072950");
 for (const d of ROCKET_DOORS) pushIdx(d.title, "./rocket/" + d.href, d.summary, "rocket");
 pushIdx("Homeowners", "./carolcorp/#find-your-name", "Find your name inside the CarolCorp evidence.", "clerk dallas denton collin find your name");
@@ -1142,9 +1240,7 @@ for (const c of cases.cases) {
   pushIdx(c.title, "./lawsuits/" + c.id + "/", c.number + " — " + c.court, c.number + " " + c.judge);
 }
 for (const d of documents.docs || []) {
-  const href = (d.href || "").startsWith("files/carolcorp/county/")
-    ? publicFileHref("", d.href)
-    : "./" + d.href;
+  const href = publicFileHref("./", d.href);
   pushIdx(d.label, href, d.section + " / " + d.type, d.filename);
 }
 
