@@ -263,4 +263,65 @@
       });
     });
   }
+
+  (function track() {
+    var url = document.documentElement.getAttribute("data-track-url") || "https://facts-matter-track.dear-pasta.workers.dev/hit";
+    if (!url) return;
+    function uuid() {
+      if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+      return "fm-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2);
+    }
+    var vid;
+    var sid;
+    try {
+      vid = localStorage.getItem("fm-vid") || uuid();
+      localStorage.setItem("fm-vid", vid);
+      sid = sessionStorage.getItem("fm-sid") || uuid();
+      sessionStorage.setItem("fm-sid", sid);
+    } catch (e) {
+      vid = uuid();
+      sid = uuid();
+    }
+    var started = Date.now();
+    function payload(event) {
+      return JSON.stringify({
+        event: event,
+        vid: vid,
+        sid: sid,
+        path: (location.pathname + location.search).slice(0, 400),
+        title: (document.title || "").slice(0, 180),
+        referrer: (document.referrer || "").slice(0, 400),
+        ms: Date.now() - started,
+        tz: (Intl.DateTimeFormat && Intl.DateTimeFormat().resolvedOptions().timeZone) || ""
+      });
+    }
+    function send(event, useBeacon) {
+      try {
+        var body = payload(event);
+        if (useBeacon && navigator.sendBeacon) {
+          navigator.sendBeacon(url, new Blob([body], { type: "text/plain" }));
+          return;
+        }
+        fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain" },
+          body: body,
+          keepalive: true,
+          mode: "cors",
+          credentials: "omit"
+        }).catch(function () {});
+      } catch (e) {}
+    }
+    send("pageview", false);
+    setInterval(function () {
+      if (document.visibilityState === "visible") send("heartbeat", false);
+    }, 15000);
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "hidden") send("hide", true);
+    });
+    window.addEventListener("pagehide", function () {
+      send("leave", true);
+    });
+  })();
 })();
+

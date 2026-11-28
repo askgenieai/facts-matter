@@ -20,6 +20,29 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 02:10 CST
+
+### Completed
+- Visitor tracking on every page via `js/site.js` beacon (path, referrer, duration, visitor id, session id).
+- Collector is a Cloudflare Worker at `https://facts-matter-track.dear-pasta.workers.dev` (IP, city, region, country, ZIP from `request.cf`).
+- Admin desk (token, not on GitHub Pages): `https://facts-matter-track.dear-pasta.workers.dev/admin`
+- Frisco TX / ZIP 75033–75036 / Collin-area cities ping a private ntfy topic. Topic is not in public JS.
+- Durable log: Worker KV. Source and token live under `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/`.
+
+### Cloudflare claim (required)
+- Worker was deployed with `wrangler deploy --temporary`. **Claim the account or it dies in 60 minutes.** Instructions in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SETUP.md`. Do not hijack HomeGenie.
+
+### Social
+- X / Facebook accounts were **not created**. Phone/KYC needs Brad in a browser. Copy is in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SOCIAL.md`. `@FactsMatterAI` and `@FactsMatterSite` did not resolve as existing users. `factsmatter.info` is still unregistered; first-post copy should use the GitHub Pages URL until the domain is bought.
+
+### Do not
+- Put the admin token, ntfy topic, or visitor IPs on GitHub Pages.
+- Commit `.github/workflows/mirrors.yml`.
+- Arm Recruiter / live-send.
+- Treat the Worker as permanent until the Cloudflare claim link is used.
+
+---
+
 ## Session: 2026-11-28 01:55 CST
 
 ### Completed

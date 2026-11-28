@@ -3,7 +3,7 @@
 Update this file every session. The next session should be able to act from this page alone.
 
 Live site: https://askgenieai.github.io/facts-matter/  
-HEAD when last updated: `09c8799` (PayPal donate + colony budget) 2026-11-28 01:55 CST.  
+HEAD when last updated: `pending visitor-tracking commit` 2026-11-28 02:10 CST.  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves).
 
 ## Front page
@@ -54,6 +54,9 @@ Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrit
 - Press line in README: `Brad@salisroofing.com`
 - Outreach templates still say `factsmatter.info`; canonical working URL is `https://askgenieai.github.io/facts-matter/`
 - `content/site.json` `visit_webhook` is `""`
+- Visitor beacon: `js/site.js` → `https://facts-matter-track.dear-pasta.workers.dev/hit`
+- Admin desk (token, private): `https://facts-matter-track.dear-pasta.workers.dev/admin` — setup in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SETUP.md`. **Claim the Cloudflare temporary account or the Worker dies in 60 minutes.**
+- X / Facebook: not created. Copy in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SOCIAL.md`.
 
 ## Keys still needed (not this session)
 
@@ -63,8 +66,10 @@ Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrit
 | Hunter emails | `HUNTER_API_KEY` / `PDL_API_KEY` / `SERPAPI_KEY` |
 | Reddit / CourtListener | `REDDIT_CLIENT_ID`+`SECRET`, `COURTLISTENER_TOKEN` |
 | Legal Team hosted LLM | Worker URL + `GROQ_API_KEY` or `XAI_API_KEY` or `OPENAI_API_KEY` (site.json legal `api.chat`) |
-| Visit conversion | private `visit_webhook` (never bake ntfy into public JS) |
-| Hosting mirrors | Netlify / Vercel / Wrangler login |
+| Visit conversion | private `visit_webhook` (never bake ntfy into public JS). Page-load tracking is the Worker beacon, already live once Pages ships `js/site.js`. |
+| Cloudflare claim | Open the claim URL in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SETUP.md` so the Worker survives |
+| Hosting mirrors | Netlify / Vercel / Wrangler login. Vercel MCP cannot create projects (403). |
+| Social | Brad creates @FactsMatterAI (or @FactsMatterSite) and the Facebook Page from SOCIAL.md |
 | PayPal Business | Brad KYC at paypal.com/bizsignup with tips mailbox, then hosted_button_ids + desk `set-balance` |
 
 ## Hard stops

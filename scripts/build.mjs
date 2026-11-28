@@ -795,7 +795,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
     .join("\n      ");
   const banner = DOOR_IDS.has(current) ? `    ${sourceBanner()}\n` : "";
   return `<!DOCTYPE html>
-<html lang="en" data-root="${esc(root)}" data-canonical="${esc(site.canonical)}" data-visit-webhook="${esc(site.visit_webhook || "")}">
+<html lang="en" data-root="${esc(root)}" data-canonical="${esc(site.canonical)}" data-visit-webhook="${esc(site.visit_webhook || "")}" data-track-url="${esc(site.track_url || "")}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
