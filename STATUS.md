@@ -3,7 +3,7 @@
 Update this file every session. The next session should be able to act from this page alone.
 
 Live site: https://askgenieai.github.io/facts-matter/  
-HEAD when last updated: `9287b87` (Hunter Crawl4AI) 2026-11-28 14:50 CST.  
+HEAD when last updated: `9d7ee38` (Hunter Crawl4AI) 2026-11-28 14:50 CST.  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves).
 
 ## Front page
