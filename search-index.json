@@ -300,6 +300,24 @@
     "hay": "find your name search by homeowner name or street. homeowner address assignment"
   },
   {
+    "title": "How to Fight Back",
+    "href": "./carolcorp/#fight-back",
+    "blurb": "You found your name. Here's what to do next.",
+    "hay": "how to fight back you found your name. here's what to do next. title report complaint nmls notary district attorney sec ic3 lien release drop it in lawyer"
+  },
+  {
+    "title": "Drop It In",
+    "href": "./carolcorp/#drop-it-in",
+    "blurb": "Fight back with artificial intelligence.",
+    "hay": "drop it in fight back with artificial intelligence. ai scanner mortgage documents coming soon"
+  },
+  {
+    "title": "Lien release request",
+    "href": "./files/homeowners/templates/Lien-Release-Request-CarolCorp.pdf",
+    "blurb": "Fill-in letter. Mail certified to CarolCorp Inc, 8404 Fisher Dr, Frisco TX 75033.",
+    "hay": "lien release request fill-in letter. mail certified to carolcorp inc, 8404 fisher dr, frisco tx 75033. 343.108 release lien template"
+  },
+  {
     "title": "Jose Luis Vallejo-Canar & Yolani Chaver Zavala",
     "href": "./carolcorp/?h=jose-luis-vallejo-canar#find-your-name",
     "blurb": "4021 Cedar Creek Dr, Garland 75043-1912",
@@ -11350,6 +11368,12 @@
     "href": "./files/carolcorp/triple-stacking/Dallas-202600109521-Vallejo-correction-of-first-assignment.pdf",
     "blurb": "carolcorp / triple-stacking",
     "hay": "dallas-202600109521-vallejo-correction-of-first-assignment carolcorp / triple-stacking dallas-202600109521-vallejo-correction-of-first-assignment.pdf"
+  },
+  {
+    "title": "Lien-Release-Request-CarolCorp",
+    "href": "./files/homeowners/templates/Lien-Release-Request-CarolCorp.pdf",
+    "blurb": "homeowners / templates",
+    "hay": "lien-release-request-carolcorp homeowners / templates lien-release-request-carolcorp.pdf"
   },
   {
     "title": "Sykes-v-CarolCorp-damages-petition",

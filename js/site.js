@@ -13,6 +13,14 @@
     var box = document.getElementById("flash");
     if (box) box.hidden = false;
   }
+  if (params.get("notify") === "1") {
+    var notify = document.getElementById("flash-notify");
+    if (notify) notify.hidden = false;
+  }
+  if (params.get("contact") === "1") {
+    var contact = document.getElementById("flash-contact");
+    if (contact) contact.hidden = false;
+  }
 
   function escapeHtml(s) {
     return String(s)

@@ -226,6 +226,121 @@ function findNameHtml(root) {
     <div id="find-results">${cards}</div>`;
 }
 
+function fightBackHtml(root) {
+  const letter = `${root}files/homeowners/templates/Lien-Release-Request-CarolCorp.pdf`;
+  const tips = site.tips;
+  const nextNotify = `${site.canonical}carolcorp/?notify=1#drop-it-in`;
+  const nextContact = `${site.canonical}carolcorp/?contact=1#contact-us`;
+  return `<section class="fight-back" id="fight-back">
+    <h2>How to Fight Back</h2>
+    <p class="lede-inline">You found your name. Here's what to do next.</p>
+
+    <article class="fight-step" id="get-title-report">
+      <p class="step-kicker">Step 1</p>
+      <h3>Get your title report</h3>
+      <p>Call your title company, or open your county clerk’s website. Ask for a full title search on your house. Download every deed, deed of trust, assignment, correction, and release they have. Then sit those files next to the instruments you just pulled from this site. If a number is on this site and missing from their report, that is the point.</p>
+      <p class="links">
+        <a href="https://dallas.tx.publicsearch.us/">Dallas County clerk</a>
+        <a href="https://collin.tx.publicsearch.us/">Collin County clerk</a>
+        <a href="https://denton.tx.publicsearch.us/">Denton County clerk</a>
+      </p>
+    </article>
+
+    <article class="fight-step" id="file-complaints">
+      <p class="step-kicker">Step 2</p>
+      <h3>File complaints</h3>
+      <p>Each of these offices takes a packet. Attach the instruments from your folder. Write the instrument numbers on the first page. Keep a copy of what you sent.</p>
+      <ul class="agency-list">
+        <li>
+          <a href="https://www.nmlsconsumeraccess.org">NMLS Consumer Access</a>
+          <p>Search Carol Ussery, NMLS ID 244917. Save the record. File the consumer complaint from that site.</p>
+        </li>
+        <li>
+          <a href="https://www.sos.state.tx.us/statdoc/npcomp.shtml">Texas Secretary of State — Notary complaint</a>
+          <p>Use the Notary Public Unit portal. Texas makes you notarize the complaint itself. Attach the recorded page with the notary block.</p>
+        </li>
+        <li>
+          <a href="https://collincountyda.com/">Collin County District Attorney</a>
+          <p>CarolCorp sits in Frisco. Send a printed packet marked real estate fraud to 2100 Bloomdale Rd, Suite 100, McKinney, TX 75071. Phone 972-548-4323. Email <a href="mailto:DAInfo@collincountytx.gov">DAInfo@collincountytx.gov</a>. If the house is in Dallas or Denton, send the same packet to that county’s DA too.</p>
+        </li>
+        <li>
+          <a href="https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint">Texas Attorney General — Consumer Protection</a>
+          <p>File a consumer complaint. Attach the assignment and the title report.</p>
+        </li>
+        <li>
+          <a href="https://www.sec.gov/tcr">SEC tip form</a>
+          <p>PMG Fund 1 is a Regulation D offering. Use the SEC Tips, Complaints &amp; Referrals form. Name PMG Fund 1 and CarolCorp. Attach the Form D from the wall.</p>
+        </li>
+        <li>
+          <a href="https://www.ic3.gov">FBI IC3</a>
+          <p>File for wire fraud. Same packet. Save the IC3 confirmation number.</p>
+        </li>
+      </ul>
+    </article>
+
+    <article class="fight-step" id="lien-release">
+      <p class="step-kicker">Step 3</p>
+      <h3>Demand a lien release</h3>
+      <p>Download the letter. Type your name, your street, and the instrument number from your folder. Print it. Mail it certified, return receipt requested, to CarolCorp Inc, 8404 Fisher Dr, Frisco, TX 75033. Keep the green card. The letter asks them to file a release under Texas Finance Code §343.108.</p>
+      <p><a class="btn" href="${esc(letter)}" download>Download the letter</a></p>
+    </article>
+
+    <article class="fight-step teaser" id="drop-it-in">
+      <p class="step-kicker">Step 4 — Use AI to scan your documents</p>
+      <h3>Drop It In — Fight Back with Artificial Intelligence</h3>
+      <p>Upload your mortgage documents to an AI scanner that reads every page, finds the defects, identifies the crimes, and tells you exactly what's wrong and what to do about it. Built by a homeowner who went through this and decoded the entire operation.</p>
+      <p class="soon teaser-soon">Coming soon</p>
+      <p class="flash" id="flash-notify" hidden>Got it. We will email you when Drop It In is ready.</p>
+      <form class="compact-form" action="https://formsubmit.co/${esc(tips)}" method="POST">
+        <input type="hidden" name="_subject" value="Drop It In — notify me">
+        <input type="hidden" name="_next" value="${esc(nextNotify)}">
+        <input type="hidden" name="_captcha" value="false">
+        <input class="honey" type="text" name="_honey" tabindex="-1" autocomplete="off">
+        <label for="notify-email">Notify me when it's ready</label>
+        <div class="compact-row">
+          <input id="notify-email" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
+          <button class="btn" type="submit">Notify me</button>
+        </div>
+      </form>
+    </article>
+
+    <article class="fight-step" id="talk-to-a-lawyer">
+      <p class="step-kicker">Step 5</p>
+      <h3>Talk to a lawyer</h3>
+      <p>Bring the folder from this site and the title report. Ask these five questions:</p>
+      <ol>
+        <li>Is this assignment valid if the same person signed on both sides?</li>
+        <li>Do I have a quiet title action?</li>
+        <li>Was my deed of trust properly conveyed?</li>
+        <li>Is there a Texas Deceptive Trade Practices Act (DTPA) claim for the title defect?</li>
+        <li>Can I recover attorney fees under Texas Property Code?</li>
+      </ol>
+    </article>
+
+    <article class="fight-step" id="contact-us">
+      <p class="step-kicker">Step 6</p>
+      <h3>Contact us</h3>
+      <p>Have questions? Found something we missed? Email us at <a href="mailto:${esc(tips)}">${esc(tips)}</a>.</p>
+      <p class="flash" id="flash-contact" hidden>Received. Thank you.</p>
+      <form action="https://formsubmit.co/${esc(tips)}" method="POST">
+        <input type="hidden" name="_subject" value="Facts Matter — How to Fight Back">
+        <input type="hidden" name="_next" value="${esc(nextContact)}">
+        <input type="hidden" name="_captcha" value="false">
+        <input class="honey" type="text" name="_honey" tabindex="-1" autocomplete="off">
+        <label for="contact-name">Name</label>
+        <input id="contact-name" name="name" type="text" required autocomplete="name">
+        <label for="contact-email">Email</label>
+        <input id="contact-email" name="email" type="email" required autocomplete="email">
+        <label for="contact-message">What did you find?</label>
+        <textarea id="contact-message" name="message" required></textarea>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </article>
+
+    <p class="empty">This page is a how-to for a homeowner who just found a recorded instrument on the house. It is not legal advice. A Texas lawyer should read your chain before you file a lawsuit.</p>
+  </section>`;
+}
+
 function doorGrid(doors, root) {
   return `<section class="doors" aria-label="Sections">${doors
     .map((d, i) => {
@@ -459,8 +574,8 @@ add(
   "CarolCorp Enterprise",
   "carolcorp",
   [{ label: "CarolCorp Enterprise" }],
-  `${pageHeader("01", "CarolCorp Enterprise", "Open the door. Find your name inside the recorded paper. Your folder is the instruments on your property. The wall below is the whole operation.")}
-  <p class="section-jump"><a href="#find-your-name">Find your name</a> · <a href="#evidence-wall">Evidence wall</a></p>
+  `${pageHeader("01", "CarolCorp Enterprise", "Open the door. Find your name inside the recorded paper. Your folder is the instruments on your property. The wall below is the whole operation. Then fight back.")}
+  <p class="section-jump"><a href="#find-your-name">Find your name</a> · <a href="#evidence-wall">Evidence wall</a> · <a href="#fight-back">How to fight back</a></p>
   <section class="find-block" id="find-your-name">
     <h2>Find your name</h2>
     <p class="lede-inline">${esc(homeownerList.note || "Search by homeowner name or street. Each result is a folder of the clerk-pulled instruments on that property — the same PDFs as the wall below.")} Copy the link on a result and send it. That URL opens this household’s folder with no search again.</p>
@@ -470,8 +585,9 @@ add(
     <h2 class="wall-heading">Evidence wall</h2>
     <p class="lede-inline">The same documents, organized by crime pattern. One click downloads the file.</p>
     ${wallHtml("../")}
-  </section>`,
-  "CarolCorp evidence wall and Find Your Name: 36 self-deals, ICM, FBLIC, HOInvest400, Form D."
+  </section>
+  ${fightBackHtml("../")}`,
+  "CarolCorp evidence wall, Find Your Name, and How to Fight Back."
 );
 
 add(
@@ -801,15 +917,18 @@ add(
   "Templates",
   "homeowners",
   [{ href: "homeowners/", label: "Homeowners" }, { label: "Templates" }],
-  `${pageHeader("Homeowners", "Downloadable templates", "Forms will sit in this folder. Nothing is loaded yet.")}
+  `${pageHeader("Homeowners", "Downloadable templates", "Fill-in letters for a homeowner who found a recorded instrument on the house.")}
   <ul class="docs">
+    <li>
+      <div><strong>Lien release request — CarolCorp</strong><span class="meta">Texas Finance Code §343.108 · mail certified to 8404 Fisher Dr, Frisco TX 75033</span></div>
+      <a class="btn ghost" href="../../files/homeowners/templates/Lien-Release-Request-CarolCorp.pdf" download>Download</a>
+    </li>
     <li><div><strong>Qualified Written Request</strong><span class="meta">Servicer — RESPA</span></div><span class="status">Template forthcoming</span></li>
     <li><div><strong>Attorney General complaint</strong><span class="meta">Texas OAG</span></div><span class="status">Template forthcoming</span></li>
     <li><div><strong>NMLS complaint</strong><span class="meta">Originator / servicer</span></div><span class="status">Template forthcoming</span></li>
     <li><div><strong>Notary complaint</strong><span class="meta">State notary section</span></div><span class="status">Template forthcoming</span></li>
     <li><div><strong>Quiet title petition</strong><span class="meta">Court — use with counsel</span></div><span class="status">Template forthcoming</span></li>
-  </ul>
-  ${placeholderFolder("../../", "homeowners/templates/", "Uploaded templates")}`,
+  </ul>`,
   "Homeowner templates."
 );
 
@@ -1002,6 +1121,9 @@ pushIdx("Rocket Mortgage", "./rocket/", "Second-lien evidence hub.", "rocket 355
 for (const d of ROCKET_DOORS) pushIdx(d.title, "./rocket/" + d.href, d.summary, "rocket");
 pushIdx("Homeowners", "./carolcorp/#find-your-name", "Find your name inside the CarolCorp evidence.", "clerk dallas denton collin find your name");
 pushIdx("Find your name", "./carolcorp/#find-your-name", "Search by homeowner name or street.", "homeowner address assignment");
+pushIdx("How to Fight Back", "./carolcorp/#fight-back", "You found your name. Here's what to do next.", "title report complaint nmls notary district attorney sec ic3 lien release drop it in lawyer");
+pushIdx("Drop It In", "./carolcorp/#drop-it-in", "Fight back with artificial intelligence.", "ai scanner mortgage documents coming soon");
+pushIdx("Lien release request", "./files/homeowners/templates/Lien-Release-Request-CarolCorp.pdf", "Fill-in letter. Mail certified to CarolCorp Inc, 8404 Fisher Dr, Frisco TX 75033.", "343.108 release lien template");
 for (const p of homeownerList.people || []) {
   pushIdx(
     (p.names || []).join(" & "),

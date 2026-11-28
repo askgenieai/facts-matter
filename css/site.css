@@ -648,6 +648,127 @@ textarea { min-height: 150px; resize: vertical; }
   margin-bottom: 0.85rem;
 }
 
+.fight-back {
+  margin: 3rem 0 1rem;
+  padding-top: 2.2rem;
+  border-top: 1px solid var(--line);
+}
+
+.fight-back > h2 {
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem;
+}
+
+.fight-step {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  padding: 1.15rem 1.2rem 1rem;
+  margin: 0 0 1rem;
+}
+
+.fight-step h3 {
+  margin: 0 0 0.55rem;
+  font-size: 1.28rem;
+  font-weight: 400;
+}
+
+.step-kicker {
+  margin: 0 0 0.2rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.fight-step p {
+  margin: 0 0 0.75rem;
+}
+
+.fight-step ol {
+  margin: 0 0 0.4rem;
+  padding-left: 1.2rem;
+}
+
+.fight-step li {
+  margin: 0.35rem 0;
+}
+
+.agency-list {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+}
+
+.agency-list li {
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.agency-list li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.agency-list a {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  text-decoration: none;
+}
+
+.agency-list a:hover {
+  text-decoration: underline;
+}
+
+.agency-list p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.fight-step.teaser {
+  background: #fff;
+}
+
+.teaser-soon {
+  margin: 0 0 0.9rem;
+  padding: 0;
+}
+
+.compact-form {
+  max-width: 32rem;
+  margin: 0;
+}
+
+.compact-row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: stretch;
+}
+
+.compact-row input[type="email"] {
+  flex: 1;
+  width: auto;
+  margin-bottom: 0;
+}
+
+.compact-row .btn {
+  flex-shrink: 0;
+  align-self: stretch;
+}
+
+.honey {
+  position: absolute;
+  left: -9999px;
+  height: 0;
+  width: 0;
+  opacity: 0;
+}
+
+.fight-step form {
+  max-width: 32rem;
+  margin: 0.4rem 0 0;
+}
+
 .search-results { list-style: none; padding: 0; margin: 1rem 0 0; }
 .search-results li {
   padding: 0.85rem 0;
@@ -681,4 +802,6 @@ textarea { min-height: 150px; resize: vertical; }
   .scheme svg { min-width: 560px; }
   .docs li { flex-direction: column; gap: 0.3rem; }
   .card-head { flex-wrap: wrap; }
+  .compact-row { flex-direction: column; }
+  .compact-row input[type="email"] { width: 100%; }
 }
