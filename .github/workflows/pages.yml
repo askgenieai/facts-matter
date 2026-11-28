@@ -43,6 +43,9 @@ jobs:
             --exclude 'content/' \
             --exclude 'files/carolcorp/county/' \
             --exclude 'files/uwm/' \
+            --exclude 'CHANGELOG.md' \
+            --exclude 'STATUS.md' \
+            --exclude 'SESSION_LOG.md' \
             --exclude '_site/' \
             ./ _site/
           test -f _site/.nojekyll

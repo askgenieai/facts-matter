@@ -6,6 +6,8 @@ Live: https://askgenieai.github.io/facts-matter/
 
 This is a static site. GitHub Pages serves `main` from `/`.
 
+**Every session:** read `CHANGELOG.md` and `STATUS.md` first. Append to the changelog and refresh STATUS before ending. Do not re-upload a door STATUS marks complete. UWM is already live.
+
 ## Doors
 
 - CarolCorp Enterprise

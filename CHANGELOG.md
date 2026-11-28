@@ -1,0 +1,133 @@
+# FACTS MATTER — session changelog
+
+Operator handoff for Grok sessions working this repo. **Read this file and `STATUS.md` before touching anything. Append a session block here and refresh `STATUS.md` before ending.**
+
+These two files are in git so the next session sees them. They are excluded from the GitHub Pages artifact — they are not a public door.
+
+Repo: `/Users/brad/Projects/facts-matter` (`askgenieai/facts-matter`, branch `main`).  
+Live: https://askgenieai.github.io/facts-matter/
+
+## Protocol
+
+1. Read `CHANGELOG.md` and `STATUS.md`.
+2. `git log -8 --oneline` and `git status --short`.
+3. Do not re-upload a door that STATUS marks complete.
+4. Do not rebuild CarolCorp `wall.json` with `load-wall.py` after later shelves exist.
+5. Do not commit `.github/workflows/mirrors.yml`.
+6. Do not live-send Colony or War Room mail unless Brad arms send (`FACTS_MATTER_COLONY_SEND=1`).
+7. Do not invent homeowner emails. Do not put discovered emails on GitHub Pages.
+8. Before ending: append a session block (newest first), update `STATUS.md`, commit if the job shipped.
+
+---
+
+## Session: 2026-11-28 01:10 CST
+
+### Completed
+- Added this changelog and `STATUS.md` (session handoff).
+- Inventoried UWM on disk and on the live site. **The UWM door is already open.** No re-upload. No door-unlock change.
+
+### UWM already in the repo (`files/uwm/`)
+- **6,788 files, 7.68 GB** (5,505 PDF + 1,283 PNG). Git tracks 6,795 paths. Working tree clean.
+- Wall: `content/uwm-wall.json` — **25 groups, 6,774 listings**.
+- Door HTML: `/uwm/` plus 25 shelf pages. Live: https://askgenieai.github.io/facts-matter/uwm/ (HTTP 200, narrated reel, in-browser PDF viewer). Nav label **UWM**. Homepage door 08 is an open link, not Coming Soon.
+- Opened to the public in commit `814ec51` (“Publish the UWM evidence door”) after load commits `248039a` … `b21baae` (parts 1–12 of 12).
+- PDFs are **not** inside the Pages artifact (cap). Served from `raw.githubusercontent.com/askgenieai/facts-matter/main/files/uwm/…` the same way county CarolCorp PDFs are served.
+
+Counts by folder:
+
+| Folder | Files | ~MB |
+|---|---:|---:|
+| bmg-national-pattern | 2533 | 4035 |
+| united-wholesale-mortgage | 2504 | 1371 |
+| bmg-dump | 1257 | 298 |
+| sec-and-federal-agencies | 101 | 616 |
+| mccarthy-holthus | 88 | 70 |
+| cenlar-fsb | 39 | 42 |
+| public-record | 39 | 49 |
+| outgoing-letters | 28 | 50 |
+| bmg | 27 | 286 |
+| money | 23 | 261 |
+| family-crimes | 21 | 49 |
+| affidavits | 15 | 59 |
+| bmg-website-exhibits | 13 | 51 |
+| title | 12 | 77 |
+| sec-filings | 12 | 9 |
+| regulatory-actions | 11 | 6 |
+| letters | 10 | 59 |
+| schneider | 10 | 25 |
+| loaded-gun | 7 | 22 |
+| occ-complaint | 6 | 12 |
+| securitization | 6 | 16 |
+| money-map | 5 | 2 |
+| ghost-stamps | 4 | 25 |
+| bmg-california-goldome | 4 | 3 |
+| bmg-foreclosure-pattern | 4 | 5 |
+| drop-in | 3 | 9 |
+| payment-theft | 2 | 108 |
+| special-folder | 2 | 52 |
+| escrow | 1 | 11 |
+| manufactured-defaults | 1 | 1 |
+| transfer-of-lien | 0 | 0 |
+
+### Live on site
+- CarolCorp Evidence Room: 2,127 wall listings, 22 shelves, Find Your Name 35 households, How to Fight Back on the CarolCorp page.
+- UWM door **open** (see above).
+- Legal Team / Challenge / War Room / Intelligence / Colony / Know Your Rights.
+- Contact Finder household board: https://askgenieai.github.io/facts-matter/colony/households/ (35 NOT REACHED; 0 verified emails).
+- HEAD at start of this session: `ccbc008`.
+
+### Not done
+- `files/uwm/transfer-of-lien/` is empty (`.gitkeep` only).
+- Rocket / Lawsuits / Press **front-page doors still locked** (inner URLs exist; see STATUS).
+- Colony Recruiter unarmed. Contact Finder: 0 direct emails, 18 co-owners on deed, all 35 may need physical mail.
+- Legal Team worker `api.chat` is blank — on-site specialist engine runs without a key.
+- `visit_webhook` empty — Find Your Name visits stay in the browser until a private worker exists.
+- Hosting mirrors (Netlify / Vercel / Cloudflare Pages) not logged in. `mirrors.yml` uncommitted on purpose.
+- `factsmatter.info` is copy in outreach templates; working URL is the GitHub Pages canonical.
+
+### For next session
+- **UWM is done as a door. Do not re-upload `files/uwm/`. Do not flip it to Coming Soon. Do not treat 47 files / locked door as current — that prompt was stale.**
+- Do not re-upload CarolCorp county or rewrite `content/wall.json` with `load-wall.py`.
+- Do not commit `mirrors.yml`.
+- Do not send Colony mail unless Brad sets `FACTS_MATTER_COLONY_SEND=1`.
+- If adding UWM paper, drop into the matching `files/uwm/{folder}/`, then `npm run rebuild`. Empty slot: `transfer-of-lien`.
+- Private Contact Finder pack (this Mac only): `~/WAR_ROOM/FACTS_MATTER_SECURITY/colony/`.
+
+---
+
+## Session: 2026-11-28 ~01:03 CST (Contact Finder) — `ccbc008`
+
+### Completed
+- Contact Finder for the 35 Find Your Name households. Hunter seeds contact cards. Recruiter waterfall: email → social → family → physical mail. One attempt per channel per person.
+- Public board `/colony/households/`. Emails/phones/social stay in gitignored private JSON.
+- Visit beacon on Find Your Name / household PDF open / Legal Team. `visit_webhook` left empty.
+- Finder run: **0 verified direct emails, 18 co-owners on the deed, 35 may need physical mail.** Recruiter sent = 0.
+
+### Live
+- https://askgenieai.github.io/facts-matter/colony/households/
+- Pages deploy `46119444181` (first attempt flaked on GitHub artifact metadata; rerun succeeded).
+
+### Not done
+- People-search captcha; no Hunter.io / PDL key. Operator must paste emails into private-households.json.
+- Send still gated.
+
+---
+
+## Prior sessions this day (git, newest last in history)
+
+| Commit | What |
+|---|---|
+| `3a03732` | Colony: Hunter, Recruiter, Builder, Guard Dog. Cron every 6 hours. No live send. |
+| `184a9a0` | Guard-dog system prompt on Legal Team / Challenge. |
+| `e0e3f12` | Legal Team, War Room, Intelligence, Challenge, Know Your Rights. |
+| `8fdb866` | Narrator intros on CarolCorp, UWM, McCarthy Holthus, BMG. |
+| `f8caed3` | Site-wide disclaimer. Tips: factsmatter.tips@gmail.com. |
+| `dc3f83b` | Six-agent public-records desk on the homepage. |
+| `8d3b9d3` | Narrated UWM exhibit reel. |
+| `73cd3e6` | Looping exhibit reels, CarolCorp and UWM. |
+| `be9c4cc` | In-browser PDF viewer. |
+| `814ec51` | **Published the UWM evidence door.** |
+| `248039a`–`b21baae` | Loaded UWM evidence, parts 1–12 of 12. |
+| `96cd860` | How to Fight Back on the CarolCorp page. |
+| `425d661` | Find Your Name household folders. |
+| `ffbf04f` | CarolCorp wall via Actions; county PDFs from raw GitHub. |

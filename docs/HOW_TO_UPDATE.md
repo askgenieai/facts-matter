@@ -2,6 +2,8 @@
 
 The live site is generated from `content/` plus PDFs in `files/`.
 
+**Session handoff:** read `/CHANGELOG.md` and `/STATUS.md` before any load or rebuild. UWM and CarolCorp are already published. Do not run `load-wall.py` after later shelves exist.
+
 ## Add a new door (section)
 
 1. Open `content/site.json`.

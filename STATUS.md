@@ -1,0 +1,67 @@
+# FACTS MATTER — door status
+
+Update this file every session. The next session should be able to act from this page alone.
+
+Live site: https://askgenieai.github.io/facts-matter/  
+HEAD when last updated: `ccbc008` (Contact Finder) + changelog session 2026-11-28 01:10 CST.  
+Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves).
+
+## Front page
+
+| Door | Front page | Behind the URL | Do not |
+|---|---|---|---|
+| CarolCorp — Evidence Room | **LIVE** | 2,127 wall listings, 22 shelves, Find Your Name (35), How to Fight Back | Re-upload county / rewrite `wall.json` |
+| Legal Team | **LIVE** | `/legal/` — six specialists, on-site engine | Need a worker URL + API key only for hosted LLM |
+| War Room | **LIVE** | `/war-room/` — countdown / queue / drip compose | Live-send |
+| Intelligence | **LIVE** | `/intelligence/` — scan feed | Auto-publish clerk PDFs to the wall |
+| Colony | **LIVE** | `/colony/` hunt-recruit-build-guard; `/colony/households/` 35-household board | Arm Recruiter without Brad |
+| Challenge | **LIVE** | `/challenge/` | Soften the Guard Dog |
+| Know Your Rights | **LIVE** | `/rights/` | |
+| **UWM** | **LIVE — OPEN** | `/uwm/` 25 shelves, narrated reel, PDF viewer. **6,788 files / 7.68 GB** in `files/uwm/`. Wall 6,774 listings. | Re-upload. Treat as Coming Soon. |
+| Homeowners | **LIVE (routes)** | `carolcorp/#find-your-name` and `/homeowners/find-your-name/` redirect in | A second Find Your Name wall |
+| Rocket Mortgage | **LOCKED** (Coming Soon on home) | `/rocket/` stubs + `files/rocket/closing/UWM-second-lien.pdf` | Mix into CarolCorp or UWM |
+| Filed lawsuits | **LOCKED** on home | Inner pages exist: `/lawsuits/` (NDTX 3:26-cv-03913-S, DC-26-22025, adversary UWM, adversary CarolCorp, chapter 13, Rocket) | Invent cause numbers |
+| Press / LE | **LOCKED** on home | `/press/` page exists | |
+
+## Evidence on disk
+
+- **CarolCorp** `files/carolcorp/`: ~1,794 files, ~3.2 GB (county index ~2.7 GB). Pages artifact **excludes** `files/carolcorp/county/`; those PDFs are raw GitHub.
+- **UWM** `files/uwm/`: 6,788 files, 7.68 GB, git-tracked, Pages artifact **excludes** `files/uwm/`; PDFs are raw GitHub. Empty folder: `transfer-of-lien`.
+- **Rocket** `files/rocket/`: one PDF (`UWM-second-lien.pdf`) plus gitkeeps.
+
+## Colony / Contact Finder (2026-11-28)
+
+- 35 households, status **NOT REACHED**.
+- Direct emails found by scrape: **0**.
+- Named co-owners on the deed: **18**.
+- Physical-mail letters generated for all 35 (print pack on this Mac only, not sent).
+- Recruiter: `FACTS_MATTER_COLONY_SEND` unset. Sent = 0.
+- Private cards: gitignored `content/colony/private-households.json` and `~/WAR_ROOM/FACTS_MATTER_SECURITY/colony/`.
+
+## Contacts
+
+- Tips / submit / unsubscribe: `factsmatter.tips@gmail.com`
+- Press line in README: `Brad@salisroofing.com`
+- Outreach templates still say `factsmatter.info`; canonical working URL is `https://askgenieai.github.io/facts-matter/`
+- `content/site.json` `visit_webhook` is `""`
+
+## Keys still needed (not this session)
+
+| Job | Secret |
+|---|---|
+| Colony send | `FACTS_MATTER_COLONY_SEND=1` + SendGrid or SMTP |
+| Hunter emails | `HUNTER_API_KEY` / `PDL_API_KEY` / `SERPAPI_KEY` |
+| Reddit / CourtListener | `REDDIT_CLIENT_ID`+`SECRET`, `COURTLISTENER_TOKEN` |
+| Legal Team hosted LLM | Worker URL + `GROQ_API_KEY` or `XAI_API_KEY` or `OPENAI_API_KEY` (site.json legal `api.chat`) |
+| Visit conversion | private `visit_webhook` (never bake ntfy into public JS) |
+| Hosting mirrors | Netlify / Vercel / Wrangler login |
+
+## Hard stops
+
+- Do not commit `.github/workflows/mirrors.yml`.
+- Do not live-send drip or Colony mail.
+- Do not publish Rule 408 names on the wall (master letter, demand letter, settlement terms, what happens next, what this costs you).
+- Do not name Sykes personal-harm files on the public site.
+- Do not buy `factsmatter.info` by hijacking HomeGenie Cloudflare tunnels.
+- Do not touch `/Users/brad/WAR_ROOM/05_DALLAS_COUNTY_DC-26-22025` from a Facts Matter session.
+- SYKES_ARSENAL is CarolCorp-only; UWM stays on the Mac repo.
