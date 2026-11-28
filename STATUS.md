@@ -3,7 +3,7 @@
 Update this file every session. The next session should be able to act from this page alone.
 
 Live site: https://askgenieai.github.io/facts-matter/  
-HEAD when last updated: live Operations dashboard session 2026-11-28 01:25 CST (commit after this file).  
+HEAD when last updated: `e2318f6` (Operations dashboard) 2026-11-28 01:25 CST.  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves).
 
 ## Front page
