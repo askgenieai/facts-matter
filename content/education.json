@@ -1,0 +1,128 @@
+{
+  "kicker": "Know Your Rights",
+  "title": "Know Your Rights",
+  "lede": "Plain English for a homeowner reading a recorded file. This is not legal advice. It is a map of the paper.",
+  "articles": [
+    {
+      "slug": "promissory-note",
+      "title": "What is a promissory note?",
+      "blurb": "The paper that says a sum will be paid, and who is supposed to hold it.",
+      "body": [
+        "A promissory note is a written promise to pay a stated amount, on stated terms. In a home purchase it is the IOU. The deed of trust is the separate paper that ties that IOU to the house.",
+        "The note is usually not recorded at the county clerk. The deed of trust is. That is why a homeowner can pull the deed of trust from the clerk and still never see the original note.",
+        "Whoever claims the right to collect has to be able to show the note, or a lawful chain that put the note in their hands. A recorded assignment of the deed of trust is not automatically proof that the note moved with it.",
+        "On this site, look at the deed of trust in your Find Your Name folder first. Then look at every later assignment. Ask: does each assignment name the same original deed of trust? Does the same person sign on both sides? Those questions live on the face of the clerk PDF."
+      ]
+    },
+    {
+      "slug": "deed-of-trust",
+      "title": "What is a deed of trust?",
+      "blurb": "The recorded paper that ties a payment promise to a Texas house.",
+      "body": [
+        "Texas home files usually use a deed of trust, not a mortgage form from some other states. It is recorded in the county where the house sits. It names the homeowner, the original holder, a trustee, and the legal description of the land.",
+        "If payments stop, the deed of trust is the paper people point to when they post a substitute trustee sale. If the deed of trust was never lawfully conveyed, that sale rests on a broken chain.",
+        "Read the first page for the date, the instrument number, the legal description, and who signed. Read the last pages for the notary block. A blank notary block that still recorded is a defect you can see without a lawyer.",
+        "Your folder on this site groups the deed of trust with later assignments, corrections, and releases on the same legal description. Sit those PDFs next to a title-company report and compare instrument numbers."
+      ]
+    },
+    {
+      "slug": "assignments",
+      "title": "How assignments work and what makes one invalid",
+      "blurb": "An assignment is a recorded transfer of a deed of trust. The face of the paper tells you if the transfer is real.",
+      "body": [
+        "An assignment of a deed of trust is supposed to move the recorded lien from one holder to another. It should name the original deed of trust, the legal description, the assignor, the assignee, and the date. A person with authority signs for the assignor. A notary acknowledges that signature.",
+        "Problems that show up on this wall: the same person signs for the company giving the lien and the company receiving it. The same deed of trust is assigned to two different vehicles. A later assignment recites a different homeowner name than the deed of trust. A correction is filed years later to paper over the first try.",
+        "Texas recording is notice. Recording a defective assignment does not cure the defect. It just puts the defect in the public index where anyone can read it.",
+        "Open the Assignments door and the Double-selling, Triple-stacking, and Name-swapping doors. Each card is a clerk PDF. Read the signature blocks. That is the evidence."
+      ]
+    },
+    {
+      "slug": "property-code",
+      "title": "Texas Property Code on title chains",
+      "blurb": "Texas title lives in the county records. Later players are on notice of what is already filed.",
+      "body": [
+        "Texas Property Code tells clerks how to record, and tells the public that a recorded instrument is notice. If an assignment is in the Dallas index, a later buyer, a later servicer, and a later trustee are treated as knowing it is there.",
+        "A chain of title is the sequence of recorded papers on one legal description: deed, deed of trust, assignment, correction, release, appointment of substitute trustee. A gap, a double assignment, or a name that does not match the last paper is a cloud on title.",
+        "Quiet title and trespass-to-try-title are the court tools that ask a judge to say who actually holds the interest. Those suits live in the district court of the county where the land sits.",
+        "This site is not a substitute for a title report. It is the clerk PDFs arranged so a homeowner can see the cloud before paying for the report. Pull the county clerk index yourself. The numbers on the wall are the lookup keys."
+      ]
+    },
+    {
+      "slug": "lien-release",
+      "title": "Texas Finance Code §343.108 — your right to a lien release",
+      "blurb": "When the obligation is paid, the holder has to file a release. You can demand that in writing.",
+      "body": [
+        "Texas Finance Code §343.108 says that after a home obligation is paid, the holder must record a release of the lien. If they do not, a homeowner can put them on written notice and demand the release.",
+        "The demand should identify the house, the deed of trust instrument number, and the recorded assignments. Mail it certified, return receipt requested. Keep the green card.",
+        "On this site the letter is already written for CarolCorp paper. Type your name, street, and instrument number. Mail it to CarolCorp Inc, 8404 Fisher Dr, Frisco, TX 75033.",
+        "A release that prints the wrong account number, or that releases a different instrument than the one on your house, is itself a public-record problem. Compare the release to the deed of trust side by side."
+      ]
+    },
+    {
+      "slug": "quiet-title",
+      "title": "What is a quiet title action?",
+      "blurb": "A lawsuit that asks a court to clear a cloud on the title to a house.",
+      "body": [
+        "Quiet title is a civil case. You ask a Texas district court to declare who holds title and to remove a recorded instrument that should not be there.",
+        "Typical clouds: a double assignment, a self-dealing assignment, a name swap on the legal description, a release that does not match, a substitute-trustee appointment by someone who does not hold the deed of trust.",
+        "The petition attaches the clerk PDFs. The defendants are the people and entities named on those PDFs. The court can set a trial, or the parties can agree to a judgment that the clerk then records.",
+        "This site does not file that case for you. It hands you the exhibits. Talk to a licensed Texas attorney and bring the folder from Find Your Name plus a full title report."
+      ]
+    },
+    {
+      "slug": "dtpa",
+      "title": "DTPA claims for title defects",
+      "blurb": "Texas consumer law that can apply when someone uses false or misleading paper in a trade.",
+      "body": [
+        "The Texas Deceptive Trade Practices Act (Business & Commerce Code chapter 17) is consumer-protection law. It covers false, misleading, or deceptive acts in the sale or servicing of goods and services.",
+        "A recorded assignment that recites a transfer that did not happen, or that puts the wrong name on a house, can be part of a DTPA discussion with a lawyer. So can a default notice built on a file the homeowner was paying.",
+        "DTPA has notice rules, damage rules, and attorney-fee rules. Those are for a licensed attorney. The homeowner's job first is to have the instruments.",
+        "On How to Fight Back, one of the five lawyer questions is whether a DTPA claim exists on the title defect. Bring the PDFs. Do not guess the statute. Quote the page."
+      ]
+    },
+    {
+      "slug": "securitization",
+      "title": "How securitization works",
+      "blurb": "Pooling home files into a trust that sells paper to investors. The trust still needs a lawful chain.",
+      "body": [
+        "Securitization means someone gathers many home files, drops them into a trust, and sells interests in that trust. The trust has a name, a pooling agreement, and often an SEC filing.",
+        "The homeowner is not a party to that trust. The homeowner's file is supposed to arrive there through a complete chain: note endorsed, deed of trust assigned, timeline matching the cutoff date in the trust documents.",
+        "If the recorded assignment into the trust is blank, late, self-dealing, or contradicted by a second assignment to someone else, the trust's claim is a public-record question.",
+        "PMG Fund I, LLC filed a Form D claiming $0 sold and 0 investors while recorded assignments into that fund document millions of dollars of paper. That discrepancy is on the SEC Form D door. UWM files on this site include a transfer into RCKT MORTGAGE TRUST 2025-CES1."
+      ]
+    },
+    {
+      "slug": "mers",
+      "title": "What is MERS?",
+      "blurb": "A private registry that tries to track transfers without recording each one at the county.",
+      "body": [
+        "MERS (Mortgage Electronic Registration Systems) is a company that sits as 'nominee' on many deeds of trust. Members of MERS then trade the file on a private database instead of recording every assignment at the clerk.",
+        "Texas still records in the county. A MERS nominee line on a deed of trust does not erase the need for a lawful chain if someone later posts a sale or claims to hold the lien.",
+        "When you read a deed of trust, look for whether MERS is named, and whether later assignments go through MERS or name a different holder. Quote the page. Do not assume the private database matches the clerk.",
+        "County clerk indexes remain the public record. This site is built from those indexes, not from a MERS login."
+      ]
+    },
+    {
+      "slug": "clerk-index",
+      "title": "How to read a county clerk index",
+      "blurb": "Name, legal description, instrument number, grantor, grantee. That is the whole game.",
+      "body": [
+        "Dallas, Collin, and Denton clerks publish a public search. You can search by name, by street, or by instrument number.",
+        "Each hit shows a type (deed of trust, assignment, release, correction), a date, a grantor, a grantee, and a number. Open the PDF. The index line is not the evidence. The image is.",
+        "Search the homeowner name. Search the street. Search PMG LLC, PMG Fund 1, CarolCorp, SN Servicing, FBLIC, HOInvest400. Print the list. Compare it to your title report.",
+        "Instrument numbers on this wall are the lookup keys. If a number is here and missing from a title report, that is the point. Clerk sites: Dallas, Collin, and Denton public search, linked from How to Fight Back."
+      ]
+    },
+    {
+      "slug": "both-sides",
+      "title": "What “both sides of the transaction” means",
+      "blurb": "The same hand signing for the company giving the lien and the company taking it.",
+      "body": [
+        "On a real transfer, Company A signs as assignor and Company B signs as assignee, through different people with authority at each company. On a self-dealing assignment, one person signs both blocks.",
+        "Carol L. Ussery signs as manager of Private Mortgage Group, LLC (the company giving the deed of trust) and as manager of PMG Fund 1 (the company receiving it) on thirty-six recorded Dallas and Denton assignments. That is both sides of the transaction, on the face of the clerk PDF.",
+        "Courts and title companies look at that pattern because a person cannot truly bargain with herself. Recording it does not make it arm's length.",
+        "Open any self-dealing assignment on the wall. Read the signature page. The names are printed. That is why the households are on this site."
+      ]
+    }
+  ]
+}

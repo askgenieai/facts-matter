@@ -1,0 +1,57 @@
+{
+  "started_at": "2026-11-28T06:00:00Z",
+  "cadence_hours": 7,
+  "pace_label": "One notice every 6\u20138 hours",
+  "next_send": "2026-11-28T13:00:00Z",
+  "week": 1,
+  "smtp_ready": false,
+  "sendgrid_ready": false,
+  "tiers": [
+    {
+      "id": "homeowners",
+      "week": 1,
+      "label": "Week 1: Homeowners (35 families)",
+      "detail": "Households on the recorded PMG LLC \u2192 PMG Fund 1 assignments. Public log uses household numbers, not addresses."
+    },
+    {
+      "id": "federal",
+      "week": 2,
+      "label": "Week 2: Federal agencies",
+      "detail": "FBI IC3, SEC, IRS."
+    },
+    {
+      "id": "local",
+      "week": 3,
+      "label": "Week 3: Local agencies",
+      "detail": "Collin County DA, Texas AG, Texas State Securities Board, NMLS, SOS Notary Unit."
+    },
+    {
+      "id": "media",
+      "week": 4,
+      "label": "Week 4+: Media",
+      "detail": "Dallas Morning News, NBC DFW, investigative reporters."
+    }
+  ],
+  "queue": [
+    {
+      "org": "Household #1 of 35 \u2014 recorded PMG \u2192 Fund 1 assignment",
+      "tier": "homeowners"
+    },
+    {
+      "org": "Household #2 of 35 \u2014 recorded PMG \u2192 Fund 1 assignment",
+      "tier": "homeowners"
+    },
+    {
+      "org": "Household #3 of 35 \u2014 recorded PMG \u2192 Fund 1 assignment",
+      "tier": "homeowners"
+    },
+    {
+      "org": "Household #4 of 35 \u2014 recorded PMG \u2192 Fund 1 assignment",
+      "tier": "homeowners"
+    },
+    {
+      "org": "Household #5 of 35 \u2014 recorded PMG \u2192 Fund 1 assignment",
+      "tier": "homeowners"
+    }
+  ]
+}

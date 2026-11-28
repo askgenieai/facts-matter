@@ -1,0 +1,26 @@
+{
+  "note": "Copy to private-contacts.json (gitignored) or store as GitHub secret DRIP_CONTACTS_JSON. Never commit real inboxes for households or operation staff. Public agency press desks may match content/outreach/contacts.json.",
+  "operation": [
+    { "id": "ops-1", "name": "Operation desk A", "email": "REPLACE_ME" },
+    { "id": "ops-2", "name": "Operation desk B", "email": "REPLACE_ME" }
+  ],
+  "homeowners": [
+    { "id": "jose-luis-vallejo-canar", "n": 1, "email": "" }
+  ],
+  "federal": [
+    { "id": "fbi-ic3", "org": "FBI IC3", "email": "" },
+    { "id": "sec-tcr", "org": "U.S. Securities and Exchange Commission", "email": "dfw@sec.gov" },
+    { "id": "irs-whistle", "org": "IRS", "email": "" }
+  ],
+  "local": [
+    { "id": "collin-da", "org": "Collin County District Attorney", "email": "DAInfo@collincountytx.gov" },
+    { "id": "tx-ag", "org": "Texas Attorney General — Consumer Protection", "email": "communications@oag.texas.gov" },
+    { "id": "txssb", "org": "Texas State Securities Board", "email": "" },
+    { "id": "nmls", "org": "NMLS", "email": "" },
+    { "id": "sos-notary", "org": "Texas SOS Notary Public Unit", "email": "" }
+  ],
+  "media": [
+    { "id": "dmn", "org": "Dallas Morning News", "email": "" },
+    { "id": "nbc-dfw", "org": "NBC DFW", "email": "" }
+  ]
+}

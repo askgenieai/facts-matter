@@ -1,0 +1,101 @@
+{
+  "updated": "2026-11-28T06:27:18Z",
+  "last_scan": "2026-11-28T06:27:18Z",
+  "queries": [
+    "CarolCorp Inc",
+    "PMG LLC",
+    "PMG Fund 1",
+    "Carol Ussery",
+    "August REI LLC",
+    "SN Servicing",
+    "FBLIC",
+    "HOInvest400",
+    "privatemortgagegroup.com"
+  ],
+  "new_findings": 5,
+  "items": [
+    {
+      "id": "fe95cca39da8331c",
+      "at": "2026-11-28T06:27:18Z",
+      "title": "Wayback snapshot of privatemortgagegroup.com at 20250929004344",
+      "url": "https://web.archive.org/web/20250929004344/https://privatemortgagegroup.com/",
+      "source": "Wayback CDX",
+      "query": "privatemortgagegroup.com",
+      "published": "20250929004344",
+      "kind": "alert"
+    },
+    {
+      "id": "33732270a8d5bb53",
+      "at": "2026-11-28T06:27:18Z",
+      "title": "Wayback snapshot of privatemortgagegroup.com at 20240412183928",
+      "url": "https://web.archive.org/web/20240412183928/https://privatemortgagegroup.com/",
+      "source": "Wayback CDX",
+      "query": "privatemortgagegroup.com",
+      "published": "20240412183928",
+      "kind": "alert"
+    },
+    {
+      "id": "eb08d2939863224f",
+      "at": "2026-11-28T06:27:18Z",
+      "title": "Wayback snapshot of privatemortgagegroup.com at 20240224235721",
+      "url": "https://web.archive.org/web/20240224235721/https://privatemortgagegroup.com/",
+      "source": "Wayback CDX",
+      "query": "privatemortgagegroup.com",
+      "published": "20240224235721",
+      "kind": "alert"
+    },
+    {
+      "id": "764ac62a0be26471",
+      "at": "2026-11-28T06:27:18Z",
+      "title": "SN Servicing Corp. data breach $900K class action settlement - Top Class Actions",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGhlY1VjWmlGZEcydnloa2RVX3F4YU5BVEFQV1M3MmlNWlZFQXliTTBYSXlBR19qd1dqOWxtTHVSYnQxSnNUbUxnNklveXhKY2VIaTV0T05vRk5jdDZzcGZQb3RBbGVvemI2Q2VGU3VrWm5IcTUweDdPS282Z3FibHZ4eWFLYmc4TTk0VENKT0JEZndyclljVmsyRFRJaElHQ0dhRHNwN1pPRnpxSFZWMk9GWFhaSEhjRF81V19rYlpPaEFI?oc=5",
+      "source": "Google News",
+      "query": "SN Servicing",
+      "published": "Mon, 17 Oct 2022 08:17:17 GMT",
+      "kind": "alert"
+    },
+    {
+      "id": "328b552068e2fbb0",
+      "at": "2026-11-28T06:27:18Z",
+      "title": "SN Servicing fined for failing to maintain New York zombie homes - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjFaTHg4S1N3UDFyQmpyMnFub2dTWEtUc3NIVjB4bWswQllBa3k4aXVIamRrZ0ZaUlNTSmNfNmk5N1JSZ2ViNG9HbGdJR25yQ0hVNUxfQVFaYV9VbkJNX2FuU2FlTG9tQVVwZ0Rkb2pOU1llZnRFN1JnRXpSbl9qVGJkbDByTW1vZUpQYmU2WWR3NVViWnU1WV8yNjdEQW55RERGLWhWRHdMc1FN?oc=5",
+      "source": "Google News",
+      "query": "SN Servicing",
+      "published": "Mon, 21 Jan 2019 08:00:00 GMT",
+      "kind": "alert"
+    }
+  ],
+  "inbox": [
+    {
+      "id": "328b552068e2fbb0",
+      "title": "SN Servicing fined for failing to maintain New York zombie homes - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjFaTHg4S1N3UDFyQmpyMnFub2dTWEtUc3NIVjB4bWswQllBa3k4aXVIamRrZ0ZaUlNTSmNfNmk5N1JSZ2ViNG9HbGdJR25yQ0hVNUxfQVFaYV9VbkJNX2FuU2FlTG9tQVVwZ0Rkb2pOU1llZnRFN1JnRXpSbl9qVGJkbDByTW1vZUpQYmU2WWR3NVViWnU1WV8yNjdEQW55RERGLWhWRHdMc1FN?oc=5",
+      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "764ac62a0be26471",
+      "title": "SN Servicing Corp. data breach $900K class action settlement - Top Class Actions",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGhlY1VjWmlGZEcydnloa2RVX3F4YU5BVEFQV1M3MmlNWlZFQXliTTBYSXlBR19qd1dqOWxtTHVSYnQxSnNUbUxnNklveXhKY2VIaTV0T05vRk5jdDZzcGZQb3RBbGVvemI2Q2VGU3VrWm5IcTUweDdPS282Z3FibHZ4eWFLYmc4TTk0VENKT0JEZndyclljVmsyRFRJaElHQ0dhRHNwN1pPRnpxSFZWMk9GWFhaSEhjRF81V19rYlpPaEFI?oc=5",
+      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "eb08d2939863224f",
+      "title": "Wayback snapshot of privatemortgagegroup.com at 20240224235721",
+      "url": "https://web.archive.org/web/20240224235721/https://privatemortgagegroup.com/",
+      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "33732270a8d5bb53",
+      "title": "Wayback snapshot of privatemortgagegroup.com at 20240412183928",
+      "url": "https://web.archive.org/web/20240412183928/https://privatemortgagegroup.com/",
+      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "fe95cca39da8331c",
+      "title": "Wayback snapshot of privatemortgagegroup.com at 20250929004344",
+      "url": "https://web.archive.org/web/20250929004344/https://privatemortgagegroup.com/",
+      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    }
+  ],
+  "note": "Google News hits are kept only when the headline names the entity. Clerk PDFs are staged here and go on the wall by hand."
+}

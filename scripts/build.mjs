@@ -65,6 +65,42 @@ try {
 } catch {
   outreachLog = { sends: [] };
 }
+let legalTeam = {};
+try {
+  legalTeam = readJson("content/legal-team.json");
+} catch {
+  legalTeam = {};
+}
+let education = { articles: [] };
+try {
+  education = readJson("content/education.json");
+} catch {
+  education = { articles: [] };
+}
+let warState = {};
+try {
+  warState = readJson("content/war-room/state.json");
+} catch {
+  warState = {};
+}
+let warLog = { events: [] };
+try {
+  warLog = readJson("content/war-room/log.json");
+} catch {
+  warLog = { events: [] };
+}
+let intelFeed = { items: [] };
+try {
+  intelFeed = readJson("content/intelligence/feed.json");
+} catch {
+  intelFeed = { items: [] };
+}
+let challengeLog = { exchanges: [] };
+try {
+  challengeLog = readJson("content/challenges/log.json");
+} catch {
+  challengeLog = { exchanges: [] };
+}
 
 function esc(s) {
   return String(s ?? "")
@@ -502,31 +538,32 @@ function schemeSvg() {
 </div>`;
 }
 
-const DOOR_IDS = new Set(["carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners"]);
+const DOOR_IDS = new Set(["carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights"]);
 
 function sourceBanner() {
   return `<p class="source-banner">All content is sourced from public records. <span class="source-banner-rest">See something wrong? <a href="mailto:${esc(site.tips)}">Let us know</a>.</span></p>`;
 }
 
-function disclaimerFooter(root) {
-  const paras = site.disclaimer_footer || [];
-  const first = esc(paras[0] || "").replace(
-    "contact us immediately",
-    `<a href="mailto:${esc(site.tips)}">contact us immediately</a>`
+function disclaimerFooter(root, current) {
+  const main = esc(site.disclaimer || "").replace(
+    "contact us with documentation",
+    `<a href="mailto:${esc(site.tips)}">contact us with documentation</a>`
   );
-  const story = esc(paras[1] || "").replace(
-    "Have a story?",
-    `<a href="${esc(root)}submit/">Have a story?</a>`
-  );
-  const template = esc(paras[2] || "");
+  const wall = current === "carolcorp" ? site.disclaimer_wall : "";
+  const extra =
+    current === "legal" || current === "challenge"
+      ? site.disclaimer_legal
+      : current === "war-room"
+        ? site.disclaimer_war
+        : "";
   return `<footer class="site-footer" role="contentinfo">
     <div class="site-footer-inner">
       <p class="site-footer-kicker">Disclaimer</p>
-      <p>${first}</p>
-      <p>${story}</p>
-      <p>${template}</p>
-      <p>Contact: <a href="mailto:${esc(site.tips)}">${esc(site.tips)}</a></p>
-      <p class="site-footer-legal">${esc(site.disclaimer)}</p>
+      <p>${main}</p>
+      ${wall ? `<p>${esc(wall)}</p>` : ""}
+      ${extra ? `<p>${esc(extra)}</p>` : ""}
+      <p>Have a documented story? <a href="${esc(root)}submit/">Submit it</a>. Contact: <a href="mailto:${esc(site.tips)}">${esc(site.tips)}</a></p>
+      <p class="site-footer-legal">${esc(site.disclaimer_copy || "")}</p>
     </div>
   </footer>`;
 }
@@ -572,10 +609,10 @@ ${banner}    <div class="wrap">
       ${body}
     </div>
   </main>
-  ${disclaimerFooter(root)}
+  ${disclaimerFooter(root, current)}
   ${extraScript || ""}
   <script src="${esc(root)}js/site.js"></script>
-  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}
+  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -716,6 +753,196 @@ function outreachLogHtml() {
   </table></div>`;
 }
 
+function chatHtml(mode) {
+  const challenge = mode === "challenge";
+  const prompts = challenge
+    ? [
+        ["This instrument number is wrong", "The instrument number on the wall is wrong"],
+        ["That assignment is valid", "That assignment is valid because both sides can be the same person"],
+        ["Form D matches the assignments", "The Form D sold amount matches the recorded assignments"]
+      ]
+    : [
+        ["What's wrong with my title?", "What's wrong with my title?"],
+        ["I want to file a complaint", "I want to file a complaint"],
+        ["I want to demand a lien release", "I want to demand a lien release"],
+        ["What should I do?", "What should I do?"],
+        ["Find more documents", "Find more documents"]
+      ];
+  const btns = prompts
+    .map(([label, ask]) => `<button type="button" data-ask="${esc(ask)}">${esc(label)}</button>`)
+    .join("");
+  const ph = challenge ? "Name the instrument or the claim" : "Name, street, or instrument number";
+  const inputId = challenge ? "challenge-q" : "legal-q";
+  return `<div class="chat" data-legal-chat="${esc(mode)}">
+    <div class="chat-bar"><span>${challenge ? "Public challenge" : "Legal Team"}</span><span class="chat-who">Standing by</span></div>
+    <div class="chat-log" aria-live="polite"></div>
+    <div class="chat-prompts">${btns}</div>
+    <form class="chat-form">
+      <label class="skip" for="${esc(inputId)}">Your question</label>
+      <input class="chat-input" id="${esc(inputId)}" name="q" type="text" required placeholder="${esc(ph)}" autocomplete="off">
+      <button class="btn" type="submit">Send</button>
+    </form>
+  </div>`;
+}
+
+function specialistsHtml() {
+  const cards = (legalTeam.specialists || [])
+    .map(
+      (s) => `<article class="specialist">
+      <strong>${esc(s.name)}</strong>
+      <p>${esc(s.when)} — ${esc(s.job)}</p>
+    </article>`
+    )
+    .join("");
+  return `<div class="specialists">${cards}</div>`;
+}
+
+function warRoomHtml(root) {
+  const week = Number(warState.week || 1);
+  const tiers = (warState.tiers || [])
+    .map((t) => {
+      const on = week === Number(t.week) || (week >= 4 && Number(t.week) === 4);
+      return `<article class="war-tier${on ? " is-on" : ""}"><strong>${esc(t.label)}</strong><p>${esc(t.detail || "")}</p></article>`;
+    })
+    .join("");
+  const queue =
+    (warState.queue || []).map((q) => `<li>${esc(q.org || "")}</li>`).join("") || "<li>Queue empty</li>";
+  const events = (warLog.events || []).slice().reverse().slice(0, 30);
+  const log = events.length
+    ? events
+        .map(
+          (e) =>
+            `<li><time>${esc(String(e.at || "").replace("T", " ").slice(0, 16))} UTC</time>${esc(e.public || e.org || "")}</li>`
+        )
+        .join("")
+    : "<li>No notices have gone out yet. The clock is running. Send waits on a SendGrid or mailbox key.</li>";
+  return `<section data-war-room>
+    <div class="war-clock">
+      <div class="war-clock-face">
+        <span class="kicker">Countdown to next send</span>
+        <strong data-countdown>00:00:00</strong>
+        <p class="war-pace" data-pace>${esc(warState.pace_label || "One notice every 6–8 hours")}</p>
+        <p data-next-send></p>
+      </div>
+      <div class="war-clock-face">
+        <span class="kicker">Pace</span>
+        <strong>${esc(String(warState.cadence_hours || 7))}h</strong>
+        <p>Starts every 6–8 hours. Speeds up if nothing is resolved. Each send CCs a random operation participant.</p>
+      </div>
+    </div>
+    <h2>Escalation</h2>
+    <div class="war-tiers">${tiers}</div>
+    <h2>Next five</h2>
+    <ol class="war-queue">${queue}</ol>
+    <h2>Activity log</h2>
+    <ul class="war-log">${log}</ul>
+    <p class="empty">${esc(site.disclaimer_war || "")}</p>
+  </section>
+  ${outreachHtml(root)}`;
+}
+
+function warRoomTeaser(root) {
+  return `<section class="panel" data-war-room>
+    <h2>War Room</h2>
+    <div class="war-clock">
+      <div class="war-clock-face">
+        <span class="kicker">Next notice</span>
+        <strong data-countdown>00:00:00</strong>
+        <p class="war-pace" data-pace>${esc(warState.pace_label || "")}</p>
+      </div>
+    </div>
+    <p><a class="btn" href="${esc(root)}war-room/">Open the War Room</a></p>
+  </section>`;
+}
+
+function intelHtml() {
+  const items = intelFeed.items || [];
+  const list = items.length
+    ? items
+        .slice(0, 40)
+        .map((it) => {
+          const extra = it.counter ? ` — ${it.counter}` : "";
+          const href = it.url || "#";
+          return `<li><a href="${esc(href)}">${esc(it.title || "Finding")}</a><p>${esc(it.source || "")} · ${esc(it.query || "")}${esc(extra)}</p></li>`;
+        })
+        .join("")
+    : "<li><p>No public hits yet. The scanner runs every six hours across Google News, the Wayback Machine, and CourtListener. New clerk PDFs are staged for the wall — they are not auto-published.</p></li>";
+  return `<section data-intel>
+    <div class="intel-stat">
+      <p>Last scan: <strong data-last-scan>${esc(intelFeed.last_scan || "waiting on first scan")}</strong></p>
+      <p>New findings: <strong data-new-count>${esc(String(intelFeed.new_findings || 0))}</strong></p>
+    </div>
+    <ul class="intel-feed">${list}</ul>
+  </section>`;
+}
+
+function challengeLogHtml() {
+  const rows = challengeLog.exchanges || [];
+  const inner = rows.length
+    ? `<ol class="war-log">${rows
+        .map(
+          (r) =>
+            `<li><time>${esc(String(r.at || "").replace("T", " ").slice(0, 16))} UTC</time><strong>${esc(r.question || "")}</strong><p>${esc(r.specialist || "")}</p></li>`
+        )
+        .join("")}</ol>`
+    : `<p class="empty">No public challenges on the permanent record yet. Submit one above. This browser keeps a local copy until the Legal API worker is keyed.</p>`;
+  return `<div data-challenge-log>${inner}</div>`;
+}
+
+function rightsListHtml(root) {
+  return `<ul class="rights-list">${(education.articles || [])
+    .map(
+      (a) =>
+        `<li><a href="${esc(root)}rights/${esc(a.slug)}/">${esc(a.title)}</a><p>${esc(a.blurb || "")}</p></li>`
+    )
+    .join("")}</ul>`;
+}
+
+function articleBodyHtml(a) {
+  return `<article class="article"><div class="prose">${(a.body || []).map((p) => `<p>${esc(p)}</p>`).join("")}</div></article>`;
+}
+
+function writeLegalContext() {
+  const people = (homeownerList.people || []).map((p) => ({
+    id: p.id,
+    names: p.names,
+    address: p.address,
+    county: p.county,
+    instruments: p.instruments,
+    docs: (p.docs || []).map((d) => ({
+      number: d.number,
+      kind: d.kind,
+      label: d.label,
+      href: d.href
+    }))
+  }));
+  const ctx = {
+    canonical: site.canonical,
+    system: legalTeam.system || "",
+    api: legalTeam.api || {},
+    specialists: legalTeam.specialists || [],
+    statutes: legalTeam.statutes || [],
+    portals: legalTeam.portals || [],
+    letter: legalTeam.letter || {},
+    entities: (players.people || []).map((p) => ({ name: p.name, role: p.role })),
+    assignments: assignments.items || [],
+    patterns,
+    wall: (wall.groups || []).map((g) => ({
+      id: g.id,
+      title: g.title,
+      count: (g.items || []).length,
+      numbers: (g.items || [])
+        .map((i) => i.number)
+        .filter(Boolean)
+        .slice(0, 12)
+    })),
+    people
+  };
+  const dir = path.join(ROOT, "data");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "legal-context.json"), JSON.stringify(ctx));
+}
+
 function pageHeader(kicker, title, lede) {
   return `<section class="hero">
     <p class="kicker">${esc(kicker)}</p>
@@ -847,23 +1074,39 @@ pages.push({
     title: "Public evidence archive",
     current: "",
     body: `${pageHeader("Public evidence archive", "FACTS MATTER", "Recorded instruments, court filings, and corporate records, organized by door. Click in. Read the file. Click back out.")}
-    ${outreachHtml("./")}
+    <section class="badge" aria-label="Public-record notice">
+      <p>${esc(site.badge)}</p>
+    </section>
+    <section class="challenge-home" aria-label="Challenge">
+      <h2>${esc(site.challenge_header)}</h2>
+      <p class="lede">${esc(site.challenge_sub)}</p>
+      ${chatHtml("challenge")}
+      <h3>On the record</h3>
+      ${challengeLogHtml()}
+    </section>
+    <p class="dept-kicker">Five departments</p>
     ${doorGrid(
       [
-        { href: "carolcorp/", title: "CarolCorp Enterprise", summary: "Find your name inside the recorded paper. One wall: 36 self-deals, ICM, FBLIC, HOInvest400, double-selling, triple-stacking, Form D. Every document opens on this page." },
-        { href: "uwm/", title: "United Wholesale Mortgage", summary: "Money, title, letters, SEC, BMG, Cenlar, McCarthy Holthus, nationwide filings. Court cover sheets off these public files." },
+        { href: "carolcorp/", title: "The Evidence Room", summary: "Find your name. 2,127 documents, 22 shelves. Recorded instruments, court filings, and government databases. Already live. Unchanged." },
+        { href: "legal/", title: "The Legal Team", summary: "Five specialists. One mission. Your title. Ask what is wrong, file a complaint, demand a release, or map the next step." },
+        { href: "war-room/", title: "The War Room", summary: "Countdown, queue, escalation weeks, activity log. Automated public-record notices." },
+        { href: "intelligence/", title: "Intelligence", summary: "Scheduled scans of news, Wayback, and dockets. New hits post here. Clerk PDFs still go on the wall by hand." },
+        { href: "challenge/", title: "Public Affairs — The Challenge", summary: "Think something here is wrong? Step up. The exchange stays on the record." },
+        { href: "rights/", title: "Know Your Rights", summary: "Plain English: notes, deeds of trust, assignments, quiet title, DTPA, MERS, the clerk index." },
+        { href: "uwm/", title: "United Wholesale Mortgage", summary: "Money, title, letters, SEC, BMG, Cenlar, McCarthy Holthus, nationwide filings." },
+        { href: "carolcorp/#find-your-name", title: "Homeowners", summary: "Walk into CarolCorp. Search your name. Open the folder of instruments on your property." },
         { href: "rocket/", title: "Rocket Mortgage", summary: "Closing-file defects, constitutional claims, securitization without notice.", locked: true },
-        { href: "carolcorp/#find-your-name", title: "Homeowners", summary: "Walk into CarolCorp. Search your name. Open the folder of instruments on your property. Copy a link and send it." },
         { href: "lawsuits/", title: "Filed lawsuits", summary: "Each case: number, court, status, next date, complaint PDF.", locked: true },
-        { href: "press/", title: "Press / Law Enforcement", summary: "One-page summaries. Evidence on request. Brad@salisroofing.com.", locked: true }
+        { href: "press/", title: "Press / Law Enforcement", summary: "One-page summaries. Evidence on request.", locked: true }
       ],
       "./"
     )}
+    ${warRoomTeaser("./")}
     <section class="panel">
       <h2>How this archive works</h2>
       <div class="prose">
-        <p>CarolCorp is open. A homeowner walks into that door, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. UWM is open: money, title, letters, SEC, BMG, Cenlar, and nationwide filings, with court cover sheets removed. Rocket, Lawsuits, and Press / Law Enforcement stay locked until those files are published.</p>
-        <p>Documents open on this page once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
+        <p>CarolCorp is the Evidence Room: a homeowner walks in, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. The Legal Team reads that wall with you. The War Room clocks the notices. Intelligence watches for new paper. The Challenge is public. Know Your Rights is the plain-English map.</p>
+        <p>UWM is open. Rocket, Lawsuits, and Press / Law Enforcement stay locked until those files are published. Documents open on this page once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
       </div>
     </section>`
   })
@@ -886,6 +1129,7 @@ add(
   <section id="evidence-wall">
     <h2 class="wall-heading">Evidence wall</h2>
     <p class="lede-inline">The same documents, organized by crime pattern. Open a file to read it on this page.</p>
+    <p class="empty">${esc(site.disclaimer_wall)}</p>
     ${wallHtml("../")}
   </section>
   ${fightBackHtml("../")}`,
@@ -1369,6 +1613,78 @@ add(
 );
 
 add(
+  "legal/index.html",
+  "../",
+  "Legal Team",
+  "legal",
+  [{ label: "Legal Team" }],
+  `${pageHeader(legalTeam.kicker || "Department 2", legalTeam.header || "Legal Team — Five Specialists. One Mission. Your Title.", legalTeam.lede || "")}
+  ${specialistsHtml()}
+  ${chatHtml("team")}`,
+  "Facts Matter Legal Team — five specialists reading the public record."
+);
+
+add(
+  "war-room/index.html",
+  "../",
+  "War Room",
+  "war-room",
+  [{ label: "War Room" }],
+  `${pageHeader("Department 3", "The War Room", "Automated public-record notices. Countdown, queue, escalation weeks, activity log. Each send CCs a random operation participant.")}
+  ${warRoomHtml("../")}`,
+  "Facts Matter War Room — automated public-record notices."
+);
+
+add(
+  "intelligence/index.html",
+  "../",
+  "Intelligence",
+  "intelligence",
+  [{ label: "Intelligence" }],
+  `${pageHeader("Department 4", "Intelligence", "Scheduled scans of news, Wayback snapshots, and public dockets. New clerk PDFs are staged for the wall — they are not auto-published.")}
+  ${intelHtml()}`,
+  "Facts Matter Intelligence feed."
+);
+
+add(
+  "challenge/index.html",
+  "../",
+  "The Challenge",
+  "challenge",
+  [{ label: "Challenge" }],
+  `${pageHeader("Department 5", site.challenge_header, site.challenge_sub)}
+  ${chatHtml("challenge")}
+  <h2>On the record</h2>
+  ${challengeLogHtml()}`,
+  "Challenge a public record on Facts Matter."
+);
+
+add(
+  "rights/index.html",
+  "../",
+  education.title || "Know Your Rights",
+  "rights",
+  [{ label: "Know Your Rights" }],
+  `${pageHeader(education.kicker || "Know Your Rights", education.title || "Know Your Rights", education.lede || "")}
+  ${rightsListHtml("../")}`,
+  "Plain-English map of notes, deeds of trust, assignments, and Texas title tools."
+);
+
+for (const a of education.articles || []) {
+  add(
+    `rights/${a.slug}/index.html`,
+    "../../",
+    a.title,
+    "rights",
+    [{ href: "rights/", label: "Know Your Rights" }, { label: a.title }],
+    `${pageHeader("Know Your Rights", a.title, a.blurb || "")}
+    ${articleBodyHtml(a)}
+    <p><a href="../../rights/">All articles</a></p>`,
+    a.blurb || a.title
+  );
+}
+
+add(
   "search/index.html",
   "../",
   "Search",
@@ -1483,7 +1799,15 @@ for (const d of HOME_DOORS) {
   pushIdx(d.title, "./homeowners/" + d.href, d.summary, "homeowner title assignment");
 }
 pushIdx("Press / Law Enforcement", "./press/", "One-page summaries.", site.contact);
-pushIdx("Public-records desk", "./", "Six-agent desk notifying published press and complaint offices.", "outreach agents carolcorp uwm bmg cenlar rocket mccarthy");
+pushIdx("Legal Team", "./legal/", "Five specialists. One mission. Your title.", "analyst complaint drafter letter writer advisor investigator 343.108");
+pushIdx("War Room", "./war-room/", "Countdown, queue, escalation, activity log.", "drip homeowners fbi sec irs collin da nmls");
+pushIdx("Intelligence", "./intelligence/", "Scheduled scans of news, Wayback, and dockets.", "carolcorp pmg ussery fblic hoinvest400 wayback");
+pushIdx("The Challenge", "./challenge/", "Think something here is wrong? Step up.", "challenge public record instrument");
+pushIdx("Know Your Rights", "./rights/", "Plain English for a homeowner reading a recorded file.", "promissory note deed of trust mers quiet title dtpa");
+for (const a of education.articles || []) {
+  pushIdx(a.title, "./rights/" + a.slug + "/", a.blurb || "", a.slug);
+}
+pushIdx("Public-records desk", "./war-room/", "Six-agent desk notifying published press and complaint offices.", "outreach agents carolcorp uwm bmg cenlar rocket mccarthy");
 pushIdx("Sent log", "./outreach/", "Public log of Facts Matter desk notices.", "outreach sent email desk");
 pushIdx("SOS filings", "./carolcorp/sos/", "Texas Secretary of State records.", "sosdirect carolcorp pmg");
 for (const c of cases.cases) {
@@ -1513,12 +1837,19 @@ for (const p of pages) {
   fs.writeFileSync(dest, p.html);
 }
 
-const dataOut = path.join(ROOT, "data", "outreach");
-fs.mkdirSync(dataOut, { recursive: true });
-for (const name of ["state.json", "log.json"]) {
-  const src = path.join(ROOT, "content", "outreach", name);
-  if (fs.existsSync(src)) fs.copyFileSync(src, path.join(dataOut, name));
+function copyData(relDir, names) {
+  const destDir = path.join(ROOT, "data", relDir);
+  fs.mkdirSync(destDir, { recursive: true });
+  for (const name of names) {
+    const src = path.join(ROOT, "content", relDir, name);
+    if (fs.existsSync(src)) fs.copyFileSync(src, path.join(destDir, name));
+  }
 }
+copyData("outreach", ["state.json", "log.json"]);
+copyData("war-room", ["state.json", "log.json"]);
+copyData("intelligence", ["feed.json"]);
+copyData("challenges", ["log.json"]);
+writeLegalContext();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");
 fs.writeFileSync(

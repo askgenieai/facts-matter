@@ -714,8 +714,104 @@
     "hay": "press / law enforcement one-page summaries. brad@salisroofing.com"
   },
   {
+    "title": "Legal Team",
+    "href": "./legal/",
+    "blurb": "Five specialists. One mission. Your title.",
+    "hay": "legal team five specialists. one mission. your title. analyst complaint drafter letter writer advisor investigator 343.108"
+  },
+  {
+    "title": "War Room",
+    "href": "./war-room/",
+    "blurb": "Countdown, queue, escalation, activity log.",
+    "hay": "war room countdown, queue, escalation, activity log. drip homeowners fbi sec irs collin da nmls"
+  },
+  {
+    "title": "Intelligence",
+    "href": "./intelligence/",
+    "blurb": "Scheduled scans of news, Wayback, and dockets.",
+    "hay": "intelligence scheduled scans of news, wayback, and dockets. carolcorp pmg ussery fblic hoinvest400 wayback"
+  },
+  {
+    "title": "The Challenge",
+    "href": "./challenge/",
+    "blurb": "Think something here is wrong? Step up.",
+    "hay": "the challenge think something here is wrong? step up. challenge public record instrument"
+  },
+  {
+    "title": "Know Your Rights",
+    "href": "./rights/",
+    "blurb": "Plain English for a homeowner reading a recorded file.",
+    "hay": "know your rights plain english for a homeowner reading a recorded file. promissory note deed of trust mers quiet title dtpa"
+  },
+  {
+    "title": "What is a promissory note?",
+    "href": "./rights/promissory-note/",
+    "blurb": "The paper that says a sum will be paid, and who is supposed to hold it.",
+    "hay": "what is a promissory note? the paper that says a sum will be paid, and who is supposed to hold it. promissory-note"
+  },
+  {
+    "title": "What is a deed of trust?",
+    "href": "./rights/deed-of-trust/",
+    "blurb": "The recorded paper that ties a payment promise to a Texas house.",
+    "hay": "what is a deed of trust? the recorded paper that ties a payment promise to a texas house. deed-of-trust"
+  },
+  {
+    "title": "How assignments work and what makes one invalid",
+    "href": "./rights/assignments/",
+    "blurb": "An assignment is a recorded transfer of a deed of trust. The face of the paper tells you if the transfer is real.",
+    "hay": "how assignments work and what makes one invalid an assignment is a recorded transfer of a deed of trust. the face of the paper tells you if the transfer is real. assignments"
+  },
+  {
+    "title": "Texas Property Code on title chains",
+    "href": "./rights/property-code/",
+    "blurb": "Texas title lives in the county records. Later players are on notice of what is already filed.",
+    "hay": "texas property code on title chains texas title lives in the county records. later players are on notice of what is already filed. property-code"
+  },
+  {
+    "title": "Texas Finance Code §343.108 — your right to a lien release",
+    "href": "./rights/lien-release/",
+    "blurb": "When the obligation is paid, the holder has to file a release. You can demand that in writing.",
+    "hay": "texas finance code §343.108 — your right to a lien release when the obligation is paid, the holder has to file a release. you can demand that in writing. lien-release"
+  },
+  {
+    "title": "What is a quiet title action?",
+    "href": "./rights/quiet-title/",
+    "blurb": "A lawsuit that asks a court to clear a cloud on the title to a house.",
+    "hay": "what is a quiet title action? a lawsuit that asks a court to clear a cloud on the title to a house. quiet-title"
+  },
+  {
+    "title": "DTPA claims for title defects",
+    "href": "./rights/dtpa/",
+    "blurb": "Texas consumer law that can apply when someone uses false or misleading paper in a trade.",
+    "hay": "dtpa claims for title defects texas consumer law that can apply when someone uses false or misleading paper in a trade. dtpa"
+  },
+  {
+    "title": "How securitization works",
+    "href": "./rights/securitization/",
+    "blurb": "Pooling home files into a trust that sells paper to investors. The trust still needs a lawful chain.",
+    "hay": "how securitization works pooling home files into a trust that sells paper to investors. the trust still needs a lawful chain. securitization"
+  },
+  {
+    "title": "What is MERS?",
+    "href": "./rights/mers/",
+    "blurb": "A private registry that tries to track transfers without recording each one at the county.",
+    "hay": "what is mers? a private registry that tries to track transfers without recording each one at the county. mers"
+  },
+  {
+    "title": "How to read a county clerk index",
+    "href": "./rights/clerk-index/",
+    "blurb": "Name, legal description, instrument number, grantor, grantee. That is the whole game.",
+    "hay": "how to read a county clerk index name, legal description, instrument number, grantor, grantee. that is the whole game. clerk-index"
+  },
+  {
+    "title": "What “both sides of the transaction” means",
+    "href": "./rights/both-sides/",
+    "blurb": "The same hand signing for the company giving the lien and the company taking it.",
+    "hay": "what “both sides of the transaction” means the same hand signing for the company giving the lien and the company taking it. both-sides"
+  },
+  {
     "title": "Public-records desk",
-    "href": "./",
+    "href": "./war-room/",
     "blurb": "Six-agent desk notifying published press and complaint offices.",
     "hay": "public-records desk six-agent desk notifying published press and complaint offices. outreach agents carolcorp uwm bmg cenlar rocket mccarthy"
   },

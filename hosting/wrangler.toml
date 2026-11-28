@@ -1,0 +1,12 @@
+name = "facts-matter-legal"
+main = "legal-api-worker.js"
+compatibility_date = "2026-11-28"
+
+[vars]
+CONTEXT_URL = "https://askgenieai.github.io/facts-matter/data/legal-context.json"
+
+# Optional: wrangler kv namespace create CHALLENGES
+# then set id below.
+# [[kv_namespaces]]
+# binding = "CHALLENGES"
+# id = "REPLACE_ME"

@@ -1,0 +1,43 @@
+name: Intelligence scan
+
+on:
+  schedule:
+    - cron: "40 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: intelligence-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/files/carolcorp/county
+            !/files/uwm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Scan public sources
+        run: python scripts/intelligence/scan.py
+      - name: Rebuild pages
+        run: npm run build
+      - name: Commit feed
+        run: |
+          git config user.name "facts-matter-desk"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/intelligence/feed.json data/intelligence/feed.json \
+            intelligence/index.html search-index.json
+          git diff --cached --quiet || git commit -m "Update Intelligence feed"
+          git push

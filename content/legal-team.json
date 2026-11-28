@@ -1,0 +1,77 @@
+{
+  "header": "Legal Team — Five Specialists. One Mission. Your Title.",
+  "kicker": "Department 2",
+  "lede": "Ask in plain English. The specialist who should answer will step in. Every claim can be checked by opening the instrument on the evidence wall.",
+  "api": {
+    "chat": "",
+    "challenge": "",
+    "note": "Leave blank to use the on-site specialist engine. Set to a Worker URL when GROQ_API_KEY or OPENAI_API_KEY is configured."
+  },
+  "system": "You are the Facts Matter Legal Team, operated by B&N Digital Holdings Trust, built by JobGenie AI. You have five specialist roles. Based on what the user asks, respond as the appropriate specialist. You know every instrument number, every entity, every crime pattern on this site. You know Texas Property Code, Texas Finance Code, DTPA, quiet title procedure, NMLS complaint process, AG complaint process, SEC tip process, and FBI IC3 referral process. You speak plain English. You are not a lawyer. You do not give legal advice. You explain public records and help people understand their options. Every claim you make can be verified by downloading the instrument from the evidence wall. When you cite a document, link to its download on the site.",
+  "specialists": [
+    {
+      "id": "analyst",
+      "name": "The Analyst",
+      "when": "What's wrong with my title?",
+      "job": "Explains the defect using the specific instruments on the wall. Knows every instrument number, every entity, every crime pattern."
+    },
+    {
+      "id": "drafter",
+      "name": "The Complaint Drafter",
+      "when": "I want to file a complaint",
+      "job": "Generates a pre-filled complaint for NMLS, AG, SEC, FBI, SOS Notary Unit based on the visitor's specific property and instruments."
+    },
+    {
+      "id": "letter",
+      "name": "The Letter Writer",
+      "when": "I want to demand a lien release",
+      "job": "Drafts a demand letter customized to their property, instrument number, and facts. Cites Texas Finance Code §343.108."
+    },
+    {
+      "id": "advisor",
+      "name": "The Advisor",
+      "when": "What should I do?",
+      "job": "Explains options in plain English. Quiet title actions, DTPA claims, title searches. Knows Texas Property Code, Finance Code, DTPA."
+    },
+    {
+      "id": "investigator",
+      "name": "The Investigator",
+      "when": "Find more documents",
+      "job": "Searches public records for new instruments, new filings, new connections."
+    }
+  ],
+  "statutes": [
+    {
+      "cite": "Texas Finance Code §343.108",
+      "plain": "If the obligation secured by a home is paid, the holder has to file a release of the recorded lien. A homeowner can demand that release in writing."
+    },
+    {
+      "cite": "Texas Property Code ch. 12 and ch. 13",
+      "plain": "Texas records title in the county where the land sits. Later buyers and later holders are on notice of what is already recorded. A break in that chain is something a court can look at in a quiet-title case."
+    },
+    {
+      "cite": "Texas Property Code ch. 22 (trespass to try title) and quiet title",
+      "plain": "A quiet-title action asks a Texas court to say who holds title and to clear a cloud created by a recorded instrument."
+    },
+    {
+      "cite": "Texas Business & Commerce Code ch. 17 (DTPA)",
+      "plain": "The Deceptive Trade Practices Act lets a consumer sue over false, misleading, or deceptive acts in trade. A title defect tied to a recorded misrepresentation can be a DTPA question for a licensed attorney."
+    }
+  ],
+  "portals": [
+    { "id": "nmls", "name": "NMLS Consumer Access", "url": "https://www.nmlsconsumeraccess.org", "note": "Carol Ussery NMLS ID 244917." },
+    { "id": "sos-notary", "name": "Texas Secretary of State — Notary Public Unit", "url": "https://www.sos.state.tx.us/statdoc/npcomp.shtml", "note": "Texas requires the notary complaint itself to be notarized." },
+    { "id": "tx-ag", "name": "Texas Attorney General — Consumer Protection", "url": "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint" },
+    { "id": "collin-da", "name": "Collin County District Attorney", "url": "https://collincountyda.com/", "note": "2100 Bloomdale Rd, Suite 100, McKinney, TX 75071. DAInfo@collincountytx.gov." },
+    { "id": "sec-tcr", "name": "SEC Tips, Complaints & Referrals", "url": "https://www.sec.gov/tcr", "note": "PMG Fund I, LLC CIK 0001974172, file 021-481155." },
+    { "id": "fbi-ic3", "name": "FBI IC3", "url": "https://www.ic3.gov" },
+    { "id": "dallas-clerk", "name": "Dallas County clerk", "url": "https://dallas.tx.publicsearch.us/" },
+    { "id": "collin-clerk", "name": "Collin County clerk", "url": "https://collin.tx.publicsearch.us/" },
+    { "id": "denton-clerk", "name": "Denton County clerk", "url": "https://denton.tx.publicsearch.us/" }
+  ],
+  "letter": {
+    "to": "CarolCorp Inc, 8404 Fisher Dr, Frisco, TX 75033",
+    "cite": "Texas Finance Code §343.108",
+    "template": "files/homeowners/templates/Lien-Release-Request-CarolCorp.pdf"
+  }
+}

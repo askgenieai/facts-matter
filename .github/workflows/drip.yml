@@ -1,0 +1,57 @@
+name: War Room drip
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: war-room-drip
+  cancel-in-progress: false
+
+jobs:
+  drip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/files/carolcorp/county
+            !/files/uwm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Drip tick
+        env:
+          SENDGRID_API_KEY: ${{ secrets.SENDGRID_API_KEY }}
+          SENDGRID_FROM: ${{ secrets.SENDGRID_FROM }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_TIPS_EMAIL: ${{ secrets.SMTP_TIPS_EMAIL }}
+          DRIP_CONTACTS_JSON: ${{ secrets.DRIP_CONTACTS_JSON }}
+        run: |
+          if [ -n "${SENDGRID_API_KEY}" ] || [ -n "${SMTP_PASS}" ]; then
+            export FACTS_MATTER_DRIP_SEND=1
+          fi
+          python scripts/drip/tick.py
+      - name: Rebuild pages
+        run: npm run build
+      - name: Commit public drip state
+        run: |
+          git config user.name "facts-matter-desk"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/war-room/state.json content/war-room/log.json \
+            data/war-room/state.json data/war-room/log.json \
+            war-room/index.html index.html search-index.json
+          git diff --cached --quiet || git commit -m "Update War Room drip"
+          git push
