@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T05:27:21+00:00",
-  "active_id": "uwm",
+  "updated": "2026-11-28T15:44:40+00:00",
+  "active_id": "mccarthy",
   "smtp_ready": false,
   "cadence_hours": 8,
   "agents": [
@@ -39,7 +39,7 @@
       "name": "UWM Agent",
       "short": "UWM",
       "url": "uwm/",
-      "status": "composing",
+      "status": "idle",
       "target": {
         "org": "Consumer Financial Protection Bureau — Press"
       },
@@ -69,7 +69,7 @@
       "name": "McCarthy Holthus Agent",
       "short": "McCarthy",
       "url": "uwm/mccarthy-holthus/",
-      "status": "idle",
+      "status": "composing",
       "target": {
         "org": "California Attorney General — Press Office"
       },
@@ -184,5 +184,31 @@
         "url": "https://askgenieai.github.io/facts-matter/rocket/"
       }
     }
-  ]
+  ],
+  "last_scan": {
+    "at": "2026-11-28T15:44:40+00:00",
+    "added": 0,
+    "errors": [
+      {
+        "url": "https://www.sec.gov/about/regional-offices/fort-worth-regional-office",
+        "error": "403 Client Error: Forbidden for url: https://www.sec.gov/about/regional-offices/fort-worth-regional-office"
+      },
+      {
+        "url": "https://www.sos.texas.gov/contact.shtml",
+        "error": "405 Client Error: Not Allowed for url: https://www.sos.texas.gov/contact.shtml"
+      },
+      {
+        "url": "https://www.texasbar.com/media",
+        "error": "503 Server Error: Service Unavailable for url: https://www.texasbar.com/media"
+      },
+      {
+        "url": "https://www.hudoig.gov/about-hud-oig/contact-oig",
+        "error": "403 Client Error: Forbidden for url: https://www.hudoig.gov/about-hud-oig/contact-oig"
+      },
+      {
+        "url": "https://www.dob.texas.gov/contact-us",
+        "error": "HTTPSConnectionPool(host='www.dob.texas.gov', port=443): Read timed out. (read timeout=20)"
+      }
+    ]
+  }
 }
