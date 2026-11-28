@@ -20,6 +20,31 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 14:50 CST
+
+### Completed
+- Hunter scrape engine is **Crawl4AI** (v0.9.6, stealth on, async, Markdown/JSON, no API key, no credit cap). Installed in `.venv-py312` (Python 3.12 — Crawl4AI does not install on 3.14). `pip install crawl4ai` + `crawl4ai-setup` (Playwright Chromium).
+- TinyFish 0.11.0 installed as the backup search/fetch layer. Idle until `TINYFISH_API_KEY` (free at agent.tinyfish.ai).
+- Rotation in `content/colony/hunt-targets.json`: Dallas/Collin/Denton/Tarrant/Rockwall clerks, CFPB, BBB, Reddit, CourtListener, Google News, HousingWire/NMN/DS News, privatemortgagegroup.com + Wayback + DNS/SSL/crt.sh, SEC EDGAR, NMLS 244917, Texas SOS, PACER skip (paid login).
+- Frequencies: clerks/CFPB/BBB/EDGAR/SOS daily, Reddit 6h, news 4h, PMG 2h, NMLS weekly. Colony Action now also runs `hunt.py` on `18 */2 * * *`.
+- Handoff: clerk instruments → Builder staging; CFPB → Recruiter potential leads (`outreach: false`); PMG change → Intelligence + ntfy (`COLONY_NTFY_TOPIC`); news → Intelligence (outreach-worthy flag); court → Intelligence + Legal Team flag. Builder still does not write `wall.json`. Recruiter still unarmed.
+- Operations Hunter panel shows **ENGINE: Crawl4AI**.
+
+### Scan (this Mac, Crawl4AI)
+- Engine loaded. CFPB API + Google News RSS produced new rows. All five clerk indexes loaded (landing pages; grantor names are behind the search form). `privatemortgagegroup.com` HTTPS handshake failed (logged + ntfy). SEC EDGAR returned HTTP 403. NMLS page had no 244917 text. TinyFish idle (no key).
+
+### Do not
+- Claim TinyFish is searching until `TINYFISH_API_KEY` is set.
+- Auto-publish clerk PDFs. PACER is not wired (paid login).
+- Arm Recruiter / live-send.
+- Commit `.github/workflows/mirrors.yml`.
+- Put the ntfy topic in public JS.
+
+### Live
+- https://askgenieai.github.io/facts-matter/ops/
+
+---
+
 ## Session: 2026-11-28 02:10 CST
 
 ### Completed

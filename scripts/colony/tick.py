@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import ensure_hunter_python
 import build as builder
 import find_contacts
 import hunt
@@ -13,7 +14,8 @@ import recruit
 
 
 def main() -> int:
-    hunt.main()
+    ensure_hunter_python()
+    hunt.main([])
     find_contacts.main()
     recruit.main()
     builder.main()

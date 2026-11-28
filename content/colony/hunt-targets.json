@@ -1,0 +1,99 @@
+{
+  "engine": "Crawl4AI",
+  "backup": "TinyFish",
+  "stealth": true,
+  "async": true,
+  "credits": "none",
+  "note": "Crawl4AI is the Hunter scrape engine. TinyFish is the backup search/fetch layer when TINYFISH_API_KEY is set. No paid scrape API. Builder never writes wall.json. Recruiter stays unarmed until FACTS_MATTER_COLONY_SEND=1.",
+  "sources": [
+    {
+      "id": "county_clerks",
+      "every": "24h",
+      "handoff": "builder",
+      "urls": [
+        "https://dallas.tx.publicsearch.us/",
+        "https://collin.tx.publicsearch.us/",
+        "https://denton.tx.publicsearch.us/",
+        "https://tarrant.tx.publicsearch.us/",
+        "https://www.rockwallcountytexas.com/113/Property-Records"
+      ],
+      "names": ["CarolCorp", "PMG", "Jennington", "Gold Coast Equity", "BMG"]
+    },
+    {
+      "id": "cfpb",
+      "every": "24h",
+      "handoff": "recruiter",
+      "terms": ["United Wholesale Mortgage", "Cenlar", "Rocket Mortgage", "CarolCorp", "Private Mortgage Group"]
+    },
+    {
+      "id": "bbb",
+      "every": "24h",
+      "handoff": "intel",
+      "terms": ["United Wholesale Mortgage", "Cenlar", "Rocket Mortgage", "CarolCorp", "Private Mortgage Group"]
+    },
+    {
+      "id": "reddit",
+      "every": "6h",
+      "handoff": "intel",
+      "subs": ["mortgage", "realestate", "legaladvice"],
+      "terms": ["UWM", "United Wholesale Mortgage", "Cenlar", "foreclosure fraud Texas"]
+    },
+    {
+      "id": "courtlistener",
+      "every": "6h",
+      "handoff": "legal",
+      "terms": ["United Wholesale Mortgage", "Cenlar FSB", "Black Mann Graham"]
+    },
+    {
+      "id": "news",
+      "every": "4h",
+      "handoff": "intel",
+      "terms": ["United Wholesale Mortgage", "Cenlar", "Rocket Mortgage", "CarolCorp", "Private Mortgage Group"]
+    },
+    {
+      "id": "industry_news",
+      "every": "4h",
+      "handoff": "intel",
+      "sites": ["HousingWire", "National Mortgage News", "DS News"]
+    },
+    {
+      "id": "pmg_site",
+      "every": "2h",
+      "handoff": "intel",
+      "url": "https://privatemortgagegroup.com/",
+      "wayback": true
+    },
+    {
+      "id": "pmg_domain",
+      "every": "2h",
+      "handoff": "intel",
+      "host": "privatemortgagegroup.com",
+      "watch": ["dns", "ssl", "subdomains"]
+    },
+    {
+      "id": "sec_edgar",
+      "every": "24h",
+      "handoff": "intel",
+      "queries": ["GSMBS 2021-PJ8", "Schneider GSMBS"],
+      "cik": "0001974172"
+    },
+    {
+      "id": "nmls",
+      "every": "168h",
+      "handoff": "intel",
+      "nmls_id": "244917"
+    },
+    {
+      "id": "texas_sos",
+      "every": "24h",
+      "handoff": "intel",
+      "names": ["CarolCorp", "PMG Fund 1", "PMG Fund 2", "Jennington Group", "Gold Coast Equity LLC"]
+    },
+    {
+      "id": "pacer",
+      "every": "24h",
+      "handoff": "legal",
+      "note": "PACER is a paid login. CourtListener is the public docket path."
+    }
+  ]
+}

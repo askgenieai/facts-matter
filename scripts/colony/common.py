@@ -8,6 +8,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import sys
 import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -21,6 +22,9 @@ AGENTS_PATH = COLONY / "agents.json"
 WALL_PATH = ROOT / "content" / "wall.json"
 HOMEOWNERS_PATH = ROOT / "content" / "homeowners.json"
 CHALLENGE_LOG = ROOT / "content" / "challenges" / "log.json"
+INTEL_FEED = ROOT / "content" / "intelligence" / "feed.json"
+HUNT_STATE_PATH = COLONY / "hunt-state.json"
+HUNT_TARGETS_PATH = COLONY / "hunt-targets.json"
 
 WAR_ROOM_COLONY = Path.home() / "WAR_ROOM" / "FACTS_MATTER_SECURITY" / "colony"
 
@@ -120,6 +124,21 @@ POSTAL = (
 
 def iso(dt: datetime | None = None) -> str:
     return (dt or datetime.now(timezone.utc)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def ensure_hunter_python() -> None:
+    """Re-exec under .venv-py312 so Crawl4AI (Python 3.10–3.13) can load."""
+    if os.environ.get("FACTS_MATTER_HUNTER_BOOTSTRAPPED") == "1":
+        return
+    try:
+        import crawl4ai  # noqa: F401
+        return
+    except ImportError:
+        pass
+    venv = ROOT / ".venv-py312" / "bin" / "python"
+    if venv.exists() and Path(sys.executable).resolve() != venv.resolve():
+        os.environ["FACTS_MATTER_HUNTER_BOOTSTRAPPED"] = "1"
+        os.execv(str(venv), [str(venv), *sys.argv])
 
 
 def now() -> datetime:

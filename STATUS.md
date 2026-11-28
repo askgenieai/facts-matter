@@ -3,7 +3,7 @@
 Update this file every session. The next session should be able to act from this page alone.
 
 Live site: https://askgenieai.github.io/facts-matter/  
-HEAD when last updated: `bbe633b` (visitor beacon) 2026-11-28 02:10 CST.  
+HEAD when last updated: `TBD` (Hunter Crawl4AI) 2026-11-28 14:50 CST.  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves).
 
 ## Front page
@@ -11,7 +11,7 @@ Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrit
 | Door | Front page | Behind the URL | Do not |
 |---|---|---|---|
 | Donate | **LIVE** (buttons) | `/donate/` + homepage `#keep-running` + footer + FYN/fight-back prompts. PayPal forms to `factsmatter.tips@gmail.com`. Thank-you `/donate/thanks/?tier=`. | Invent hosted_button_id. Put donor emails on Pages. Claim 501(c)(3) or that PayPal KYC is done. |
-| Operations | **LIVE** | `/ops/` animated command center (Hunter, Recruiter, Builder, Guard, Intel, Legal, War Room, DFW map) + homepage teaser. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. Recruiter envelopes HOLD until armed. | Fake sent counts. LinkedIn scrape. Voice drops. SENT ✓ while unarmed. Arm Recruiter. |
+| Operations | **LIVE** | `/ops/` animated command center (Hunter, Recruiter, Builder, Guard, Intel, Legal, War Room, DFW map) + homepage teaser. Hunter panel **ENGINE: Crawl4AI**. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. Recruiter envelopes HOLD until armed. | Fake sent counts. LinkedIn scrape. Voice drops. SENT ✓ while unarmed. Arm Recruiter. |
 | CarolCorp — Evidence Room | **LIVE** | 2,127 wall listings, 22 shelves, Find Your Name (35), How to Fight Back | Re-upload county / rewrite `wall.json` |
 | Legal Team | **LIVE** | `/legal/` — six specialists, on-site engine | Need a worker URL + API key only for hosted LLM |
 | War Room | **LIVE** | `/war-room/` — countdown / queue / drip compose | Live-send |
@@ -41,6 +41,8 @@ Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrit
 
 ## Colony / Contact Finder (2026-11-28)
 
+- Hunter engine: **Crawl4AI** (stealth, async, no credits). TinyFish backup installed, **not keyed**.
+- Venv: `/Users/brad/Projects/facts-matter/.venv-py312` (Python 3.12). `python3 scripts/colony/hunt.py` re-execs into it.
 - 35 households, status **NOT REACHED**.
 - Direct emails found by scrape: **0**.
 - Named co-owners on the deed: **18**.
@@ -64,6 +66,8 @@ Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrit
 |---|---|
 | Colony send | `FACTS_MATTER_COLONY_SEND=1` + SendGrid or SMTP |
 | Hunter emails | `HUNTER_API_KEY` / `PDL_API_KEY` / `SERPAPI_KEY` |
+| TinyFish backup | `TINYFISH_API_KEY` (free at agent.tinyfish.ai) |
+| PMG ntfy on Actions | `COLONY_NTFY_TOPIC` (Mac reads `~/WAR_ROOM/FACTS_MATTER_SECURITY/ntfy-topic.txt`) |
 | Reddit / CourtListener | `REDDIT_CLIENT_ID`+`SECRET`, `COURTLISTENER_TOKEN` |
 | Legal Team hosted LLM | Worker URL + `GROQ_API_KEY` or `XAI_API_KEY` or `OPENAI_API_KEY` (site.json legal `api.chat`) |
 | Visit conversion | private `visit_webhook` (never bake ntfy into public JS). Page-load tracking is the Worker beacon, already live once Pages ships `js/site.js`. |

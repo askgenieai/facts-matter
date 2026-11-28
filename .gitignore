@@ -3,6 +3,8 @@
 node_modules
 ._*
 .venv
+.venv-py312
+content/colony/hunter-output/
 scripts/outreach/__pycache__/
 scripts/drip/__pycache__/
 scripts/intelligence/__pycache__/

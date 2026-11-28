@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T15:49:12Z",
-  "last_scan": "2026-11-28T15:49:12Z",
+  "updated": "2026-11-28T20:49:09Z",
+  "last_scan": "2026-11-28T20:49:09Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,140 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 20,
   "items": [
+    {
+      "id": "760358bd6b56b0f7",
+      "at": "2026-11-28T20:49:09Z",
+      "title": "privatemortgagegroup.com HTTPS handshake failed",
+      "url": "https://privatemortgagegroup.com/",
+      "source": "PMG site watch",
+      "query": "privatemortgagegroup.com",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "ea2de60b458bfabd",
+      "at": "2026-11-28T20:47:31Z",
+      "title": "Rocket Mortgage Review 2026 - NerdWallet",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82NjBOZFM2dzZnclctc3hQSXZ0ai1mOHA4QUJ4bXJjN3hUdnhiaFVuWHRycDh0UUdwc1dhWG1VYWlyNE1MdjVNbzV6WnJfZzhCZzkwNFdBREM5SFNINEhySnprMXc1MXFvQjlDTw?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "20a15be9ece228b1",
+      "at": "2026-11-28T20:47:31Z",
+      "title": "Rocket Mortgage pays $6.75M to NYDFS over alleged cybersecurity lapses - Compliance Week",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcVhKWWhoM0hDN2ROSHNDSENFd3ctelNQS3VUaXZyeU5vZnVQQjFzYVVpTDhQSVM3ZEhEcHRTLS03aHVQclBoaFA3Y25rNGdXNEVlbk5oTmVtWU52TmszWFFnX2ZibjNrQmJlVGlTNF9JOFZMMTVoSW1idklXcHRJODZ2QXRaN3NJSmhuVzBvWXZocnBWVGpjbzRaakQ5NG1PVHVrWDdHSl9QS2xKWUVPT1FwQUpwWk9TRkJyamtMdTh4dw?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Thu, 26 Nov 2026 21:20:29 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "0607c3e9712745d0",
+      "at": "2026-11-28T20:47:31Z",
+      "title": "2019 Here's The Deal presented by Rocket Mortgage by Quicken Loans - FloTrack",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWmF0Sk1aeGNweWxNcko2ZU4tem5BYTlVU1ltRGdhdmVMT3V5QUZ6eWZiVTRyS1VVTUEySmJ2bm44U05NaGpuV29OaTBoWmJLeE5hdHJqby1MRnNKTWlSQWlTNDNHc1dITHJLZWdHOEVZb3dTSEJxRmFINUFkampZTU15MzloX3Q2anRLdVVUMUlUOE53ZGRFUm5ac0d4aDBxeDJ0OU9iM25Md2J1SEJfS3dPVnFlZDV4?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Thu, 26 Nov 2026 22:49:21 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "84fd368fa06da44d",
+      "at": "2026-11-28T20:47:31Z",
+      "title": "New York Fines Rocket Mortgage and Mr. Cooper $6.75M for Cybersecurity Violations - Insurance Journal",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xbUs2NjVoNmdiQ1NUN0dCclN3NW53ZHg1djUtdGNqR2xiUFB5b3RQTEt4Tzd1TVJYMGxabi1GLWJnMHUyY3pTU2ZWaE1OV1hwMUlzNzhZU0lKR1VWMTI3SnZBSXc3RnhMWUlIcm9WdHNLUQ?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Wed, 25 Nov 2026 06:03:54 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "8b39857afad86e4a",
+      "at": "2026-11-28T20:47:31Z",
+      "title": "How Rocket Mortgage simplifies business continuity from planning to response - Everbridge",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcFQ4S0gxeVl5RE5RNDBkOGZYT2pJZng2Z19ENG54NUxmZEJzNTJBY3BIcWdLcVV6V3hQX3ZqZlFKZlNRaklYUEgtUnpPOWhZbUlKRW5waUNBN0lLYTNBUEpkRTZWS0NlN29qYnJfeWpwekZHaU0xRFdLbmRzY0ZncGhrdFJSQ3hzSlNXTHN1ZzVlTVF6TUROT1J1X0xldEhUQngtelZvUFJvWFlpeEpTT1ltTQ?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Mon, 23 Nov 2026 22:47:43 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "e652ad1ed5850804",
+      "at": "2026-11-28T20:47:30Z",
+      "title": "Pennymac\u2019s $740bn Cenlar servicing move aims to keep pace with Rocket and UWM - Mortgage Professional America",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2dLNkR3bDBFVThxajE3LW9vaDE0dlRoLUtSWmNXREtQNVhHTllkWHNsRGs4d1lnTEhWMjI3WmJsSjdjdm1QSVg3OFVPbUdCNUdoTHI4M2p2bV9KQUx1ZFFRS3QwZzdMN3U5eHFGTngtNV9YbmtlWThMTlEzN0NDVnF0bGs3V2dmR3BBRC1jckh5VGZIT2RoYi10ZU9JcDUxbUpWWWFTdHcyVFBmTHloUlVQbmxxLUttVV9obVdKOFN1WGkxSFc4?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Fri, 13 Feb 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "ab97d8ccf9ebc0f9",
+      "at": "2026-11-28T20:47:30Z",
+      "title": "Pennymac to acquire Cenlar, adding $740B in subservicing - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWx3YXNvWk44YTZLOTIta2p0WFY3ZmZMOWVpaGNING10RjRXWTJZUE1aT2xGc0pXV3BnUzZIaGd6RkZXRHgwODI2V01QTHlPWXIyMXdzb0hZUFBFX29lV3puYmZFb3hGY0tpVUgwZG9zOTB2YVdqeWoxeDRGcjFzTXFTV2xmWTdBN3dnXw?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "b34b9c3539f29d8f",
+      "at": "2026-11-28T20:47:30Z",
+      "title": "Pennymac to acquire Cenlar assets in major subservicing move - Scotsman Guide",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmxrWGRFWjZtNUt5c3ZIdTNTbEV6OGJZZXpsbjRTamhQbEJOVlVYV1M0LWZPcVZiV3ZFVHloN1o1SzBQSkJaTnY0U3BSZTdJQ2VVd3RSUzh0WlRiSUNZazVlY0piaXFUa1NCdnpaSWZzb3RURXAwTjVacXNJRXNnSVBFVS1YNUtzcm4xdlNuMjdTZlhtZEpMRUV4M2M?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "96e30ce3f8a9b95a",
+      "at": "2026-11-28T20:47:30Z",
+      "title": "PennyMac Strikes Deal For Cenlar's Subservicing Business - National Mortgage Professional",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVTN0TVFVenJqZzdYZ2NmUzNRUGsxSmYzdllrdV9NSUx0N3BxdlRLbWtvSUkxNFgtcnN0QUlDYlQ4UVZBb2tVSFdJOVgwNWx6YmlwUTNqUEJOdWJMUGtJcHJmbHRoYjdhb0lTV2VMQ2tFMWE1TWhEVnpMSEFSZlJZQUdZZFlLUlBjWUdMRXZNdUhQOVNONkRpSEl2cjZPdw?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "20eb351290d746c9",
+      "at": "2026-11-28T20:47:29Z",
+      "title": "Mat Ishbia's United Wholesale Mortgage is recovering from its big loss - Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3h0cElYZ0hHaHdOazJhT2tYSC01MEFTWnRlc0tadG9IVUpZaC1oQ0hTMUpCV2lTX2dLV2d1akVVOExsenQ1V25FeWVuS2loS3EtRGVBT1I2cHZGNFZxX3FSS2pVWUN4MFptTjNuUk9ybEtNSFJkMnJsam1Rc3B5dXpoT0djYVFNWkxfVmU4b3hzLXNEQklsU2ViT2hLLVdqZmJMVFIzMTRjbUJBNnFGLQ?oc=5",
+      "source": "Google News",
+      "query": "United Wholesale Mortgage",
+      "published": "Wed, 04 Nov 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "cbf7dd7eed194044",
+      "at": "2026-11-28T20:47:29Z",
+      "title": "United Wholesale Mortgage plunges 35% after suspending dividend and raising capital - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbjVYclNSZ2o4VHhEQ05qdnl3RklOakZSZnJmV0FiY2NSendiVjZ2bURKT01XQVhhaF9Uc2pRX0k4RTIwaldrVFh0V2lpbmFOTUcycTVWQ3paMDMtcE04cEtxUmprSm5vZE1rZVYzenpNd1hzekJGbW5fd2k0Vm5meHZjRm96SGpFOUUwMnU2cF9VdWszamJZV1FtYzNVZ2tVN2UzMEV0a2VrNmNBTDhaSVMtR2vSAboBQVVfeXFMTUxFUEIzVFhVTlhpMzQyQXRMYW8wT2tsZGlPb0duZjVHeUJ5dlkxemVxcGNEeEJKWGtlZXJhVS1mOU5QUDNBQ2RMUU5wdWFfbTNjRzQ1TzhENlI1Q2ZJdER0b0JrclV4S3pNR05NSElzbXd3aENHWEFKN2xUemlGSjZqVzhPYUlUX3hMbjFJNVN6d3E0MHYyWjRHMjJyQmJNaXFNSzRmZXN0S2tBc0dLYWV2MkpoQjNGNVJR?oc=5",
+      "source": "Google News",
+      "query": "United Wholesale Mortgage",
+      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
     {
       "id": "fe95cca39da8331c",
       "at": "2026-11-28T06:27:18Z",
@@ -95,6 +227,96 @@
       "title": "Wayback snapshot of privatemortgagegroup.com at 20250929004344",
       "url": "https://web.archive.org/web/20250929004344/https://privatemortgagegroup.com/",
       "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "cbf7dd7eed194044",
+      "title": "United Wholesale Mortgage plunges 35% after suspending dividend and raising capital - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbjVYclNSZ2o4VHhEQ05qdnl3RklOakZSZnJmV0FiY2NSendiVjZ2bURKT01XQVhhaF9Uc2pRX0k4RTIwaldrVFh0V2lpbmFOTUcycTVWQ3paMDMtcE04cEtxUmprSm5vZE1rZVYzenpNd1hzekJGbW5fd2k0Vm5meHZjRm96SGpFOUUwMnU2cF9VdWszamJZV1FtYzNVZ2tVN2UzMEV0a2VrNmNBTDhaSVMtR2vSAboBQVVfeXFMTUxFUEIzVFhVTlhpMzQyQXRMYW8wT2tsZGlPb0duZjVHeUJ5dlkxemVxcGNEeEJKWGtlZXJhVS1mOU5QUDNBQ2RMUU5wdWFfbTNjRzQ1TzhENlI1Q2ZJdER0b0JrclV4S3pNR05NSElzbXd3aENHWEFKN2xUemlGSjZqVzhPYUlUX3hMbjFJNVN6d3E0MHYyWjRHMjJyQmJNaXFNSzRmZXN0S2tBc0dLYWV2MkpoQjNGNVJR?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "20eb351290d746c9",
+      "title": "Mat Ishbia's United Wholesale Mortgage is recovering from its big loss - Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3h0cElYZ0hHaHdOazJhT2tYSC01MEFTWnRlc0tadG9IVUpZaC1oQ0hTMUpCV2lTX2dLV2d1akVVOExsenQ1V25FeWVuS2loS3EtRGVBT1I2cHZGNFZxX3FSS2pVWUN4MFptTjNuUk9ybEtNSFJkMnJsam1Rc3B5dXpoT0djYVFNWkxfVmU4b3hzLXNEQklsU2ViT2hLLVdqZmJMVFIzMTRjbUJBNnFGLQ?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "96e30ce3f8a9b95a",
+      "title": "PennyMac Strikes Deal For Cenlar's Subservicing Business - National Mortgage Professional",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVTN0TVFVenJqZzdYZ2NmUzNRUGsxSmYzdllrdV9NSUx0N3BxdlRLbWtvSUkxNFgtcnN0QUlDYlQ4UVZBb2tVSFdJOVgwNWx6YmlwUTNqUEJOdWJMUGtJcHJmbHRoYjdhb0lTV2VMQ2tFMWE1TWhEVnpMSEFSZlJZQUdZZFlLUlBjWUdMRXZNdUhQOVNONkRpSEl2cjZPdw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "b34b9c3539f29d8f",
+      "title": "Pennymac to acquire Cenlar assets in major subservicing move - Scotsman Guide",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmxrWGRFWjZtNUt5c3ZIdTNTbEV6OGJZZXpsbjRTamhQbEJOVlVYV1M0LWZPcVZiV3ZFVHloN1o1SzBQSkJaTnY0U3BSZTdJQ2VVd3RSUzh0WlRiSUNZazVlY0piaXFUa1NCdnpaSWZzb3RURXAwTjVacXNJRXNnSVBFVS1YNUtzcm4xdlNuMjdTZlhtZEpMRUV4M2M?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "ab97d8ccf9ebc0f9",
+      "title": "Pennymac to acquire Cenlar, adding $740B in subservicing - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWx3YXNvWk44YTZLOTIta2p0WFY3ZmZMOWVpaGNING10RjRXWTJZUE1aT2xGc0pXV3BnUzZIaGd6RkZXRHgwODI2V01QTHlPWXIyMXdzb0hZUFBFX29lV3puYmZFb3hGY0tpVUgwZG9zOTB2YVdqeWoxeDRGcjFzTXFTV2xmWTdBN3dnXw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "e652ad1ed5850804",
+      "title": "Pennymac\u2019s $740bn Cenlar servicing move aims to keep pace with Rocket and UWM - Mortgage Professional America",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2dLNkR3bDBFVThxajE3LW9vaDE0dlRoLUtSWmNXREtQNVhHTllkWHNsRGs4d1lnTEhWMjI3WmJsSjdjdm1QSVg3OFVPbUdCNUdoTHI4M2p2bV9KQUx1ZFFRS3QwZzdMN3U5eHFGTngtNV9YbmtlWThMTlEzN0NDVnF0bGs3V2dmR3BBRC1jckh5VGZIT2RoYi10ZU9JcDUxbUpWWWFTdHcyVFBmTHloUlVQbmxxLUttVV9obVdKOFN1WGkxSFc4?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "8b39857afad86e4a",
+      "title": "How Rocket Mortgage simplifies business continuity from planning to response - Everbridge",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcFQ4S0gxeVl5RE5RNDBkOGZYT2pJZng2Z19ENG54NUxmZEJzNTJBY3BIcWdLcVV6V3hQX3ZqZlFKZlNRaklYUEgtUnpPOWhZbUlKRW5waUNBN0lLYTNBUEpkRTZWS0NlN29qYnJfeWpwekZHaU0xRFdLbmRzY0ZncGhrdFJSQ3hzSlNXTHN1ZzVlTVF6TUROT1J1X0xldEhUQngtelZvUFJvWFlpeEpTT1ltTQ?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "84fd368fa06da44d",
+      "title": "New York Fines Rocket Mortgage and Mr. Cooper $6.75M for Cybersecurity Violations - Insurance Journal",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xbUs2NjVoNmdiQ1NUN0dCclN3NW53ZHg1djUtdGNqR2xiUFB5b3RQTEt4Tzd1TVJYMGxabi1GLWJnMHUyY3pTU2ZWaE1OV1hwMUlzNzhZU0lKR1VWMTI3SnZBSXc3RnhMWUlIcm9WdHNLUQ?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "0607c3e9712745d0",
+      "title": "2019 Here's The Deal presented by Rocket Mortgage by Quicken Loans - FloTrack",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWmF0Sk1aeGNweWxNcko2ZU4tem5BYTlVU1ltRGdhdmVMT3V5QUZ6eWZiVTRyS1VVTUEySmJ2bm44U05NaGpuV29OaTBoWmJLeE5hdHJqby1MRnNKTWlSQWlTNDNHc1dITHJLZWdHOEVZb3dTSEJxRmFINUFkampZTU15MzloX3Q2anRLdVVUMUlUOE53ZGRFUm5ac0d4aDBxeDJ0OU9iM25Md2J1SEJfS3dPVnFlZDV4?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "20a15be9ece228b1",
+      "title": "Rocket Mortgage pays $6.75M to NYDFS over alleged cybersecurity lapses - Compliance Week",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcVhKWWhoM0hDN2ROSHNDSENFd3ctelNQS3VUaXZyeU5vZnVQQjFzYVVpTDhQSVM3ZEhEcHRTLS03aHVQclBoaFA3Y25rNGdXNEVlbk5oTmVtWU52TmszWFFnX2ZibjNrQmJlVGlTNF9JOFZMMTVoSW1idklXcHRJODZ2QXRaN3NJSmhuVzBvWXZocnBWVGpjbzRaakQ5NG1PVHVrWDdHSl9QS2xKWUVPT1FwQUpwWk9TRkJyamtMdTh4dw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "ea2de60b458bfabd",
+      "title": "Rocket Mortgage Review 2026 - NerdWallet",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82NjBOZFM2dzZnclctc3hQSXZ0ai1mOHA4QUJ4bXJjN3hUdnhiaFVuWHRycDh0UUdwc1dhWG1VYWlyNE1MdjVNbzV6WnJfZzhCZzkwNFdBREM5SFNINEhySnprMXc1MXFvQjlDTw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "c52539e5e51277df",
+      "title": "Linda Carol Ussery - FairHaven Funeral Home and Cremation Services (Macon)",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3SGNkZHV2UDlhNGtCTUs4dlZ2dkxNalhzVjVpR2U2UzVnOU81UmlKSEQ4bmQzR1lUQ2FySE5qOVVONXU3N0tGV1ZEQnVjRnhrUHBHQTJJRnBLN1N4T0dTZzRNbEw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "a888168b870aa426",
+      "title": "Amy Carol Ussery Obituary (2025) - Denmark, SC - Folk Funeral Home - Williston - Legacy | Obituary",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OYzcwbGE0dmV0aDQzUlVMckRyV2h6cl9ocVpJbGY5VmVJMFEtWnpMcGdxcVdTTldndFVXZC1QNkZvcWtFOGlIaHN3YUlwSzUxT3M5WVpqRHF5bjhvUnFSX25pRVFKMGZXSzJGTGlJRUUtWDlpSWRtQnRqelJJZw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "c9c7b7c19874600a",
+      "title": "Carol Ussery Obituary - Archdale, NC - Dignity Memorial",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREJuUHdkNEsyZElRakFZR25qRFl4X1p0YXhETTExZjBRNjJidThzdTVVc09ONV93VkdiN2RpaS1lWkVQNjRfanVhY25HWVF4ZDJiT0JuOFZKMWtJYlFUaV9udEh6VExqNHV3bW5EMk1ud3BQdV9OWU1nYWdUWlRJTg?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "760358bd6b56b0f7",
+      "title": "privatemortgagegroup.com HTTPS handshake failed",
+      "url": "https://privatemortgagegroup.com/",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
   "note": "Google News hits are kept only when the headline names the entity. Clerk PDFs are staged here and go on the wall by hand."

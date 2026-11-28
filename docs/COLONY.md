@@ -9,7 +9,8 @@ The Colony sits beside the five departments. It does not rebuild the evidence wa
 - `/colony/desk/` — **aggregates only** for Hunter CFPB/Reddit leads. No those lead names, emails, or source URLs
 - `/colony/households/` — public status board for the 35 Find Your Name households (names + cities already on the wall). Emails, phones, and social URLs stay off this page
 - GitHub Action `colony.yml` every 6 hours (`12 */6 * * *`) plus manual dispatch
-- Hunter scanners that run without keys: CFPB complaint API (Reddit and CourtListener wait on tokens; skips are still logged)
+- Hunter engine is **Crawl4AI** (stealth browser, async, Markdown/JSON, no API key, no credit cap). TinyFish Search/Fetch is the backup layer when `TINYFISH_API_KEY` is set (free key at agent.tinyfish.ai).
+- Hunter scanners that run without keys: CFPB complaint API, Google News RSS, SEC EDGAR, Wayback CDX, DNS/SSL/crt.sh, plus Crawl4AI on clerk/BBB/Reddit/NMLS/SOS/industry pages (Reddit OAuth and CourtListener token still help when present; skips are still logged)
 - Recruiter compose + suppression + 72-hour follow-up clock (does not send until armed)
 - Contact Finder seeds a private card for each of the 35 households (homeowner + co-owner on the deed), writes a physical-mail HTML+QR pack, and an operator people-search pack
 - Builder five-step verifier on a private staging file
@@ -32,7 +33,11 @@ Public GitHub Actions cannot keep household names. The Action commits counts. Le
 | Reddit search | `REDDIT_CLIENT_ID` + `REDDIT_CLIENT_SECRET` | OAuth app (script/installed). Anonymous JSON is 403 from this host and from Actions. |
 | CourtListener dockets | `COURTLISTENER_TOKEN` | v4 API requires a free token from courtlistener.com. |
 | Facebook public posts | page token (Graph search is closed) | Logged skip until a page token exists. |
-| Nextdoor / BBB / county clerks | none available | Logged skip every scan. Clerks are login walls. Builder flags `needs_clerk_check`. |
+| TinyFish backup search | `TINYFISH_API_KEY` | Free Search/Fetch. Hunter uses Crawl4AI first; TinyFish for quick queries. |
+| PMG change ntfy | `COLONY_NTFY_TOPIC` (server-side only) | Pings when privatemortgagegroup.com or its DNS/SSL changes. Never bake the topic into public JS. |
+| Nextdoor | none available | Logged skip every scan. |
+| PACER | PACER login (paid) | Logged skip. CourtListener is the public docket path. |
+| County clerks / BBB | Crawl4AI stealth | Dallas/Collin/Denton/Tarrant/Rockwall `*.tx.publicsearch.us` plus BBB search. Login walls and bot pages are logged. New instruments go to Builder staging (`needs_clerk_check`). Do not auto-publish to the wall. |
 | Site-visit conversion | `visit_webhook` in `content/site.json` plus `COLONY_VISITS_JSON` | Find Your Name `?h=` → DELIVERED. PDF open on a household card → ENGAGED. Legal Team / complaint → ENGAGED / ACTIVE. Empty webhook means Pages cannot persist visits. Do not put an ntfy topic in public JS. |
 | Social DMs | Facebook / LinkedIn / Instagram app | Recruiter composes `draft_human`. Auto-send needs an app token. Operator pack has search URLs. |
 | Direct emails | `HUNTER_API_KEY`, `PDL_API_KEY`, `SERPAPI_KEY` | People-search sites captcha this host. Paste verified emails into gitignored `private-households.json` or secret `COLONY_HOUSEHOLDS_JSON`. Do not invent addresses. |
@@ -59,12 +64,17 @@ Public GitHub Actions cannot keep household names. The Action commits counts. Le
 ## Operator commands (this Mac)
 
 ```
+.venv-py312/bin/python scripts/colony/hunt.py --all
 python3 scripts/colony/hunt.py
 python3 scripts/colony/find_contacts.py
 python3 scripts/colony/recruit.py
 python3 scripts/colony/build.py
 python3 scripts/colony/tick.py
 ```
+
+`python3 scripts/colony/hunt.py` re-execs `.venv-py312` (Python 3.12) so Crawl4AI can load. Crawl4AI does not install on the Mac’s Python 3.14. `--all` ignores the 2h/4h/6h/daily/weekly due clocks.
+
+This project uses Crawl4AI (https://github.com/unclecode/crawl4ai) for web data extraction.
 
 Private Contact Finder pack: `~/WAR_ROOM/FACTS_MATTER_SECURITY/colony/contact-finder.html`
 
@@ -82,8 +92,8 @@ To put a quarantined PDF on the wall: confirm the clerk index yourself, drop the
 
 - Facebook: Graph `/{page-id}/feed` with a page access token. Search API is gone.
 - Nextdoor: no public API. Manual watch of DFW neighborhood posts.
-- BBB: `https://www.bbb.org/search` by entity name. No API.
-- Dallas clerk: `https://dallas.tx.publicsearch.us/`
-- Collin / Denton / Tarrant / Rockwall: Tyler/Aumentum portals. Session required.
+- BBB: Crawl4AI hits `https://www.bbb.org/search` by entity name.
+- Dallas / Collin / Denton / Tarrant / Rockwall clerks: `https://{county}.tx.publicsearch.us/` via Crawl4AI stealth. Hits with an instrument number go to Builder staging. Operator still drops the PDF into `files/` and rebuilds.
+- PACER: paid login. Hunter logs the skip and uses CourtListener.
 
 Each skipped source is still logged so a zero-hit scan proves the Hunter ran.

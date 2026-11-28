@@ -47,7 +47,11 @@
     { id: "denton", label: "Denton Clerk" },
     { id: "google", label: "Google News" },
     { id: "court", label: "CourtListener" },
-    { id: "nmls", label: "NMLS" }
+    { id: "nmls", label: "NMLS" },
+    { id: "bbb", label: "BBB" },
+    { id: "pmg", label: "PMG site" },
+    { id: "edgar", label: "SEC EDGAR" },
+    { id: "sos", label: "Texas SOS" }
   ];
 
   var INTEL_SCREENS = [
@@ -334,6 +338,10 @@
     if (t.indexOf("google") !== -1 || t.indexOf("news") !== -1) return HUNT_SOURCES[5];
     if (t.indexOf("court") !== -1) return HUNT_SOURCES[6];
     if (t.indexOf("nmls") !== -1) return HUNT_SOURCES[7];
+    if (t.indexOf("bbb") !== -1) return HUNT_SOURCES[8];
+    if (t.indexOf("pmg") !== -1 || t.indexOf("privatemortgage") !== -1) return HUNT_SOURCES[9];
+    if (t.indexOf("edgar") !== -1 || t.indexOf("sec") !== -1) return HUNT_SOURCES[10];
+    if (t.indexOf("sos") !== -1) return HUNT_SOURCES[11];
     return pick(HUNT_SOURCES, mulberry32(Date.now() & 0xfff));
   }
 
@@ -741,6 +749,7 @@
     var contactable = hunterTel().contactable_leads || 0;
     setText("[data-ops-leads]", research);
     setText("[data-ops-contactable]", contactable);
+    setText("[data-ops-engine]", "ENGINE: " + (hunterTel().engine || "Crawl4AI"));
 
     var queued = recTel().household_queued != null ? recTel().household_queued : homes;
     var hhSent = recTel().household_sent || 0;

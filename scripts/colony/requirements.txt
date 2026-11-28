@@ -1,0 +1,4 @@
+# Hunter scrape stack. Free, no API key for Crawl4AI.
+# TinyFish Search/Fetch is free within published rate limits; needs TINYFISH_API_KEY.
+crawl4ai>=0.9.6
+tinyfish>=0.11.0

@@ -1261,6 +1261,7 @@ function opsFloorHtml(root) {
         </g>
       </svg>
       <span class="ops-hunt-card" data-ops-card>CFPB</span>
+      <p class="ops-engine" data-ops-engine>ENGINE: ${esc(hunter.engine || "Crawl4AI")}</p>
     </div>`;
   const recruiterStage = `<div class="ops-stage ops-stage-recruiter" data-stage="recruiter">
       <svg viewBox="0 0 320 150" aria-hidden="true">
@@ -2875,7 +2876,7 @@ copyData("outreach", ["state.json", "log.json"]);
 copyData("war-room", ["state.json", "log.json"]);
 copyData("intelligence", ["feed.json"]);
 copyData("challenges", ["log.json"]);
-copyData("colony", ["public.json", "agents.json", "households-public.json", "budget-rules.json"]);
+copyData("colony", ["public.json", "agents.json", "households-public.json", "budget-rules.json", "hunt-targets.json"]);
 writeLegalContext();
 writeOpsSeed();
 
