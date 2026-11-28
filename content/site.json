@@ -6,6 +6,12 @@
   "tips": "factsmatter.tips@gmail.com",
   "canonical": "https://askgenieai.github.io/facts-matter/",
   "disclaimer": "This archive publishes public records, court filings, and lawfully obtained documents. It is not legal advice. It is not an offer to settle.",
+  "banner": "All content is sourced from public records. See something wrong? Let us know.",
+  "disclaimer_footer": [
+    "Every document on this site is a public record, court filing, or government database entry. Nothing here is fabricated or projected — it is fact-based and sourced. If you believe anything on this site is inaccurate, contact us immediately and we will review and correct it. We are committed to accuracy.",
+    "Have a story? We welcome submissions from homeowners, researchers, and advocates — but every submission must be documented and fact-based. No speculation. No projection. Receipts only.",
+    "Facts Matter was built to be a template — for homeowners, for journalists, for anyone who needs to organize evidence, provide receipts, and hold institutions accountable using their own documents against them."
+  ],
   "nav": [
     { "id": "carolcorp", "href": "carolcorp/", "label": "CarolCorp" },
     { "id": "uwm", "href": "uwm/", "label": "UWM" },

@@ -36,6 +36,8 @@ Homeowner folders: `python3 scripts/load-homeowner-folders.py` groups the same w
 
 Open http://127.0.0.1:4173/
 
+The site-wide disclaimer lives in `content/site.json` (`disclaimer_footer`, `banner`, `tips`). The builder puts the full footer on every page and a one-line source banner on door pages.
+
 ## Public-records desk
 
 Six agents on the homepage notify published press offices and complaint units about records already on this site.

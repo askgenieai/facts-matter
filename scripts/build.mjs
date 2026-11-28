@@ -496,6 +496,35 @@ function schemeSvg() {
 </div>`;
 }
 
+const DOOR_IDS = new Set(["carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners"]);
+
+function sourceBanner() {
+  return `<p class="source-banner">All content is sourced from public records. <span class="source-banner-rest">See something wrong? <a href="mailto:${esc(site.tips)}">Let us know</a>.</span></p>`;
+}
+
+function disclaimerFooter(root) {
+  const paras = site.disclaimer_footer || [];
+  const first = esc(paras[0] || "").replace(
+    "contact us immediately",
+    `<a href="mailto:${esc(site.tips)}">contact us immediately</a>`
+  );
+  const story = esc(paras[1] || "").replace(
+    "Have a story?",
+    `<a href="${esc(root)}submit/">Have a story?</a>`
+  );
+  const template = esc(paras[2] || "");
+  return `<footer class="site-footer" role="contentinfo">
+    <div class="site-footer-inner">
+      <p class="site-footer-kicker">Disclaimer</p>
+      <p>${first}</p>
+      <p>${story}</p>
+      <p>${template}</p>
+      <p>Contact: <a href="mailto:${esc(site.tips)}">${esc(site.tips)}</a></p>
+      <p class="site-footer-legal">${esc(site.disclaimer)}</p>
+    </div>
+  </footer>`;
+}
+
 function layout({ root, title, description, current, crumb, body, extraHead, extraScript }) {
   const nav = site.nav
     .map((n) => {
@@ -505,6 +534,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
       return `<a href="${esc(href)}"${cur}>${esc(n.label)}</a>`;
     })
     .join("\n      ");
+  const banner = DOOR_IDS.has(current) ? `    ${sourceBanner()}\n` : "";
   return `<!DOCTYPE html>
 <html lang="en" data-root="${esc(root)}" data-canonical="${esc(site.canonical)}">
 <head>
@@ -531,15 +561,12 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
     </nav>
   </header>
   <main id="main">
-    <div class="wrap">
+${banner}    <div class="wrap">
       ${crumb || ""}
       ${body}
     </div>
   </main>
-  <footer class="site-footer">
-    <p>${esc(site.disclaimer)}</p>
-    <p><a href="mailto:${esc(site.contact)}">${esc(site.contact)}</a></p>
-  </footer>
+  ${disclaimerFooter(root)}
   ${extraScript || ""}
   <script src="${esc(root)}js/site.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}
