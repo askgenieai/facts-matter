@@ -34,6 +34,17 @@ TEMPLATE = (
     "notification from Facts Matter, operated by B&N Digital Holdings Trust."
 )
 
+TEMPLATE_SECONDARY = (
+    "We found public records that may affect the title on the property at [address]. "
+    "This may concern someone in your household. They can review the documents at factsmatter.info "
+    "by searching the address. This is an automated notification from Facts Matter, a public records "
+    "platform operated by B&N Digital Holdings Trust."
+)
+
+HOUSEHOLD_STATUSES = ("NOT_REACHED", "CONTACTED", "DELIVERED", "ENGAGED", "ACTIVE")
+STATUS_RANK = {s: i for i, s in enumerate(HOUSEHOLD_STATUSES)}
+PUBLIC_HOUSEHOLDS_PATH = COLONY / "households-public.json"
+
 ENTITIES = [
     "CarolCorp",
     "CarolCorp Inc",
@@ -223,6 +234,88 @@ def recruiter_state_paths() -> list[Path]:
         WAR_ROOM_COLONY / "recruiter-state.json",
         COLONY / "recruiter-state.json",
     ]
+
+
+def household_private_paths() -> list[Path]:
+    return [
+        WAR_ROOM_COLONY / "private-households.json",
+        COLONY / "private-households.json",
+    ]
+
+
+def visit_paths() -> list[Path]:
+    return [
+        WAR_ROOM_COLONY / "private-visits.json",
+        COLONY / "private-visits.json",
+    ]
+
+
+def load_households_private() -> dict:
+    merged = {"households": []}
+    known = set()
+    for p in household_private_paths():
+        row = load_json(p, {})
+        for h in row.get("households") or []:
+            hid = h.get("id")
+            if hid and hid not in known:
+                merged["households"].append(h)
+                known.add(hid)
+    env = os.environ.get("COLONY_HOUSEHOLDS_JSON") or ""
+    if env.strip():
+        try:
+            row = json.loads(env)
+            for h in row.get("households") or []:
+                hid = h.get("id")
+                if hid and hid not in known:
+                    merged["households"].append(h)
+                    known.add(hid)
+        except json.JSONDecodeError:
+            pass
+    return merged
+
+
+def save_households_private(data: dict) -> None:
+    data = dict(data)
+    data["updated"] = iso()
+    data["note"] = "PRIVATE. Emails, phones, and social URLs. Do not commit."
+    for p in household_private_paths():
+        try:
+            p.parent.mkdir(parents=True, exist_ok=True)
+            save_json(p, data)
+        except OSError:
+            continue
+
+
+def load_visits() -> dict:
+    data = {"events": []}
+    for p in visit_paths():
+        if p.exists():
+            row = load_json(p, {})
+            data["events"].extend(row.get("events") or [])
+    env = os.environ.get("COLONY_VISITS_JSON") or ""
+    if env.strip():
+        try:
+            row = json.loads(env)
+            data["events"].extend(row.get("events") or [])
+        except json.JSONDecodeError:
+            pass
+    return data
+
+
+def bump_status(current: str, incoming: str) -> str:
+    cur = current or "NOT_REACHED"
+    nxt = incoming or cur
+    if STATUS_RANK.get(nxt, 0) >= STATUS_RANK.get(cur, 0):
+        return nxt
+    return cur
+
+
+def folder_url(household_id: str) -> str:
+    return f"{CANONICAL}carolcorp/?h={household_id}#find-your-name"
+
+
+def fill_secondary(address: str) -> str:
+    return TEMPLATE_SECONDARY.replace("[address]", address or "the recorded property")
 
 
 def load_suppression() -> dict:

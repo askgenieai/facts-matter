@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Colony tick — Hunt, then Recruiter (no send unless armed), then Builder verify."""
+"""Colony tick — Hunt, Contact Finder, Recruiter (no send unless armed), Builder."""
 from __future__ import annotations
 
 import sys
@@ -7,12 +7,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build as builder
+import find_contacts
 import hunt
 import recruit
 
 
 def main() -> int:
     hunt.main()
+    find_contacts.main()
     recruit.main()
     builder.main()
     return 0

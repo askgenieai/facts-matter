@@ -39,6 +39,35 @@
       set("[data-properties]", colony.properties || 0);
       var wow = colony.wow || {};
       set("[data-wow-docs]", wow.documents || 0);
+      var hh = pub.households || {};
+      if (hh.total != null) {
+        set("[data-hh-total]", hh.total);
+        var st = hh.status || {};
+        set("[data-hh-not-reached]", st.NOT_REACHED || 0);
+        set("[data-hh-contacted]", st.CONTACTED || 0);
+        set("[data-hh-delivered]", st.DELIVERED || 0);
+        set("[data-hh-engaged]", st.ENGAGED || 0);
+        set("[data-hh-active]", st.ACTIVE || 0);
+        set("[data-hh-direct]", hh.direct_email || 0);
+        set("[data-hh-secondary]", hh.secondary_named || 0);
+        set("[data-hh-mail]", hh.needs_mail || 0);
+      }
     })
     .catch(function () {});
+
+  var filters = floor.querySelector("[data-hh-filters]");
+  if (filters) {
+    var rows = floor.querySelectorAll("[data-hh-row]");
+    filters.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-hh-filter]");
+      if (!btn) return;
+      filters.querySelectorAll("[data-hh-filter]").forEach(function (b) {
+        b.classList.toggle("is-on", b === btn);
+      });
+      var want = btn.getAttribute("data-hh-filter");
+      rows.forEach(function (row) {
+        row.hidden = want !== "ALL" && row.getAttribute("data-status") !== want;
+      });
+    });
+  }
 })();

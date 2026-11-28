@@ -11,6 +11,9 @@ content/colony/private-leads.json
 content/colony/private-staging.json
 content/colony/suppression.json
 content/colony/recruiter-state.json
+content/colony/private-households.json
+content/colony/private-visits.json
+content/colony/mail/
 img/reel/sizes.json
 audio/reel/**/timestamps.json
 audio/reel/**/cues.json

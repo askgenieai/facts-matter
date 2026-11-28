@@ -580,6 +580,10 @@
       var href = a.getAttribute("href") || "";
       var kind = kindFromHref(href, a.getAttribute("data-viewer"));
       if (!kind) return;
+      var card = a.closest(".homeowner-card");
+      if (card && card.id && window.FactsMatterVisit) {
+        window.FactsMatterVisit(card.id, "download");
+      }
       e.preventDefault();
       e.stopPropagation();
       openViewer(a.href, titleFromAnchor(a), kind);

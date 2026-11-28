@@ -6,10 +6,12 @@ The Colony sits beside the five departments. It does not rebuild the evidence wa
 
 - `/colony/` — four agents, the loop, safety rails, public counts
 - `/colony/intake/` — Builder upload form (FormSubmit to `factsmatter.tips@gmail.com`)
-- `/colony/desk/` — **aggregates only**. No lead names, emails, or household URLs
+- `/colony/desk/` — **aggregates only** for Hunter CFPB/Reddit leads. No those lead names, emails, or source URLs
+- `/colony/households/` — public status board for the 35 Find Your Name households (names + cities already on the wall). Emails, phones, and social URLs stay off this page
 - GitHub Action `colony.yml` every 6 hours (`12 */6 * * *`) plus manual dispatch
 - Hunter scanners that run without keys: CFPB complaint API (Reddit and CourtListener wait on tokens; skips are still logged)
 - Recruiter compose + suppression + 72-hour follow-up clock (does not send until armed)
+- Contact Finder seeds a private card for each of the 35 households (homeowner + co-owner on the deed), writes a physical-mail HTML+QR pack, and an operator people-search pack
 - Builder five-step verifier on a private staging file
 - Guard Dog already live on Legal Team and Challenge
 - Scan log including **zero-hit** runs
@@ -31,8 +33,11 @@ Public GitHub Actions cannot keep household names. The Action commits counts. Le
 | CourtListener dockets | `COURTLISTENER_TOKEN` | v4 API requires a free token from courtlistener.com. |
 | Facebook public posts | page token (Graph search is closed) | Logged skip until a page token exists. |
 | Nextdoor / BBB / county clerks | none available | Logged skip every scan. Clerks are login walls. Builder flags `needs_clerk_check`. |
-| Site-visit conversion | analytics or a `/visit` beacon | Follow-up currently fires at 72 hours unless you set `visited_at` on the private lead. |
-| Social DMs | Reddit/X/Facebook app | Not wired. Research hits stay research. |
+| Site-visit conversion | `visit_webhook` in `content/site.json` plus `COLONY_VISITS_JSON` | Find Your Name `?h=` → DELIVERED. PDF open on a household card → ENGAGED. Legal Team / complaint → ENGAGED / ACTIVE. Empty webhook means Pages cannot persist visits. Do not put an ntfy topic in public JS. |
+| Social DMs | Facebook / LinkedIn / Instagram app | Recruiter composes `draft_human`. Auto-send needs an app token. Operator pack has search URLs. |
+| Direct emails | `HUNTER_API_KEY`, `PDL_API_KEY`, `SERPAPI_KEY` | People-search sites captcha this host. Paste verified emails into gitignored `private-households.json` or secret `COLONY_HOUSEHOLDS_JSON`. Do not invent addresses. |
+| Overlay contact cards | `COLONY_HOUSEHOLDS_JSON` | Merge extra family adults / emails without committing them. |
+| Visit log | `COLONY_VISITS_JSON` | Array of `{id, event, at}` for the Finder to bump household status. |
 
 ## Safety rails (code)
 
@@ -46,15 +51,26 @@ Public GitHub Actions cannot keep household names. The Action commits counts. Le
 - Five intake steps before anything is even *ready* for a files/ drop
 - Rule 408 names never pass the Builder
 - Recruiter will not email a Reddit username
+- One attempt per channel per person. Family is a bridge to the homeowner, not a target
+- Never contact anyone marked `adult: false`
+- Contact Finder never invents emails or attaches false-friend hits
+- Recruiter consumes a household channel only when `FACTS_MATTER_COLONY_SEND=1`
 
 ## Operator commands (this Mac)
 
 ```
 python3 scripts/colony/hunt.py
+python3 scripts/colony/find_contacts.py
 python3 scripts/colony/recruit.py
 python3 scripts/colony/build.py
 python3 scripts/colony/tick.py
 ```
+
+Private Contact Finder pack: `~/WAR_ROOM/FACTS_MATTER_SECURITY/colony/contact-finder.html`
+
+Physical-mail letters: `~/WAR_ROOM/FACTS_MATTER_SECURITY/colony/mail/{id}.html` (print; not auto-mailed)
+
+Paste verified emails into `~/WAR_ROOM/FACTS_MATTER_SECURITY/colony/private-households.json` under `people[].emails` as `{ "email": "…", "source": "truepeoplesearch", "found_at": "ISO" }`. Set `adult: false` on any minor. Do not commit that file.
 
 Private desk: `~/WAR_ROOM/FACTS_MATTER_SECURITY/colony/desk.html`
 

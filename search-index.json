@@ -746,8 +746,14 @@
   {
     "title": "Colony desk",
     "href": "./colony/desk/",
-    "blurb": "Public growth counts. No lead names.",
-    "hay": "colony desk public growth counts. no lead names. colony metrics hunter recruiter"
+    "blurb": "Public growth counts. Hunter lead names stay off this page.",
+    "hay": "colony desk public growth counts. hunter lead names stay off this page. colony metrics hunter recruiter"
+  },
+  {
+    "title": "Household outreach",
+    "href": "./colony/households/",
+    "blurb": "Status of the 35 Find Your Name households.",
+    "hay": "household outreach status of the 35 find your name households. contact finder homeowner email recruiter"
   },
   {
     "title": "The Challenge",

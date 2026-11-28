@@ -23,18 +23,24 @@ from common import (
     AGENTS_PATH,
     CANONICAL,
     POSTAL,
+    PUBLIC_HOUSEHOLDS_PATH,
     PUBLIC_PATH,
     TEMPLATE,
+    TEMPLATE_SECONDARY,
     UA,
+    bump_status,
+    fill_secondary,
     fill_template,
     iso,
     is_suppressed,
+    load_households_private,
     load_json,
     load_private_leads,
     load_public,
     load_suppression,
     now,
     recruiter_state_paths,
+    save_households_private,
     save_json,
     save_private_leads,
     write_admin_desk,
@@ -198,6 +204,149 @@ def save_state(state: dict) -> None:
             continue
 
 
+def household_body(household: dict, person: dict, followup: bool = False) -> str:
+    addr = str(household.get("address") or "")
+    entity = str(household.get("entity") or "PMG Fund 1")
+    if person.get("role") in {"homeowner", "co_owner"}:
+        text = fill_template(addr, entity)
+    else:
+        text = fill_secondary(addr)
+    head = "Following up on a public-records notice.\n\n" if followup else ""
+    link = household.get("folder") or (CANONICAL + "carolcorp/#find-your-name")
+    return (
+        f"{head}{text}\n\n"
+        f"Working archive: {link}\n\n"
+        "This notice references public records only. It is not legal advice.\n\n"
+        f"Unsubscribe: email {UNSUB} with the subject UNSUBSCRIBE.\n\n"
+        f"{POSTAL}\n"
+    )
+
+
+def first_phone(person: dict) -> str:
+    phones = person.get("phones") or []
+    if not phones:
+        return ""
+    row = phones[0]
+    if isinstance(row, dict):
+        return str(row.get("phone") or "")
+    return str(row)
+
+
+def channel_for_person(household: dict) -> tuple[dict | None, str]:
+    from find_contacts import next_channel
+
+    ch = next_channel(household)
+    if ch in {"", "done"}:
+        return None, "done"
+    people = household.get("people") or []
+    if ch == "physical_mail":
+        home = next((p for p in people if p.get("role") == "homeowner"), None)
+        return home, ch
+    if ch == "homeowner_email":
+        p = next((x for x in people if x.get("role") == "homeowner" and x.get("emails")), None)
+        return p, ch
+    if ch == "co_owner_email":
+        p = next((x for x in people if x.get("role") == "co_owner" and x.get("emails")), None)
+        return p, ch
+    if ch == "family_email":
+        p = next((x for x in people if x.get("role") == "family" and x.get("emails") and x.get("adult") is not False), None)
+        return p, ch
+    soc_map = {
+        "facebook_dm": "facebook",
+        "linkedin_dm": "linkedin",
+        "instagram_dm": "instagram",
+        "nextdoor_dm": "nextdoor",
+        "employer": "linkedin",
+    }
+    key = soc_map.get(ch)
+    for p in people:
+        if p.get("adult") is False:
+            continue
+        if ch == "employer" and p.get("employer"):
+            return p, ch
+        if key and (p.get("social") or {}).get(key):
+            return p, ch
+    return None, ch
+
+
+def recruit_households(send_flag: bool, suppression: dict, events: list, sg: bool, smtp: bool) -> dict:
+    from find_contacts import next_channel, public_row, summarize, write_mail
+
+    data = load_households_private()
+    households = data.get("households") or []
+    sent = 0
+    queued = 0
+    skipped = 0
+    for h in households:
+        if h.get("status") in {"DELIVERED", "ENGAGED", "ACTIVE"}:
+            continue
+        person, ch = channel_for_person(h)
+        if not person or ch == "done":
+            skipped += 1
+            continue
+        probe = {
+            "email": (person.get("emails") or [{}])[0].get("email") if person.get("emails") else "",
+            "phone": first_phone(person),
+            "url": (person.get("social") or {}).get("facebook") or h.get("folder"),
+        }
+        if is_suppressed(probe, suppression) or person.get("adult") is False:
+            if send_flag:
+                person.setdefault("attempts", []).append({"channel": ch, "at": iso(), "status": "suppressed"})
+            skipped += 1
+            continue
+        draft = household_body(h, person, False)
+        attempt = {"channel": ch, "at": iso(), "status": "composed", "to": person.get("name")}
+        consume = False
+        if ch.endswith("_email") and person.get("emails"):
+            attempt["to"] = person["emails"][0]["email"]
+            if send_flag and (sg or smtp):
+                try:
+                    send_email(person["emails"][0]["email"], "Public records — Facts Matter", draft)
+                    attempt["status"] = "sent"
+                    h["status"] = bump_status(h.get("status"), "CONTACTED")
+                    sent += 1
+                    consume = True
+                except (urllib.error.URLError, OSError, RuntimeError) as exc:
+                    attempt["status"] = "bounce"
+                    attempt["error"] = str(exc)
+                    consume = True
+                    print("household send failed", h.get("id"), exc, file=sys.stderr)
+            else:
+                queued += 1
+                attempt["status"] = "queued"
+        elif ch == "physical_mail":
+            write_mail(h)
+            attempt["status"] = "mail_queued"
+            attempt["path"] = h.get("mail_path")
+            queued += 1
+            if send_flag:
+                h["status"] = bump_status(h.get("status"), "CONTACTED")
+                consume = True
+        else:
+            attempt["status"] = "draft_human"
+            attempt["profile"] = (person.get("social") or {}).get(ch.replace("_dm", "")) or person.get("employer")
+            queued += 1
+            if send_flag:
+                consume = True
+        if consume:
+            person.setdefault("attempts", []).append(attempt)
+            events.append(
+                {
+                    "at": iso(),
+                    "id": h.get("id"),
+                    "channel": ch,
+                    "kind": "household",
+                    "status": attempt["status"],
+                    "person": person.get("name"),
+                }
+            )
+        h["next_channel"] = next_channel(h)
+    summary = summarize(households)
+    save_households_private({"households": households, "summary": summary})
+    save_json(PUBLIC_HOUSEHOLDS_PATH, {"updated": iso(), "summary": summary, "households": [public_row(h) for h in households]})
+    return {"sent": sent, "queued": queued, "skipped": skipped, "summary": summary}
+
+
 def send_email(to_email: str, subject: str, body: str) -> str:
     sg, smtp, _ = transport_ready()
     if sg:
@@ -291,6 +440,7 @@ def main() -> int:
                 lead["status"] = "queued"
 
     save_private_leads(leads)
+    hh = recruit_households(send_flag, suppression, events, sg, smtp)
     state["events"] = events[-400:]
     state["updated"] = iso()
     save_state(state)
@@ -304,11 +454,17 @@ def main() -> int:
     rec["smtp_ready"] = bool(sg or smtp)
     rec["twilio_ready"] = twilio
     rec["send_armed"] = send_flag
+    rec["household_queued"] = hh.get("queued") or 0
+    rec["household_sent"] = rec.get("household_sent", 0) + (hh.get("sent") or 0)
     public["recruiter"] = rec
+    public["households"] = hh.get("summary") or public.get("households") or {}
     public["updated"] = iso()
     save_json(PUBLIC_PATH, public)
     write_admin_desk(public, leads)
-    print(f"recruit sent={sent} followups={followups} suppressed={suppressed} armed={send_flag}")
+    print(
+        f"recruit sent={sent} followups={followups} suppressed={suppressed} armed={send_flag} "
+        f"households queued={hh.get('queued')} sent={hh.get('sent')}"
+    )
     return 0
 
 

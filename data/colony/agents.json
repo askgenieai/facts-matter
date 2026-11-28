@@ -13,13 +13,13 @@
     {
       "id": "hunter",
       "name": "The Hunter",
-      "job": "Find people sitting on a defective title who do not know the paper is public yet.",
+      "job": "Find people sitting on a defective title who do not know the paper is public yet. For the 35 Find Your Name households, build a contact web: direct email, co-owner on the deed, adult family, public social profiles, then physical mail.",
       "survival": "If the Hunter stops finding people, the colony stops growing. Stagnation is death. Every scan is logged, including zero hits."
     },
     {
       "id": "recruiter",
       "name": "The Recruiter",
-      "job": "One automated public-records notice. Email first. Voice and text wait on consent keys. One follow-up after 72 hours. Then the cold list.",
+      "job": "One automated public-records notice per channel per person. Email first. If it bounces, social. If social is silent, the next adult on the deed. Physical mail last. One follow-up after 72 hours. Then the cold list.",
       "survival": "Every lead that walks away is a miss. Conversion is survival. Harassment is not."
     },
     {
@@ -36,6 +36,7 @@
     }
   ],
   "template": "Public records show a potential title defect connected to your property at [address]. Recorded instruments involving [entity] may affect your title. You can review and download the documents at factsmatter.info — search your name or street address. This is an automated notification from Facts Matter, operated by B&N Digital Holdings Trust.",
+  "template_secondary": "We found public records that may affect the title on the property at [address]. This may concern someone in your household. They can review the documents at factsmatter.info by searching the address. This is an automated notification from Facts Matter, a public records platform operated by B&N Digital Holdings Trust.",
   "rails": [
     "No outreach to anyone under 18.",
     "No outreach to anyone on the suppression list.",
@@ -43,6 +44,7 @@
     "Public records only.",
     "CAN-SPAM: unsubscribe in every email.",
     "TCPA: no voice drop to a cell without consent.",
+    "One attempt per channel per person. Family is a bridge to the homeowner, not a target.",
     "One follow-up maximum, then the cold list.",
     "Nothing reaches the public wall without all five intake steps.",
     "Rule 408 documents never go on the wall."

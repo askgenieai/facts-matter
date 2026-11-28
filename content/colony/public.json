@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T06:47:48Z",
+  "updated": "2026-11-28T07:02:50Z",
   "hunter": {
     "last_scan": "2026-11-28T06:47:47Z",
     "scans_logged": 1,
@@ -24,7 +24,9 @@
     "cold": 0,
     "smtp_ready": false,
     "twilio_ready": false,
-    "send_armed": false
+    "send_armed": false,
+    "household_queued": 35,
+    "household_sent": 0
   },
   "builder": {
     "submitted": 0,
@@ -81,5 +83,78 @@
         "county_clerks": "skipped \u2014 Dallas/Collin/Denton/Tarrant/Rockwall clerk portals are login walls"
       }
     }
-  ]
+  ],
+  "households": {
+    "total": 35,
+    "direct_email": 0,
+    "secondary_named": 18,
+    "secondary_email": 0,
+    "social_profile": 0,
+    "needs_mail": 35,
+    "status": {
+      "NOT_REACHED": 35,
+      "CONTACTED": 0,
+      "DELIVERED": 0,
+      "ENGAGED": 0,
+      "ACTIVE": 0
+    },
+    "mail_ids": [
+      "jose-luis-vallejo-canar",
+      "faustino-canales-aguilera",
+      "kelvin-oneal-carcamo-canales",
+      "miguel-flores-zamora",
+      "yovana-y-carrillo-fuentes",
+      "antonio-pena-angon",
+      "miguel-carbajal",
+      "jesus-manuel-frayre-caldera",
+      "nereyda-guadalupe-gaona-juarez",
+      "genoveva-mandujano-de-martinez",
+      "clemente-ivan-gonzalez-hernandez",
+      "fredy-orlando-sontay-de-leon",
+      "anani-hernandez-ronces",
+      "daniel-rivera-leija",
+      "juan-carlos-carreno",
+      "ana-beatriz-ramirez-rodriguez",
+      "hugo-leonardo-guevara-sanchez",
+      "maria-guadalupe-castaneda-hernandez",
+      "cristian-abel-hernandez",
+      "alfredo-sanchez-chavez",
+      "ranulfo-garza-mireles",
+      "norma-aracely-arteaga-perez",
+      "elen-jakeline-murcia-valle",
+      "feliciano-juarez-diaz",
+      "carlos-de-jesus-aragon-garcia",
+      "rogelio-ortega-mendoza",
+      "carlos-alfredo-zelaya",
+      "rafael-lopez-mendez",
+      "jorge-olvera-nunez",
+      "sergio-alvarez-torrijos",
+      "adelaido-vasquez-jijon",
+      "armando-denova-cruz",
+      "jesus-cabello-rodriguez",
+      "gloria-icela-villa",
+      "rosa-elva-soto-delgado"
+    ],
+    "direct_ids": [],
+    "secondary_ids": [
+      "jose-luis-vallejo-canar",
+      "faustino-canales-aguilera",
+      "nereyda-guadalupe-gaona-juarez",
+      "genoveva-mandujano-de-martinez",
+      "daniel-rivera-leija",
+      "juan-carlos-carreno",
+      "ana-beatriz-ramirez-rodriguez",
+      "hugo-leonardo-guevara-sanchez",
+      "cristian-abel-hernandez",
+      "alfredo-sanchez-chavez",
+      "elen-jakeline-murcia-valle",
+      "feliciano-juarez-diaz",
+      "carlos-alfredo-zelaya",
+      "rafael-lopez-mendez",
+      "jorge-olvera-nunez",
+      "sergio-alvarez-torrijos",
+      "armando-denova-cruz",
+      "jesus-cabello-rodriguez"
+    ]
+  }
 }

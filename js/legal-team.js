@@ -376,7 +376,7 @@
     else if (id === "defender") html = defenderAnswer(q, people, patterns);
     else html = analystAnswer(q, people, patterns);
     if (/(reporter|newsroom|for a story|on background|interview this)/.test(q)) html = mediaOpen() + html;
-    return { id: id, html: html };
+    return { id: id, html: html, people: people };
   }
 
   function setWho(id) {
@@ -414,6 +414,9 @@
     history.push({ role: "user", content: text });
     var local = localAnswer(text);
     setWho(local.id);
+    if (local.people && local.people[0] && local.people[0].id && window.FactsMatterVisit) {
+      window.FactsMatterVisit(local.people[0].id, local.id === "drafter" ? "complaint" : "legal");
+    }
 
     function finish(html, id) {
       addMsg("team", html, specialistName(id));
@@ -477,6 +480,9 @@
       addMsg("team", intro(), "Facts Matter AI");
       renderLocalLog();
     });
+
+  var pin = new URLSearchParams(window.location.search).get("h");
+  if (pin && window.FactsMatterVisit) window.FactsMatterVisit(pin, "legal");
 
   if (form) {
     form.addEventListener("submit", function (e) {

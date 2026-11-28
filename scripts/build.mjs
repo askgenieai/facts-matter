@@ -113,6 +113,12 @@ try {
 } catch {
   colonyPublic = {};
 }
+let householdsPublic = { households: [], summary: {} };
+try {
+  householdsPublic = readJson("content/colony/households-public.json");
+} catch {
+  householdsPublic = { households: [], summary: {} };
+}
 
 function esc(s) {
   return String(s ?? "")
@@ -593,7 +599,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
     .join("\n      ");
   const banner = DOOR_IDS.has(current) ? `    ${sourceBanner()}\n` : "";
   return `<!DOCTYPE html>
-<html lang="en" data-root="${esc(root)}" data-canonical="${esc(site.canonical)}">
+<html lang="en" data-root="${esc(root)}" data-canonical="${esc(site.canonical)}" data-visit-webhook="${esc(site.visit_webhook || "")}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -945,7 +951,7 @@ function colonyHtml(root) {
     <ol class="colony-loop">${loop}</ol>
     <div class="colony-agents">${agents}</div>
     <h2>Public growth counts</h2>
-    <p class="lede-inline">Lead names, emails, and household URLs are not on this site. Last scan: <strong data-last-scan>${esc(last)}</strong></p>
+    <p class="lede-inline">Hunter CFPB/Reddit lead names stay off this site. The 35 Find Your Name households have a public status board. Last scan: <strong data-last-scan>${esc(last)}</strong></p>
     <div class="colony-metrics">
       ${colonyMetric("Scans logged", hunter.scans_logged || 0, "data-scans-logged")}
       ${colonyMetric("Leads this week", hunter.leads_found_week || 0, "data-leads-week")}
@@ -955,10 +961,14 @@ function colonyHtml(root) {
       ${colonyMetric("Builder rejected", builder.rejected || 0, "data-rejected")}
       ${colonyMetric("Holding queue", builder.holding || 0, "data-holding")}
       ${colonyMetric("Challenges rebutted", guard.rebutted || 0, "data-rebutted")}
+      ${colonyMetric("HH not reached", ((colonyPublic.households || {}).status || {}).NOT_REACHED || 0, "data-hh-not-reached")}
+      ${colonyMetric("HH direct email", (colonyPublic.households || {}).direct_email || 0, "data-hh-direct")}
     </div>
-    <p><a class="btn" href="${esc(root)}colony/intake/">Submit a stamped record</a> <a class="btn ghost" href="${esc(root)}colony/desk/">Public desk</a> <a class="btn ghost" href="${esc(root)}legal/">Guard Dog</a></p>
-    <h2>Notice template</h2>
+    <p><a class="btn" href="${esc(root)}colony/households/">35 households</a> <a class="btn ghost" href="${esc(root)}colony/intake/">Submit a stamped record</a> <a class="btn ghost" href="${esc(root)}colony/desk/">Public desk</a> <a class="btn ghost" href="${esc(root)}legal/">Guard Dog</a></p>
+    <h2>Notice template — on the deed</h2>
     <pre class="colony-template">${esc(colonyAgents.template || "")}</pre>
+    <h2>Notice template — household bridge</h2>
+    <pre class="colony-template">${esc(colonyAgents.template_secondary || "")}</pre>
     <h2>Safety rails</h2>
     <ul class="colony-rails">${rails}</ul>
     <h2>Scan log</h2>
@@ -975,8 +985,8 @@ function colonyTeaser(root) {
   const last = hunter.last_scan || "waiting on first scan";
   return `<section class="panel" data-colony>
     <h2>The Colony</h2>
-    <p>Hunter, Recruiter, Builder, Guard Dog. Last scan: <strong data-last-scan>${esc(last)}</strong>. <span data-leads-week>${esc(String(hunter.leads_found_week || 0))}</span> leads this week (counts only).</p>
-    <p><a class="btn" href="${esc(root)}colony/">Open the Colony</a></p>
+    <p>Hunter, Recruiter, Builder, Guard Dog. Last scan: <strong data-last-scan>${esc(last)}</strong>. <span data-leads-week>${esc(String(hunter.leads_found_week || 0))}</span> leads this week (counts only). Contact Finder tracks the 35 Find Your Name households.</p>
+    <p><a class="btn" href="${esc(root)}colony/">Open the Colony</a> <a class="btn ghost" href="${esc(root)}colony/households/">Household status</a></p>
   </section>`;
 }
 
@@ -1047,7 +1057,7 @@ function deskHtml() {
     : `<tr><td colspan="5">Waiting on first scan.</td></tr>`;
   return `<section data-colony>
     <div class="intake-warn">
-      <p>This public desk is counts only. Lead names, emails, phones, and source URLs that identify a household are stored in the operator’s private Colony folder, not on GitHub Pages.</p>
+      <p>This public desk is counts only for Hunter CFPB/Reddit leads. Emails, phones, and social URLs stay in the operator’s private Colony folder. The 35 Find Your Name names already on the wall have their own public status board.</p>
     </div>
     <p>Last scan: <strong data-last-scan>${esc(last)}</strong></p>
     <h2>Hunter</h2>
@@ -1078,11 +1088,104 @@ function deskHtml() {
       ${colonyMetric("Wall documents", size.documents || 0, "data-docs")}
       ${colonyMetric("WoW documents", wow.documents || 0, "data-wow-docs")}
     </div>
+    <h2>Contact Finder (35 households)</h2>
+    <div class="colony-metrics">
+      ${colonyMetric("Households", (colonyPublic.households || {}).total || 35, "data-hh-total")}
+      ${colonyMetric("Not reached", ((colonyPublic.households || {}).status || {}).NOT_REACHED || 0, "data-hh-not-reached")}
+      ${colonyMetric("Direct email", (colonyPublic.households || {}).direct_email || 0, "data-hh-direct")}
+      ${colonyMetric("Co-owner on deed", (colonyPublic.households || {}).secondary_named || 0, "data-hh-secondary")}
+    </div>
     <h2>Scan log</h2>
     <div class="table-wrap"><table>
       <thead><tr><th>When</th><th>Hits</th><th>Research</th><th>Sources</th><th>Notes</th></tr></thead>
       <tbody>${scanRows}</tbody>
     </table></div>
+    <p><a class="btn" href="../households/">Open the 35-household board</a></p>
+  </section>`;
+}
+
+function householdRows() {
+  const pub = householdsPublic.households || [];
+  const byId = Object.fromEntries(pub.map((h) => [h.id, h]));
+  return (homeownerList.people || []).map((p) => {
+    const hit = byId[p.id] || {};
+    const names = p.names || [];
+    return {
+      id: p.id,
+      name: hit.name || names[0] || p.id,
+      co_owners: hit.co_owners || names.slice(1),
+      city: hit.city || (p.city || "").split("(")[0].trim(),
+      county: hit.county || p.county || "",
+      status: hit.status || "NOT_REACHED",
+      direct_email: !!hit.direct_email,
+      secondary_named: hit.secondary_named != null ? !!hit.secondary_named : names.length > 1,
+      secondary_email: !!hit.secondary_email,
+      social_profile: !!hit.social_profile,
+      needs_mail: hit.needs_mail != null ? !!hit.needs_mail : true,
+      next_channel: hit.next_channel || "physical_mail",
+      folder: hit.folder || `${site.canonical}carolcorp/?h=${encodeURIComponent(p.id)}#find-your-name`
+    };
+  });
+}
+
+function yesNo(v) {
+  return v ? "yes" : "—";
+}
+
+function householdsHtml() {
+  const rows = householdRows();
+  const summary = householdsPublic.summary || {};
+  const status = summary.status || {};
+  const counts = {
+    NOT_REACHED: status.NOT_REACHED ?? rows.filter((r) => r.status === "NOT_REACHED").length,
+    CONTACTED: status.CONTACTED ?? rows.filter((r) => r.status === "CONTACTED").length,
+    DELIVERED: status.DELIVERED ?? rows.filter((r) => r.status === "DELIVERED").length,
+    ENGAGED: status.ENGAGED ?? rows.filter((r) => r.status === "ENGAGED").length,
+    ACTIVE: status.ACTIVE ?? rows.filter((r) => r.status === "ACTIVE").length
+  };
+  const table = rows
+    .map(
+      (r) => `<tr data-hh-row data-status="${esc(r.status)}" data-id="${esc(r.id)}">
+      <td><a href="${esc(r.folder)}">${esc(r.name)}</a></td>
+      <td>${esc((r.co_owners || []).join(", ") || "—")}</td>
+      <td>${esc(r.city)}</td>
+      <td>${esc(r.county)}</td>
+      <td><span class="hh-status" data-status="${esc(r.status)}">${esc(r.status.replace(/_/g, " "))}</span></td>
+      <td>${yesNo(r.direct_email)}</td>
+      <td>${yesNo(r.secondary_named)}</td>
+      <td>${yesNo(r.needs_mail)}</td>
+      <td>${esc((r.next_channel || "").replace(/_/g, " "))}</td>
+    </tr>`
+    )
+    .join("");
+  return `<section data-colony data-households>
+    <div class="intake-warn">
+      <p>Public names and cities from Find Your Name. Emails, phones, and social URLs stay off this page. Recruiter is not sending until FACTS_MATTER_COLONY_SEND=1.</p>
+    </div>
+    <div class="colony-metrics">
+      ${colonyMetric("Households", rows.length, "data-hh-total")}
+      ${colonyMetric("Not reached", counts.NOT_REACHED, "data-hh-not-reached")}
+      ${colonyMetric("Contacted", counts.CONTACTED, "data-hh-contacted")}
+      ${colonyMetric("Delivered", counts.DELIVERED, "data-hh-delivered")}
+      ${colonyMetric("Engaged", counts.ENGAGED, "data-hh-engaged")}
+      ${colonyMetric("Active", counts.ACTIVE, "data-hh-active")}
+      ${colonyMetric("Direct email", summary.direct_email ?? rows.filter((r) => r.direct_email).length, "data-hh-direct")}
+      ${colonyMetric("Co-owner on deed", summary.secondary_named ?? rows.filter((r) => r.secondary_named).length, "data-hh-secondary")}
+      ${colonyMetric("May need mail", summary.needs_mail ?? rows.filter((r) => r.needs_mail).length, "data-hh-mail")}
+    </div>
+    <div class="hh-filters" data-hh-filters>
+      <button type="button" data-hh-filter="ALL" class="is-on">All</button>
+      <button type="button" data-hh-filter="NOT_REACHED">Not reached</button>
+      <button type="button" data-hh-filter="CONTACTED">Contacted</button>
+      <button type="button" data-hh-filter="DELIVERED">Delivered</button>
+      <button type="button" data-hh-filter="ENGAGED">Engaged</button>
+      <button type="button" data-hh-filter="ACTIVE">Active</button>
+    </div>
+    <div class="table-wrap"><table class="hh-table">
+      <thead><tr><th>Homeowner</th><th>Co-owner on deed</th><th>City</th><th>County</th><th>Status</th><th>Direct email</th><th>Secondary named</th><th>May need mail</th><th>Next channel</th></tr></thead>
+      <tbody>${table}</tbody>
+    </table></div>
+    <p class="empty">NOT REACHED = no message sent yet. CONTACTED = notice sent, waiting. DELIVERED = they opened Find Your Name. ENGAGED = they opened a PDF or used the Legal Team. ACTIVE = complaint, lawyer, or Builder intake.</p>
   </section>`;
 }
 
@@ -1296,7 +1399,7 @@ pages.push({
         { href: "legal/", title: "The Legal Team", summary: "Five specialists. One mission. Your title. Ask what is wrong, file a complaint, demand a release, or map the next step." },
         { href: "war-room/", title: "The War Room", summary: "Countdown, queue, escalation weeks, activity log. Automated public-record notices." },
         { href: "intelligence/", title: "Intelligence", summary: "Scheduled scans of news, Wayback, and dockets. New hits post here. Clerk PDFs still go on the wall by hand." },
-        { href: "colony/", title: "The Colony", summary: "Hunter, Recruiter, Builder, Guard Dog. The growth loop. Public counts only — lead names stay off this site." },
+        { href: "colony/", title: "The Colony", summary: "Hunter, Recruiter, Builder, Guard Dog. Contact Finder for the 35 Find Your Name households. Hunter lead names stay off this site." },
         { href: "challenge/", title: "Public Affairs — The Challenge", summary: "Think something here is wrong? Step up. The exchange stays on the record." },
         { href: "rights/", title: "Know Your Rights", summary: "Plain English: notes, deeds of trust, assignments, quiet title, DTPA, MERS, the clerk index." },
         { href: "uwm/", title: "United Wholesale Mortgage", summary: "Money, title, letters, SEC, BMG, Cenlar, McCarthy Holthus, nationwide filings." },
@@ -1882,9 +1985,20 @@ add(
   "Colony desk",
   "colony",
   [{ href: "colony/", label: "Colony" }, { label: "Desk" }],
-  `${pageHeader("Growth engine", "Public desk", "Hunter, Recruiter, Builder, Guard Dog — counts only. Household names stay off this page.")}
+  `${pageHeader("Growth engine", "Public desk", "Hunter CFPB/Reddit lead names stay off this page. The 35 Find Your Name households have a public status board.")}
   ${deskHtml()}`,
   "Facts Matter Colony public metrics."
+);
+
+add(
+  "colony/households/index.html",
+  "../../",
+  "Household outreach",
+  "colony",
+  [{ href: "colony/", label: "Colony" }, { label: "Households" }],
+  `${pageHeader("Contact Finder", "35 households", "Status of every Find Your Name household. Direct email, co-owner on the deed, next channel. Emails and phones stay off this page.")}
+  ${householdsHtml()}`,
+  "Facts Matter Contact Finder — 35 household outreach status."
 );
 
 add(
@@ -2045,7 +2159,8 @@ pushIdx("War Room", "./war-room/", "Countdown, queue, escalation, activity log."
 pushIdx("Intelligence", "./intelligence/", "Scheduled scans of news, Wayback, and dockets.", "carolcorp pmg ussery fblic hoinvest400 wayback");
 pushIdx("The Colony", "./colony/", "Hunter, Recruiter, Builder, Guard Dog.", "colony hunt recruit intake builder guard dog");
 pushIdx("Builder intake", "./colony/intake/", "Submit a clerk-stamped original or verified court filing.", "builder intake instrument");
-pushIdx("Colony desk", "./colony/desk/", "Public growth counts. No lead names.", "colony metrics hunter recruiter");
+pushIdx("Colony desk", "./colony/desk/", "Public growth counts. Hunter lead names stay off this page.", "colony metrics hunter recruiter");
+pushIdx("Household outreach", "./colony/households/", "Status of the 35 Find Your Name households.", "contact finder homeowner email recruiter");
 pushIdx("The Challenge", "./challenge/", "Think something here is wrong? Step up.", "challenge public record instrument");
 pushIdx("Know Your Rights", "./rights/", "Plain English for a homeowner reading a recorded file.", "promissory note deed of trust mers quiet title dtpa");
 for (const a of education.articles || []) {
@@ -2093,7 +2208,7 @@ copyData("outreach", ["state.json", "log.json"]);
 copyData("war-room", ["state.json", "log.json"]);
 copyData("intelligence", ["feed.json"]);
 copyData("challenges", ["log.json"]);
-copyData("colony", ["public.json", "agents.json"]);
+copyData("colony", ["public.json", "agents.json", "households-public.json"]);
 writeLegalContext();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");

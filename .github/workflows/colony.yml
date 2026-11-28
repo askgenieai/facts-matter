@@ -50,6 +50,12 @@ jobs:
           TWILIO_FROM: ${{ secrets.TWILIO_FROM }}
           TWILIO_VOICE_FROM: ${{ secrets.TWILIO_VOICE_FROM }}
           FACTS_MATTER_COLONY_SEND: ${{ secrets.FACTS_MATTER_COLONY_SEND }}
+          HUNTER_API_KEY: ${{ secrets.HUNTER_API_KEY }}
+          PDL_API_KEY: ${{ secrets.PDL_API_KEY }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          COLONY_HOUSEHOLDS_JSON: ${{ secrets.COLONY_HOUSEHOLDS_JSON }}
+          COLONY_VISITS_JSON: ${{ secrets.COLONY_VISITS_JSON }}
+          COLONY_SKIP_BING: "1"
         run: python scripts/colony/tick.py
       - name: Rebuild pages
         run: npm run build
@@ -58,8 +64,10 @@ jobs:
           git config user.name "facts-matter-desk"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/colony/public.json content/colony/seen.json \
-            data/colony/public.json data/colony/agents.json \
+            content/colony/households-public.json \
+            data/colony/public.json data/colony/agents.json data/colony/households-public.json \
             colony/index.html colony/intake/index.html colony/desk/index.html \
+            colony/households/index.html \
             index.html search-index.json
           git diff --cached --quiet || git commit -m "Update Colony scan log"
           git push

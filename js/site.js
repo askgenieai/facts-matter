@@ -8,6 +8,37 @@
     });
   }
 
+  var visitSent = {};
+  window.FactsMatterVisit = function (id, eventName) {
+    id = String(id || "").trim();
+    if (!id) return;
+    var payload = {
+      id: id,
+      event: eventName || "find_your_name",
+      at: new Date().toISOString()
+    };
+    var stamp = payload.id + ":" + payload.event;
+    if (visitSent[stamp]) return;
+    visitSent[stamp] = true;
+    try {
+      var key = "fm-visits";
+      var saved = JSON.parse(localStorage.getItem(key) || "[]");
+      saved.unshift(payload);
+      localStorage.setItem(key, JSON.stringify(saved.slice(0, 200)));
+    } catch (e) {}
+    var hook = document.documentElement.getAttribute("data-visit-webhook") || "";
+    if (!hook) return;
+    try {
+      fetch(hook, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+        keepalive: true,
+        mode: "no-cors"
+      }).catch(function () {});
+    } catch (e) {}
+  };
+
   var params = new URLSearchParams(window.location.search);
   if (params.get("sent") === "1") {
     var box = document.getElementById("flash");
@@ -186,6 +217,9 @@
       if (opts.updateUrl) {
         if (n === 1 && lastId) setShareUrl(lastId);
         else if (!tokens.length) setShareUrl("");
+      }
+      if (n === 1 && lastId && (pin || tokens.length)) {
+        window.FactsMatterVisit(lastId, "find_your_name");
       }
     }
 
