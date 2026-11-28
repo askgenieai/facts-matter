@@ -2,3 +2,6 @@
 .vercel
 node_modules
 ._*
+img/reel/sizes.json
+audio/reel/**/timestamps.json
+audio/reel/**/cues.json
