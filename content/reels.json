@@ -165,5 +165,183 @@
         "caption": "This isn't one case. This is 2,500 families across the country."
       }
     ]
+  },
+  "mccarthy": {
+    "kicker": "Exhibit reel",
+    "slides": [
+      {
+        "src": "img/reel/mccarthy/01-index.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "McCarthy Holthus receipts index cover.",
+        "caption": "McCarthy Holthus — receipts index"
+      },
+      {
+        "src": "img/reel/mccarthy/02-firm.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "McCarthy Holthus firm website capture.",
+        "caption": "The firm website"
+      },
+      {
+        "src": "img/reel/mccarthy/03-sanctions.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "Bankruptcy court memorandum opinion imposing $75,000 in sanctions.",
+        "caption": "$75,000 sanctions — In re Allen, 2007"
+      },
+      {
+        "src": "img/reel/mccarthy/04-gibberish.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "Court filing the bankruptcy judge called grossly erroneous gibberish.",
+        "caption": "Grossly erroneous gibberish"
+      },
+      {
+        "src": "img/reel/mccarthy/05-scotus.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "Supreme Court opinion in Obduskey v. McCarthy Holthus.",
+        "caption": "Obduskey v. McCarthy Holthus — Supreme Court"
+      },
+      {
+        "src": "img/reel/mccarthy/06-cfpb.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "CFPB complaint search results for McCarthy Holthus LLP.",
+        "caption": "CFPB complaints, coast to coast"
+      },
+      {
+        "src": "img/reel/mccarthy/07-dallas.jpg",
+        "w": 1800,
+        "h": 1233,
+        "alt": "Dallas County clerk public search results for McCarthy Holthus.",
+        "caption": "Dallas County clerk — thousands of filings"
+      },
+      {
+        "src": "img/reel/mccarthy/08-collin.jpg",
+        "w": 1800,
+        "h": 1233,
+        "alt": "Collin County clerk public search results for McCarthy Holthus.",
+        "caption": "Collin County clerk"
+      },
+      {
+        "src": "img/reel/mccarthy/09-denton.jpg",
+        "w": 1800,
+        "h": 1233,
+        "alt": "Denton County clerk public search results for McCarthy Holthus.",
+        "caption": "Denton County clerk"
+      },
+      {
+        "src": "img/reel/mccarthy/10-ppp.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "PPP loan report for McCarthy Holthus LLP.",
+        "caption": "PPP loan"
+      },
+      {
+        "src": "img/reel/mccarthy/11-barrett.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "Law360 profile noting Heather Gram-Chavez came from Barrett Daffin.",
+        "caption": "Barrett Daffin — the attorney on this case"
+      },
+      {
+        "src": "img/reel/mccarthy/12-answer.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "Original answer filed for United Wholesale Mortgage by McCarthy Holthus.",
+        "caption": "The answer filed for United Wholesale Mortgage"
+      }
+    ]
+  },
+  "bmg": {
+    "kicker": "Exhibit reel",
+    "slides": [
+      {
+        "src": "img/reel/bmg/01-national.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "BMG criminal network complete index: Black, Mann & Graham and affiliated entities.",
+        "caption": "National pattern — complete index"
+      },
+      {
+        "src": "img/reel/bmg/02-master-index.jpg",
+        "w": 1584,
+        "h": 1224,
+        "alt": "Black Mann & Graham master exhibits index.",
+        "caption": "Master exhibits index"
+      },
+      {
+        "src": "img/reel/bmg/03-section.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "BMG section cover from the master exhibits.",
+        "caption": "BMG section"
+      },
+      {
+        "src": "img/reel/bmg/04-pattern.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "BMG pattern evidence cover.",
+        "caption": "Pattern evidence"
+      },
+      {
+        "src": "img/reel/bmg/05-trustees.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "BMG trustees section cover.",
+        "caption": "Trustees"
+      },
+      {
+        "src": "img/reel/bmg/06-goldome.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "California Goldome section cover.",
+        "caption": "Goldome"
+      },
+      {
+        "src": "img/reel/bmg/07-dual-role.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "Dual-role exhibits cover.",
+        "caption": "Dual role"
+      },
+      {
+        "src": "img/reel/bmg/08-state-bar.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "Texas State Bar supplement cover.",
+        "caption": "State Bar supplement"
+      },
+      {
+        "src": "img/reel/bmg/09-sec.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "SEC complaint cover naming Black Mann & Graham.",
+        "caption": "SEC complaint"
+      },
+      {
+        "src": "img/reel/bmg/10-sources.jpg",
+        "w": 1230,
+        "h": 1578,
+        "alt": "Public record sources cover.",
+        "caption": "Public record sources"
+      },
+      {
+        "src": "img/reel/bmg/11-church-rd.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "10018 Church Road BMG exhibits cover.",
+        "caption": "10018 Church Road"
+      },
+      {
+        "src": "img/reel/bmg/12-hegar.jpg",
+        "w": 1224,
+        "h": 1584,
+        "alt": "Hegar v. Black Mann & Graham court opinion cover.",
+        "caption": "Hegar v. Black Mann & Graham"
+      }
+    ]
   }
 }

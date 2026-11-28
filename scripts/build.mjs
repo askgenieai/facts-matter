@@ -41,6 +41,12 @@ try {
 } catch {
   reels = {};
 }
+let intros = {};
+try {
+  intros = readJson("content/intros.json");
+} catch {
+  intros = {};
+}
 let outreachAgents = { agents: [] };
 try {
   outreachAgents = readJson("content/outreach/agents.json");
@@ -569,7 +575,7 @@ ${banner}    <div class="wrap">
   ${disclaimerFooter(root)}
   ${extraScript || ""}
   <script src="${esc(root)}js/site.js"></script>
-  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}
+  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -718,7 +724,33 @@ function pageHeader(kicker, title, lede) {
   </section>`;
 }
 
-function reelHtml(id, root) {
+function muteButtonHtml() {
+  return `<button class="reel-mute" type="button" aria-label="Mute narration" aria-pressed="false">
+        <svg class="reel-ic-on" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 5V4L8 9H4zm13.5 3c0-1.77-1-3.29-2.5-4.03v8.05c1.5-.74 2.5-2.26 2.5-4.02zM16 4.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+        <svg class="reel-ic-off" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.5 12c0-1.77-1-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3 3 4.27 7.73 9H4v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4 9.91 6.09 12 8.18V4z"/></svg>
+        <span class="reel-mute-label">Mute</span>
+      </button>`;
+}
+
+function introHtml(id, root) {
+  const spec = intros[id];
+  if (!spec || !spec.audio) return "";
+  const first = (spec.cues && spec.cues[0] && spec.cues[0].line) || "";
+  return `<section class="intro" data-intro="${esc(id)}" aria-label="${esc(spec.kicker || "Narrator")}">
+    <p class="reel-kicker">${esc(spec.kicker || "Narrator")}</p>
+    <div class="intro-stage">
+      <div class="reel-sprockets" aria-hidden="true"></div>
+      <div class="intro-viewport">
+        <p class="intro-line">${esc(first)}</p>
+      </div>
+      <div class="reel-sprockets" aria-hidden="true"></div>
+    </div>
+    <audio src="${esc(root)}${esc(spec.audio)}" preload="auto" playsinline></audio>
+    <script type="application/json" class="intro-cues">${JSON.stringify(spec.cues || []).replace(/</g, "\\u003c")}</script>
+  </section>`;
+}
+
+function reelHtml(id, root, opts = {}) {
   const spec = reels[id];
   if (!spec || !(spec.slides || []).length) return "";
   const narrated = Boolean(spec.audio);
@@ -733,18 +765,14 @@ function reelHtml(id, root) {
       </figure>`;
     })
     .join("");
-  const extra = narrated
-    ? `<button class="reel-mute" type="button" aria-label="Mute narration" aria-pressed="false">
-        <svg class="reel-ic-on" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 5V4L8 9H4zm13.5 3c0-1.77-1-3.29-2.5-4.03v8.05c1.5-.74 2.5-2.26 2.5-4.02zM16 4.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
-        <svg class="reel-ic-off" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.5 12c0-1.77-1-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3 3 4.27 7.73 9H4v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4 9.91 6.09 12 8.18V4z"/></svg>
-        <span class="reel-mute-label">Mute</span>
-      </button>`
-    : "";
+  const extra = narrated && !opts.sharedMute ? muteButtonHtml() : "";
   const audio = narrated
     ? `<audio src="${esc(root)}${esc(spec.audio)}" preload="auto" playsinline></audio>
     <script type="application/json" class="reel-cues">${JSON.stringify(spec.cues || []).replace(/</g, "\\u003c")}</script>`
     : "";
-  return `<section class="reel${narrated ? " is-narrated" : ""}" data-reel="${narrated ? "narrated" : "loop"}" aria-label="${esc(spec.kicker || "Exhibit reel")}">
+  const hold = opts.hold ? " is-held" : "";
+  const wait = opts.hold ? " data-wait-intro" : "";
+  return `<section class="reel${narrated ? " is-narrated" : ""}${hold}" data-reel="${narrated ? "narrated" : "loop"}"${wait} aria-label="${esc(spec.kicker || "Exhibit reel")}">
     <p class="reel-kicker">${esc(spec.kicker || "Exhibit reel")}</p>
     <div class="reel-projector">
       <div class="reel-sprockets" aria-hidden="true"></div>
@@ -752,6 +780,18 @@ function reelHtml(id, root) {
       <div class="reel-sprockets" aria-hidden="true"></div>${extra ? `\n      ${extra}` : ""}
     </div>${audio ? `\n    ${audio}` : ""}
   </section>`;
+}
+
+function theaterHtml(introId, reelId, root) {
+  const intro = introHtml(introId, root);
+  const reel = reelHtml(reelId, root, { hold: Boolean(intro), sharedMute: Boolean(intro) });
+  if (!intro && !reel) return "";
+  if (!intro) return reel;
+  return `<div class="theater">
+    ${muteButtonHtml()}
+    ${intro}
+    ${reel}
+  </div>`;
 }
 
 function redirectPage(file, root, title, dest, mapHashToH) {
@@ -837,7 +877,7 @@ add(
   [{ label: "CarolCorp Enterprise" }],
   `${pageHeader("01", "CarolCorp Enterprise", "Open the door. Find your name inside the recorded paper. Your folder is the instruments on your property. The wall below is the whole operation. Then fight back.")}
   <p class="section-jump"><a href="#find-your-name">Find your name</a> · <a href="#evidence-wall">Evidence wall</a> · <a href="#fight-back">How to fight back</a></p>
-  ${reelHtml("carolcorp", "../")}
+  ${theaterHtml("carolcorp", "carolcorp", "../")}
   <section class="find-block" id="find-your-name">
     <h2>Find your name</h2>
     <p class="lede-inline">${esc(homeownerList.note || "Search by homeowner name or street. Each result is a folder of the clerk-pulled instruments on that property — the same PDFs as the wall below.")} Copy the link on a result and send it. That URL opens this household’s folder with no search again.</p>
@@ -1054,7 +1094,7 @@ add(
   "uwm",
   [{ label: "United Wholesale Mortgage" }],
   `${pageHeader("02", "United Wholesale Mortgage", "Public-record exhibits on the first-lien file at 10018 Church Road, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
-  ${reelHtml("uwm", "../")}
+  ${theaterHtml("uwm", "uwm", "../")}
   ${uwmJump(uwmWall.groups || [])}
   ${doorGrid(UWM_EVIDENCE_DOORS, "")}
   <section id="evidence-wall">
@@ -1067,13 +1107,15 @@ add(
 
 for (const g of uwmWall.groups || []) {
   const n = (g.items || []).length;
+  const introId = g.id === "mccarthy-holthus" ? "mccarthy" : g.id === "bmg" ? "bmg" : "";
+  const top = introId ? theaterHtml(introId, introId, "../../") : "";
   add(
     `uwm/${g.id}/index.html`,
     "../../",
     g.title,
     "uwm",
     [{ href: "uwm/", label: "UWM" }, { label: g.title }],
-    `${pageHeader("UWM", g.title, g.lede || "")}
+    `${pageHeader("UWM", g.title, g.lede || "")}${top ? `\n    ${top}` : ""}
     <div class="wall-bar">
       <form class="wall-search" role="search" onsubmit="return false">
         <input type="search" id="wall-q" placeholder="Filter this shelf" aria-label="Filter this shelf">

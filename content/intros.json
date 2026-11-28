@@ -1,0 +1,285 @@
+{
+  "uwm": {
+    "kicker": "Narrator",
+    "audio": "audio/intro/uwm/narration.mp3",
+    "duration": 80.76,
+    "cues": [
+      {
+        "start": 0.0,
+        "end": 3.42,
+        "line": "United Wholesale Mortgage."
+      },
+      {
+        "start": 3.42,
+        "end": 8.18,
+        "line": "The largest wholesale mortgage lender in America."
+      },
+      {
+        "start": 8.18,
+        "end": 13.72,
+        "line": "Run by Mat Ishbia from Pontiac, Michigan."
+      },
+      {
+        "start": 13.72,
+        "end": 24.72,
+        "line": "In August 2026, they disclosed a 603 million dollar derivatives loss from a failed acquisition of Two Harbors."
+      },
+      {
+        "start": 24.72,
+        "end": 29.29,
+        "line": "Their stock dropped 35 percent in one day."
+      },
+      {
+        "start": 29.29,
+        "end": 32.15,
+        "line": "They suspended their dividend."
+      },
+      {
+        "start": 32.15,
+        "end": 38.47,
+        "line": "They needed a 2 billion dollar lifeline from Oaktree Capital just to stay afloat."
+      },
+      {
+        "start": 38.47,
+        "end": 41.83,
+        "line": "Three shareholder lawsuits followed."
+      },
+      {
+        "start": 41.83,
+        "end": 45.93,
+        "line": "Rocket Mortgage sued them for 100 million dollars."
+      },
+      {
+        "start": 45.93,
+        "end": 48.59,
+        "line": "Borrowers filed a class action."
+      },
+      {
+        "start": 48.59,
+        "end": 53.87,
+        "line": "A Michigan couple says a 425 thousand dollar check vanished."
+      },
+      {
+        "start": 53.87,
+        "end": 58.57,
+        "line": "They cut off analyst questions on their own earnings call."
+      },
+      {
+        "start": 58.57,
+        "end": 62.95,
+        "line": "Their stock went from nearly five dollars to a dollar twenty."
+      },
+      {
+        "start": 62.95,
+        "end": 67.11,
+        "line": "Their debt-to-equity ratio hit 87 percent."
+      },
+      {
+        "start": 67.11,
+        "end": 73.51,
+        "line": "Their CEO sold 7.4 million in personal shares on the way down."
+      },
+      {
+        "start": 73.51,
+        "end": 77.79,
+        "line": "That is the company that claims they own your mortgage."
+      },
+      {
+        "start": 77.79,
+        "end": 80.76,
+        "line": "These are the receipts."
+      }
+    ]
+  },
+  "carolcorp": {
+    "kicker": "Narrator",
+    "audio": "audio/intro/carolcorp/narration.mp3",
+    "duration": 68.31,
+    "cues": [
+      {
+        "start": 0.0,
+        "end": 4.52,
+        "line": "CarolCorp LLC."
+      },
+      {
+        "start": 4.52,
+        "end": 12.32,
+        "line": "A small Texas operation run by Carol L. Ussery out of Frisco."
+      },
+      {
+        "start": 12.32,
+        "end": 17.66,
+        "line": "She was foreclosed on herself in 2010."
+      },
+      {
+        "start": 17.66,
+        "end": 38.73,
+        "line": "CarolCorp originated loans through a web of shell entities \u2014 PMG Fund 1, Jennington Group, Gold Coast Equity \u2014 swapping names, double-selling deeds of trust, and triple-stacking liens on properties across Dallas, Denton, and Collin counties."
+      },
+      {
+        "start": 38.73,
+        "end": 41.11,
+        "line": "Forty families."
+      },
+      {
+        "start": 41.11,
+        "end": 43.53,
+        "line": "Defective titles."
+      },
+      {
+        "start": 43.53,
+        "end": 48.93,
+        "line": "Instruments recorded with forged notarizations and missing consideration."
+      },
+      {
+        "start": 48.93,
+        "end": 52.85,
+        "line": "Assignments that transferred nothing to nobody."
+      },
+      {
+        "start": 52.85,
+        "end": 60.93,
+        "line": "The Secretary of State filings, the county clerk records, and the SEC Form D are all here."
+      },
+      {
+        "start": 60.93,
+        "end": 63.41,
+        "line": "This is the scheme."
+      },
+      {
+        "start": 63.41,
+        "end": 65.69,
+        "line": "These are the instruments."
+      },
+      {
+        "start": 65.69,
+        "end": 68.31,
+        "line": "Find your name."
+      }
+    ]
+  },
+  "mccarthy": {
+    "kicker": "Narrator",
+    "audio": "audio/intro/mccarthy/narration.mp3",
+    "duration": 79.69,
+    "cues": [
+      {
+        "start": 0.0,
+        "end": 4.6,
+        "line": "McCarthy Holthus LLP."
+      },
+      {
+        "start": 4.6,
+        "end": 21.58,
+        "line": "A foreclosure mill operating across ten states \u2014 Texas, California, Colorado, Nevada, New Mexico, Oregon, Washington, Arizona, Arkansas, and Idaho."
+      },
+      {
+        "start": 21.58,
+        "end": 34.7,
+        "line": "In 2007, a federal bankruptcy judge sanctioned them 75 thousand dollars for filing what the court called grossly erroneous gibberish."
+      },
+      {
+        "start": 34.7,
+        "end": 44.97,
+        "line": "They argued a debt collection case all the way to the United States Supreme Court \u2014 and the Court ruled against their position."
+      },
+      {
+        "start": 44.97,
+        "end": 50.31,
+        "line": "The CFPB has complaints against them from coast to coast."
+      },
+      {
+        "start": 50.31,
+        "end": 58.63,
+        "line": "County clerks in Dallas, Collin, and Denton show thousands of foreclosure filings under their name."
+      },
+      {
+        "start": 58.63,
+        "end": 63.23,
+        "line": "They took a PPP loan during the pandemic."
+      },
+      {
+        "start": 63.23,
+        "end": 70.09,
+        "line": "Their attorney on this case came from Barrett Daffin \u2014 another foreclosure mill."
+      },
+      {
+        "start": 70.09,
+        "end": 76.49,
+        "line": "This is the law firm that filed an answer on behalf of United Wholesale Mortgage."
+      },
+      {
+        "start": 76.49,
+        "end": 79.69,
+        "line": "These are their receipts."
+      }
+    ]
+  },
+  "bmg": {
+    "kicker": "Narrator",
+    "audio": "audio/intro/bmg/narration.mp3",
+    "duration": 51.24,
+    "cues": [
+      {
+        "start": 0.0,
+        "end": 3.72,
+        "line": "Black Mann and Graham."
+      },
+      {
+        "start": 3.72,
+        "end": 9.86,
+        "line": "A Texas law firm that processes foreclosures in volume."
+      },
+      {
+        "start": 9.86,
+        "end": 14.91,
+        "line": "Twenty-five hundred families across the country."
+      },
+      {
+        "start": 14.91,
+        "end": 21.71,
+        "line": "Dallas, Houston, Los Angeles, Denver, Las Vegas, Albuquerque, Portland, Phoenix."
+      },
+      {
+        "start": 21.71,
+        "end": 28.31,
+        "line": "Wherever there is a mortgage to foreclose, BMG has filed the paperwork."
+      },
+      {
+        "start": 28.31,
+        "end": 31.01,
+        "line": "This is not one case."
+      },
+      {
+        "start": 31.01,
+        "end": 40.04,
+        "line": "This is a national pattern of practice exposed through county clerk records, court filings, and public complaints."
+      },
+      {
+        "start": 40.04,
+        "end": 42.08,
+        "line": "Every family."
+      },
+      {
+        "start": 42.08,
+        "end": 44.08,
+        "line": "Every instrument."
+      },
+      {
+        "start": 44.08,
+        "end": 45.94,
+        "line": "Every county."
+      },
+      {
+        "start": 45.94,
+        "end": 48.2,
+        "line": "All documented."
+      },
+      {
+        "start": 48.2,
+        "end": 51.24,
+        "line": "These are the receipts."
+      }
+    ]
+  }
+}

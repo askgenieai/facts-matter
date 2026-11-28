@@ -7,8 +7,17 @@
   reels.forEach(function (reel) {
     var slides = reel.querySelectorAll(".reel-slide");
     if (slides.length < 2) return;
-    if (reel.getAttribute("data-reel") === "narrated") initNarrated(reel, slides);
-    else if (!reduce) initSilent(reel, slides);
+    function start() {
+      if (reel.getAttribute("data-reel") === "narrated") initNarrated(reel, slides);
+      else if (!reduce) initSilent(reel, slides);
+    }
+    if (reel.hasAttribute("data-wait-intro")) {
+      var intro = document.querySelector("[data-intro]");
+      if (!intro || intro.getAttribute("data-intro-state") === "ended") start();
+      else document.addEventListener("factsmatter:intro-ended", start, { once: true });
+    } else {
+      start();
+    }
   });
 
   function showSlide(slides, from, to) {
@@ -71,7 +80,8 @@
 
   function initNarrated(reel, slides) {
     var audio = reel.querySelector("audio");
-    var btn = reel.querySelector(".reel-mute");
+    var theater = reel.closest(".theater");
+    var btn = (theater && theater.querySelector(".reel-mute")) || reel.querySelector(".reel-mute");
     var cueEl = reel.querySelector(".reel-cues");
     var cues = [];
     try {
@@ -87,7 +97,7 @@
     var i = 0;
     var timer = 0;
     var inView = true;
-    var soundOn = !reduce;
+    var soundOn = !reduce && reel.getAttribute("data-sound") !== "off";
     var seeking = false;
     audio.loop = false;
 

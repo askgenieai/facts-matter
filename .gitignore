@@ -7,5 +7,7 @@ scripts/outreach/__pycache__/
 img/reel/sizes.json
 audio/reel/**/timestamps.json
 audio/reel/**/cues.json
+audio/intro/**/timestamps.json
+audio/intro/**/cues.json
 .outreach-secrets.json
 content/outreach/private-contacts.json
