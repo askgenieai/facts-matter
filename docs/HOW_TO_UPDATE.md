@@ -22,6 +22,8 @@ The live site is generated from `content/` plus PDFs in `files/`.
 
 Hundreds of files are fine. Keep each PDF under GitHub’s 100 MB file cap. A later pass can move bulk evidence to object storage if the repo grows past Pages’ comfort zone.
 
+CarolCorp wall + Find Your Name: copy public-record PDFs from `SYKES_ARSENAL_BACKUP` with `python3 scripts/load-wall.py`, then `npm run rebuild`. That script skips Rule 408 names and does not dump the full county tree.
+
 ## Search
 
 `search-index.json` is rebuilt on every `npm run rebuild`. Search matches names, instrument numbers, case numbers, and document labels.

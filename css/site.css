@@ -419,6 +419,119 @@ main form textarea {
 
 textarea { min-height: 150px; resize: vertical; }
 
+.wall-bar {
+  position: sticky;
+  top: 3.4rem;
+  z-index: 20;
+  background: rgba(255, 255, 255, 0.97);
+  padding: 0.7rem 0 0.85rem;
+  margin: 0 0 1.4rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.wall-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.65rem;
+}
+
+.chip {
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  padding: 0.32rem 0.65rem;
+  font: inherit;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.chip .n {
+  color: var(--faint);
+  margin-left: 0.25rem;
+}
+
+.chip.is-on,
+.chip:hover {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
+
+.chip.is-on .n,
+.chip:hover .n { color: #ddd; }
+
+.wall-search input {
+  width: min(100%, 28rem);
+  border: 1px solid var(--line);
+  padding: 0.5rem 0.65rem;
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.wall-group {
+  margin: 0 0 2.2rem;
+}
+
+.wall-group h2 .count {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--faint);
+  margin-left: 0.4rem;
+}
+
+.lede-inline {
+  margin: -0.35rem 0 0.8rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  max-width: 46rem;
+}
+
+.find-form {
+  margin: 0 0 1.2rem;
+}
+
+.find-form input[type="search"] {
+  width: min(100%, 32rem);
+  border: 1px solid var(--ink);
+  padding: 0.75rem 0.85rem;
+  font: inherit;
+  font-size: 1.05rem;
+}
+
+.homeowner-card {
+  border: 1px solid var(--line);
+  padding: 1.1rem 1.15rem 0.6rem;
+  margin: 0 0 1rem;
+  background: var(--paper);
+}
+
+.homeowner-card h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.35rem;
+}
+
+.homeowner-card .addr {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.homeowner-card .meta {
+  margin: 0.2rem 0 0.7rem;
+  color: var(--faint);
+  font-size: 0.82rem;
+}
+
+.homeowner-card .docs {
+  background: #fff;
+  padding: 0 0.85rem;
+  border: 1px solid var(--line);
+  margin: 0 0 0.7rem;
+}
+
 .search-results { list-style: none; padding: 0; margin: 1rem 0 0; }
 .search-results li {
   padding: 0.85rem 0;

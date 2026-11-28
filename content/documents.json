@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T22:54:59.286Z",
+  "generated": "2026-11-28T00:37:09.969Z",
   "docs": [
     {
       "path": "carolcorp/assignments/Dallas-202400198093-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
@@ -324,6 +324,213 @@
       "filename": "Denton-2026-77650-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
       "label": "Denton-2026-77650-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment",
       "bytes": 207772
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Collin-2024000038547-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Collin-2024000038547-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Collin-2024000038547-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Collin-2024000038547-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 1008928
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Collin-2024000040683-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Collin-2024000040683-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Collin-2024000040683-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Collin-2024000040683-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 1115049
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Collin-2024000067481-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Collin-2024000067481-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Collin-2024000067481-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Collin-2024000067481-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 1012997
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202300167976-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202300167976-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202300167976-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202300167976-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 758770
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202300228021-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202300228021-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202300228021-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202300228021-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 752382
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400038129-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400038129-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400038129-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202400038129-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 933265
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400050861-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400050861-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400050861-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202400050861-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 747654
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400068803-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400068803-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400068803-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202400068803-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 835533
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400073583-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400073583-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400073583-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202400073583-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 760075
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400112559-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400112559-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400112559-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202400112559-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 752515
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400124711-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400124711-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400124711-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202400124711-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 752332
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400145968-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400145968-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400145968-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202400145968-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 751994
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400159270-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400159270-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400159270-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202400159270-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 747932
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400159699-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400159699-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400159699-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202400159699-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 773322
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400162185-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400162185-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400162185-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202400162185-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 759856
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400163811-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400163811-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400163811-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202400163811-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 933220
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400180533-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400180533-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400180533-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202400180533-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 752565
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400181335-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400181335-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400181335-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Dallas-202400181335-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 758906
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Dallas-202400188325-CarolCorp-to-UNKNOWN-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400188325-CarolCorp-to-UNKNOWN-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Dallas-202400188325-CarolCorp-to-UNKNOWN-assignment.pdf",
+      "label": "Dallas-202400188325-CarolCorp-to-UNKNOWN-assignment",
+      "bytes": 849474
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Denton-2023-119645-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Denton-2023-119645-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Denton-2023-119645-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Denton-2023-119645-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 200143
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Denton-2024-35173-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Denton-2024-35173-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Denton-2024-35173-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Denton-2024-35173-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 190329
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Denton-2024-35340-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Denton-2024-35340-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Denton-2024-35340-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Denton-2024-35340-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 190052
+    },
+    {
+      "path": "carolcorp/carolcorp-to-fund1/Denton-2024-65914-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "href": "files/carolcorp/carolcorp-to-fund1/Denton-2024-65914-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "section": "carolcorp",
+      "type": "carolcorp-to-fund1",
+      "filename": "Denton-2024-65914-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+      "label": "Denton-2024-65914-CarolCorp-to-PMG-Fund-1-assignment",
+      "bytes": 195664
     },
     {
       "path": "carolcorp/corrections/39-times-they-tried-to-fix-their-own-paperwork.pdf",
@@ -1125,6 +1332,1131 @@
       "filename": "Denton-2026-11461-Zamora-Ussery-Member-to-US-Bank-Trust-assignment.pdf",
       "label": "Denton-2026-11461-Zamora-Ussery-Member-to-US-Bank-Trust-assignment",
       "bytes": 419584
+    },
+    {
+      "path": "carolcorp/fblic-releases/Collin-20160729000979030-FBLIC-release-SNUFFER-ELLEN.pdf",
+      "href": "files/carolcorp/fblic-releases/Collin-20160729000979030-FBLIC-release-SNUFFER-ELLEN.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Collin-20160729000979030-FBLIC-release-SNUFFER-ELLEN.pdf",
+      "label": "Collin-20160729000979030-FBLIC-release-SNUFFER-ELLEN",
+      "bytes": 400694
+    },
+    {
+      "path": "carolcorp/fblic-releases/Collin-20171128001567900-FBLIC-release-AHMAD-AMEENA-FAIZAN.pdf",
+      "href": "files/carolcorp/fblic-releases/Collin-20171128001567900-FBLIC-release-AHMAD-AMEENA-FAIZAN.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Collin-20171128001567900-FBLIC-release-AHMAD-AMEENA-FAIZAN.pdf",
+      "label": "Collin-20171128001567900-FBLIC-release-AHMAD-AMEENA-FAIZAN",
+      "bytes": 1203631
+    },
+    {
+      "path": "carolcorp/fblic-releases/Collin-20171220001677670-FBLIC-release-PATEL-RAJU-T.pdf",
+      "href": "files/carolcorp/fblic-releases/Collin-20171220001677670-FBLIC-release-PATEL-RAJU-T.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Collin-20171220001677670-FBLIC-release-PATEL-RAJU-T.pdf",
+      "label": "Collin-20171220001677670-FBLIC-release-PATEL-RAJU-T",
+      "bytes": 1207909
+    },
+    {
+      "path": "carolcorp/fblic-releases/Collin-20190201000110990-FBLIC-release-SALIJA-BEKIM.pdf",
+      "href": "files/carolcorp/fblic-releases/Collin-20190201000110990-FBLIC-release-SALIJA-BEKIM.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Collin-20190201000110990-FBLIC-release-SALIJA-BEKIM.pdf",
+      "label": "Collin-20190201000110990-FBLIC-release-SALIJA-BEKIM",
+      "bytes": 1365348
+    },
+    {
+      "path": "carolcorp/fblic-releases/Collin-20190829001060000-FBLIC-release-BALOGUN-DEBRA-O.pdf",
+      "href": "files/carolcorp/fblic-releases/Collin-20190829001060000-FBLIC-release-BALOGUN-DEBRA-O.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Collin-20190829001060000-FBLIC-release-BALOGUN-DEBRA-O.pdf",
+      "label": "Collin-20190829001060000-FBLIC-release-BALOGUN-DEBRA-O",
+      "bytes": 1095920
+    },
+    {
+      "path": "carolcorp/fblic-releases/Collin-20191011001279550-FBLIC-release-GROSMAN-ELHAI.pdf",
+      "href": "files/carolcorp/fblic-releases/Collin-20191011001279550-FBLIC-release-GROSMAN-ELHAI.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Collin-20191011001279550-FBLIC-release-GROSMAN-ELHAI.pdf",
+      "label": "Collin-20191011001279550-FBLIC-release-GROSMAN-ELHAI",
+      "bytes": 1469970
+    },
+    {
+      "path": "carolcorp/fblic-releases/Collin-2026000146241-FBLIC-release-LE-THAO-THUY-THANH.pdf",
+      "href": "files/carolcorp/fblic-releases/Collin-2026000146241-FBLIC-release-LE-THAO-THUY-THANH.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Collin-2026000146241-FBLIC-release-LE-THAO-THUY-THANH.pdf",
+      "label": "Collin-2026000146241-FBLIC-release-LE-THAO-THUY-THANH",
+      "bytes": 592761
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201600192288-FBLIC-release-VURBEFF-CYNTHIA-M.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201600192288-FBLIC-release-VURBEFF-CYNTHIA-M.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201600192288-FBLIC-release-VURBEFF-CYNTHIA-M.pdf",
+      "label": "Dallas-201600192288-FBLIC-release-VURBEFF-CYNTHIA-M",
+      "bytes": 559298
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201600254944-FBLIC-release-ESQUIVEL-MICAELA-D.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201600254944-FBLIC-release-ESQUIVEL-MICAELA-D.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201600254944-FBLIC-release-ESQUIVEL-MICAELA-D.pdf",
+      "label": "Dallas-201600254944-FBLIC-release-ESQUIVEL-MICAELA-D",
+      "bytes": 1315957
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201700090525-FBLIC-release-AMERSON-PROPERTIES-LLC.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201700090525-FBLIC-release-AMERSON-PROPERTIES-LLC.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201700090525-FBLIC-release-AMERSON-PROPERTIES-LLC.pdf",
+      "label": "Dallas-201700090525-FBLIC-release-AMERSON-PROPERTIES-LLC",
+      "bytes": 1032475
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201700163136-FBLIC-release-GONZALEZ-EMILIANO.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201700163136-FBLIC-release-GONZALEZ-EMILIANO.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201700163136-FBLIC-release-GONZALEZ-EMILIANO.pdf",
+      "label": "Dallas-201700163136-FBLIC-release-GONZALEZ-EMILIANO",
+      "bytes": 715088
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201700293067-FBLIC-release-CISNETOS-ILDA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201700293067-FBLIC-release-CISNETOS-ILDA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201700293067-FBLIC-release-CISNETOS-ILDA.pdf",
+      "label": "Dallas-201700293067-FBLIC-release-CISNETOS-ILDA",
+      "bytes": 352973
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201800121146-FBLIC-release-ESCOBEDO-ALEJANDRO.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201800121146-FBLIC-release-ESCOBEDO-ALEJANDRO.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201800121146-FBLIC-release-ESCOBEDO-ALEJANDRO.pdf",
+      "label": "Dallas-201800121146-FBLIC-release-ESCOBEDO-ALEJANDRO",
+      "bytes": 535379
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201800121151-FBLIC-release-CANO-NEGROE-EFREN.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201800121151-FBLIC-release-CANO-NEGROE-EFREN.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201800121151-FBLIC-release-CANO-NEGROE-EFREN.pdf",
+      "label": "Dallas-201800121151-FBLIC-release-CANO-NEGROE-EFREN",
+      "bytes": 531433
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201800121152-FBLIC-release-BELTRAN-CRUZ-IVAN-GALVAN.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201800121152-FBLIC-release-BELTRAN-CRUZ-IVAN-GALVAN.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201800121152-FBLIC-release-BELTRAN-CRUZ-IVAN-GALVAN.pdf",
+      "label": "Dallas-201800121152-FBLIC-release-BELTRAN-CRUZ-IVAN-GALVAN",
+      "bytes": 536662
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201800133678-FBLIC-release-AINSWORTH-LISA-DAWN.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201800133678-FBLIC-release-AINSWORTH-LISA-DAWN.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201800133678-FBLIC-release-AINSWORTH-LISA-DAWN.pdf",
+      "label": "Dallas-201800133678-FBLIC-release-AINSWORTH-LISA-DAWN",
+      "bytes": 334795
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201800137332-FBLIC-release-GROSS-PEARL-HANNAH.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201800137332-FBLIC-release-GROSS-PEARL-HANNAH.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201800137332-FBLIC-release-GROSS-PEARL-HANNAH.pdf",
+      "label": "Dallas-201800137332-FBLIC-release-GROSS-PEARL-HANNAH",
+      "bytes": 632715
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201800212833-FBLIC-release-STITT-AUNDRAY.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201800212833-FBLIC-release-STITT-AUNDRAY.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201800212833-FBLIC-release-STITT-AUNDRAY.pdf",
+      "label": "Dallas-201800212833-FBLIC-release-STITT-AUNDRAY",
+      "bytes": 325702
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201800295182-FBLIC-release-GALDAMEZ-EDIN-A.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201800295182-FBLIC-release-GALDAMEZ-EDIN-A.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201800295182-FBLIC-release-GALDAMEZ-EDIN-A.pdf",
+      "label": "Dallas-201800295182-FBLIC-release-GALDAMEZ-EDIN-A",
+      "bytes": 615247
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201800322014-FBLIC-release-PETERSEN-TURNER-CHRISTIAN.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201800322014-FBLIC-release-PETERSEN-TURNER-CHRISTIAN.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201800322014-FBLIC-release-PETERSEN-TURNER-CHRISTIAN.pdf",
+      "label": "Dallas-201800322014-FBLIC-release-PETERSEN-TURNER-CHRISTIAN",
+      "bytes": 936696
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201900020099-FBLIC-release-MONAGHEN-DON.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201900020099-FBLIC-release-MONAGHEN-DON.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201900020099-FBLIC-release-MONAGHEN-DON.pdf",
+      "label": "Dallas-201900020099-FBLIC-release-MONAGHEN-DON",
+      "bytes": 747861
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201900044450-FBLIC-release-CONTRERAS-JUAN-FELICIANO.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201900044450-FBLIC-release-CONTRERAS-JUAN-FELICIANO.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201900044450-FBLIC-release-CONTRERAS-JUAN-FELICIANO.pdf",
+      "label": "Dallas-201900044450-FBLIC-release-CONTRERAS-JUAN-FELICIANO",
+      "bytes": 795860
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201900067817-FBLIC-release-HAMILTON-FRANK-MOULTRIE.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201900067817-FBLIC-release-HAMILTON-FRANK-MOULTRIE.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201900067817-FBLIC-release-HAMILTON-FRANK-MOULTRIE.pdf",
+      "label": "Dallas-201900067817-FBLIC-release-HAMILTON-FRANK-MOULTRIE",
+      "bytes": 874386
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201900096222-FBLIC-release-SUCHY-CHRISTOPHE.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201900096222-FBLIC-release-SUCHY-CHRISTOPHE.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201900096222-FBLIC-release-SUCHY-CHRISTOPHE.pdf",
+      "label": "Dallas-201900096222-FBLIC-release-SUCHY-CHRISTOPHE",
+      "bytes": 1121859
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201900101123-FBLIC-release-REYES-ZAYRA-NEREY.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201900101123-FBLIC-release-REYES-ZAYRA-NEREY.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201900101123-FBLIC-release-REYES-ZAYRA-NEREY.pdf",
+      "label": "Dallas-201900101123-FBLIC-release-REYES-ZAYRA-NEREY",
+      "bytes": 588778
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201900104927-FBLIC-release-ZACARIAS-MARCO.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201900104927-FBLIC-release-ZACARIAS-MARCO.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201900104927-FBLIC-release-ZACARIAS-MARCO.pdf",
+      "label": "Dallas-201900104927-FBLIC-release-ZACARIAS-MARCO",
+      "bytes": 599010
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201900190325-FBLIC-release-KRAUSS-COURTNEY.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201900190325-FBLIC-release-KRAUSS-COURTNEY.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201900190325-FBLIC-release-KRAUSS-COURTNEY.pdf",
+      "label": "Dallas-201900190325-FBLIC-release-KRAUSS-COURTNEY",
+      "bytes": 1131986
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201900196287-FBLIC-release-DE-RIVAS-RAFAELA-OLIVARES.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201900196287-FBLIC-release-DE-RIVAS-RAFAELA-OLIVARES.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201900196287-FBLIC-release-DE-RIVAS-RAFAELA-OLIVARES.pdf",
+      "label": "Dallas-201900196287-FBLIC-release-DE-RIVAS-RAFAELA-OLIVARES",
+      "bytes": 600041
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201900214706-FBLIC-release-DV2-CAPITAL-GROUP-LLC.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201900214706-FBLIC-release-DV2-CAPITAL-GROUP-LLC.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201900214706-FBLIC-release-DV2-CAPITAL-GROUP-LLC.pdf",
+      "label": "Dallas-201900214706-FBLIC-release-DV2-CAPITAL-GROUP-LLC",
+      "bytes": 910648
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201900247104-FBLIC-release-GUTIERREZ-FERNANDA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201900247104-FBLIC-release-GUTIERREZ-FERNANDA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201900247104-FBLIC-release-GUTIERREZ-FERNANDA.pdf",
+      "label": "Dallas-201900247104-FBLIC-release-GUTIERREZ-FERNANDA",
+      "bytes": 740018
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201900303874-FBLIC-release-REYES-RODRIGUEZ-MYRIAM-EVANGELINA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201900303874-FBLIC-release-REYES-RODRIGUEZ-MYRIAM-EVANGELINA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201900303874-FBLIC-release-REYES-RODRIGUEZ-MYRIAM-EVANGELINA.pdf",
+      "label": "Dallas-201900303874-FBLIC-release-REYES-RODRIGUEZ-MYRIAM-EVANGELINA",
+      "bytes": 913532
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-201900306685-FBLIC-release-REYES-RODRIGUEZ-MYRIAM-EVANGELINA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-201900306685-FBLIC-release-REYES-RODRIGUEZ-MYRIAM-EVANGELINA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-201900306685-FBLIC-release-REYES-RODRIGUEZ-MYRIAM-EVANGELINA.pdf",
+      "label": "Dallas-201900306685-FBLIC-release-REYES-RODRIGUEZ-MYRIAM-EVANGELINA",
+      "bytes": 1098243
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202000018538-FBLIC-release-CONTRERAS-FELIX-E.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202000018538-FBLIC-release-CONTRERAS-FELIX-E.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202000018538-FBLIC-release-CONTRERAS-FELIX-E.pdf",
+      "label": "Dallas-202000018538-FBLIC-release-CONTRERAS-FELIX-E",
+      "bytes": 752181
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202000021076-FBLIC-release-ANARIVA-WENDY-YESENIA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202000021076-FBLIC-release-ANARIVA-WENDY-YESENIA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202000021076-FBLIC-release-ANARIVA-WENDY-YESENIA.pdf",
+      "label": "Dallas-202000021076-FBLIC-release-ANARIVA-WENDY-YESENIA",
+      "bytes": 1015238
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202000022054-FBLIC-release-DIAZ-MARTHA-P.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202000022054-FBLIC-release-DIAZ-MARTHA-P.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202000022054-FBLIC-release-DIAZ-MARTHA-P.pdf",
+      "label": "Dallas-202000022054-FBLIC-release-DIAZ-MARTHA-P",
+      "bytes": 938763
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202000025842-FBLIC-release-AGUILAR-JESSICA-ANN.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202000025842-FBLIC-release-AGUILAR-JESSICA-ANN.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202000025842-FBLIC-release-AGUILAR-JESSICA-ANN.pdf",
+      "label": "Dallas-202000025842-FBLIC-release-AGUILAR-JESSICA-ANN",
+      "bytes": 1064878
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202000096621-FBLIC-release-DE-LA-VALDENE-MICHELLE.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202000096621-FBLIC-release-DE-LA-VALDENE-MICHELLE.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202000096621-FBLIC-release-DE-LA-VALDENE-MICHELLE.pdf",
+      "label": "Dallas-202000096621-FBLIC-release-DE-LA-VALDENE-MICHELLE",
+      "bytes": 371035
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202000106409-FBLIC-release-CORONA-HERNANDEZ-MARIA-LUISA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202000106409-FBLIC-release-CORONA-HERNANDEZ-MARIA-LUISA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202000106409-FBLIC-release-CORONA-HERNANDEZ-MARIA-LUISA.pdf",
+      "label": "Dallas-202000106409-FBLIC-release-CORONA-HERNANDEZ-MARIA-LUISA",
+      "bytes": 374541
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202000265977-FBLIC-release-GOMEZ-NORMA-IRENE-BARRON.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202000265977-FBLIC-release-GOMEZ-NORMA-IRENE-BARRON.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202000265977-FBLIC-release-GOMEZ-NORMA-IRENE-BARRON.pdf",
+      "label": "Dallas-202000265977-FBLIC-release-GOMEZ-NORMA-IRENE-BARRON",
+      "bytes": 718265
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202000265979-FBLIC-release-ISBELL-BLANCA-ESTHELA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202000265979-FBLIC-release-ISBELL-BLANCA-ESTHELA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202000265979-FBLIC-release-ISBELL-BLANCA-ESTHELA.pdf",
+      "label": "Dallas-202000265979-FBLIC-release-ISBELL-BLANCA-ESTHELA",
+      "bytes": 702357
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202000323682-FBLIC-release-AGUILAR-OLIVIA-MARIA-ESTER.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202000323682-FBLIC-release-AGUILAR-OLIVIA-MARIA-ESTER.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202000323682-FBLIC-release-AGUILAR-OLIVIA-MARIA-ESTER.pdf",
+      "label": "Dallas-202000323682-FBLIC-release-AGUILAR-OLIVIA-MARIA-ESTER",
+      "bytes": 712829
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202000345528-FBLIC-release-ARIAS-MIRIAM-STHEFANY-SANCHEZ.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202000345528-FBLIC-release-ARIAS-MIRIAM-STHEFANY-SANCHEZ.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202000345528-FBLIC-release-ARIAS-MIRIAM-STHEFANY-SANCHEZ.pdf",
+      "label": "Dallas-202000345528-FBLIC-release-ARIAS-MIRIAM-STHEFANY-SANCHEZ",
+      "bytes": 699964
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100051588-FBLIC-release-SALAS-RODOLFO-HERNANDEZ.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100051588-FBLIC-release-SALAS-RODOLFO-HERNANDEZ.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100051588-FBLIC-release-SALAS-RODOLFO-HERNANDEZ.pdf",
+      "label": "Dallas-202100051588-FBLIC-release-SALAS-RODOLFO-HERNANDEZ",
+      "bytes": 748289
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100166973-FBLIC-release-KORIK-ENTERPRISES.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100166973-FBLIC-release-KORIK-ENTERPRISES.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100166973-FBLIC-release-KORIK-ENTERPRISES.pdf",
+      "label": "Dallas-202100166973-FBLIC-release-KORIK-ENTERPRISES",
+      "bytes": 438272
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100186356-FBLIC-release-HERNANDEZ-ALAIN-ENRIQUE.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100186356-FBLIC-release-HERNANDEZ-ALAIN-ENRIQUE.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100186356-FBLIC-release-HERNANDEZ-ALAIN-ENRIQUE.pdf",
+      "label": "Dallas-202100186356-FBLIC-release-HERNANDEZ-ALAIN-ENRIQUE",
+      "bytes": 714974
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100186357-FBLIC-release-HERNANDEZ-MINERVA-GOMEZ.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100186357-FBLIC-release-HERNANDEZ-MINERVA-GOMEZ.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100186357-FBLIC-release-HERNANDEZ-MINERVA-GOMEZ.pdf",
+      "label": "Dallas-202100186357-FBLIC-release-HERNANDEZ-MINERVA-GOMEZ",
+      "bytes": 704030
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100267870-FBLIC-release-BAUTISTA-EMILSA-ELIZABETH.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100267870-FBLIC-release-BAUTISTA-EMILSA-ELIZABETH.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100267870-FBLIC-release-BAUTISTA-EMILSA-ELIZABETH.pdf",
+      "label": "Dallas-202100267870-FBLIC-release-BAUTISTA-EMILSA-ELIZABETH",
+      "bytes": 1434351
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100269188-FBLIC-release-SALGUERO-JORGE-ALEXANDER-LOPEZ.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100269188-FBLIC-release-SALGUERO-JORGE-ALEXANDER-LOPEZ.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100269188-FBLIC-release-SALGUERO-JORGE-ALEXANDER-LOPEZ.pdf",
+      "label": "Dallas-202100269188-FBLIC-release-SALGUERO-JORGE-ALEXANDER-LOPEZ",
+      "bytes": 1354963
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100293843-FBLIC-release-SYKES-BRADLEY.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100293843-FBLIC-release-SYKES-BRADLEY.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100293843-FBLIC-release-SYKES-BRADLEY.pdf",
+      "label": "Dallas-202100293843-FBLIC-release-SYKES-BRADLEY",
+      "bytes": 569625
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100303854-FBLIC-release-GONZALEZ-ADRIANA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100303854-FBLIC-release-GONZALEZ-ADRIANA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100303854-FBLIC-release-GONZALEZ-ADRIANA.pdf",
+      "label": "Dallas-202100303854-FBLIC-release-GONZALEZ-ADRIANA",
+      "bytes": 1323739
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100310657-FBLIC-release-ARROYO-MARIA-GUADALUPE-PEREZ.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100310657-FBLIC-release-ARROYO-MARIA-GUADALUPE-PEREZ.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100310657-FBLIC-release-ARROYO-MARIA-GUADALUPE-PEREZ.pdf",
+      "label": "Dallas-202100310657-FBLIC-release-ARROYO-MARIA-GUADALUPE-PEREZ",
+      "bytes": 1717003
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100330855-FBLIC-release-BLAKE-TIMOTHY.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100330855-FBLIC-release-BLAKE-TIMOTHY.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100330855-FBLIC-release-BLAKE-TIMOTHY.pdf",
+      "label": "Dallas-202100330855-FBLIC-release-BLAKE-TIMOTHY",
+      "bytes": 880027
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100330859-FBLIC-release-ALAMEDA-SILVESTRE.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100330859-FBLIC-release-ALAMEDA-SILVESTRE.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100330859-FBLIC-release-ALAMEDA-SILVESTRE.pdf",
+      "label": "Dallas-202100330859-FBLIC-release-ALAMEDA-SILVESTRE",
+      "bytes": 894249
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100330873-FBLIC-release-BOYKIN-BOBBY.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100330873-FBLIC-release-BOYKIN-BOBBY.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100330873-FBLIC-release-BOYKIN-BOBBY.pdf",
+      "label": "Dallas-202100330873-FBLIC-release-BOYKIN-BOBBY",
+      "bytes": 863703
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100330874-FBLIC-release-REED-SHAROLYN-D.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100330874-FBLIC-release-REED-SHAROLYN-D.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100330874-FBLIC-release-REED-SHAROLYN-D.pdf",
+      "label": "Dallas-202100330874-FBLIC-release-REED-SHAROLYN-D",
+      "bytes": 832739
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100330875-FBLIC-release-GARCIA-IDALIA-V.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100330875-FBLIC-release-GARCIA-IDALIA-V.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100330875-FBLIC-release-GARCIA-IDALIA-V.pdf",
+      "label": "Dallas-202100330875-FBLIC-release-GARCIA-IDALIA-V",
+      "bytes": 879591
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100334799-FBLIC-release-2525-BRAND-SERIES-LLC.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100334799-FBLIC-release-2525-BRAND-SERIES-LLC.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100334799-FBLIC-release-2525-BRAND-SERIES-LLC.pdf",
+      "label": "Dallas-202100334799-FBLIC-release-2525-BRAND-SERIES-LLC",
+      "bytes": 1313507
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202100370639-FBLIC-release-HERNANDEZ-ROCIO-OCOTLAN-VALENCIA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202100370639-FBLIC-release-HERNANDEZ-ROCIO-OCOTLAN-VALENCIA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202100370639-FBLIC-release-HERNANDEZ-ROCIO-OCOTLAN-VALENCIA.pdf",
+      "label": "Dallas-202100370639-FBLIC-release-HERNANDEZ-ROCIO-OCOTLAN-VALENCIA",
+      "bytes": 1716366
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202200006578-FBLIC-release-CASTRO-GABRIELA-LIZETH-CORONA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202200006578-FBLIC-release-CASTRO-GABRIELA-LIZETH-CORONA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202200006578-FBLIC-release-CASTRO-GABRIELA-LIZETH-CORONA.pdf",
+      "label": "Dallas-202200006578-FBLIC-release-CASTRO-GABRIELA-LIZETH-CORONA",
+      "bytes": 1305288
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202200084533-Aguilera-to-FBLIC-assignment.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202200084533-Aguilera-to-FBLIC-assignment.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202200084533-Aguilera-to-FBLIC-assignment.pdf",
+      "label": "Dallas-202200084533-Aguilera-to-FBLIC-assignment",
+      "bytes": 793247
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202200156199-FBLIC-release-ORTIZ-NORA-G.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202200156199-FBLIC-release-ORTIZ-NORA-G.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202200156199-FBLIC-release-ORTIZ-NORA-G.pdf",
+      "label": "Dallas-202200156199-FBLIC-release-ORTIZ-NORA-G",
+      "bytes": 1717936
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202200221055-FBLIC-release-ALBARRON-HILARIO.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202200221055-FBLIC-release-ALBARRON-HILARIO.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202200221055-FBLIC-release-ALBARRON-HILARIO.pdf",
+      "label": "Dallas-202200221055-FBLIC-release-ALBARRON-HILARIO",
+      "bytes": 435529
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202200267297-FBLIC-release-BAUTISTA-EMILSA-ELIZABETH.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202200267297-FBLIC-release-BAUTISTA-EMILSA-ELIZABETH.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202200267297-FBLIC-release-BAUTISTA-EMILSA-ELIZABETH.pdf",
+      "label": "Dallas-202200267297-FBLIC-release-BAUTISTA-EMILSA-ELIZABETH",
+      "bytes": 1338741
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202200267299-FBLIC-release-ARMIJO-ARMANDO-CASTILLO.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202200267299-FBLIC-release-ARMIJO-ARMANDO-CASTILLO.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202200267299-FBLIC-release-ARMIJO-ARMANDO-CASTILLO.pdf",
+      "label": "Dallas-202200267299-FBLIC-release-ARMIJO-ARMANDO-CASTILLO",
+      "bytes": 1441835
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202200267318-FBLIC-release-AZURDIA-MARVIN-ADAN-FIGUEROA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202200267318-FBLIC-release-AZURDIA-MARVIN-ADAN-FIGUEROA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202200267318-FBLIC-release-AZURDIA-MARVIN-ADAN-FIGUEROA.pdf",
+      "label": "Dallas-202200267318-FBLIC-release-AZURDIA-MARVIN-ADAN-FIGUEROA",
+      "bytes": 1410682
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202200289518-FBLIC-release-PRICE-DANNY-R.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202200289518-FBLIC-release-PRICE-DANNY-R.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202200289518-FBLIC-release-PRICE-DANNY-R.pdf",
+      "label": "Dallas-202200289518-FBLIC-release-PRICE-DANNY-R",
+      "bytes": 444807
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202200293954-FBLIC-release-GRACIANO-ARTURO.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202200293954-FBLIC-release-GRACIANO-ARTURO.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202200293954-FBLIC-release-GRACIANO-ARTURO.pdf",
+      "label": "Dallas-202200293954-FBLIC-release-GRACIANO-ARTURO",
+      "bytes": 1562612
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202300071112-FBLIC-release-CHARMIN-ADRIANA-I-RAMON.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202300071112-FBLIC-release-CHARMIN-ADRIANA-I-RAMON.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202300071112-FBLIC-release-CHARMIN-ADRIANA-I-RAMON.pdf",
+      "label": "Dallas-202300071112-FBLIC-release-CHARMIN-ADRIANA-I-RAMON",
+      "bytes": 451588
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202300098228-FBLIC-release-BAUTISTA-EMILSA-ELIZABETH.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202300098228-FBLIC-release-BAUTISTA-EMILSA-ELIZABETH.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202300098228-FBLIC-release-BAUTISTA-EMILSA-ELIZABETH.pdf",
+      "label": "Dallas-202300098228-FBLIC-release-BAUTISTA-EMILSA-ELIZABETH",
+      "bytes": 1429154
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202300120850-FBLIC-release-CABRERA-GERBER-H-GARCIA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202300120850-FBLIC-release-CABRERA-GERBER-H-GARCIA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202300120850-FBLIC-release-CABRERA-GERBER-H-GARCIA.pdf",
+      "label": "Dallas-202300120850-FBLIC-release-CABRERA-GERBER-H-GARCIA",
+      "bytes": 1371146
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202300159319-FBLIC-release-RUIZ-OSCAR-CASTILLO.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202300159319-FBLIC-release-RUIZ-OSCAR-CASTILLO.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202300159319-FBLIC-release-RUIZ-OSCAR-CASTILLO.pdf",
+      "label": "Dallas-202300159319-FBLIC-release-RUIZ-OSCAR-CASTILLO",
+      "bytes": 1371986
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202300163760-FBLIC-release-MCGUIRE-LISA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202300163760-FBLIC-release-MCGUIRE-LISA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202300163760-FBLIC-release-MCGUIRE-LISA.pdf",
+      "label": "Dallas-202300163760-FBLIC-release-MCGUIRE-LISA",
+      "bytes": 1630488
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202300173925-FBLIC-release-GOMEZ-JUAN-RAMON-GARCIA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202300173925-FBLIC-release-GOMEZ-JUAN-RAMON-GARCIA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202300173925-FBLIC-release-GOMEZ-JUAN-RAMON-GARCIA.pdf",
+      "label": "Dallas-202300173925-FBLIC-release-GOMEZ-JUAN-RAMON-GARCIA",
+      "bytes": 1393837
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202300173930-FBLIC-release-MARTINEZ-SONY-SANTANA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202300173930-FBLIC-release-MARTINEZ-SONY-SANTANA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202300173930-FBLIC-release-MARTINEZ-SONY-SANTANA.pdf",
+      "label": "Dallas-202300173930-FBLIC-release-MARTINEZ-SONY-SANTANA",
+      "bytes": 1374031
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202300173931-FBLIC-release-GOMEZ-JUAN-R-GARCIA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202300173931-FBLIC-release-GOMEZ-JUAN-R-GARCIA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202300173931-FBLIC-release-GOMEZ-JUAN-R-GARCIA.pdf",
+      "label": "Dallas-202300173931-FBLIC-release-GOMEZ-JUAN-R-GARCIA",
+      "bytes": 1345672
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202300229554-FBLIC-release-MIJARES-DANIEL-W.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202300229554-FBLIC-release-MIJARES-DANIEL-W.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202300229554-FBLIC-release-MIJARES-DANIEL-W.pdf",
+      "label": "Dallas-202300229554-FBLIC-release-MIJARES-DANIEL-W",
+      "bytes": 1350268
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202400047528-FBLIC-release-MENDEZ-JOSE-ANTONIO-SILVA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202400047528-FBLIC-release-MENDEZ-JOSE-ANTONIO-SILVA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202400047528-FBLIC-release-MENDEZ-JOSE-ANTONIO-SILVA.pdf",
+      "label": "Dallas-202400047528-FBLIC-release-MENDEZ-JOSE-ANTONIO-SILVA",
+      "bytes": 1393624
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202400095157-FBLIC-release-CARRANZA-TORO-EDWIN-EDGARDO.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202400095157-FBLIC-release-CARRANZA-TORO-EDWIN-EDGARDO.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202400095157-FBLIC-release-CARRANZA-TORO-EDWIN-EDGARDO.pdf",
+      "label": "Dallas-202400095157-FBLIC-release-CARRANZA-TORO-EDWIN-EDGARDO",
+      "bytes": 491323
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202400121936-FBLIC-release-HERNANDEZ-RUDIS-AMILCAR-ARGUETA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202400121936-FBLIC-release-HERNANDEZ-RUDIS-AMILCAR-ARGUETA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202400121936-FBLIC-release-HERNANDEZ-RUDIS-AMILCAR-ARGUETA.pdf",
+      "label": "Dallas-202400121936-FBLIC-release-HERNANDEZ-RUDIS-AMILCAR-ARGUETA",
+      "bytes": 1306742
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202400135317-FBLIC-release-MEMBRENO-JOSE-ABRAHAM-AGUILAR.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202400135317-FBLIC-release-MEMBRENO-JOSE-ABRAHAM-AGUILAR.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202400135317-FBLIC-release-MEMBRENO-JOSE-ABRAHAM-AGUILAR.pdf",
+      "label": "Dallas-202400135317-FBLIC-release-MEMBRENO-JOSE-ABRAHAM-AGUILAR",
+      "bytes": 1303009
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202400157703-FBLIC-release-SANDOVAL-YONEL.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202400157703-FBLIC-release-SANDOVAL-YONEL.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202400157703-FBLIC-release-SANDOVAL-YONEL.pdf",
+      "label": "Dallas-202400157703-FBLIC-release-SANDOVAL-YONEL",
+      "bytes": 1299474
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202400157707-FBLIC-release-COURVILLE-JAMES.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202400157707-FBLIC-release-COURVILLE-JAMES.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202400157707-FBLIC-release-COURVILLE-JAMES.pdf",
+      "label": "Dallas-202400157707-FBLIC-release-COURVILLE-JAMES",
+      "bytes": 1334462
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202500056217-FBLIC-release-NOLASCO-VIRGILIO-ALEXANDER-CHEVEZ.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202500056217-FBLIC-release-NOLASCO-VIRGILIO-ALEXANDER-CHEVEZ.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202500056217-FBLIC-release-NOLASCO-VIRGILIO-ALEXANDER-CHEVEZ.pdf",
+      "label": "Dallas-202500056217-FBLIC-release-NOLASCO-VIRGILIO-ALEXANDER-CHEVEZ",
+      "bytes": 1275161
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202500056220-FBLIC-release-GARCIA-JOSE-FERMIN-RODRIGUEZ.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202500056220-FBLIC-release-GARCIA-JOSE-FERMIN-RODRIGUEZ.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202500056220-FBLIC-release-GARCIA-JOSE-FERMIN-RODRIGUEZ.pdf",
+      "label": "Dallas-202500056220-FBLIC-release-GARCIA-JOSE-FERMIN-RODRIGUEZ",
+      "bytes": 1267955
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202500079096-FBLIC-release-GARCIA-JUAN-RAMON-GOMEZ.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202500079096-FBLIC-release-GARCIA-JUAN-RAMON-GOMEZ.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202500079096-FBLIC-release-GARCIA-JUAN-RAMON-GOMEZ.pdf",
+      "label": "Dallas-202500079096-FBLIC-release-GARCIA-JUAN-RAMON-GOMEZ",
+      "bytes": 1308245
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202500106854-FBLIC-release-AGUILERA-FAUSTINO-CANALES.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202500106854-FBLIC-release-AGUILERA-FAUSTINO-CANALES.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202500106854-FBLIC-release-AGUILERA-FAUSTINO-CANALES.pdf",
+      "label": "Dallas-202500106854-FBLIC-release-AGUILERA-FAUSTINO-CANALES",
+      "bytes": 701197
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202500153971-FBLIC-release-MELGAR-JOSE-OVIDIO-MELGAR.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202500153971-FBLIC-release-MELGAR-JOSE-OVIDIO-MELGAR.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202500153971-FBLIC-release-MELGAR-JOSE-OVIDIO-MELGAR.pdf",
+      "label": "Dallas-202500153971-FBLIC-release-MELGAR-JOSE-OVIDIO-MELGAR",
+      "bytes": 1271362
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202500153972-FBLIC-release-OSTI-GREGORIO-URBINA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202500153972-FBLIC-release-OSTI-GREGORIO-URBINA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202500153972-FBLIC-release-OSTI-GREGORIO-URBINA.pdf",
+      "label": "Dallas-202500153972-FBLIC-release-OSTI-GREGORIO-URBINA",
+      "bytes": 1264872
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202500174777-FBLIC-release-HDP-REAL-ESTATE-LLC.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202500174777-FBLIC-release-HDP-REAL-ESTATE-LLC.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202500174777-FBLIC-release-HDP-REAL-ESTATE-LLC.pdf",
+      "label": "Dallas-202500174777-FBLIC-release-HDP-REAL-ESTATE-LLC",
+      "bytes": 1231106
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202500222022-FBLIC-release-CORTES-LAURA-V.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202500222022-FBLIC-release-CORTES-LAURA-V.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202500222022-FBLIC-release-CORTES-LAURA-V.pdf",
+      "label": "Dallas-202500222022-FBLIC-release-CORTES-LAURA-V",
+      "bytes": 698769
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202500253546-FBLIC-release-LOPEZ-VICTOR-MANUEL.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202500253546-FBLIC-release-LOPEZ-VICTOR-MANUEL.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202500253546-FBLIC-release-LOPEZ-VICTOR-MANUEL.pdf",
+      "label": "Dallas-202500253546-FBLIC-release-LOPEZ-VICTOR-MANUEL",
+      "bytes": 1218286
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202500254038-FBLIC-release-GODINEZ-DIEGO-ANGEL-CERVANTES.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202500254038-FBLIC-release-GODINEZ-DIEGO-ANGEL-CERVANTES.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202500254038-FBLIC-release-GODINEZ-DIEGO-ANGEL-CERVANTES.pdf",
+      "label": "Dallas-202500254038-FBLIC-release-GODINEZ-DIEGO-ANGEL-CERVANTES",
+      "bytes": 682567
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202600046228-FBLIC-release-AMADOR-NUNEZ-JESUS.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202600046228-FBLIC-release-AMADOR-NUNEZ-JESUS.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202600046228-FBLIC-release-AMADOR-NUNEZ-JESUS.pdf",
+      "label": "Dallas-202600046228-FBLIC-release-AMADOR-NUNEZ-JESUS",
+      "bytes": 1316264
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202600080959-FBLIC-release-MERAZ-SERGIO-ADAN-SEGOVIA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202600080959-FBLIC-release-MERAZ-SERGIO-ADAN-SEGOVIA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202600080959-FBLIC-release-MERAZ-SERGIO-ADAN-SEGOVIA.pdf",
+      "label": "Dallas-202600080959-FBLIC-release-MERAZ-SERGIO-ADAN-SEGOVIA",
+      "bytes": 1270431
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202600092902-FBLIC-release-GRANADO-GELACIO-HERNANDEZ.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202600092902-FBLIC-release-GRANADO-GELACIO-HERNANDEZ.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202600092902-FBLIC-release-GRANADO-GELACIO-HERNANDEZ.pdf",
+      "label": "Dallas-202600092902-FBLIC-release-GRANADO-GELACIO-HERNANDEZ",
+      "bytes": 1269684
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202600098676-FBLIC-release-SANTIAGO-JOSE-LUIS-RUIZ.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202600098676-FBLIC-release-SANTIAGO-JOSE-LUIS-RUIZ.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202600098676-FBLIC-release-SANTIAGO-JOSE-LUIS-RUIZ.pdf",
+      "label": "Dallas-202600098676-FBLIC-release-SANTIAGO-JOSE-LUIS-RUIZ",
+      "bytes": 452404
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202600171890-FBLIC-release-DIEGO-HERNANDEZ-LEONARDO.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202600171890-FBLIC-release-DIEGO-HERNANDEZ-LEONARDO.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202600171890-FBLIC-release-DIEGO-HERNANDEZ-LEONARDO.pdf",
+      "label": "Dallas-202600171890-FBLIC-release-DIEGO-HERNANDEZ-LEONARDO",
+      "bytes": 460409
+    },
+    {
+      "path": "carolcorp/fblic-releases/Dallas-202600223257-FBLIC-release-MENDOZA-JOSE-DE-JESUS-MIRANDA.pdf",
+      "href": "files/carolcorp/fblic-releases/Dallas-202600223257-FBLIC-release-MENDOZA-JOSE-DE-JESUS-MIRANDA.pdf",
+      "section": "carolcorp",
+      "type": "fblic-releases",
+      "filename": "Dallas-202600223257-FBLIC-release-MENDOZA-JOSE-DE-JESUS-MIRANDA.pdf",
+      "label": "Dallas-202600223257-FBLIC-release-MENDOZA-JOSE-DE-JESUS-MIRANDA",
+      "bytes": 727294
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202100160625-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202100160625-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202100160625-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202100160625-FBLIC-to-HOInvest400-transfer",
+      "bytes": 719537
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202100160641-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202100160641-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202100160641-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202100160641-FBLIC-to-HOInvest400-transfer",
+      "bytes": 719793
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202100160653-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202100160653-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202100160653-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202100160653-FBLIC-to-HOInvest400-transfer",
+      "bytes": 717859
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202100209055-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202100209055-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202100209055-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202100209055-FBLIC-to-HOInvest400-transfer",
+      "bytes": 723617
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202100351743-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202100351743-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202100351743-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202100351743-FBLIC-to-HOInvest400-transfer",
+      "bytes": 721607
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202100351764-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202100351764-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202100351764-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202100351764-FBLIC-to-HOInvest400-transfer",
+      "bytes": 720858
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202100351773-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202100351773-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202100351773-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202100351773-FBLIC-to-HOInvest400-transfer",
+      "bytes": 722035
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202100351781-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202100351781-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202100351781-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202100351781-FBLIC-to-HOInvest400-transfer",
+      "bytes": 720202
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202200016902-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202200016902-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202200016902-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202200016902-FBLIC-to-HOInvest400-transfer",
+      "bytes": 723163
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202200030234-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202200030234-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202200030234-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202200030234-FBLIC-to-HOInvest400-transfer",
+      "bytes": 726284
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202200030240-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202200030240-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202200030240-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202200030240-FBLIC-to-HOInvest400-transfer",
+      "bytes": 733170
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202200030318-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202200030318-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202200030318-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202200030318-FBLIC-to-HOInvest400-transfer",
+      "bytes": 726589
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202200030373-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202200030373-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202200030373-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202200030373-FBLIC-to-HOInvest400-transfer",
+      "bytes": 721295
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202200030524-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202200030524-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202200030524-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202200030524-FBLIC-to-HOInvest400-transfer",
+      "bytes": 723790
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202200030540-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202200030540-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202200030540-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202200030540-FBLIC-to-HOInvest400-transfer",
+      "bytes": 724578
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202200030564-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202200030564-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202200030564-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202200030564-FBLIC-to-HOInvest400-transfer",
+      "bytes": 729756
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202200286219-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202200286219-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202200286219-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202200286219-FBLIC-to-HOInvest400-transfer",
+      "bytes": 727833
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202500059615-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202500059615-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202500059615-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202500059615-FBLIC-to-HOInvest400-transfer",
+      "bytes": 980432
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202500059618-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202500059618-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202500059618-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202500059618-FBLIC-to-HOInvest400-transfer",
+      "bytes": 991930
+    },
+    {
+      "path": "carolcorp/hoinvest400/Dallas-202500059626-FBLIC-to-HOInvest400-transfer.pdf",
+      "href": "files/carolcorp/hoinvest400/Dallas-202500059626-FBLIC-to-HOInvest400-transfer.pdf",
+      "section": "carolcorp",
+      "type": "hoinvest400",
+      "filename": "Dallas-202500059626-FBLIC-to-HOInvest400-transfer.pdf",
+      "label": "Dallas-202500059626-FBLIC-to-HOInvest400-transfer",
+      "bytes": 984005
+    },
+    {
+      "path": "carolcorp/icm/Collin-20211006002043100-CarolCorp-to-ICM-assignment.pdf",
+      "href": "files/carolcorp/icm/Collin-20211006002043100-CarolCorp-to-ICM-assignment.pdf",
+      "section": "carolcorp",
+      "type": "icm",
+      "filename": "Collin-20211006002043100-CarolCorp-to-ICM-assignment.pdf",
+      "label": "Collin-20211006002043100-CarolCorp-to-ICM-assignment",
+      "bytes": 602409
+    },
+    {
+      "path": "carolcorp/icm/Collin-20220111000060770-ICM-to-FBLIC-assignment.pdf",
+      "href": "files/carolcorp/icm/Collin-20220111000060770-ICM-to-FBLIC-assignment.pdf",
+      "section": "carolcorp",
+      "type": "icm",
+      "filename": "Collin-20220111000060770-ICM-to-FBLIC-assignment.pdf",
+      "label": "Collin-20220111000060770-ICM-to-FBLIC-assignment",
+      "bytes": 1428776
+    },
+    {
+      "path": "carolcorp/icm/Dallas-202100086404-CarolCorp-to-ICM-assignment.pdf",
+      "href": "files/carolcorp/icm/Dallas-202100086404-CarolCorp-to-ICM-assignment.pdf",
+      "section": "carolcorp",
+      "type": "icm",
+      "filename": "Dallas-202100086404-CarolCorp-to-ICM-assignment.pdf",
+      "label": "Dallas-202100086404-CarolCorp-to-ICM-assignment",
+      "bytes": 776886
+    },
+    {
+      "path": "carolcorp/icm/Dallas-202100149340-CarolCorp-to-ICM-assignment.pdf",
+      "href": "files/carolcorp/icm/Dallas-202100149340-CarolCorp-to-ICM-assignment.pdf",
+      "section": "carolcorp",
+      "type": "icm",
+      "filename": "Dallas-202100149340-CarolCorp-to-ICM-assignment.pdf",
+      "label": "Dallas-202100149340-CarolCorp-to-ICM-assignment",
+      "bytes": 585922
+    },
+    {
+      "path": "carolcorp/icm/Dallas-202100149341-ICM-to-FBLIC-assignment.pdf",
+      "href": "files/carolcorp/icm/Dallas-202100149341-ICM-to-FBLIC-assignment.pdf",
+      "section": "carolcorp",
+      "type": "icm",
+      "filename": "Dallas-202100149341-ICM-to-FBLIC-assignment.pdf",
+      "label": "Dallas-202100149341-ICM-to-FBLIC-assignment",
+      "bytes": 815045
+    },
+    {
+      "path": "carolcorp/icm/Denton-2021-90924-CarolCorp-to-ICM-assignment.pdf",
+      "href": "files/carolcorp/icm/Denton-2021-90924-CarolCorp-to-ICM-assignment.pdf",
+      "section": "carolcorp",
+      "type": "icm",
+      "filename": "Denton-2021-90924-CarolCorp-to-ICM-assignment.pdf",
+      "label": "Denton-2021-90924-CarolCorp-to-ICM-assignment",
+      "bytes": 275396
+    },
+    {
+      "path": "carolcorp/icm/Denton-2021-90925-ICM-to-FBLIC-assignment.pdf",
+      "href": "files/carolcorp/icm/Denton-2021-90925-ICM-to-FBLIC-assignment.pdf",
+      "section": "carolcorp",
+      "type": "icm",
+      "filename": "Denton-2021-90925-ICM-to-FBLIC-assignment.pdf",
+      "label": "Denton-2021-90925-ICM-to-FBLIC-assignment",
+      "bytes": 387616
     },
     {
       "path": "carolcorp/name-swapping/201600008999-APPOINTMENT-OF-SUBSTITUTE-TRUST.pdf",

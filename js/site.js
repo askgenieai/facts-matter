@@ -14,39 +14,6 @@
     if (box) box.hidden = false;
   }
 
-  var form = document.getElementById("archive-search");
-  var out = document.getElementById("search-results");
-  if (!form || !out) return;
-
-  var root = document.documentElement.getAttribute("data-root") || "./";
-  var input = form.querySelector("input[name='q']");
-
-  function render(items, q) {
-    if (!q) {
-      out.innerHTML = "<p class='empty'>Type an address, a name, an instrument number, or a case number.</p>";
-      return;
-    }
-    if (!items.length) {
-      out.innerHTML = "<p class='empty'>No matches for “" + escapeHtml(q) + "”.</p>";
-      return;
-    }
-    out.innerHTML = items
-      .map(function (item) {
-        var href = item.href || "";
-        if (!/^https?:/i.test(href)) href = root + href.replace(/^\.\//, "");
-        return (
-          "<li><a href='" +
-          escapeHtml(href) +
-          "'>" +
-          escapeHtml(item.title) +
-          "</a><p>" +
-          escapeHtml(item.blurb) +
-          "</p></li>"
-        );
-      })
-      .join("");
-  }
-
   function escapeHtml(s) {
     return String(s)
       .replace(/&/g, "&amp;")
@@ -55,31 +22,118 @@
       .replace(/"/g, "&quot;");
   }
 
-  function match(index, q) {
-    var n = q.toLowerCase().trim();
-    if (!n) return [];
-    return index.filter(function (item) {
-      return (item.hay || "").indexOf(n) !== -1;
-    });
+  var form = document.getElementById("archive-search");
+  var out = document.getElementById("search-results");
+  if (form && out) {
+    var root = document.documentElement.getAttribute("data-root") || "./";
+    var input = form.querySelector("input[name='q']");
+
+    function render(items, q) {
+      if (!q) {
+        out.innerHTML = "<p class='empty'>Type an address, a name, an instrument number, or a case number.</p>";
+        return;
+      }
+      if (!items.length) {
+        out.innerHTML = "<p class='empty'>No matches for “" + escapeHtml(q) + "”.</p>";
+        return;
+      }
+      out.innerHTML = items
+        .map(function (item) {
+          var href = item.href || "";
+          if (!/^https?:/i.test(href)) href = root + href.replace(/^\.\//, "");
+          return (
+            "<li><a href='" +
+            escapeHtml(href) +
+            "'>" +
+            escapeHtml(item.title) +
+            "</a><p>" +
+            escapeHtml(item.blurb) +
+            "</p></li>"
+          );
+        })
+        .join("");
+    }
+
+    function match(index, q) {
+      var n = q.toLowerCase().trim();
+      if (!n) return [];
+      return index.filter(function (item) {
+        return (item.hay || "").indexOf(n) !== -1;
+      });
+    }
+
+    fetch(root + "search-index.json")
+      .then(function (r) { return r.json(); })
+      .then(function (index) {
+        var q = (params.get("q") || "").trim();
+        if (input && q) input.value = q;
+        render(match(index, q), q);
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var next = (input.value || "").trim();
+          var url = new URL(window.location.href);
+          if (next) url.searchParams.set("q", next);
+          else url.searchParams.delete("q");
+          history.replaceState(null, "", url);
+          render(match(index, next), next);
+        });
+      })
+      .catch(function () {
+        out.innerHTML = "<p class='empty'>Search index is not available yet.</p>";
+      });
   }
 
-  fetch(root + "search-index.json")
-    .then(function (r) { return r.json(); })
-    .then(function (index) {
-      var q = (params.get("q") || "").trim();
-      if (input && q) input.value = q;
-      render(match(index, q), q);
-      form.addEventListener("submit", function (e) {
-        e.preventDefault();
-        var next = (input.value || "").trim();
-        var url = new URL(window.location.href);
-        if (next) url.searchParams.set("q", next);
-        else url.searchParams.delete("q");
-        history.replaceState(null, "", url);
-        render(match(index, next), next);
+  var chips = document.querySelectorAll("[data-wall]");
+  var groups = document.querySelectorAll(".wall-group");
+  var wallQ = document.getElementById("wall-q");
+  function applyWall() {
+    if (!groups.length) return;
+    var on = document.querySelector(".chip.is-on");
+    var gid = on ? on.getAttribute("data-wall") : "all";
+    var q = ((wallQ && wallQ.value) || "").trim().toLowerCase();
+    groups.forEach(function (g) {
+      var matchGroup = gid === "all" || g.getAttribute("data-group") === gid;
+      var rows = g.querySelectorAll("li[data-hay]");
+      var any = false;
+      rows.forEach(function (li) {
+        var hay = li.getAttribute("data-hay") || "";
+        var show = matchGroup && (!q || hay.indexOf(q) !== -1);
+        li.hidden = !show;
+        if (show) any = true;
       });
-    })
-    .catch(function () {
-      out.innerHTML = "<p class='empty'>Search index is not available yet.</p>";
+      g.hidden = !matchGroup || (q && !any);
     });
+  }
+  chips.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      chips.forEach(function (c) { c.classList.remove("is-on"); });
+      btn.classList.add("is-on");
+      applyWall();
+    });
+  });
+  if (wallQ) wallQ.addEventListener("input", applyWall);
+
+  var find = document.getElementById("find-name");
+  var cards = document.querySelectorAll(".homeowner-card");
+  var status = document.getElementById("find-status");
+  if (find && cards.length) {
+    function applyFind() {
+      var q = (find.value || "").trim().toLowerCase();
+      var tokens = q.split(/\s+/).filter(Boolean);
+      var n = 0;
+      cards.forEach(function (c) {
+        var hay = c.getAttribute("data-hay") || "";
+        var ok = !tokens.length || tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+        c.hidden = !ok;
+        if (ok) n++;
+      });
+      if (status) {
+        if (!tokens.length) status.textContent = "Type a name or street. " + cards.length + " recorded households on this list.";
+        else if (!n) status.textContent = "No match for “" + find.value + "”.";
+        else status.textContent = n + " match" + (n === 1 ? "" : "es") + ".";
+      }
+    }
+    find.addEventListener("input", applyFind);
+    applyFind();
+  }
 })();

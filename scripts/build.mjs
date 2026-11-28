@@ -17,6 +17,18 @@ try {
 } catch {
   documents = { docs: [] };
 }
+let wall = { groups: [], missing: [] };
+try {
+  wall = readJson("content/wall.json");
+} catch {
+  wall = { groups: [], missing: [] };
+}
+let homeownerList = { people: [] };
+try {
+  homeownerList = readJson("content/homeowners.json");
+} catch {
+  homeownerList = { people: [] };
+}
 
 function esc(s) {
   return String(s ?? "")
@@ -26,8 +38,22 @@ function esc(s) {
     .replace(/"/g, "&quot;");
 }
 
+const wallByKey = {};
+for (const g of wall.groups || []) {
+  for (const it of g.items || []) {
+    if (it.filename) wallByKey[it.filename] = it;
+    if (it.number) wallByKey[it.number] = it;
+  }
+}
+
 function docsFor(prefix) {
-  return (documents.docs || []).filter((d) => d.path.startsWith(prefix));
+  return (documents.docs || [])
+    .filter((d) => d.path.startsWith(prefix))
+    .map((d) => {
+      const m = d.filename && d.filename.match(/(20\d{2}-\d{4,6}|20\d{10,15})/);
+      const hit = wallByKey[d.filename] || (m && wallByKey[m[1]]);
+      return hit ? { ...d, label: hit.label } : d;
+    });
 }
 
 function docList(items, emptyText) {
@@ -42,6 +68,98 @@ function docList(items, emptyText) {
     </li>`
     )
     .join("")}</ul>`;
+}
+
+function wallList(items, root) {
+  if (!items.length) return `<p class="empty">No files in this shelf.</p>`;
+  return `<ul class="docs wall-docs">${items
+    .map((d) => {
+      const hay = [d.label, d.number, d.filename, d.grantor, d.grantee, d.legal, d.county]
+        .filter(Boolean)
+        .join(" ")
+        .toLowerCase();
+      const btn = d.href
+        ? `<a class="btn ghost" href="${esc(root)}${esc(d.href)}" download>Download</a>`
+        : `<span class="status">${esc(d.status || "PDF forthcoming")}</span>`;
+      const meta = [d.county, d.number].filter(Boolean).join(" · ");
+      return `<li data-hay="${esc(hay)}">
+      <div><strong>${esc(d.label)}</strong>${meta ? `<span class="meta">${esc(meta)}</span>` : ""}</div>
+      ${btn}
+    </li>`;
+    })
+    .join("")}</ul>`;
+}
+
+const WALL_CHIPS = {
+  "self-dealing": "36 self-deals",
+  "carolcorp-icm": "CarolCorp → ICM",
+  "icm-fblic": "ICM → FBLIC",
+  "fblic-releases": "FBLIC releases",
+  hoinvest400: "HOInvest400",
+  "carolcorp-fund1": "CarolCorp → Fund 1",
+  "double-selling": "Double-selling",
+  "triple-stacking": "Triple-stacking",
+  "name-swapping": "Name-swapping",
+  corrections: "Corrections",
+  "sn-self-dealing": "SN self-dealing",
+  notary: "Notary",
+  "sec-form-d": "Form D",
+  enterprise: "Enterprise"
+};
+
+function wallHtml(root) {
+  const groups = wall.groups || [];
+  const filters = `<div class="wall-bar">
+    <div class="wall-filters" role="toolbar" aria-label="Filter the wall">
+      <button type="button" class="chip is-on" data-wall="all">All <span class="n">${groups.reduce((n, g) => n + g.items.length, 0)}</span></button>
+      ${groups
+        .map(
+          (g) =>
+            `<button type="button" class="chip" data-wall="${esc(g.id)}">${esc(WALL_CHIPS[g.id] || g.title)} <span class="n">${g.items.length}</span></button>`
+        )
+        .join("")}
+    </div>
+    <form class="wall-search" role="search" onsubmit="return false">
+      <input type="search" id="wall-q" placeholder="Filter by instrument, name, or legal" aria-label="Filter this wall">
+    </form>
+  </div>`;
+  const body = groups
+    .map(
+      (g) => `<section class="wall-group" id="${esc(g.id)}" data-group="${esc(g.id)}">
+      <h2>${esc(g.title)} <span class="count">${g.items.length}</span></h2>
+      <p class="lede-inline">${esc(g.lede)}</p>
+      ${wallList(g.items, root)}
+    </section>`
+    )
+    .join("");
+  const missing = (wall.missing || []).length
+    ? `<section class="panel"><h2>Not in this backup</h2><ul>${(wall.missing || []).map((m) => `<li>${esc(m)}</li>`).join("")}</ul></section>`
+    : "";
+  return filters + body + missing;
+}
+
+function findNameHtml(root) {
+  const people = homeownerList.people || [];
+  const cards = people
+    .map((p) => {
+      const name = (p.names || []).join(" & ");
+      const docs = (p.docs || []).length
+        ? wallList(p.docs, root)
+        : `<p class="empty">No wall PDF is linked to this name yet.</p>`;
+      return `<article class="homeowner-card" data-hay="${esc(p.hay || "")}" id="${esc(p.id)}">
+      <h2>${esc(name)}</h2>
+      <p class="addr">${esc(p.address || "")}</p>
+      <p class="meta">${esc(p.county || "")} County${p.legal ? " · " + esc(p.legal) : ""}</p>
+      ${docs}
+    </article>`;
+    })
+    .join("");
+  return `<form class="find-form" role="search" onsubmit="return false">
+      <label for="find-name">Find your name or address</label>
+      <input id="find-name" type="search" placeholder="Name or street" autocomplete="off">
+    </form>
+    <p class="empty" id="find-status"></p>
+    <div id="find-results">${cards}</div>`;
 }
 
 function doorGrid(doors, root) {
@@ -134,6 +252,9 @@ const CAROL_DOORS = [
   { href: "scheme/", title: "Scheme map", summary: "The pipeline from CarolCorp / PMG LLC into PMG Fund 1 and the servicing mill." },
   { href: "players/", title: "Players", summary: "Every named person and entity with a role on the public record." },
   { href: "assignments/", title: "36 assignments", summary: "Dallas and Denton self-dealing assignments. One-click PDFs when loaded." },
+  { href: "icm/", title: "CarolCorp / ICM / FBLIC", summary: "CarolCorp to ICM and ICM to FBLIC on three properties." },
+  { href: "fblic-releases/", title: "FBLIC releases", summary: "Family Benefit Life Insurance Company releases on the three-county index." },
+  { href: "hoinvest400/", title: "HOInvest400", summary: "FBLIC transfers into HOInvest400 LLC." },
   { href: "sos/", title: "SOS filings", summary: "Texas Secretary of State records for each entity." },
   { href: "sec-form-d/", title: "SEC Form D", summary: "Fund I Form D / D/A: $0 sold, 0 investors, against assigned volume." },
   { href: "double-selling/", title: "Double-selling", summary: "Zamora, Angon, Fuentes — the same paper assigned more than once." },
@@ -160,6 +281,7 @@ const ROCKET_DOORS = [
 ];
 
 const HOME_DOORS = [
+  { href: "find-your-name/", title: "Find your name", summary: "Search by homeowner name or street. The same wall documents, filtered to your property." },
   { href: "check-title/", title: "Check your title", summary: "County clerk links and a plain-language search path." },
   { href: "defective-assignment/", title: "What a defective assignment looks like", summary: "How to read the face of a recorded assignment." },
   { href: "what-to-do/", title: "What to do", summary: "A step-by-step path. Not legal advice." },
@@ -209,10 +331,10 @@ pages.push({
     body: `${pageHeader("Public evidence archive", "FACTS MATTER", "Recorded instruments, court filings, and corporate records, organized by door. Click in. Read the file. Click back out.")}
     ${doorGrid(
       [
-        { href: "carolcorp/", title: "CarolCorp Enterprise", summary: "Scheme map, named players, 36 assignments, SOS, Form D, double-selling, triple-stacking, name-swapping." },
+        { href: "carolcorp/", title: "CarolCorp Enterprise", summary: "One wall: 36 self-deals, ICM, FBLIC, HOInvest400, double-selling, triple-stacking, Form D. Every document downloads in one click." },
         { href: "uwm/", title: "United Wholesale Mortgage", summary: "Ghost stamps, escrow, payment theft, manufactured defaults, blank Transfer of Lien, RCKT 2025-CES1." },
         { href: "rocket/", title: "Rocket Mortgage", summary: "Closing-file defects, constitutional claims, securitization without notice." },
-        { href: "homeowners/", title: "Homeowners", summary: "How to check a title, how to read a bad assignment, what to do, templates, AI prompts." },
+        { href: "homeowners/", title: "Homeowners", summary: "Find your name. Check a title. Read a defective assignment. Templates and AI prompts." },
         { href: "lawsuits/", title: "Filed lawsuits", summary: "Each case: number, court, status, next date, complaint PDF." },
         { href: "press/", title: "Press / Law Enforcement", summary: "One-page summaries. Evidence on request. Brad@salisroofing.com." }
       ],
@@ -234,10 +356,9 @@ add(
   "CarolCorp Enterprise",
   "carolcorp",
   [{ label: "CarolCorp Enterprise" }],
-  `${pageHeader("01", "CarolCorp Enterprise", "A recorded pipeline: CarolCorp and Private Mortgage Group, LLC assign into PMG Fund I, LLC. The same hand often signs both sides. Servicing and foreclosure shops sit downstream.")}
-  ${doorGrid(CAROL_DOORS, "")}
-  ${placeholderFolder("../", "carolcorp/", "Files in this door")}`,
-  "CarolCorp enterprise evidence: scheme, players, assignments, SOS, Form D."
+  `${pageHeader("01", "CarolCorp Enterprise", "Open the door. The wall is everything. Recorded assignments, releases, transfers, corrections, and the Form D. Each file downloads in one click. Same documents, two ways: this wall, or Find Your Name.")}
+  ${wallHtml("../")}`,
+  "CarolCorp evidence wall: 36 self-deals, ICM, FBLIC, HOInvest400, Form D."
 );
 
 add(
@@ -313,12 +434,42 @@ add(
 );
 
 add(
+  "carolcorp/icm/index.html",
+  "../../",
+  "CarolCorp / ICM / FBLIC",
+  "carolcorp",
+  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "ICM chain" }],
+  `${pageHeader("CarolCorp", "CarolCorp to ICM to FBLIC", "Seven recorded assignments on three properties: Church Road, Griffin Parc, Creeks Willow Bend.")}
+  ${placeholderFolder("../../", "carolcorp/icm/", "ICM chain PDFs")}`,
+  "CarolCorp to ICM and ICM to FBLIC assignments."
+);
+add(
+  "carolcorp/fblic-releases/index.html",
+  "../../",
+  "FBLIC releases",
+  "carolcorp",
+  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "FBLIC releases" }],
+  `${pageHeader("CarolCorp", "FBLIC releases", "Family Benefit Life Insurance Company releases on the Dallas, Collin, and Denton unique index.")}
+  ${placeholderFolder("../../", "carolcorp/fblic-releases/", "FBLIC release PDFs")}`,
+  "FBLIC releases."
+);
+add(
+  "carolcorp/hoinvest400/index.html",
+  "../../",
+  "HOInvest400",
+  "carolcorp",
+  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "HOInvest400" }],
+  `${pageHeader("CarolCorp", "HOInvest400 transfers", "FBLIC to HOInvest400 LLC on the Dallas index.")}
+  ${placeholderFolder("../../", "carolcorp/hoinvest400/", "HOInvest400 PDFs")}`,
+  "HOInvest400 transfers."
+);
+add(
   "carolcorp/sos/index.html",
   "../../",
   "SOS filings",
   "carolcorp",
   [{ href: "carolcorp/", label: "CarolCorp" }, { label: "SOS filings" }],
-  `${pageHeader("CarolCorp", "Texas Secretary of State filings", "Entity records for CarolCorp, Inc., Private Mortgage Group, LLC, PMG Fund I, LLC, and related names.")}
+  `${pageHeader("CarolCorp", "Texas Secretary of State filings", "Entity records for CarolCorp, Inc., Private Mortgage Group, LLC, PMG Fund I, LLC, PMG Fund Manager LLC, August REI, and HOInvest400. Those SOS PDFs are not in SYKES_ARSENAL_BACKUP.")}
   <p class="prose"><a href="https://www.sos.state.tx.us/corp/sosda/index.shtml">Texas SOSDirect</a></p>
   ${placeholderFolder("../../", "carolcorp/sos/", "SOS PDFs")}`,
   "Texas SOS filings for CarolCorp entities."
@@ -463,9 +614,20 @@ add(
   "Homeowners",
   "homeowners",
   [{ label: "Homeowners" }],
-  `${pageHeader("04", "Is your property in this pipeline?", "This page does not list households to contact. It shows how to pull your own recorded chain and how to read a defective assignment. Nothing here is legal advice.")}
+  `${pageHeader("04", "Is your property in this pipeline?", "Find your name. The documents that come up are the same public-record PDFs on the CarolCorp wall, filtered to your property. Nothing here is legal advice. This is not a solicitation.")}
   ${doorGrid(HOME_DOORS, "")}`,
-  "Homeowner guide to checking title and defective assignments."
+  "Find your name. Check title. Read a defective assignment."
+);
+
+add(
+  "homeowners/find-your-name/index.html",
+  "../../",
+  "Find your name",
+  "homeowners",
+  [{ href: "homeowners/", label: "Homeowners" }, { label: "Find your name" }],
+  `${pageHeader("Homeowners", "Find your name", homeownerList.note || "Search by homeowner name or street address. Matching files are the same PDFs as the CarolCorp wall.")}
+  ${findNameHtml("../../")}`,
+  "Search recorded PMG Fund 1 households by name or address."
 );
 
 add(
@@ -623,7 +785,7 @@ add(
   <section class="panel">
     <h2>CarolCorp in one page</h2>
     <div class="prose">
-      <p>Private Mortgage Group, LLC assigned recorded Texas paper into PMG Fund I, LLC. Carol L. Ussery appears on both sides of those assignments. Fund I’s SEC Form D still prints $0 sold and 0 investors. Downstream names include SN Servicing, substitute trustees, and HOInvest400. This site publishes 36 self-dealing assignments (Dallas 33, Denton 3), plus double-sale, triple-stack, and name-swap examples. The full county-instrument pull (1,727 recordings) and 268 foreclosure appointments are produced on request.</p>
+      <p>Private Mortgage Group, LLC assigned recorded Texas paper into PMG Fund I, LLC. Carol L. Ussery appears on both sides of those assignments. Fund I’s SEC Form D still prints $0 sold and 0 investors. Downstream names include SN Servicing, substitute trustees, and HOInvest400. The CarolCorp door is one wall: 36 self-dealing assignments (Dallas 33, Denton 3), CarolCorp-to-ICM, ICM-to-FBLIC, FBLIC releases, HOInvest400 transfers, double-sale, triple-stack, name-swap, and recorded corrections. The full county-instrument pull (1,727 recordings) and 268 foreclosure appointments are produced on request.</p>
     </div>
   </section>
   <section class="panel">
@@ -713,7 +875,10 @@ function pushIdx(title, href, blurb, extra) {
   });
 }
 
-pushIdx("CarolCorp Enterprise", "./carolcorp/", "Scheme, players, assignments, SOS, Form D.", "ussery pmg fund duffy");
+pushIdx("CarolCorp Enterprise", "./carolcorp/", "Evidence wall: self-deals, ICM, FBLIC, HOInvest400, Form D.", "ussery pmg fund duffy icm fblic hoinvest400");
+for (const g of wall.groups || []) {
+  pushIdx(g.title, "./carolcorp/#" + g.id, g.lede, (g.items || []).map((i) => i.number).filter(Boolean).join(" "));
+}
 for (const d of CAROL_DOORS) {
   const extra =
     d.href === "players/"
@@ -735,7 +900,16 @@ pushIdx("United Wholesale Mortgage", "./uwm/", "First-lien evidence hub.", "ghos
 for (const d of UWM_DOORS) pushIdx(d.title, "./uwm/" + d.href, d.summary, "uwm");
 pushIdx("Rocket Mortgage", "./rocket/", "Second-lien evidence hub.", "rocket 3553072950");
 for (const d of ROCKET_DOORS) pushIdx(d.title, "./rocket/" + d.href, d.summary, "rocket");
-pushIdx("Homeowners", "./homeowners/", "Check title and read assignments.", "clerk dallas denton collin");
+pushIdx("Homeowners", "./homeowners/", "Find your name. Check title and read assignments.", "clerk dallas denton collin find your name");
+pushIdx("Find your name", "./homeowners/find-your-name/", "Search by homeowner name or street.", "homeowner address assignment");
+for (const p of homeownerList.people || []) {
+  pushIdx(
+    (p.names || []).join(" & "),
+    "./homeowners/find-your-name/#" + p.id,
+    p.address || "",
+    p.hay || ""
+  );
+}
 for (const d of HOME_DOORS) pushIdx(d.title, "./homeowners/" + d.href, d.summary, "homeowner title assignment");
 pushIdx("Press / Law Enforcement", "./press/", "One-page summaries.", site.contact);
 pushIdx("SOS filings", "./carolcorp/sos/", "Texas Secretary of State records.", "sosdirect carolcorp pmg");
