@@ -35,6 +35,12 @@ try {
 } catch {
   homeownerList = { people: [] };
 }
+let reels = {};
+try {
+  reels = readJson("content/reels.json");
+} catch {
+  reels = {};
+}
 
 function esc(s) {
   return String(s ?? "")
@@ -518,7 +524,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   </footer>
   ${extraScript || ""}
   <script src="${esc(root)}js/site.js"></script>
-  <script src="${esc(root)}js/pdf-viewer.js"></script>
+  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -596,6 +602,30 @@ function pageHeader(kicker, title, lede) {
     <p class="kicker">${esc(kicker)}</p>
     <h1>${esc(title)}</h1>
     <p class="lede">${esc(lede)}</p>
+  </section>`;
+}
+
+function reelHtml(id, root) {
+  const spec = reels[id];
+  if (!spec || !(spec.slides || []).length) return "";
+  const slides = spec.slides
+    .map((s, i) => {
+      const dims = s.w && s.h ? ` width="${s.w}" height="${s.h}"` : "";
+      const load = i === 0 ? ' fetchpriority="high"' : ' loading="lazy"';
+      const hidden = i === 0 ? "" : ' aria-hidden="true"';
+      return `<figure class="reel-slide${i === 0 ? " is-on" : ""}"${hidden}>
+        <img src="${esc(root)}${esc(s.src)}" alt="${esc(s.alt || s.caption || "")}"${dims}${load} decoding="async">
+        <figcaption>${esc(s.caption || "")}</figcaption>
+      </figure>`;
+    })
+    .join("");
+  return `<section class="reel" data-reel aria-label="${esc(spec.kicker || "Exhibit reel")}">
+    <p class="reel-kicker">${esc(spec.kicker || "Exhibit reel")}</p>
+    <div class="reel-projector">
+      <div class="reel-sprockets" aria-hidden="true"></div>
+      <div class="reel-viewport">${slides}</div>
+      <div class="reel-sprockets" aria-hidden="true"></div>
+    </div>
   </section>`;
 }
 
@@ -681,6 +711,7 @@ add(
   [{ label: "CarolCorp Enterprise" }],
   `${pageHeader("01", "CarolCorp Enterprise", "Open the door. Find your name inside the recorded paper. Your folder is the instruments on your property. The wall below is the whole operation. Then fight back.")}
   <p class="section-jump"><a href="#find-your-name">Find your name</a> · <a href="#evidence-wall">Evidence wall</a> · <a href="#fight-back">How to fight back</a></p>
+  ${reelHtml("carolcorp", "../")}
   <section class="find-block" id="find-your-name">
     <h2>Find your name</h2>
     <p class="lede-inline">${esc(homeownerList.note || "Search by homeowner name or street. Each result is a folder of the clerk-pulled instruments on that property — the same PDFs as the wall below.")} Copy the link on a result and send it. That URL opens this household’s folder with no search again.</p>
@@ -897,6 +928,7 @@ add(
   "uwm",
   [{ label: "United Wholesale Mortgage" }],
   `${pageHeader("02", "United Wholesale Mortgage", "Public-record exhibits on the first-lien file at 10018 Church Road, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
+  ${reelHtml("uwm", "../")}
   ${uwmJump(uwmWall.groups || [])}
   ${doorGrid(UWM_EVIDENCE_DOORS, "")}
   <section id="evidence-wall">
