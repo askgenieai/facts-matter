@@ -104,7 +104,15 @@ const WALL_CHIPS = {
   "sn-self-dealing": "SN self-dealing",
   notary: "Notary",
   "sec-form-d": "Form D",
-  enterprise: "Enterprise"
+  enterprise: "Enterprise",
+  exhibits: "Decoded exhibits",
+  "active-cases": "Active cases",
+  agency: "Agency filings",
+  prosecution: "Prosecution",
+  foreclosures: "Foreclosures",
+  "county-dallas": "Dallas index",
+  "county-collin": "Collin index",
+  "county-denton": "Denton index"
 };
 
 function wallHtml(root) {
