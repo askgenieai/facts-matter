@@ -1011,6 +1011,7 @@ function opsTeaserHtml(root) {
   return `<section class="ops-teaser" data-ops-floor="teaser" data-ops aria-label="Live operations">
     <div class="ops-teaser-head">
       <h2><span class="ops-live-dot" aria-hidden="true"></span>Operations — live</h2>
+      <p class="ops-teaser-cast" aria-hidden="true"><span>⌖ Hunter</span><span>✉ Recruiter</span><span>▣ Builder</span><span>⛨ Guard</span><span>◉ Intel</span><span>§ Legal</span><span>⏱ War</span></p>
       <p class="ops-mode" data-ops-mode>TELEMETRY + SCAN SIM</p>
     </div>
     <div class="ops-teaser-stats">
@@ -1030,6 +1031,22 @@ function opsTeaserHtml(root) {
   </section>`;
 }
 
+function opsCard(id, name, status, stage, metrics, extra) {
+  const hold = id === "recruiter" ? " is-hold" : "";
+  const statusAttr = id === "recruiter" ? " data-ops-armed" : "";
+  return `<article class="ops-card" data-panel="${id}">
+    <div class="ops-live-top">
+      <span class="ops-live-name"><span class="ops-live-dot${hold}" aria-hidden="true"></span>${name}</span>
+      <span class="ops-live-status"${statusAttr}>${status}</span>
+    </div>
+    ${stage}
+    <p class="ops-caption" data-ops-caption="${id}">SYNCING…</p>
+    <p class="ops-live-metrics">${metrics}</p>
+    ${extra || ""}
+    <ul class="ops-live-feed ops-live-feed-slim" data-ops-feed="${id}"></ul>
+  </article>`;
+}
+
 function opsFloorHtml(root) {
   const size = colonyPublic.colony || {};
   const hunter = colonyPublic.hunter || {};
@@ -1037,9 +1054,152 @@ function opsFloorHtml(root) {
   const guard = colonyPublic.guard || {};
   const docs = size.documents ?? 2127;
   const homes = size.homeowners ?? 35;
+  const wow = (size.wow && size.wow.documents) || 0;
   const monitors = (opsConfig.monitors || []).length;
   const statutes = (legalTeam.statutes || []).length || 4;
-  const shield = `<svg class="ops-shield" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V5l-8-3zm0 2.18 6 2.25v4.57c0 4.14-2.62 7.73-6 8.87-3.38-1.14-6-4.73-6-8.87V6.43l6-2.25z"/></svg>`;
+  const hunterStage = `<div class="ops-stage ops-stage-hunter" data-stage="hunter">
+      <svg viewBox="0 0 320 150" aria-hidden="true">
+        <g transform="translate(58,78)">
+          <circle class="ops-radar-glow" r="46"/>
+          <circle class="ops-radar-ring" r="42"/>
+          <circle class="ops-radar-ring" r="28"/>
+          <circle class="ops-radar-ring" r="14"/>
+          <g class="ops-radar-spin"><line class="ops-radar-sweep" x1="0" y1="0" x2="42" y2="0"/></g>
+          <circle class="ops-radar-hub" r="3.6"/>
+        </g>
+        <g class="ops-hunt-folder" transform="translate(248,98)">
+          <path d="M0 6 h20 l5 -6 h20 v30 H0 z" class="ops-folder-back"/>
+          <path d="M0 10 h45 v22 H0 z" class="ops-folder-front"/>
+        </g>
+      </svg>
+      <span class="ops-hunt-card" data-ops-card>CFPB</span>
+    </div>`;
+  const recruiterStage = `<div class="ops-stage ops-stage-recruiter" data-stage="recruiter">
+      <svg viewBox="0 0 320 150" aria-hidden="true">
+        <g class="ops-env">
+          <rect class="ops-env-body" x="106" y="44" width="108" height="62" rx="3"/>
+          <path class="ops-env-flap" d="M106 44 L160 82 L214 44"/>
+        </g>
+        <g class="ops-phone">
+          <circle cx="52" cy="78" r="20"/>
+          <rect x="44" y="68" width="16" height="22" rx="3"/>
+          <circle class="ops-phone-ring r1" cx="52" cy="78" r="26"/>
+          <circle class="ops-phone-ring r2" cx="52" cy="78" r="34"/>
+        </g>
+        <g class="ops-sms">
+          <rect x="28" y="54" width="78" height="40" rx="8"/>
+          <polygon points="48,94 56,94 50,106"/>
+        </g>
+        <g class="ops-hold-tray">
+          <rect x="232" y="108" width="72" height="24" rx="2"/>
+          <text x="268" y="124" text-anchor="middle">HOLD</text>
+        </g>
+      </svg>
+      <p class="ops-env-addr" data-ops-env-addr></p>
+      <p class="ops-rec-confirm" data-ops-rec-confirm></p>
+    </div>`;
+  const builderStage = `<div class="ops-stage ops-stage-builder" data-stage="builder">
+      <svg viewBox="0 0 320 150" aria-hidden="true">
+        <g class="ops-crane">
+          <rect x="18" y="118" width="36" height="8"/>
+          <rect x="32" y="38" width="6" height="80"/>
+          <rect class="ops-crane-arm" x="32" y="38" width="78" height="5"/>
+          <line class="ops-crane-cable" x1="104" y1="43" x2="104" y2="78"/>
+          <rect class="ops-hook" x="98" y="78" width="12" height="8"/>
+        </g>
+        <g class="ops-loupe">
+          <circle cx="132" cy="72" r="16"/>
+          <line x1="144" y1="84" x2="158" y2="98"/>
+        </g>
+        <rect class="ops-fly-doc" x="70" y="62" width="28" height="36" rx="1"/>
+        <g data-ops-wall-bricks></g>
+        <rect class="ops-bin" x="286" y="112" width="22" height="22" rx="1"/>
+        <text x="297" y="126" text-anchor="middle" class="ops-bin-x">✕</text>
+      </svg>
+      <p class="ops-stamp" data-ops-stamp>VERIFIED ✓</p>
+      <p class="ops-builder-doc" data-ops-builder-doc></p>
+    </div>`;
+  const guardStage = `<div class="ops-stage ops-stage-guard" data-stage="guard">
+      <svg viewBox="0 0 320 150" aria-hidden="true">
+        <g data-ops-mini-wall>
+          <rect x="40" y="118" width="240" height="10"/>
+          <rect x="48" y="110" width="18" height="8"/><rect x="68" y="110" width="18" height="8"/><rect x="88" y="110" width="18" height="8"/><rect x="108" y="110" width="18" height="8"/><rect x="128" y="110" width="18" height="8"/><rect x="148" y="110" width="18" height="8"/><rect x="168" y="110" width="18" height="8"/><rect x="188" y="110" width="18" height="8"/><rect x="208" y="110" width="18" height="8"/><rect x="228" y="110" width="18" height="8"/>
+        </g>
+        <g class="ops-dog">
+          <path class="ops-dog-tail" d="M214 96 Q236 82 228 66"/>
+          <ellipse class="ops-dog-body" cx="176" cy="100" rx="38" ry="20"/>
+          <circle class="ops-dog-head" cx="142" cy="74" r="22"/>
+          <ellipse class="ops-dog-snout" cx="126" cy="82" rx="12" ry="8"/>
+          <polygon class="ops-dog-ear left" points="132,58 136,36 150,62"/>
+          <polygon class="ops-dog-ear right" points="152,56 168,34 172,64"/>
+          <g class="ops-dog-eyes">
+            <circle cx="136" cy="72" r="4.2"/>
+            <circle cx="150" cy="70" r="4.2"/>
+            <circle class="ops-dog-pupil" cx="137" cy="72" r="1.6"/>
+            <circle class="ops-dog-pupil p2" cx="151" cy="70" r="1.6"/>
+          </g>
+        </g>
+        <path class="ops-shield-mini" d="M268 48 l16 6 v14 c0 12 -7 20 -16 24 c-9 -4 -16 -12 -16 -24 V54 z"/>
+      </svg>
+      <p class="ops-bubble" data-ops-bubble>Shield holding</p>
+    </div>`;
+  const intelStage = `<div class="ops-stage ops-stage-intel" data-stage="intel">
+      <svg viewBox="0 0 320 150" aria-hidden="true">
+        <g class="ops-dish" transform="translate(160,70)">
+          <ellipse rx="36" ry="14"/>
+          <line x1="0" y1="0" x2="0" y2="-28"/>
+          <circle cy="-28" r="4"/>
+        </g>
+        <g class="ops-eye" transform="translate(160,70)">
+          <ellipse rx="26" ry="14"/>
+          <circle class="ops-iris" r="8"/>
+          <circle class="ops-pupil" r="3.2"/>
+        </g>
+      </svg>
+      <div class="ops-screens">
+        <div class="ops-screen" data-screen="0">privatemortgagegroup.com</div>
+        <div class="ops-screen" data-screen="1">NMLS 244917</div>
+        <div class="ops-screen" data-screen="2">PACER NDTX</div>
+        <div class="ops-screen" data-screen="3">Dallas clerk</div>
+      </div>
+    </div>`;
+  const legalStage = `<div class="ops-stage ops-stage-legal" data-stage="legal">
+      <svg viewBox="0 0 320 150" aria-hidden="true">
+        <rect class="ops-desk" x="70" y="96" width="180" height="14" rx="1"/>
+        <g class="ops-gavel">
+          <rect x="88" y="70" width="28" height="10" rx="1"/>
+          <rect x="98" y="80" width="6" height="16"/>
+        </g>
+        <rect class="ops-page" x="130" y="48" width="72" height="48"/>
+        <g class="ops-outbox">
+          <rect x="232" y="78" width="58" height="28" rx="2"/>
+          <text x="261" y="96" text-anchor="middle">READY</text>
+        </g>
+        <g data-ops-shelf></g>
+        <line x1="16" y1="120" x2="92" y2="120"/>
+      </svg>
+      <pre class="ops-type" data-ops-type></pre>
+    </div>`;
+  const warStage = `<div class="ops-stage ops-stage-war" data-stage="war">
+      <p class="ops-live-clock" data-ops-countdown>00:00:00</p>
+      <p class="ops-next">NEXT <strong data-ops-next>—</strong></p>
+      <svg viewBox="0 0 320 72" class="ops-launch-svg" aria-hidden="true">
+        <g class="ops-missile">
+          <polygon points="160,8 150,40 170,40"/>
+          <rect x="154" y="40" width="12" height="14"/>
+          <polygon class="ops-flame" points="154,54 160,70 166,54"/>
+        </g>
+        <g class="ops-burst">
+          <circle cx="160" cy="36" r="6"/>
+          <circle cx="160" cy="36" r="16"/>
+        </g>
+      </svg>
+      <p class="ops-launch-banner" data-ops-launch-banner></p>
+    </div>`;
+  const mapStage = `<div class="ops-stage ops-stage-map">
+      <svg viewBox="0 0 400 340" class="ops-map-svg" data-ops-map aria-label="DFW metro map of 35 public properties"></svg>
+    </div>`;
+
   return `<section class="ops-floor" data-ops-floor="full" data-ops aria-label="Live operations">
     <header class="ops-hero">
       <div>
@@ -1057,71 +1217,74 @@ function opsFloorHtml(root) {
       ${opsStat("Downloads", "not counted", "data-ops-downloads")}
       ${opsStat("Uptime", "—", "data-ops-uptime")}
     </div>
-    <div class="ops-live-grid">
-      <article class="ops-live-panel" data-panel="hunter">
+    <div class="ops-mission">
+      ${opsCard(
+        "hunter",
+        "The Hunter",
+        "SCANNING",
+        hunterStage,
+        `Leads this week: <strong data-ops-leads>${esc(String(hunter.leads_found_week || 0))}</strong> · Contactable: <strong data-ops-contactable>${esc(String(hunter.contactable_leads || 0))}</strong>`
+      )}
+      <article class="ops-card ops-card-war" data-panel="war">
         <div class="ops-live-top">
-          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>Hunter</span>
-          <span class="ops-live-status">ACTIVE</span>
-        </div>
-        <p class="ops-live-metrics">Leads this week: <strong data-ops-leads>${esc(String(hunter.leads_found_week || 0))}</strong> · Contactable: <strong data-ops-contactable>${esc(String(hunter.contactable_leads || 0))}</strong></p>
-        <ul class="ops-live-feed" data-ops-feed="hunter"><li class="ops-live-line is-now"><time>SYNC</time><span>Hunter coming online…</span></li></ul>
-      </article>
-      <article class="ops-live-panel" data-panel="recruiter">
-        <div class="ops-live-top">
-          <span class="ops-live-name"><span class="ops-live-dot is-hold" aria-hidden="true"></span>Recruiter</span>
-          <span class="ops-live-status" data-ops-armed>${rec.send_armed ? "ARMED" : "NOT ARMED"}</span>
-        </div>
-        <p class="ops-live-metrics">Homeowners contacted: <strong data-ops-contacted>${esc(String(rec.household_sent || 0))} of ${esc(String(rec.household_queued || homes))}</strong> · Response rate: <strong data-ops-response>—</strong></p>
-        <ul class="ops-live-feed" data-ops-feed="recruiter"><li class="ops-live-line is-hold is-now"><time>HOLD</time><span>Mailbox not armed. Composing against the 35 public households.</span></li></ul>
-      </article>
-      <article class="ops-live-panel" data-panel="intel">
-        <div class="ops-live-top">
-          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>Intelligence</span>
-          <span class="ops-live-status">MONITORING</span>
-        </div>
-        <p class="ops-live-metrics">Sources monitored: <strong data-ops-sources>${esc(String(monitors))}</strong> · Findings: <strong data-ops-intel-findings>${esc(String(intelFeed.new_findings || 0))}</strong></p>
-        <div data-ops-alerts></div>
-        <ul class="ops-live-feed" data-ops-feed="intel"><li class="ops-live-line is-now"><time>SYNC</time><span>Watch list loading…</span></li></ul>
-      </article>
-      <article class="ops-live-panel" data-panel="war">
-        <div class="ops-live-top">
-          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>War Room</span>
+          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>The War Room</span>
           <span class="ops-live-status">CLOCK LIVE</span>
         </div>
-        <p class="ops-live-clock" data-ops-countdown>00:00:00</p>
+        ${warStage}
         <p class="ops-live-tier" data-ops-tier>WEEK 1: HOMEOWNERS</p>
         <p class="ops-live-pace" data-ops-pace>${esc(warState.pace_label || "One notice every 6–8 hours")}</p>
         <p class="ops-live-quiet">Next five in queue</p>
         <ol class="ops-live-queue" data-ops-queue><li>Loading queue…</li></ol>
-        <p class="ops-live-quiet">Activity log</p>
-        <ul class="ops-live-log" data-ops-war-log></ul>
-        <p class="ops-live-quiet">Preparing</p>
-        <ul class="ops-live-feed" data-ops-feed="war"></ul>
+        <div class="ops-ticker" aria-hidden="true"><div class="ops-ticker-track" data-ops-ticker></div></div>
+        <ul class="ops-live-log" data-ops-war-log hidden></ul>
+        <ul class="ops-live-feed ops-live-feed-slim" data-ops-feed="war"></ul>
       </article>
-      <article class="ops-live-panel" data-panel="guard">
+      ${opsCard(
+        "intel",
+        "The Intelligence Agent",
+        "MONITORING",
+        intelStage,
+        `Sources: <strong data-ops-sources>${esc(String(monitors))}</strong> · Last scan: <strong data-ops-last-scan>—</strong> · Changes this week: <strong data-ops-intel-findings>${esc(String(intelFeed.new_findings || 0))}</strong>`,
+        `<div data-ops-alerts></div>`
+      )}
+      ${opsCard(
+        "recruiter",
+        "The Recruiter",
+        rec.send_armed ? "ARMED" : "NOT ARMED",
+        recruiterStage,
+        `Contacted: <strong data-ops-contacted>${esc(String(rec.household_sent || 0))} of ${esc(String(rec.household_queued || homes))}</strong> · Delivered: <strong data-ops-delivered>0</strong> · Response: <strong data-ops-response>—</strong>`
+      )}
+      <article class="ops-card" data-panel="map">
         <div class="ops-live-top">
-          <span class="ops-live-name">${shield} Guard Dog</span>
-          <span class="ops-live-status">DEFENDING</span>
+          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>The Map</span>
+          <span class="ops-live-status">35 PROPERTIES</span>
         </div>
-        <p class="ops-live-metrics">Defending <strong data-ops-defending>${esc(Number(docs).toLocaleString())}</strong> documents · Active challenges: <strong data-ops-challenges>${esc(String(guard.challenges || 0))}</strong></p>
-        <p class="ops-live-quiet">Last challenge rebutted: <strong data-ops-last-challenge>none on the record</strong> · Rebutted: <strong data-ops-rebutted>${esc(String(guard.rebutted || 0))}</strong></p>
-        <div data-ops-exchange></div>
-        <ul class="ops-live-feed" data-ops-feed="guard"><li class="ops-live-line is-now"><time>SYNC</time><span>Shield holding.</span></li></ul>
+        ${mapStage}
+        <p class="ops-caption" data-ops-caption="map">DFW metro — 35 public properties on the wall</p>
+        <p class="ops-map-legend"><span class="lg lg-idle">not contacted</span><span class="lg lg-wait">contacted</span><span class="lg lg-go">engaged</span><span class="lg lg-hot">active</span></p>
       </article>
-      <article class="ops-live-panel" data-panel="legal">
-        <div class="ops-live-top">
-          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>Legal Team</span>
-          <span class="ops-live-status">ON DESK</span>
-        </div>
-        <div class="ops-live-legal">
-          ${opsStat("Complaint drafts today", "0", "data-ops-drafts")}
-          ${opsStat("Lien-release letters ready", homes, "data-ops-letters")}
-          ${opsStat("Quiet-title facts mapped", homes, "data-ops-quiet")}
-          ${opsStat("Consultations", "standing by", "data-ops-consults")}
-          ${opsStat("Statutes on desk", statutes, "data-ops-statutes")}
-        </div>
-        <ul class="ops-live-feed" data-ops-feed="legal"><li class="ops-live-line is-now"><time>SYNC</time><span>Specialists reading the wall…</span></li></ul>
-      </article>
+      ${opsCard(
+        "builder",
+        "The Builder",
+        "VERIFYING",
+        builderStage,
+        `Wall size: <strong data-ops-wall>${esc(Number(docs).toLocaleString())}</strong> · Added today: <strong data-ops-added>${esc(String(wow))}</strong> · Rejected: <strong data-ops-rejected>0</strong>`
+      )}
+      ${opsCard(
+        "guard",
+        "The Guard Dog",
+        "DEFENDING",
+        guardStage,
+        `Defending <strong data-ops-defending>${esc(Number(docs).toLocaleString())}</strong> · Active challenges: <strong data-ops-challenges>${esc(String(guard.challenges || 0))}</strong> · Defeated: <strong data-ops-rebutted>${esc(String(guard.rebutted || 0))}</strong> · Avg response: <strong data-ops-avg-response>—</strong>`,
+        `<div data-ops-exchange></div>`
+      )}
+      ${opsCard(
+        "legal",
+        "The Legal Team",
+        "ON DESK",
+        legalStage,
+        `Drafted today: <strong data-ops-drafts>0</strong> · Letters ready: <strong data-ops-letters>${esc(String(homes))}</strong> · Quiet-title maps: <strong data-ops-quiet>${esc(String(homes))}</strong> · Statutes: <strong data-ops-statutes>${esc(String(statutes))}</strong>`
+      )}
     </div>
     <p class="ops-floor-note">${esc(opsConfig.disclaimer || site.disclaimer_ops || "")} <a href="${esc(root)}colony/">Colony</a> · <a href="${esc(root)}war-room/">War Room</a> · <a href="${esc(root)}intelligence/">Intel</a> · <a href="${esc(root)}legal/">Legal Team</a> · <a href="${esc(root)}challenge/">Challenge</a></p>
   </section>`;
@@ -1341,16 +1504,64 @@ function articleBodyHtml(a) {
 
 function writeOpsSeed() {
   const streetOf = (address) => String(address || "").split(",")[0].trim();
+  const CITY_LL = {
+    Dallas: [32.7767, -96.797],
+    Garland: [32.9126, -96.6389],
+    Mesquite: [32.7668, -96.5992],
+    Lancaster: [32.5921, -96.7561],
+    "Farmers Branch": [32.9266, -96.8961],
+    Irving: [32.814, -96.9489],
+    "Grand Prairie": [32.746, -96.9978],
+    "Balch Springs": [32.7287, -96.6228],
+    Seagoville: [32.6396, -96.5383],
+    "Cedar Hill": [32.5885, -96.9561],
+    Carrollton: [32.9756, -96.8897],
+    Sanger: [33.3632, -97.1739],
+    Justin: [33.0848, -97.2961]
+  };
+  const LAT_N = 33.42;
+  const LAT_S = 32.48;
+  const LON_W = -97.38;
+  const LON_E = -96.48;
+  const hash32 = (s) => {
+    let h = 2166136261;
+    for (const c of String(s)) {
+      h ^= c.charCodeAt(0);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  };
+  const mapPoint = (id, city) => {
+    const key = String(city || "Dallas").split("/")[0].trim();
+    const ll = CITY_LL[key] || CITY_LL.Dallas;
+    const h = hash32(id);
+    const jx = ((h % 21) - 10) * 0.55;
+    const jy = (((h >>> 8) % 21) - 10) * 0.45;
+    let x = ((ll[1] - LON_W) / (LON_E - LON_W)) * 100 + jx;
+    let y = ((LAT_N - ll[0]) / (LAT_N - LAT_S)) * 100 + jy;
+    x = Math.max(4, Math.min(96, x));
+    y = Math.max(6, Math.min(94, y));
+    return { lat: ll[0], lng: ll[1], x: Math.round(x * 10) / 10, y: Math.round(y * 10) / 10 };
+  };
   const people = homeownerList.people || [];
-  const households = people.map((p) => ({
-    id: p.id,
-    name: (p.names || [])[0] || p.id,
-    street: streetOf(p.address),
-    city: String(p.city || "").split("(")[0].trim(),
-    county: p.county || "",
-    instrument: (p.instruments || [])[0] || "",
-    legal: p.legal || ""
-  }));
+  const households = people.map((p) => {
+    const city = String(p.city || "").split("(")[0].trim();
+    const pt = mapPoint(p.id, city);
+    return {
+      id: p.id,
+      name: (p.names || [])[0] || p.id,
+      street: streetOf(p.address),
+      city,
+      county: p.county || "",
+      instrument: (p.instruments || [])[0] || "",
+      legal: p.legal || "",
+      status: "NOT_REACHED",
+      lat: pt.lat,
+      lng: pt.lng,
+      x: pt.x,
+      y: pt.y
+    };
+  });
   const entities = (players.people || []).map((p) => ({ name: p.name, role: p.role }));
   let contacts = { contacts: [] };
   try {
@@ -1401,7 +1612,12 @@ function writeOpsSeed() {
     instruments,
     statutes,
     queries: intelFeed.queries || [],
-    monitors: opsConfig.monitors || []
+    monitors: opsConfig.monitors || [],
+    patterns: [
+      { id: "name-swap", label: "Name-swap", ids: ["faustino-canales-aguilera", "kelvin-oneal-carcamo-canales"] },
+      { id: "double-sell", label: "Double-sell", ids: ["miguel-flores-zamora", "antonio-pena-angon", "yovana-y-carrillo-fuentes"] },
+      { id: "triple-stack", label: "Triple-stack", ids: ["jose-luis-vallejo-canar"] }
+    ]
   };
   const dir = path.join(ROOT, "data", "ops");
   fs.mkdirSync(dir, { recursive: true });
@@ -1616,7 +1832,7 @@ pages.push({
     <p class="dept-kicker">Operations + five departments + the Colony</p>
     ${doorGrid(
       [
-        { href: "ops/", title: "Operations", summary: "Live command center. Hunter, Recruiter, War Room, Intelligence, Guard Dog, Legal Team. The machine is running." },
+        { href: "ops/", title: "Operations", summary: "Animated command center. Six AI agents, a War Room clock, and a DFW map working the public record." },
         { href: "carolcorp/", title: "The Evidence Room", summary: "Find your name. 2,127 documents, 22 shelves. Recorded instruments, court filings, and government databases. Already live. Unchanged." },
         { href: "legal/", title: "The Legal Team", summary: "Five specialists. One mission. Your title. Ask what is wrong, file a complaint, demand a release, or map the next step." },
         { href: "war-room/", title: "The War Room", summary: "Countdown, queue, escalation weeks, activity log. Automated public-record notices." },
@@ -1637,7 +1853,7 @@ pages.push({
     <section class="panel">
       <h2>How this archive works</h2>
       <div class="prose">
-        <p>CarolCorp is the Evidence Room: a homeowner walks in, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. Operations is the live floor — Hunter, Recruiter, War Room, Intelligence, Guard Dog, Legal Team — on one screen. The Legal Team reads that wall with you. The War Room clocks the notices. Intelligence watches for new paper. The Colony hunts, recruits, and verifies. The Challenge is public. Know Your Rights is the plain-English map.</p>
+        <p>CarolCorp is the Evidence Room: a homeowner walks in, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. Operations is the live floor — animated agents, a War Room clock, and a DFW map. The Legal Team reads that wall with you. The War Room clocks the notices. Intelligence watches for new paper. The Colony hunts, recruits, and verifies. The Challenge is public. Know Your Rights is the plain-English map.</p>
         <p>UWM is open. Rocket, Lawsuits, and Press / Law Enforcement stay locked until those files are published. Documents open on this page once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
       </div>
     </section>`
@@ -2149,7 +2365,7 @@ pages.push({
   html: layout({
     root: "../",
     title: "Operations",
-    description: "Live Facts Matter command center — Hunter, Recruiter, War Room, Intelligence, Guard Dog, Legal Team.",
+    description: "Animated Facts Matter command center — Hunter, Recruiter, Builder, Guard Dog, Intelligence, Legal Team, War Room clock, DFW map.",
     current: "ops",
     extraHead: '<meta name="theme-color" content="#07090b">',
     crumb: crumb("../", [{ label: "Operations" }]),
@@ -2389,7 +2605,7 @@ for (const d of HOME_DOORS) {
   pushIdx(d.title, "./homeowners/" + d.href, d.summary, "homeowner title assignment");
 }
 pushIdx("Press / Law Enforcement", "./press/", "One-page summaries.", site.contact);
-pushIdx("Operations", "./ops/", "Live command center. Hunter, Recruiter, War Room, Intelligence, Guard Dog, Legal Team.", "ops live activity colony hunter recruiter war room");
+pushIdx("Operations", "./ops/", "Animated command center. Hunter, Recruiter, Builder, Guard Dog, Intelligence, Legal Team, War Room, DFW map.", "ops live activity colony hunter recruiter builder guard dog war room map");
 pushIdx("Legal Team", "./legal/", "Five specialists. One mission. Your title.", "analyst complaint drafter letter writer advisor investigator 343.108");
 pushIdx("War Room", "./war-room/", "Countdown, queue, escalation, activity log.", "drip homeowners fbi sec irs collin da nmls");
 pushIdx("Intelligence", "./intelligence/", "Scheduled scans of news, Wayback, and dockets.", "carolcorp pmg ussery fblic hoinvest400 wayback");

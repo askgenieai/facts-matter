@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Operations — FACTS MATTER</title>
-  <meta name="description" content="Live Facts Matter command center — Hunter, Recruiter, War Room, Intelligence, Guard Dog, Legal Team.">
+  <meta name="description" content="Animated Facts Matter command center — Hunter, Recruiter, Builder, Guard Dog, Intelligence, Legal Team, War Room clock, DFW map.">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#ffffff">
   <link rel="stylesheet" href="../css/site.css">
@@ -40,7 +40,7 @@
       <div>
         <p class="ops-kicker">Command center</p>
         <h1>Operations</h1>
-        <p>Hunter, Recruiter, War Room, Intelligence, Guard Dog, and Legal Team on one floor. Counts are telemetry. Scan and compose lines use names, streets, instruments, and agencies already on this site. Send stays off until the mailbox is armed.</p>
+        <p>Animated command center. Hunter, Recruiter, Builder, Guard Dog, Intelligence, and Legal Team work the public record around a live War Room clock and a DFW map. Counts are telemetry. Scan and compose lines use names, streets, instruments, and agencies already on this site. Send stays off until the mailbox is armed.</p>
       </div>
       <p class="ops-mode" data-ops-mode>TELEMETRY + SCAN SIM</p>
     </header>
@@ -52,73 +52,232 @@
       <p class="ops-stat"><span>Downloads</span><strong data-ops-downloads>not counted</strong></p>
       <p class="ops-stat"><span>Uptime</span><strong data-ops-uptime>—</strong></p>
     </div>
-    <div class="ops-live-grid">
-      <article class="ops-live-panel" data-panel="hunter">
+    <div class="ops-mission">
+      <article class="ops-card" data-panel="hunter">
+    <div class="ops-live-top">
+      <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>The Hunter</span>
+      <span class="ops-live-status">SCANNING</span>
+    </div>
+    <div class="ops-stage ops-stage-hunter" data-stage="hunter">
+      <svg viewBox="0 0 320 150" aria-hidden="true">
+        <g transform="translate(58,78)">
+          <circle class="ops-radar-glow" r="46"/>
+          <circle class="ops-radar-ring" r="42"/>
+          <circle class="ops-radar-ring" r="28"/>
+          <circle class="ops-radar-ring" r="14"/>
+          <g class="ops-radar-spin"><line class="ops-radar-sweep" x1="0" y1="0" x2="42" y2="0"/></g>
+          <circle class="ops-radar-hub" r="3.6"/>
+        </g>
+        <g class="ops-hunt-folder" transform="translate(248,98)">
+          <path d="M0 6 h20 l5 -6 h20 v30 H0 z" class="ops-folder-back"/>
+          <path d="M0 10 h45 v22 H0 z" class="ops-folder-front"/>
+        </g>
+      </svg>
+      <span class="ops-hunt-card" data-ops-card>CFPB</span>
+    </div>
+    <p class="ops-caption" data-ops-caption="hunter">SYNCING…</p>
+    <p class="ops-live-metrics">Leads this week: <strong data-ops-leads>27</strong> · Contactable: <strong data-ops-contactable>0</strong></p>
+    
+    <ul class="ops-live-feed ops-live-feed-slim" data-ops-feed="hunter"></ul>
+  </article>
+      <article class="ops-card ops-card-war" data-panel="war">
         <div class="ops-live-top">
-          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>Hunter</span>
-          <span class="ops-live-status">ACTIVE</span>
-        </div>
-        <p class="ops-live-metrics">Leads this week: <strong data-ops-leads>27</strong> · Contactable: <strong data-ops-contactable>0</strong></p>
-        <ul class="ops-live-feed" data-ops-feed="hunter"><li class="ops-live-line is-now"><time>SYNC</time><span>Hunter coming online…</span></li></ul>
-      </article>
-      <article class="ops-live-panel" data-panel="recruiter">
-        <div class="ops-live-top">
-          <span class="ops-live-name"><span class="ops-live-dot is-hold" aria-hidden="true"></span>Recruiter</span>
-          <span class="ops-live-status" data-ops-armed>NOT ARMED</span>
-        </div>
-        <p class="ops-live-metrics">Homeowners contacted: <strong data-ops-contacted>0 of 35</strong> · Response rate: <strong data-ops-response>—</strong></p>
-        <ul class="ops-live-feed" data-ops-feed="recruiter"><li class="ops-live-line is-hold is-now"><time>HOLD</time><span>Mailbox not armed. Composing against the 35 public households.</span></li></ul>
-      </article>
-      <article class="ops-live-panel" data-panel="intel">
-        <div class="ops-live-top">
-          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>Intelligence</span>
-          <span class="ops-live-status">MONITORING</span>
-        </div>
-        <p class="ops-live-metrics">Sources monitored: <strong data-ops-sources>47</strong> · Findings: <strong data-ops-intel-findings>5</strong></p>
-        <div data-ops-alerts></div>
-        <ul class="ops-live-feed" data-ops-feed="intel"><li class="ops-live-line is-now"><time>SYNC</time><span>Watch list loading…</span></li></ul>
-      </article>
-      <article class="ops-live-panel" data-panel="war">
-        <div class="ops-live-top">
-          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>War Room</span>
+          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>The War Room</span>
           <span class="ops-live-status">CLOCK LIVE</span>
         </div>
-        <p class="ops-live-clock" data-ops-countdown>00:00:00</p>
+        <div class="ops-stage ops-stage-war" data-stage="war">
+      <p class="ops-live-clock" data-ops-countdown>00:00:00</p>
+      <p class="ops-next">NEXT <strong data-ops-next>—</strong></p>
+      <svg viewBox="0 0 320 72" class="ops-launch-svg" aria-hidden="true">
+        <g class="ops-missile">
+          <polygon points="160,8 150,40 170,40"/>
+          <rect x="154" y="40" width="12" height="14"/>
+          <polygon class="ops-flame" points="154,54 160,70 166,54"/>
+        </g>
+        <g class="ops-burst">
+          <circle cx="160" cy="36" r="6"/>
+          <circle cx="160" cy="36" r="16"/>
+        </g>
+      </svg>
+      <p class="ops-launch-banner" data-ops-launch-banner></p>
+    </div>
         <p class="ops-live-tier" data-ops-tier>WEEK 1: HOMEOWNERS</p>
         <p class="ops-live-pace" data-ops-pace>One notice every 6–8 hours</p>
         <p class="ops-live-quiet">Next five in queue</p>
         <ol class="ops-live-queue" data-ops-queue><li>Loading queue…</li></ol>
-        <p class="ops-live-quiet">Activity log</p>
-        <ul class="ops-live-log" data-ops-war-log></ul>
-        <p class="ops-live-quiet">Preparing</p>
-        <ul class="ops-live-feed" data-ops-feed="war"></ul>
+        <div class="ops-ticker" aria-hidden="true"><div class="ops-ticker-track" data-ops-ticker></div></div>
+        <ul class="ops-live-log" data-ops-war-log hidden></ul>
+        <ul class="ops-live-feed ops-live-feed-slim" data-ops-feed="war"></ul>
       </article>
-      <article class="ops-live-panel" data-panel="guard">
-        <div class="ops-live-top">
-          <span class="ops-live-name"><svg class="ops-shield" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V5l-8-3zm0 2.18 6 2.25v4.57c0 4.14-2.62 7.73-6 8.87-3.38-1.14-6-4.73-6-8.87V6.43l6-2.25z"/></svg> Guard Dog</span>
-          <span class="ops-live-status">DEFENDING</span>
-        </div>
-        <p class="ops-live-metrics">Defending <strong data-ops-defending>2,127</strong> documents · Active challenges: <strong data-ops-challenges>0</strong></p>
-        <p class="ops-live-quiet">Last challenge rebutted: <strong data-ops-last-challenge>none on the record</strong> · Rebutted: <strong data-ops-rebutted>0</strong></p>
-        <div data-ops-exchange></div>
-        <ul class="ops-live-feed" data-ops-feed="guard"><li class="ops-live-line is-now"><time>SYNC</time><span>Shield holding.</span></li></ul>
-      </article>
-      <article class="ops-live-panel" data-panel="legal">
-        <div class="ops-live-top">
-          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>Legal Team</span>
-          <span class="ops-live-status">ON DESK</span>
-        </div>
-        <div class="ops-live-legal">
-          <p class="ops-stat"><span>Complaint drafts today</span><strong data-ops-drafts>0</strong></p>
-          <p class="ops-stat"><span>Lien-release letters ready</span><strong data-ops-letters>35</strong></p>
-          <p class="ops-stat"><span>Quiet-title facts mapped</span><strong data-ops-quiet>35</strong></p>
-          <p class="ops-stat"><span>Consultations</span><strong data-ops-consults>standing by</strong></p>
-          <p class="ops-stat"><span>Statutes on desk</span><strong data-ops-statutes>4</strong></p>
-        </div>
-        <ul class="ops-live-feed" data-ops-feed="legal"><li class="ops-live-line is-now"><time>SYNC</time><span>Specialists reading the wall…</span></li></ul>
-      </article>
+      <article class="ops-card" data-panel="intel">
+    <div class="ops-live-top">
+      <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>The Intelligence Agent</span>
+      <span class="ops-live-status">MONITORING</span>
     </div>
-    <p class="ops-floor-note">This floor shows the Colony, War Room, Intelligence, Guard Dog, and Legal Team working the public record. Counters come from telemetry files on this site. Scan and compose lines are drawn from recorded homeowners, entities, instruments, and published agency desks already published here. No live send runs until a Facts Matter mailbox is armed. Nothing here is legal advice. <a href="../colony/">Colony</a> · <a href="../war-room/">War Room</a> · <a href="../intelligence/">Intel</a> · <a href="../legal/">Legal Team</a> · <a href="../challenge/">Challenge</a></p>
+    <div class="ops-stage ops-stage-intel" data-stage="intel">
+      <svg viewBox="0 0 320 150" aria-hidden="true">
+        <g class="ops-dish" transform="translate(160,70)">
+          <ellipse rx="36" ry="14"/>
+          <line x1="0" y1="0" x2="0" y2="-28"/>
+          <circle cy="-28" r="4"/>
+        </g>
+        <g class="ops-eye" transform="translate(160,70)">
+          <ellipse rx="26" ry="14"/>
+          <circle class="ops-iris" r="8"/>
+          <circle class="ops-pupil" r="3.2"/>
+        </g>
+      </svg>
+      <div class="ops-screens">
+        <div class="ops-screen" data-screen="0">privatemortgagegroup.com</div>
+        <div class="ops-screen" data-screen="1">NMLS 244917</div>
+        <div class="ops-screen" data-screen="2">PACER NDTX</div>
+        <div class="ops-screen" data-screen="3">Dallas clerk</div>
+      </div>
+    </div>
+    <p class="ops-caption" data-ops-caption="intel">SYNCING…</p>
+    <p class="ops-live-metrics">Sources: <strong data-ops-sources>47</strong> · Last scan: <strong data-ops-last-scan>—</strong> · Changes this week: <strong data-ops-intel-findings>5</strong></p>
+    <div data-ops-alerts></div>
+    <ul class="ops-live-feed ops-live-feed-slim" data-ops-feed="intel"></ul>
+  </article>
+      <article class="ops-card" data-panel="recruiter">
+    <div class="ops-live-top">
+      <span class="ops-live-name"><span class="ops-live-dot is-hold" aria-hidden="true"></span>The Recruiter</span>
+      <span class="ops-live-status" data-ops-armed>NOT ARMED</span>
+    </div>
+    <div class="ops-stage ops-stage-recruiter" data-stage="recruiter">
+      <svg viewBox="0 0 320 150" aria-hidden="true">
+        <g class="ops-env">
+          <rect class="ops-env-body" x="106" y="44" width="108" height="62" rx="3"/>
+          <path class="ops-env-flap" d="M106 44 L160 82 L214 44"/>
+        </g>
+        <g class="ops-phone">
+          <circle cx="52" cy="78" r="20"/>
+          <rect x="44" y="68" width="16" height="22" rx="3"/>
+          <circle class="ops-phone-ring r1" cx="52" cy="78" r="26"/>
+          <circle class="ops-phone-ring r2" cx="52" cy="78" r="34"/>
+        </g>
+        <g class="ops-sms">
+          <rect x="28" y="54" width="78" height="40" rx="8"/>
+          <polygon points="48,94 56,94 50,106"/>
+        </g>
+        <g class="ops-hold-tray">
+          <rect x="232" y="108" width="72" height="24" rx="2"/>
+          <text x="268" y="124" text-anchor="middle">HOLD</text>
+        </g>
+      </svg>
+      <p class="ops-env-addr" data-ops-env-addr></p>
+      <p class="ops-rec-confirm" data-ops-rec-confirm></p>
+    </div>
+    <p class="ops-caption" data-ops-caption="recruiter">SYNCING…</p>
+    <p class="ops-live-metrics">Contacted: <strong data-ops-contacted>0 of 35</strong> · Delivered: <strong data-ops-delivered>0</strong> · Response: <strong data-ops-response>—</strong></p>
+    
+    <ul class="ops-live-feed ops-live-feed-slim" data-ops-feed="recruiter"></ul>
+  </article>
+      <article class="ops-card" data-panel="map">
+        <div class="ops-live-top">
+          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>The Map</span>
+          <span class="ops-live-status">35 PROPERTIES</span>
+        </div>
+        <div class="ops-stage ops-stage-map">
+      <svg viewBox="0 0 400 340" class="ops-map-svg" data-ops-map aria-label="DFW metro map of 35 public properties"></svg>
+    </div>
+        <p class="ops-caption" data-ops-caption="map">DFW metro — 35 public properties on the wall</p>
+        <p class="ops-map-legend"><span class="lg lg-idle">not contacted</span><span class="lg lg-wait">contacted</span><span class="lg lg-go">engaged</span><span class="lg lg-hot">active</span></p>
+      </article>
+      <article class="ops-card" data-panel="builder">
+    <div class="ops-live-top">
+      <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>The Builder</span>
+      <span class="ops-live-status">VERIFYING</span>
+    </div>
+    <div class="ops-stage ops-stage-builder" data-stage="builder">
+      <svg viewBox="0 0 320 150" aria-hidden="true">
+        <g class="ops-crane">
+          <rect x="18" y="118" width="36" height="8"/>
+          <rect x="32" y="38" width="6" height="80"/>
+          <rect class="ops-crane-arm" x="32" y="38" width="78" height="5"/>
+          <line class="ops-crane-cable" x1="104" y1="43" x2="104" y2="78"/>
+          <rect class="ops-hook" x="98" y="78" width="12" height="8"/>
+        </g>
+        <g class="ops-loupe">
+          <circle cx="132" cy="72" r="16"/>
+          <line x1="144" y1="84" x2="158" y2="98"/>
+        </g>
+        <rect class="ops-fly-doc" x="70" y="62" width="28" height="36" rx="1"/>
+        <g data-ops-wall-bricks></g>
+        <rect class="ops-bin" x="286" y="112" width="22" height="22" rx="1"/>
+        <text x="297" y="126" text-anchor="middle" class="ops-bin-x">✕</text>
+      </svg>
+      <p class="ops-stamp" data-ops-stamp>VERIFIED ✓</p>
+      <p class="ops-builder-doc" data-ops-builder-doc></p>
+    </div>
+    <p class="ops-caption" data-ops-caption="builder">SYNCING…</p>
+    <p class="ops-live-metrics">Wall size: <strong data-ops-wall>2,127</strong> · Added today: <strong data-ops-added>0</strong> · Rejected: <strong data-ops-rejected>0</strong></p>
+    
+    <ul class="ops-live-feed ops-live-feed-slim" data-ops-feed="builder"></ul>
+  </article>
+      <article class="ops-card" data-panel="guard">
+    <div class="ops-live-top">
+      <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>The Guard Dog</span>
+      <span class="ops-live-status">DEFENDING</span>
+    </div>
+    <div class="ops-stage ops-stage-guard" data-stage="guard">
+      <svg viewBox="0 0 320 150" aria-hidden="true">
+        <g data-ops-mini-wall>
+          <rect x="40" y="118" width="240" height="10"/>
+          <rect x="48" y="110" width="18" height="8"/><rect x="68" y="110" width="18" height="8"/><rect x="88" y="110" width="18" height="8"/><rect x="108" y="110" width="18" height="8"/><rect x="128" y="110" width="18" height="8"/><rect x="148" y="110" width="18" height="8"/><rect x="168" y="110" width="18" height="8"/><rect x="188" y="110" width="18" height="8"/><rect x="208" y="110" width="18" height="8"/><rect x="228" y="110" width="18" height="8"/>
+        </g>
+        <g class="ops-dog">
+          <path class="ops-dog-tail" d="M214 96 Q236 82 228 66"/>
+          <ellipse class="ops-dog-body" cx="176" cy="100" rx="38" ry="20"/>
+          <circle class="ops-dog-head" cx="142" cy="74" r="22"/>
+          <ellipse class="ops-dog-snout" cx="126" cy="82" rx="12" ry="8"/>
+          <polygon class="ops-dog-ear left" points="132,58 136,36 150,62"/>
+          <polygon class="ops-dog-ear right" points="152,56 168,34 172,64"/>
+          <g class="ops-dog-eyes">
+            <circle cx="136" cy="72" r="4.2"/>
+            <circle cx="150" cy="70" r="4.2"/>
+            <circle class="ops-dog-pupil" cx="137" cy="72" r="1.6"/>
+            <circle class="ops-dog-pupil p2" cx="151" cy="70" r="1.6"/>
+          </g>
+        </g>
+        <path class="ops-shield-mini" d="M268 48 l16 6 v14 c0 12 -7 20 -16 24 c-9 -4 -16 -12 -16 -24 V54 z"/>
+      </svg>
+      <p class="ops-bubble" data-ops-bubble>Shield holding</p>
+    </div>
+    <p class="ops-caption" data-ops-caption="guard">SYNCING…</p>
+    <p class="ops-live-metrics">Defending <strong data-ops-defending>2,127</strong> · Active challenges: <strong data-ops-challenges>0</strong> · Defeated: <strong data-ops-rebutted>0</strong> · Avg response: <strong data-ops-avg-response>—</strong></p>
+    <div data-ops-exchange></div>
+    <ul class="ops-live-feed ops-live-feed-slim" data-ops-feed="guard"></ul>
+  </article>
+      <article class="ops-card" data-panel="legal">
+    <div class="ops-live-top">
+      <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>The Legal Team</span>
+      <span class="ops-live-status">ON DESK</span>
+    </div>
+    <div class="ops-stage ops-stage-legal" data-stage="legal">
+      <svg viewBox="0 0 320 150" aria-hidden="true">
+        <rect class="ops-desk" x="70" y="96" width="180" height="14" rx="1"/>
+        <g class="ops-gavel">
+          <rect x="88" y="70" width="28" height="10" rx="1"/>
+          <rect x="98" y="80" width="6" height="16"/>
+        </g>
+        <rect class="ops-page" x="130" y="48" width="72" height="48"/>
+        <g class="ops-outbox">
+          <rect x="232" y="78" width="58" height="28" rx="2"/>
+          <text x="261" y="96" text-anchor="middle">READY</text>
+        </g>
+        <g data-ops-shelf></g>
+        <line x1="16" y1="120" x2="92" y2="120"/>
+      </svg>
+      <pre class="ops-type" data-ops-type></pre>
+    </div>
+    <p class="ops-caption" data-ops-caption="legal">SYNCING…</p>
+    <p class="ops-live-metrics">Drafted today: <strong data-ops-drafts>0</strong> · Letters ready: <strong data-ops-letters>35</strong> · Quiet-title maps: <strong data-ops-quiet>35</strong> · Statutes: <strong data-ops-statutes>4</strong></p>
+    
+    <ul class="ops-live-feed ops-live-feed-slim" data-ops-feed="legal"></ul>
+  </article>
+    </div>
+    <p class="ops-floor-note">This floor is a visual command center. Animated agents scan, compose, verify, watch, and draft against the public record. Counters come from telemetry files on this site. Scan and compose lines are drawn from recorded homeowners, entities, instruments, and published agency desks already published here. No live send runs until a Facts Matter mailbox is armed. Nothing here is legal advice. <a href="../colony/">Colony</a> · <a href="../war-room/">War Room</a> · <a href="../intelligence/">Intel</a> · <a href="../legal/">Legal Team</a> · <a href="../challenge/">Challenge</a></p>
   </section>
     </div>
   </main>
@@ -127,7 +286,7 @@
       <p class="site-footer-kicker">Disclaimer</p>
       <p>Facts Matter is operated by B&amp;N Digital Holdings Trust. Built by JobGenie AI. This site publishes public records obtained from county clerk offices, court filings, SEC EDGAR, and other government databases. Nothing on this site constitutes legal advice. If you believe any information is inaccurate, <a href="mailto:factsmatter.tips@gmail.com">contact us with documentation</a> and we will review it.</p>
       
-      <p>The Operations floor shows the Colony, War Room, Intelligence, Guard Dog, and Legal Team working the public record. Counters are telemetry. Scan and compose lines use names, streets, instruments, and published agency desks already on this site. No live send runs until a Facts Matter mailbox is armed. This is not legal advice.</p>
+      <p>The Operations floor is a visual command center. Animated agents scan, compose, verify, watch, and draft against the public record. Counters are telemetry. Scan and compose lines use names, streets, instruments, and published agency desks already on this site. No live send runs until a Facts Matter mailbox is armed. This is not legal advice.</p>
       <p>Have a documented story? <a href="../submit/">Submit it</a>. Contact: <a href="mailto:factsmatter.tips@gmail.com">factsmatter.tips@gmail.com</a></p>
       <p class="site-footer-legal">© 2026 B&amp;N Digital Holdings Trust. Built by JobGenie AI. This site publishes public records and lawfully obtained documents. It is not legal advice. It is not an offer to settle. All facts are independently verifiable through the county clerk offices and courts referenced.</p>
     </div>

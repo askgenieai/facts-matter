@@ -13,11 +13,13 @@
     warLog: { events: [] },
     outreach: { sends: [] },
     intel: { items: [] },
-    challenges: { exchanges: [] }
+    challenges: { exchanges: [] },
+    households: { households: [] }
   };
   var feeds = {
     hunter: [],
     recruiter: [],
+    builder: [],
     war: [],
     intel: [],
     guard: [],
@@ -30,6 +32,43 @@
   var pollMs = 15000;
   var tickMs = 3200;
   var liveMode = false;
+  var launchLock = false;
+  var freezeClock = 0;
+  var mapBuilt = false;
+  var T = {};
+  var tickerBits = [];
+  var typeTimer = 0;
+
+  var HUNT_SOURCES = [
+    { id: "reddit", label: "Reddit" },
+    { id: "cfpb", label: "CFPB" },
+    { id: "dallas", label: "Dallas Clerk" },
+    { id: "collin", label: "Collin Clerk" },
+    { id: "denton", label: "Denton Clerk" },
+    { id: "google", label: "Google News" },
+    { id: "court", label: "CourtListener" },
+    { id: "nmls", label: "NMLS" }
+  ];
+
+  var INTEL_SCREENS = [
+    "privatemortgagegroup.com",
+    "NMLS 244917",
+    "PACER NDTX",
+    "Dallas County clerk",
+    "Collin County clerk",
+    "Texas SOS",
+    "SEC EDGAR CIK 0001974172",
+    "Wayback PMG"
+  ];
+
+  var MAP_OUTLINE =
+    "M 48 188 C 58 96 128 42 208 48 C 286 54 348 96 368 158 C 386 214 358 276 308 312 C 248 348 150 340 88 296 C 40 258 36 222 48 188 Z";
+  var MAP_ROADS = [
+    "M 176 36 L 198 318",
+    "M 36 214 L 372 232",
+    "M 62 168 L 364 154",
+    "M 118 86 C 220 68 304 112 334 186"
+  ];
 
   function $(sel) {
     return floor.querySelector(sel);
@@ -47,6 +86,25 @@
   function clockNow() {
     var d = new Date();
     return pad(d.getHours()) + ":" + pad(d.getMinutes()) + ":" + pad(d.getSeconds());
+  }
+
+  function reducedMotion() {
+    return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  }
+
+  function after(key, ms, fn) {
+    if (T[key]) window.clearTimeout(T[key]);
+    T[key] = window.setTimeout(fn, ms);
+  }
+
+  function bump(el, cls, ms) {
+    if (!el) return;
+    el.classList.remove(cls);
+    void el.offsetWidth;
+    el.classList.add(cls);
+    after("cls-" + cls + (el.getAttribute("data-panel") || el.getAttribute("data-stage") || ""), ms || 1600, function () {
+      el.classList.remove(cls);
+    });
   }
 
   function mulberry32(a) {
@@ -91,6 +149,9 @@
   function stats() {
     return (seed && seed.statutes) || [];
   }
+  function patterns() {
+    return (seed && seed.patterns) || [];
+  }
 
   function hunterTel() {
     return (tel.colony && tel.colony.hunter) || {};
@@ -107,6 +168,9 @@
   function hhTel() {
     return (tel.colony && tel.colony.households) || {};
   }
+  function builderTel() {
+    return (tel.colony && tel.colony.builder) || {};
+  }
 
   function sendArmed() {
     return !!(recTel().send_armed || tel.war.smtp_ready || tel.war.sendgrid_ready);
@@ -122,7 +186,11 @@
     return out.length ? out : null;
   }
 
-  function pushLine(agent, text, kind) {
+  function feedLimit() {
+    return isFull ? 3 : 8;
+  }
+
+  function pushLine(agent, text, kind, silent) {
     if (!text) return;
     if (lastLine[agent] === text) return;
     lastLine[agent] = text;
@@ -131,6 +199,8 @@
     list.unshift(row);
     if (list.length > 14) list.length = 14;
     renderFeed(agent);
+    setText('[data-ops-caption="' + agent + '"]', text);
+    if (!silent && isFull) cueStage(agent, text, kind);
   }
 
   function renderFeed(agent) {
@@ -141,7 +211,7 @@
       ? liveEv
           .slice()
           .reverse()
-          .slice(0, 14)
+          .slice(0, feedLimit())
           .map(function (e) {
             return {
               at: e.at ? String(e.at).replace("T", " ").slice(11, 19) : clockNow(),
@@ -149,10 +219,13 @@
               kind: e.kind || "scan"
             };
           })
-      : feeds[agent] || [];
+      : (feeds[agent] || []).slice(0, feedLimit());
     ul.innerHTML = rows
       .map(function (r, i) {
-        var cls = "ops-live-line" + (r.kind === "alert" ? " is-alert" : r.kind === "hold" ? " is-hold" : "") + (i === 0 ? " is-now" : "");
+        var cls =
+          "ops-live-line" +
+          (r.kind === "alert" ? " is-alert" : r.kind === "hold" ? " is-hold" : r.kind === "ok" ? " is-ok" : "") +
+          (i === 0 ? " is-now" : "");
         return '<li class="' + cls + '"><time>' + r.at + "</time><span>" + escapeHtml(r.text) + "</span></li>";
       })
       .join("");
@@ -176,6 +249,18 @@
     return days + "d " + hours + "h";
   }
 
+  function agoLabel(iso) {
+    if (!iso) return "—";
+    var ms = Date.now() - new Date(iso).getTime();
+    if (!isFinite(ms) || ms < 0) return "just now";
+    var min = Math.floor(ms / 60000);
+    if (min < 1) return "just now";
+    if (min < 60) return min + " min ago";
+    var hrs = Math.floor(min / 60);
+    if (hrs < 48) return hrs + "h ago";
+    return Math.floor(hrs / 24) + "d ago";
+  }
+
   function hopTarget(iso, hours) {
     var target = iso ? new Date(iso) : null;
     if (!target || isNaN(target.getTime())) return null;
@@ -191,13 +276,449 @@
   function drawClock() {
     var el = $("[data-ops-countdown]");
     if (!el || !nextSend) return;
+    if (freezeClock && Date.now() < freezeClock) {
+      el.textContent = "00:00:00";
+      return;
+    }
     var ms = nextSend.getTime() - Date.now();
-    if (ms < 0) ms = 0;
+    if (ms <= 0) {
+      el.textContent = "00:00:00";
+      if (!launchLock) {
+        launchLock = true;
+        freezeClock = Date.now() + 1400;
+        fireWarLaunch();
+        nextSend = new Date(Date.now() + (cadenceMs || 7 * 3600 * 1000));
+        after("launch-unlock", 2200, function () {
+          launchLock = false;
+        });
+      }
+      return;
+    }
     var s = Math.floor(ms / 1000);
     var h = Math.floor(s / 3600);
     var m = Math.floor((s % 3600) / 60);
     var sec = s % 60;
     el.textContent = pad(h) + ":" + pad(m) + ":" + pad(sec);
+  }
+
+  function hhStatus(id) {
+    var rows = (tel.households && tel.households.households) || [];
+    for (var i = 0; i < rows.length; i++) {
+      if (rows[i].id === id) return rows[i].status || "NOT_REACHED";
+    }
+    var list = hh();
+    for (var j = 0; j < list.length; j++) {
+      if (list[j].id === id) return list[j].status || "NOT_REACHED";
+    }
+    return "NOT_REACHED";
+  }
+
+  function hhFromText(text) {
+    var list = hh();
+    var t = String(text || "");
+    for (var i = 0; i < list.length; i++) {
+      if ((list[i].street && t.indexOf(list[i].street) !== -1) || (list[i].name && t.indexOf(list[i].name) !== -1)) {
+        return list[i];
+      }
+    }
+    return pick(list, mulberry32(Date.now() & 0xffff));
+  }
+
+  function sourceFromText(text) {
+    var t = String(text || "").toLowerCase();
+    if (t.indexOf("cfpb") !== -1) return HUNT_SOURCES[1];
+    if (t.indexOf("reddit") !== -1) return HUNT_SOURCES[0];
+    if (t.indexOf("collin") !== -1) return HUNT_SOURCES[3];
+    if (t.indexOf("denton") !== -1) return HUNT_SOURCES[4];
+    if (t.indexOf("dallas") !== -1 || t.indexOf("clerk") !== -1) return HUNT_SOURCES[2];
+    if (t.indexOf("google") !== -1 || t.indexOf("news") !== -1) return HUNT_SOURCES[5];
+    if (t.indexOf("court") !== -1) return HUNT_SOURCES[6];
+    if (t.indexOf("nmls") !== -1) return HUNT_SOURCES[7];
+    return pick(HUNT_SOURCES, mulberry32(Date.now() & 0xfff));
+  }
+
+  function cueStage(agent, text, kind) {
+    if (!isFull || reducedMotion()) return;
+    if (agent === "hunter") hunterFlip(text);
+    else if (agent === "recruiter") recruiterAct(text);
+    else if (agent === "builder") builderAct(text);
+    else if (agent === "guard") guardWatch(text, kind);
+    else if (agent === "intel") intelScan(text, kind);
+    else if (agent === "legal") legalType(text);
+    else if (agent === "war") warPrep(text);
+  }
+
+  function hunterFlip(text) {
+    var stage = $('[data-stage="hunter"]');
+    var card = $("[data-ops-card]");
+    if (!stage || !card) return;
+    var src = sourceFromText(text);
+    card.textContent = src ? src.label : "SCAN";
+    stage.classList.remove("is-hit", "is-file");
+    void stage.offsetWidth;
+    var hit = /cfpb|clerk|instrument|match/i.test(text);
+    stage.classList.add("is-flip");
+    if (hit) {
+      after("hunt-hit", 480, function () {
+        stage.classList.add("is-hit");
+        after("hunt-file", 700, function () {
+          stage.classList.add("is-file");
+          after("hunt-reset", 900, function () {
+            stage.classList.remove("is-flip", "is-hit", "is-file");
+          });
+        });
+      });
+    } else {
+      after("hunt-reset", 1400, function () {
+        stage.classList.remove("is-flip", "is-hit", "is-file");
+      });
+    }
+  }
+
+  function recruiterMode(text) {
+    var t = String(text || "").toLowerCase();
+    if (t.indexOf("voice") !== -1 || t.indexOf("phone") !== -1) return "phone";
+    if (t.indexOf("text") !== -1 || t.indexOf("sms") !== -1) return "sms";
+    var n = Date.now() % 7;
+    if (n === 0) return "phone";
+    if (n === 1) return "sms";
+    return "env";
+  }
+
+  function recruiterAct(text) {
+    var stage = $('[data-stage="recruiter"]');
+    if (!stage) return;
+    var h = hhFromText(text);
+    var addr = h ? h.street + ", " + h.city : "queued household";
+    setText("[data-ops-env-addr]", addr);
+    setText("[data-ops-rec-confirm]", "");
+    pulseDot(h && h.id);
+    var mode = recruiterMode(text);
+    stage.className = "ops-stage ops-stage-recruiter is-compose is-" + mode;
+    after("rec-seal", 650, function () {
+      stage.classList.add("is-seal");
+    });
+    after("rec-fly", 1250, function () {
+      if (sendArmed()) {
+        stage.classList.add("is-sent");
+        setText("[data-ops-rec-confirm]", "SENT ✓");
+      } else {
+        stage.classList.add("is-hold");
+        if (mode === "phone") setText("[data-ops-rec-confirm]", "HELD ✓ no voice drop");
+        else if (mode === "sms") setText("[data-ops-rec-confirm]", "HELD ✓ text not sent");
+        else setText("[data-ops-rec-confirm]", "HELD ✓ mailbox not armed");
+      }
+    });
+    after("rec-reset", 2900, function () {
+      stage.className = "ops-stage ops-stage-recruiter";
+      setText("[data-ops-rec-confirm]", "");
+    });
+  }
+
+  function builderAct(text) {
+    var stage = $('[data-stage="builder"]');
+    if (!stage) return;
+    var reject = /reject|screenshot|bin/i.test(text);
+    var ins = "";
+    var m = String(text || "").match(/(\d{4,}[-]?\d+)/);
+    if (m) ins = m[1];
+    setText("[data-ops-builder-doc]", ins || "instrument");
+    stage.classList.remove("is-verify", "is-stamp", "is-place", "is-reject");
+    void stage.offsetWidth;
+    if (reject) {
+      stage.classList.add("is-reject");
+      setText("[data-ops-stamp]", "REJECT ✕");
+    } else {
+      stage.classList.add("is-verify");
+      setText("[data-ops-stamp]", "VERIFIED ✓");
+      after("bld-stamp", 700, function () {
+        stage.classList.add("is-stamp");
+      });
+      after("bld-place", 1300, function () {
+        stage.classList.add("is-place");
+        glowBrick();
+      });
+    }
+    after("bld-reset", 2400, function () {
+      stage.classList.remove("is-verify", "is-stamp", "is-place", "is-reject");
+    });
+  }
+
+  function glowBrick() {
+    var bricks = floor.querySelectorAll(".ops-brick");
+    if (!bricks.length) return;
+    var i = Math.floor(Math.random() * bricks.length);
+    bricks[i].classList.remove("is-glow");
+    void bricks[i].getBoundingClientRect();
+    bricks[i].classList.add("is-glow");
+    after("brick", 1600, function () {
+      if (bricks[i]) bricks[i].classList.remove("is-glow");
+    });
+  }
+
+  function guardWatch(text, kind) {
+    var stage = $('[data-stage="guard"]');
+    var bubble = $("[data-ops-bubble]");
+    if (!stage) return;
+    var active = Number(guardTel().challenges || 0) > 0 || kind === "alert";
+    if (bubble) bubble.textContent = text || "Shield holding";
+    stage.classList.remove("is-growl", "is-perk");
+    void stage.offsetWidth;
+    if (active) {
+      stage.classList.add("is-growl");
+      after("guard-down", 2200, function () {
+        stage.classList.remove("is-growl");
+      });
+    } else {
+      stage.classList.add("is-perk");
+      after("guard-perk", 1200, function () {
+        stage.classList.remove("is-perk");
+      });
+    }
+  }
+
+  function intelScan(text, kind) {
+    var stage = $('[data-stage="intel"]');
+    var screens = floor.querySelectorAll("[data-screen]");
+    if (!stage) return;
+    var i = Date.now() % INTEL_SCREENS.length;
+    var n;
+    for (n = 0; n < screens.length; n++) {
+      screens[n].textContent = INTEL_SCREENS[(i + n) % INTEL_SCREENS.length];
+      screens[n].classList.remove("is-flash");
+    }
+    stage.classList.add("is-scan");
+    if (kind === "alert" || /CHANGE DETECTED/i.test(text)) {
+      var hit = screens[0];
+      if (hit) {
+        if (/privatemortgagegroup|wayback/i.test(text)) hit = screens[0];
+        else if (/nmls/i.test(text)) hit = screens[1] || hit;
+        else if (/pacer|docket/i.test(text)) hit = screens[2] || hit;
+        else if (/clerk/i.test(text)) hit = screens[3] || hit;
+        hit.classList.add("is-flash");
+      }
+      stage.classList.add("is-alert");
+      after("intel-alert", 1800, function () {
+        stage.classList.remove("is-alert");
+      });
+    }
+    after("intel-scan", 1400, function () {
+      stage.classList.remove("is-scan");
+    });
+  }
+
+  function legalType(text) {
+    var el = $("[data-ops-type]");
+    var stage = $('[data-stage="legal"]');
+    if (!el) return;
+    if (typeTimer) window.clearInterval(typeTimer);
+    el.textContent = "";
+    if (stage) {
+      stage.classList.remove("is-ready");
+      stage.classList.add("is-typing");
+    }
+    var i = 0;
+    var step = reducedMotion() ? text.length : 2;
+    typeTimer = window.setInterval(function () {
+      i += step;
+      el.textContent = String(text).slice(0, i);
+      if (i >= String(text).length) {
+        window.clearInterval(typeTimer);
+        typeTimer = 0;
+        if (stage) {
+          stage.classList.remove("is-typing");
+          stage.classList.add("is-ready");
+          after("legal-ready", 1600, function () {
+            stage.classList.remove("is-ready");
+          });
+        }
+        growShelf();
+      }
+    }, 16);
+  }
+
+  function growShelf() {
+    var books = floor.querySelectorAll(".ops-book");
+    if (!books.length) return;
+    var i = Math.floor(Math.random() * books.length);
+    books[i].classList.remove("is-in");
+    void books[i].getBoundingClientRect();
+    books[i].classList.add("is-in");
+  }
+
+  function warPrep(text) {
+    var stage = $('[data-stage="war"]');
+    if (!stage) return;
+    stage.classList.add("is-prep");
+    after("war-prep", 900, function () {
+      stage.classList.remove("is-prep");
+    });
+  }
+
+  function fireWarLaunch() {
+    var stage = $('[data-stage="war"]');
+    var msg = sendArmed() ? "SENT ✓" : "QUEUE ADVANCE — mailbox not armed";
+    setText("[data-ops-launch-banner]", msg);
+    if (stage) bump(stage, "is-launch", 1800);
+    var q = $("[data-ops-queue]");
+    if (q) bump(q, "is-advance", 900);
+    var next = ($("[data-ops-next]") || {}).textContent || "";
+    pushTicker(clockNow() + "  " + msg + (next ? "  " + next : ""));
+    pushLine("war", sendArmed() ? "Package launched — " + next : "Queue advanced — mailbox not armed — " + next, sendArmed() ? "ok" : "hold", true);
+  }
+
+  function pushTicker(text) {
+    if (!text) return;
+    tickerBits.unshift(text);
+    if (tickerBits.length > 8) tickerBits.length = 8;
+    renderTicker();
+  }
+
+  function renderTicker() {
+    var el = $("[data-ops-ticker]");
+    if (!el) return;
+    var bits = tickerBits.slice();
+    if (!bits.length) {
+      bits = [
+        "STANDBY — mailbox not armed — 2,127 documents on the wall — 35 homeowners queued — 0 sent — clock live"
+      ];
+    }
+    var line = bits.join("     ·     ") + "     ·     ";
+    el.innerHTML = "<span>" + escapeHtml(line) + "</span><span>" + escapeHtml(line) + "</span>";
+  }
+
+  function pulseDot(id) {
+    if (!id) return;
+    var dot = floor.querySelector('[data-dot="' + id + '"]');
+    if (!dot) return;
+    dot.classList.remove("is-pulse");
+    void dot.getBoundingClientRect();
+    dot.classList.add("is-pulse");
+    after("dot-" + id, 2200, function () {
+      if (hhStatus(id) === "NOT_REACHED") dot.classList.remove("is-pulse");
+    });
+    var cap = $('[data-ops-caption="map"]');
+    var h = null;
+    var list = hh();
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) h = list[i];
+    if (cap && h) cap.textContent = "Composing — " + h.street + ", " + h.city;
+  }
+
+  function svgEl(name, attrs) {
+    var n = document.createElementNS("http://www.w3.org/2000/svg", name);
+    for (var k in attrs) n.setAttribute(k, attrs[k]);
+    return n;
+  }
+
+  function buildWall() {
+    var g = $("[data-ops-wall-bricks]");
+    if (!g || g.childNodes.length) return;
+    var r, c;
+    for (r = 0; r < 6; r++) {
+      for (c = 0; c < 11; c++) {
+        var rect = svgEl("rect", {
+          x: String(164 + c * 11.2 + (r % 2 ? 5 : 0)),
+          y: String(94 - r * 8.2),
+          width: "10.4",
+          height: "7.4",
+          rx: "0.6",
+          class: "ops-brick is-set"
+        });
+        g.appendChild(rect);
+      }
+    }
+  }
+
+  function buildShelf() {
+    var g = $("[data-ops-shelf]");
+    if (!g || g.childNodes.length) return;
+    var i;
+    for (i = 0; i < 8; i++) {
+      var h = 10 + ((i * 7) % 12);
+      g.appendChild(
+        svgEl("rect", {
+          x: String(18 + i * 9),
+          y: String(118 - h),
+          width: "7",
+          height: String(h),
+          class: "ops-book" + (i < (stats().length || 4) ? " is-in" : "")
+        })
+      );
+    }
+  }
+
+  function renderMap() {
+    var svg = $("[data-ops-map]");
+    if (!svg) return;
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    svg.appendChild(svgEl("rect", { x: "0", y: "0", width: "400", height: "340", class: "ops-map-bg" }));
+    svg.appendChild(svgEl("path", { d: MAP_OUTLINE, class: "ops-map-land" }));
+    MAP_ROADS.forEach(function (d) {
+      svg.appendChild(svgEl("path", { d: d, class: "ops-map-road" }));
+    });
+    svg.appendChild(
+      svgEl("text", {
+        x: "200",
+        y: "22",
+        class: "ops-map-title",
+        "text-anchor": "middle"
+      })
+    );
+    svg.lastChild.textContent = "DFW METRO — 35 PROPERTIES";
+    var labels = [
+      { t: "Dallas", x: 210, y: 188 },
+      { t: "Garland", x: 278, y: 132 },
+      { t: "Mesquite", x: 292, y: 198 },
+      { t: "Irving", x: 142, y: 168 },
+      { t: "Lancaster", x: 198, y: 268 },
+      { t: "Sanger", x: 118, y: 58 },
+      { t: "Justin", x: 62, y: 108 }
+    ];
+    labels.forEach(function (lb) {
+      var tx = svgEl("text", { x: String(lb.x), y: String(lb.y), class: "ops-map-label" });
+      tx.textContent = lb.t;
+      svg.appendChild(tx);
+    });
+    var byId = {};
+    hh().forEach(function (h) {
+      var x = (Number(h.x) / 100) * 400;
+      var y = (Number(h.y) / 100) * 340;
+      if (!isFinite(x) || !isFinite(y)) return;
+      byId[h.id] = { x: x, y: y, h: h };
+    });
+    patterns().forEach(function (p) {
+      var ids = p.ids || [];
+      if (ids.length < 2) return;
+      var d = "";
+      ids.forEach(function (id, i) {
+        var pt = byId[id];
+        if (!pt) return;
+        d += (i ? " L " : "M ") + pt.x.toFixed(1) + " " + pt.y.toFixed(1);
+      });
+      if (d) svg.appendChild(svgEl("path", { d: d, class: "ops-map-link ops-map-link-" + (p.id || "p") }));
+    });
+    hh().forEach(function (h) {
+      var pt = byId[h.id];
+      if (!pt) return;
+      var st = hhStatus(h.id);
+      var cls = "ops-dot";
+      if (st === "ACTIVE") cls += " is-active";
+      else if (st === "ENGAGED") cls += " is-engaged";
+      else if (st === "DELIVERED" || st === "CONTACTED") cls += " is-contacted";
+      var c = svgEl("circle", {
+        cx: String(pt.x),
+        cy: String(pt.y),
+        r: "5.6",
+        class: cls,
+        "data-dot": h.id
+      });
+      c.setAttribute("data-dot", h.id);
+      var title = svgEl("title", {});
+      title.textContent = h.name + " — " + h.street + ", " + h.city;
+      c.appendChild(title);
+      svg.appendChild(c);
+    });
+    mapBuilt = true;
   }
 
   function renderStats() {
@@ -206,6 +727,7 @@
     var sent = Number(recTel().sent || 0) + Number((tel.outreach.sends || []).length);
     var filed = cfg && cfg.complaints_counted ? Number(cfg.complaints_filed || 0) : 0;
     var dl = cfg && cfg.downloads_counted ? Number(cfg.downloads || 0) : null;
+    var wow = ((sizeTel().wow || {}).documents) || 0;
     setText("[data-ops-docs]", docs.toLocaleString());
     setText("[data-ops-homes]", homes);
     setText("[data-ops-sent]", sent);
@@ -227,7 +749,20 @@
     var engaged = Number(st.ENGAGED || 0) + Number(st.DELIVERED || 0);
     var rate = hhSent > 0 ? Math.round((engaged / hhSent) * 100) + "%" : "—";
     setText("[data-ops-response]", rate);
-    setText("[data-ops-armed]", sendArmed() ? "MAILBOX ARMED" : "MAILBOX NOT ARMED");
+    setText("[data-ops-delivered]", Number(st.DELIVERED || 0));
+    var armedLabel = sendArmed() ? "MAILBOX ARMED" : "MAILBOX NOT ARMED";
+    var armedEls = floor.querySelectorAll("[data-ops-armed]");
+    for (var ai = 0; ai < armedEls.length; ai++) {
+      armedEls[ai].textContent = armedEls[ai].classList.contains("ops-live-status")
+        ? sendArmed()
+          ? "ARMED"
+          : "NOT ARMED"
+        : armedLabel;
+    }
+
+    setText("[data-ops-wall]", Number(docs).toLocaleString());
+    setText("[data-ops-added]", wow);
+    setText("[data-ops-rejected]", builderTel().rejected || 0);
 
     var week = Number(tel.war.week || 1);
     var tiers = tel.war.tiers || [];
@@ -248,9 +783,9 @@
     var sources = mons().length || 0;
     setText("[data-ops-sources]", sources);
     setText("[data-ops-intel-findings]", tel.intel.new_findings || 0);
+    setText("[data-ops-last-scan]", agoLabel(tel.intel.last_scan || hunterTel().last_scan));
 
-    var defending = docs;
-    setText("[data-ops-defending]", Number(defending).toLocaleString());
+    setText("[data-ops-defending]", Number(docs).toLocaleString());
     setText("[data-ops-challenges]", guardTel().challenges || 0);
     var exchanges = tel.challenges.exchanges || [];
     if (exchanges.length) {
@@ -261,12 +796,14 @@
       setText("[data-ops-last-challenge]", "none on the record");
     }
     setText("[data-ops-rebutted]", guardTel().rebutted || 0);
+    setText("[data-ops-avg-response]", "—");
 
     setText("[data-ops-drafts]", 0);
     setText("[data-ops-letters]", homes);
     setText("[data-ops-quiet]", homes);
     setText("[data-ops-consults]", "standing by");
     setText("[data-ops-statutes]", stats().length || 4);
+    setText("[data-ops-case-law]", stats().length || 4);
 
     var modeEl = $("[data-ops-mode]");
     if (modeEl) {
@@ -278,11 +815,23 @@
     renderWarLog();
     renderIntelAlerts();
     renderGuardExchange();
+    if (isFull && mapBuilt) paintDots();
+  }
+
+  function paintDots() {
+    hh().forEach(function (h) {
+      var dot = floor.querySelector('[data-dot="' + h.id + '"]');
+      if (!dot) return;
+      var st = hhStatus(h.id);
+      dot.classList.remove("is-active", "is-engaged", "is-contacted");
+      if (st === "ACTIVE") dot.classList.add("is-active");
+      else if (st === "ENGAGED") dot.classList.add("is-engaged");
+      else if (st === "DELIVERED" || st === "CONTACTED") dot.classList.add("is-contacted");
+    });
   }
 
   function renderQueue() {
     var ol = $("[data-ops-queue]");
-    if (!ol) return;
     var week = Number(tel.war.week || 1);
     var items = [];
     if (week <= 1) {
@@ -306,6 +855,8 @@
       }
     }
     if (!items.length) items = ["Queue empty"];
+    setText("[data-ops-next]", items[0] || "Queue empty");
+    if (!ol) return;
     ol.innerHTML = items
       .map(function (t, i) {
         return "<li><span class=\"ops-q-n\">" + (i + 1) + "</span><span>" + escapeHtml(t) + "</span></li>";
@@ -340,7 +891,7 @@
       return;
     }
     ul.innerHTML = rows
-      .slice(0, 8)
+      .slice(0, 6)
       .map(function (r) {
         return '<li class="ops-live-line"><time>' + escapeHtml(r.at) + " UTC</time><span>" + escapeHtml(r.text) + "</span></li>";
       })
@@ -354,13 +905,13 @@
       return it.kind === "alert";
     });
     if (!items.length) {
-      box.innerHTML = '<p class="ops-live-quiet">No new change flags since last scan.</p>';
-      box.hidden = false;
+      box.innerHTML = "";
+      box.hidden = true;
       return;
     }
     box.hidden = false;
     box.innerHTML = items
-      .slice(0, 3)
+      .slice(0, 1)
       .map(function (it) {
         return (
           '<p class="ops-live-alert">CHANGE DETECTED — ' +
@@ -378,7 +929,7 @@
     if (!box) return;
     var ex = (tel.challenges && tel.challenges.exchanges) || [];
     if (!ex.length) {
-      box.innerHTML = '<p class="ops-live-quiet">No active challenge. Shield holding.</p>';
+      box.innerHTML = "";
       return;
     }
     var last = ex[ex.length - 1];
@@ -398,6 +949,7 @@
     var entity = (e && e.name) || "PMG LLC";
     var n = hh().length || 35;
     var lines = [
+      "Scanning Dallas County clerk index... checking " + n + " properties",
       "Scanning CFPB complaint database... matching " + entity,
       "Scanning Reddit r/realestate... watching public threads for " + entity,
       "Scanning " + county + " County clerk index... instrument " + ((ins && ins.number) || (h && h.instrument) || ""),
@@ -406,7 +958,7 @@
       "Cross-checking wall group \"" + ((pick(groups(), rng) || {}).title || "36 self-dealing assignments") + "\"",
       "Watching NMLS 244917 consumer-access record... active",
       "Scanning Collin County clerk index... checking " + n + " watched properties",
-      "Scanning Dallas County clerk index... " + ((h && h.street) || "") + ", " + ((h && h.city) || "")
+      "Scanning Denton County clerk index... " + ((h && h.street) || "") + ", " + ((h && h.city) || "")
     ];
     var research = hunterTel().research_leads || hunterTel().leads_found_week || 0;
     if (research) {
@@ -424,13 +976,25 @@
       return "Notice composing — " + loc + " — next in queue";
     }
     var lines = [
-      "Composing notice — " + loc + " — queued (send not armed)",
+      "Contacting homeowner — " + loc + " — queued (send not armed)",
+      "Composing notice — " + loc + " — mailbox not armed",
       "Follow-up held — " + loc + " — mailbox not armed",
       "Physical-mail letter on desk — " + h.name + " — " + loc + " — not mailed",
       "Household folder open — " + h.name + " — " + (h.instrument || "") + " — send waiting on key",
       "Next channel: physical mail — " + loc + " — print pack on operator desk"
     ];
     return pick(lines, rng);
+  }
+
+  function simulateBuilder(rng) {
+    var ins = pick(insts(), rng);
+    var h = pick(hh(), rng);
+    var county = (ins && ins.county) || (h && h.county) || "Dallas";
+    var num = (ins && ins.number) || (h && h.instrument) || "";
+    if (rng() > 0.86) {
+      return "Rejected screenshot — no clerk stamp — bin";
+    }
+    return "Verifying instrument " + num + "... cross-referencing " + county + " County clerk index";
   }
 
   function simulateWar(rng) {
@@ -467,11 +1031,12 @@
   function simulateGuard(rng) {
     var g = pick(groups(), rng);
     var ins = pick(insts(), rng);
+    var st = pick(stats(), rng);
     var docs = sizeTel().documents || 2127;
     var lines = [
-      "Defending " + Number(docs).toLocaleString() + " documents — shield holding",
+      "Defending " + Number(docs).toLocaleString() + " documents — 0 active challenges",
       "Watching wall group \"" + ((g && g.title) || "evidence wall") + "\"",
-      "Instrument " + ((ins && ins.number) || "") + " — hash on the public wall — unchallenged",
+      "Instrument " + ((ins && ins.number) || "") + " — " + ((st && st.cite) || "Tex. Fin. Code §343.108"),
       "Challenge inbox empty — last rebuttal: none on the record"
     ];
     return pick(lines, rng);
@@ -481,7 +1046,9 @@
     var h = pick(hh(), rng);
     var ins = pick(insts(), rng);
     var st = pick(stats(), rng);
+    var n = 1 + Math.floor(rng() * (hh().length || 35));
     var lines = [
+      "Drafting NMLS complaint for Homeowner #" + n + "... " + ((h && h.name) || ""),
       "Composing NMLS complaint narrative — " + ((h && h.name) || "household") + " — " + ((h && h.county) || "") + " County instrument " + ((h && h.instrument) || (ins && ins.number) || ""),
       "Drafting lien-release letter — Tex. Fin. Code §343.108 — " + ((h && h.street) || "") + ", " + ((h && h.city) || ""),
       "Mapping quiet-title facts — " + ((h && h.legal) || (ins && ins.label) || ""),
@@ -493,18 +1060,22 @@
 
   function tick() {
     if (liveMode) {
-      ["hunter", "recruiter", "war", "intel", "guard", "legal"].forEach(renderFeed);
+      ["hunter", "recruiter", "builder", "war", "intel", "guard", "legal"].forEach(renderFeed);
       return;
     }
-    var rng = mulberry32((Date.now() / tickMs) | 0);
+    var rng = mulberry32((Date.now() / 97) | 0);
     var roll = rng();
-    if (roll < 0.22) pushLine("hunter", simulateHunter(rng), "scan");
-    else if (roll < 0.4) pushLine("recruiter", simulateRecruiter(rng), sendArmed() ? "scan" : "hold");
-    else if (roll < 0.55) {
+    if (roll < 0.16) pushLine("hunter", simulateHunter(rng), "scan");
+    else if (roll < 0.32) pushLine("recruiter", simulateRecruiter(rng), sendArmed() ? "scan" : "hold");
+    else if (roll < 0.46) {
+      var bLine = simulateBuilder(rng);
+      pushLine("builder", bLine, /Rejected/.test(bLine) ? "alert" : "ok");
+    }
+    else if (roll < 0.58) {
       var intelLine = simulateIntel(rng);
       pushLine("intel", intelLine, /CHANGE DETECTED/.test(intelLine) ? "alert" : "scan");
-    } else if (roll < 0.7) pushLine("legal", simulateLegal(rng), "scan");
-    else if (roll < 0.85) pushLine("guard", simulateGuard(rng), "scan");
+    } else if (roll < 0.72) pushLine("legal", simulateLegal(rng), "scan");
+    else if (roll < 0.86) pushLine("guard", simulateGuard(rng), "scan");
     else pushLine("war", simulateWar(rng), sendArmed() ? "scan" : "hold");
     setText("[data-ops-clock]", clockNow());
   }
@@ -514,13 +1085,12 @@
     pushLine("hunter", simulateHunter(rng), "scan");
     pushLine("hunter", simulateHunter(mulberry32(11)), "scan");
     pushLine("recruiter", simulateRecruiter(mulberry32(22)), sendArmed() ? "scan" : "hold");
-    pushLine("recruiter", simulateRecruiter(mulberry32(23)), sendArmed() ? "scan" : "hold");
+    pushLine("builder", simulateBuilder(mulberry32(28)), "ok");
     pushLine("war", simulateWar(mulberry32(33)), "hold");
     var intelLine = simulateIntel(mulberry32(44));
     pushLine("intel", intelLine, /CHANGE DETECTED/.test(intelLine) ? "alert" : "scan");
     pushLine("guard", simulateGuard(mulberry32(55)), "scan");
     pushLine("legal", simulateLegal(mulberry32(66)), "scan");
-    pushLine("legal", simulateLegal(mulberry32(67)), "scan");
   }
 
   function applyLiveFlag() {
@@ -550,6 +1120,9 @@
       }),
       fetchJson(liveUrl).catch(function () {
         return live;
+      }),
+      fetchJson(root + "data/colony/households-public.json").catch(function () {
+        return tel.households;
       })
     ]).then(function (rows) {
       tel.colony = rows[0] || {};
@@ -559,10 +1132,11 @@
       tel.intel = rows[4] || { items: [] };
       tel.challenges = rows[5] || { exchanges: [] };
       live = rows[6] || { events: [] };
+      tel.households = rows[7] || { households: [] };
       applyLiveFlag();
       nextSend = hopTarget(tel.war.next_send, tel.war.cadence_hours);
       if (liveMode) {
-        ["hunter", "recruiter", "war", "intel", "guard", "legal"].forEach(function (agent) {
+        ["hunter", "recruiter", "builder", "war", "intel", "guard", "legal"].forEach(function (agent) {
           var ev = liveFor(agent) || [];
           feeds[agent] = ev
             .slice()
@@ -576,10 +1150,25 @@
               };
             });
           renderFeed(agent);
+          if (feeds[agent][0] && isFull) cueStage(agent, feeds[agent][0].text, feeds[agent][0].kind);
         });
       }
       renderStats();
     });
+  }
+
+  function jitterLoop() {
+    tick();
+    var wait = tickMs * (0.55 + Math.random() * 0.9);
+    after("tick", wait, jitterLoop);
+  }
+
+  function bootStages() {
+    if (!isFull) return;
+    buildWall();
+    buildShelf();
+    renderMap();
+    renderTicker();
   }
 
   function boot() {
@@ -597,21 +1186,24 @@
         return poll();
       })
       .then(function () {
+        bootStages();
         if (!liveMode) seedFeeds();
         renderStats();
         drawClock();
         if (!clockTimer) clockTimer = window.setInterval(drawClock, 1000);
-        window.setInterval(tick, tickMs);
+        jitterLoop();
         window.setInterval(poll, pollMs);
         var teaserFeed = $("[data-ops-teaser-feed]");
         if (teaserFeed && !isFull) {
           window.setInterval(function () {
             var h = feeds.hunter[0];
             var r = feeds.recruiter[0];
+            var b = feeds.builder[0];
             var i = feeds.intel[0];
             var bits = [];
             if (h) bits.push("HUNTER  " + h.text);
             if (r) bits.push("RECRUITER  " + r.text);
+            if (b) bits.push("BUILDER  " + b.text);
             if (i) bits.push("INTEL  " + i.text);
             teaserFeed.textContent = bits.join("   ·   ");
           }, 1200);

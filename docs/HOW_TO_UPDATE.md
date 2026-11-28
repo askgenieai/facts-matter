@@ -42,7 +42,7 @@ The site-wide disclaimer lives in `content/site.json` (`disclaimer_footer`, `ban
 
 ## Operations floor
 
-Live command center at `/ops/` plus a homepage teaser. Counters bind to `data/colony/public.json`, war-room, outreach, intelligence, and challenges. Scan/compose lines draw from `data/ops/seed.json` (public homeowners, entities, agencies, instruments). If `data/ops/live.json` has events, those replace the simulation. Do not fake sent counts. Recruiter stays unarmed until `FACTS_MATTER_COLONY_SEND=1`.
+Animated command center at `/ops/` plus a homepage teaser. CSS/SVG/JS agents (Hunter, Recruiter, Builder, Guard Dog, Intelligence, Legal Team), central War Room countdown, DFW map of the 35 public properties. Counters bind to `data/colony/public.json`, war-room, outreach, intelligence, and challenges. Scan/compose lines draw from `data/ops/seed.json` (public homeowners, entities, agencies, instruments, map points). If `data/ops/live.json` has events, those replace the simulation. Recruiter envelopes go to the HOLD tray until the mailbox is armed. Do not fake sent counts, LinkedIn hits, or voice drops. Recruiter stays unarmed until `FACTS_MATTER_COLONY_SEND=1`.
 
 ## Public-records desk
 

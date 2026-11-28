@@ -20,6 +20,24 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 01:40 CST
+
+### Completed
+- Visual **Operations** command center. `/ops/` is animated agents, not a text log.
+- Hunter radar + source cards (Reddit, CFPB, county clerks, Google News, CourtListener, NMLS). Recruiter envelope folds to a HOLD tray. Builder crane verifies wall instruments. Guard Dog sits on the wall. Intelligence eye + four watch screens. Legal typewriter + READY tray. War Room countdown at center. DFW map with 35 public property dots and pattern lines.
+- Counters still bind to telemetry. Recruiter **0 of 35**, outreach sent **0**, mailbox **not armed**, challenges **0**, wall **2,127**, added today **0**, leads this week **27** / contactable **0**. No fake “14 of 35,” Delivered 11, 43%, LinkedIn, voice drops, or SENT ✓ while unarmed. Clock zero plays QUEUE ADVANCE.
+- Seed map points from city centroids + id jitter. No emails/phones. No LinkedIn.
+
+### Live
+- https://askgenieai.github.io/facts-matter/ops/
+
+### Do not
+- Arm Recruiter / live-send.
+- Treat scan lines or launch animations as filed complaints or sent mail.
+- Commit `.github/workflows/mirrors.yml`.
+
+---
+
 ## Session: 2026-11-28 01:25 CST
 
 ### Completed

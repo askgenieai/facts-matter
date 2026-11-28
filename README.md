@@ -10,7 +10,7 @@ This is a static site. GitHub Pages serves `main` from `/`.
 
 ## Doors
 
-- Operations (`/ops/`) — live command center
+- Operations (`/ops/`) — animated command center (agents, War Room clock, DFW map)
 - CarolCorp Enterprise
 - United Wholesale Mortgage
 - Rocket Mortgage
