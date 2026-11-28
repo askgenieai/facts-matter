@@ -2,8 +2,8 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-Live site: https://askgenieai.github.io/facts-matter/  
-HEAD when last updated: `9d7ee38` (Hunter Crawl4AI) 2026-11-28 14:50 CST.  
+Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 404 as of 2026-11-28 14:53 CST**. `github.com/askgenieai/facts-matter` and `api.github.com/users/askgenieai` also 404. Local HEAD `e79f985` has the Crawl4AI ops page. Do not treat the Pages URL as live until it returns HTTP 200 with `ENGINE: Crawl4AI`.  
+HEAD when last updated: `e79f985` (Hunter Crawl4AI) 2026-11-28 14:55 CST.  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves).
 
 ## Front page
@@ -11,7 +11,7 @@ Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrit
 | Door | Front page | Behind the URL | Do not |
 |---|---|---|---|
 | Donate | **LIVE** (buttons) | `/donate/` + homepage `#keep-running` + footer + FYN/fight-back prompts. PayPal forms to `factsmatter.tips@gmail.com`. Thank-you `/donate/thanks/?tier=`. | Invent hosted_button_id. Put donor emails on Pages. Claim 501(c)(3) or that PayPal KYC is done. |
-| Operations | **LIVE** | `/ops/` animated command center (Hunter, Recruiter, Builder, Guard, Intel, Legal, War Room, DFW map) + homepage teaser. Hunter panel **ENGINE: Crawl4AI**. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. Recruiter envelopes HOLD until armed. | Fake sent counts. LinkedIn scrape. Voice drops. SENT ✓ while unarmed. Arm Recruiter. |
+| Operations | **BUILT / Pages 404** | Local `/ops/` Hunter panel **ENGINE: Crawl4AI**. GitHub Pages `/ops/` is HTTP 404 until the `askgenieai/facts-matter` repo is reachable again. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. Recruiter envelopes HOLD until armed. | Fake sent counts. LinkedIn scrape. Voice drops. SENT ✓ while unarmed. Arm Recruiter. Claim live ops on a 404. |
 | CarolCorp — Evidence Room | **LIVE** | 2,127 wall listings, 22 shelves, Find Your Name (35), How to Fight Back | Re-upload county / rewrite `wall.json` |
 | Legal Team | **LIVE** | `/legal/` — six specialists, on-site engine | Need a worker URL + API key only for hosted LLM |
 | War Room | **LIVE** | `/war-room/` — countdown / queue / drip compose | Live-send |
@@ -59,6 +59,15 @@ Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrit
 - Visitor beacon: `js/site.js` → `https://facts-matter-track.dear-pasta.workers.dev/hit`
 - Admin desk (token, private): `https://facts-matter-track.dear-pasta.workers.dev/admin` — setup in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SETUP.md`. **Claim the Cloudflare temporary account or the Worker dies in 60 minutes.**
 - X / Facebook: not created. Copy in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SOCIAL.md`.
+
+## GitHub access (blocks Pages)
+
+- `gh auth status`: token in keyring is invalid (`askgenieai`, API 401 Bad credentials).
+- SSH deploy key `~/.ssh/github_askgenieai_ed25519` still authenticates (`Hi askgenieai/facts-matter!`).
+- `git ls-remote origin` and `git push origin main`: **Repository not found**.
+- Unauthenticated `https://github.com/askgenieai/facts-matter`, raw `ops/index.html`, and Pages `/` and `/ops/` : HTTP 404.
+- GitHub status page: all systems operational. This is account/repo access, not a GitHub outage.
+- Next: Brad run `gh auth login -h github.com` in a browser, then check whether the account was suspended, deleted, renamed, or the repo made private. After auth works, push local `main` and confirm Pages 200 with `ENGINE: Crawl4AI`.
 
 ## Keys still needed (not this session)
 

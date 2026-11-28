@@ -5,7 +5,7 @@ Operator handoff for Grok sessions working this repo. **Read this file and `STAT
 These two files are in git so the next session sees them. They are excluded from the GitHub Pages artifact — they are not a public door.
 
 Repo: `/Users/brad/Projects/facts-matter` (`askgenieai/facts-matter`, branch `main`).  
-Live: https://askgenieai.github.io/facts-matter/
+Live: https://askgenieai.github.io/facts-matter/ (HTTP 404 as of 2026-11-28 14:53 CST — GitHub account/repo not visible)
 
 ## Protocol
 
@@ -17,6 +17,26 @@ Live: https://askgenieai.github.io/facts-matter/
 6. Do not live-send Colony or War Room mail unless Brad arms send (`FACTS_MATTER_COLONY_SEND=1`).
 7. Do not invent homeowner emails. Do not put discovered emails on GitHub Pages.
 8. Before ending: append a session block (newest first), update `STATUS.md`, commit if the job shipped.
+
+---
+
+## Session: 2026-11-28 14:55 CST
+
+### Completed
+- Rechecked GitHub Pages after the Crawl4AI push. Hunter is scanning on this Mac with **ENGINE: Crawl4AI**. TinyFish still idle (no key).
+- Latest Mac scan (20:49 UTC): clerks Dallas/Collin/Denton/Tarrant/Rockwall “index loaded”; `privatemortgagegroup.com` HTTPS failed + ntfy + Wayback `20240224235721`; EDGAR 403; TinyFish idle.
+
+### Pages
+- https://askgenieai.github.io/facts-matter/ and `/ops/` return **HTTP 404** (“There isn't a GitHub Pages site here.”).
+- `https://github.com/askgenieai/facts-matter` unauthenticated 404. `api.github.com/users/askgenieai` 404. `gh` token 401. SSH key greets as `askgenieai/facts-matter` then `git ls-remote` / `git push` say Repository not found.
+- GitHub itself is operational. Do not drop the ops URL as live until HTTP 200 shows `ENGINE: Crawl4AI`.
+- Brad needs `gh auth login -h github.com`, then check whether the account/repo was suspended, deleted, renamed, or made private.
+
+### Do not
+- Claim TinyFish is searching until `TINYFISH_API_KEY` is set.
+- Arm Recruiter / live-send.
+- Commit `.github/workflows/mirrors.yml`.
+- Re-auth `gh` from this session without Brad in the browser.
 
 ---
 
@@ -41,7 +61,7 @@ Live: https://askgenieai.github.io/facts-matter/
 - Put the ntfy topic in public JS.
 
 ### Live
-- https://askgenieai.github.io/facts-matter/ops/
+- Intended: https://askgenieai.github.io/facts-matter/ops/ — **not confirmed 200** (see 14:55 CST block).
 
 ---
 
