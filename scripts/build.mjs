@@ -138,6 +138,10 @@ function wallHtml(root) {
   return filters + body + missing;
 }
 
+function shareUrlFor(id) {
+  return `${site.canonical}carolcorp/?h=${encodeURIComponent(id)}#find-your-name`;
+}
+
 function findNameHtml(root) {
   const people = homeownerList.people || [];
   const cards = people
@@ -147,7 +151,10 @@ function findNameHtml(root) {
         ? wallList(p.docs, root)
         : `<p class="empty">No wall PDF is linked to this name yet.</p>`;
       return `<article class="homeowner-card" data-hay="${esc(p.hay || "")}" id="${esc(p.id)}">
-      <h2>${esc(name)}</h2>
+      <div class="card-head">
+        <h2>${esc(name)}</h2>
+        <button type="button" class="copy-link" data-share="${esc(shareUrlFor(p.id))}">Copy link</button>
+      </div>
       <p class="addr">${esc(p.address || "")}</p>
       <p class="meta">${esc(p.county || "")} County${p.legal ? " · " + esc(p.legal) : ""}</p>
       ${docs}
@@ -164,12 +171,19 @@ function findNameHtml(root) {
 
 function doorGrid(doors, root) {
   return `<section class="doors" aria-label="Sections">${doors
-    .map(
-      (d, i) => `<a class="door" href="${esc(root)}${esc(d.href)}">
-      <span class="door-num">${String(i + 1).padStart(2, "0")}</span>
-      <div><h2>${esc(d.title)}</h2><p>${esc(d.summary)}</p></div>
-    </a>`
-    )
+    .map((d, i) => {
+      const inner = `<span class="door-num">${String(i + 1).padStart(2, "0")}</span>
+      <div><h2>${esc(d.title)}</h2><p>${esc(d.summary)}</p></div>`;
+      if (d.locked) {
+        return `<div class="door locked" aria-disabled="true">
+      ${inner}
+      <span class="soon">Coming soon</span>
+    </div>`;
+      }
+      return `<a class="door" href="${esc(root)}${esc(d.href)}">
+      ${inner}
+    </a>`;
+    })
     .join("")}</section>`;
 }
 
@@ -188,16 +202,17 @@ function schemeSvg() {
 </div>`;
 }
 
-function layout({ root, title, description, current, crumb, body }) {
+function layout({ root, title, description, current, crumb, body, extraHead, extraScript }) {
   const nav = site.nav
     .map((n) => {
+      if (n.locked) return `<span class="nav-locked">${esc(n.label)}</span>`;
       const href = root + n.href;
       const cur = current === n.id ? ' aria-current="page"' : "";
       return `<a href="${esc(href)}"${cur}>${esc(n.label)}</a>`;
     })
     .join("\n      ");
   return `<!DOCTYPE html>
-<html lang="en" data-root="${esc(root)}">
+<html lang="en" data-root="${esc(root)}" data-canonical="${esc(site.canonical)}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -206,6 +221,7 @@ function layout({ root, title, description, current, crumb, body }) {
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#ffffff">
   <link rel="stylesheet" href="${esc(root)}css/site.css">
+  ${extraHead || ""}
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -230,6 +246,7 @@ function layout({ root, title, description, current, crumb, body }) {
     <p>${esc(site.disclaimer)}</p>
     <p><a href="mailto:${esc(site.contact)}">${esc(site.contact)}</a></p>
   </footer>
+  ${extraScript || ""}
   <script src="${esc(root)}js/site.js"></script>
 </body>
 </html>
@@ -305,6 +322,35 @@ function pageHeader(kicker, title, lede) {
   </section>`;
 }
 
+function redirectPage(file, root, title, dest, mapHashToH) {
+  const js = mapHashToH
+    ? `(function () {
+  var id = (location.hash || "").replace(/^#/, "");
+  var dest = ${JSON.stringify(dest)};
+  if (id && id !== "find-your-name") {
+    dest = dest.split("#")[0];
+    dest += (dest.indexOf("?") >= 0 ? "&" : "?") + "h=" + encodeURIComponent(id) + "#find-your-name";
+  }
+  location.replace(dest);
+})();`
+    : `location.replace(${JSON.stringify(dest)});`;
+  pages.push({
+    file,
+    html: layout({
+      root,
+      title,
+      description: "Find Your Name now lives inside the CarolCorp section.",
+      current: "carolcorp",
+      extraHead: `<script>${js}</script>
+  <noscript><meta http-equiv="refresh" content="0;url=${esc(dest)}"></noscript>
+  <link rel="canonical" href="${esc(site.canonical)}carolcorp/#find-your-name">`,
+      crumb: crumb(root, [{ href: "carolcorp/", label: "CarolCorp" }, { label: title }]),
+      body: `${pageHeader("Moved", title, "Find Your Name now lives inside CarolCorp. The homeowner walks into the enterprise and finds their own name in the recorded paper.")}
+      <p><a class="btn" href="${esc(dest)}">Open Find Your Name</a></p>`
+    })
+  });
+}
+
 const pages = [];
 
 function add(file, root, title, current, crumbs, body, description) {
@@ -331,19 +377,19 @@ pages.push({
     body: `${pageHeader("Public evidence archive", "FACTS MATTER", "Recorded instruments, court filings, and corporate records, organized by door. Click in. Read the file. Click back out.")}
     ${doorGrid(
       [
-        { href: "carolcorp/", title: "CarolCorp Enterprise", summary: "One wall: 36 self-deals, ICM, FBLIC, HOInvest400, double-selling, triple-stacking, Form D. Every document downloads in one click." },
-        { href: "uwm/", title: "United Wholesale Mortgage", summary: "Ghost stamps, escrow, payment theft, manufactured defaults, blank Transfer of Lien, RCKT 2025-CES1." },
-        { href: "rocket/", title: "Rocket Mortgage", summary: "Closing-file defects, constitutional claims, securitization without notice." },
-        { href: "homeowners/", title: "Homeowners", summary: "Find your name. Check a title. Read a defective assignment. Templates and AI prompts." },
-        { href: "lawsuits/", title: "Filed lawsuits", summary: "Each case: number, court, status, next date, complaint PDF." },
-        { href: "press/", title: "Press / Law Enforcement", summary: "One-page summaries. Evidence on request. Brad@salisroofing.com." }
+        { href: "carolcorp/", title: "CarolCorp Enterprise", summary: "Find your name inside the recorded paper. One wall: 36 self-deals, ICM, FBLIC, HOInvest400, double-selling, triple-stacking, Form D. Every document downloads in one click." },
+        { href: "uwm/", title: "United Wholesale Mortgage", summary: "Ghost stamps, escrow, payment theft, manufactured defaults, blank Transfer of Lien, RCKT 2025-CES1.", locked: true },
+        { href: "rocket/", title: "Rocket Mortgage", summary: "Closing-file defects, constitutional claims, securitization without notice.", locked: true },
+        { href: "carolcorp/#find-your-name", title: "Homeowners", summary: "Walk into CarolCorp. Search your name or street. Copy a link to those instruments and send it." },
+        { href: "lawsuits/", title: "Filed lawsuits", summary: "Each case: number, court, status, next date, complaint PDF.", locked: true },
+        { href: "press/", title: "Press / Law Enforcement", summary: "One-page summaries. Evidence on request. Brad@salisroofing.com.", locked: true }
       ],
       "./"
     )}
     <section class="panel">
       <h2>How this archive works</h2>
       <div class="prose">
-        <p>Each name in the top menu is a door. Inside that door are only the files for that subject. New doors can be added without rebuilding the rest of the site.</p>
+        <p>CarolCorp is open. A homeowner walks into that door, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. UWM, Rocket, Lawsuits, and Press / Law Enforcement are visible and stay locked until those files are published.</p>
         <p>Documents download in one click once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
       </div>
     </section>`
@@ -356,9 +402,19 @@ add(
   "CarolCorp Enterprise",
   "carolcorp",
   [{ label: "CarolCorp Enterprise" }],
-  `${pageHeader("01", "CarolCorp Enterprise", "Open the door. The wall is everything. Recorded assignments, releases, transfers, corrections, and the Form D. Each file downloads in one click. Same documents, two ways: this wall, or Find Your Name.")}
-  ${wallHtml("../")}`,
-  "CarolCorp evidence wall: 36 self-deals, ICM, FBLIC, HOInvest400, Form D."
+  `${pageHeader("01", "CarolCorp Enterprise", "Open the door. Find your name inside the recorded paper. The wall below is the whole operation — 36 self-deals, ICM, FBLIC, HOInvest400, double-selling, triple-stacking, Form D. Each file downloads in one click.")}
+  <p class="section-jump"><a href="#find-your-name">Find your name</a> · <a href="#evidence-wall">Evidence wall</a></p>
+  <section class="find-block" id="find-your-name">
+    <h2>Find your name</h2>
+    <p class="lede-inline">${esc(homeownerList.note || "Search by homeowner name or street. Matching files are the same public-record PDFs on this wall.")} Copy the link on a result and send it. That URL opens this household’s instruments with no search again.</p>
+    ${findNameHtml("../")}
+  </section>
+  <section id="evidence-wall">
+    <h2 class="wall-heading">Evidence wall</h2>
+    <p class="lede-inline">Every loaded CarolCorp document, organized by shelf.</p>
+    ${wallHtml("../")}
+  </section>`,
+  "CarolCorp evidence wall and Find Your Name: 36 self-deals, ICM, FBLIC, HOInvest400, Form D."
 );
 
 add(
@@ -608,26 +664,13 @@ for (const d of ROCKET_DOORS) {
   );
 }
 
-add(
-  "homeowners/index.html",
-  "../",
-  "Homeowners",
-  "homeowners",
-  [{ label: "Homeowners" }],
-  `${pageHeader("04", "Is your property in this pipeline?", "Find your name. The documents that come up are the same public-record PDFs on the CarolCorp wall, filtered to your property. Nothing here is legal advice. This is not a solicitation.")}
-  ${doorGrid(HOME_DOORS, "")}`,
-  "Find your name. Check title. Read a defective assignment."
-);
-
-add(
+redirectPage("homeowners/index.html", "../", "Homeowners", "../carolcorp/#find-your-name", false);
+redirectPage(
   "homeowners/find-your-name/index.html",
   "../../",
   "Find your name",
-  "homeowners",
-  [{ href: "homeowners/", label: "Homeowners" }, { label: "Find your name" }],
-  `${pageHeader("Homeowners", "Find your name", homeownerList.note || "Search by homeowner name or street address. Matching files are the same PDFs as the CarolCorp wall.")}
-  ${findNameHtml("../../")}`,
-  "Search recorded PMG Fund 1 households by name or address."
+  "../../carolcorp/#find-your-name",
+  true
 );
 
 add(
@@ -850,7 +893,7 @@ const redirects = [
   ["the-machine", "The Machine", "../uwm/"],
   ["the-chain", "The Chain", "../carolcorp/scheme/"],
   ["the-receipts", "The Receipts", "../carolcorp/assignments/"],
-  ["how-to-check-your-judge", "How to Check Your Judge", "../homeowners/"]
+  ["how-to-check-your-judge", "How to Check Your Judge", "../carolcorp/#find-your-name"]
 ];
 for (const [slug, title, to] of redirects) {
   add(
@@ -900,17 +943,20 @@ pushIdx("United Wholesale Mortgage", "./uwm/", "First-lien evidence hub.", "ghos
 for (const d of UWM_DOORS) pushIdx(d.title, "./uwm/" + d.href, d.summary, "uwm");
 pushIdx("Rocket Mortgage", "./rocket/", "Second-lien evidence hub.", "rocket 3553072950");
 for (const d of ROCKET_DOORS) pushIdx(d.title, "./rocket/" + d.href, d.summary, "rocket");
-pushIdx("Homeowners", "./homeowners/", "Find your name. Check title and read assignments.", "clerk dallas denton collin find your name");
-pushIdx("Find your name", "./homeowners/find-your-name/", "Search by homeowner name or street.", "homeowner address assignment");
+pushIdx("Homeowners", "./carolcorp/#find-your-name", "Find your name inside the CarolCorp evidence.", "clerk dallas denton collin find your name");
+pushIdx("Find your name", "./carolcorp/#find-your-name", "Search by homeowner name or street.", "homeowner address assignment");
 for (const p of homeownerList.people || []) {
   pushIdx(
     (p.names || []).join(" & "),
-    "./homeowners/find-your-name/#" + p.id,
+    "./carolcorp/?h=" + encodeURIComponent(p.id) + "#find-your-name",
     p.address || "",
     p.hay || ""
   );
 }
-for (const d of HOME_DOORS) pushIdx(d.title, "./homeowners/" + d.href, d.summary, "homeowner title assignment");
+for (const d of HOME_DOORS) {
+  if (d.href === "find-your-name/") continue;
+  pushIdx(d.title, "./homeowners/" + d.href, d.summary, "homeowner title assignment");
+}
 pushIdx("Press / Law Enforcement", "./press/", "One-page summaries.", site.contact);
 pushIdx("SOS filings", "./carolcorp/sos/", "Texas Secretary of State records.", "sosdirect carolcorp pmg");
 for (const c of cases.cases) {

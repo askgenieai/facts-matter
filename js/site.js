@@ -116,24 +116,100 @@
   var find = document.getElementById("find-name");
   var cards = document.querySelectorAll(".homeowner-card");
   var status = document.getElementById("find-status");
+  var canonical = document.documentElement.getAttribute("data-canonical") || "";
+
+  function personIdFromUrl() {
+    var h = (params.get("h") || "").trim();
+    if (h) return h;
+    var hash = (location.hash || "").replace(/^#/, "");
+    var el = hash && document.getElementById(hash);
+    if (el && el.classList.contains("homeowner-card")) return hash;
+    return "";
+  }
+
+  function setShareUrl(id) {
+    var url = new URL(window.location.href);
+    if (id) url.searchParams.set("h", id);
+    else url.searchParams.delete("h");
+    url.hash = "find-your-name";
+    history.replaceState(null, "", url);
+  }
+
   if (find && cards.length) {
-    function applyFind() {
+    var pinId = personIdFromUrl();
+    if (pinId) {
+      var pinned = document.getElementById(pinId);
+      if (pinned) {
+        var heading = pinned.querySelector("h2");
+        if (heading) find.value = heading.textContent || "";
+      }
+    }
+
+    function applyFind(opts) {
+      opts = opts || {};
       var q = (find.value || "").trim().toLowerCase();
       var tokens = q.split(/\s+/).filter(Boolean);
       var n = 0;
+      var lastId = "";
+      var pin = pinId && !opts.fromInput;
       cards.forEach(function (c) {
         var hay = c.getAttribute("data-hay") || "";
-        var ok = !tokens.length || tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+        var ok = pin ? c.id === pinId : !tokens.length || tokens.every(function (t) { return hay.indexOf(t) !== -1; });
         c.hidden = !ok;
-        if (ok) n++;
+        if (ok) {
+          n++;
+          lastId = c.id;
+        }
       });
       if (status) {
-        if (!tokens.length) status.textContent = "Type a name or street. " + cards.length + " recorded households on this list.";
+        if (pin && n === 1) status.textContent = "This link opens one household. Copy it, or search again for another name.";
+        else if (pin && !n) status.textContent = "That link does not match a household on this list.";
+        else if (!tokens.length) status.textContent = "Type a name or street. " + cards.length + " recorded households on this list.";
         else if (!n) status.textContent = "No match for “" + find.value + "”.";
         else status.textContent = n + " match" + (n === 1 ? "" : "es") + ".";
       }
+      if (opts.updateUrl) {
+        if (n === 1 && lastId) setShareUrl(lastId);
+        else if (!tokens.length) setShareUrl("");
+      }
     }
-    find.addEventListener("input", applyFind);
-    applyFind();
+
+    find.addEventListener("input", function () {
+      pinId = "";
+      applyFind({ updateUrl: true, fromInput: true });
+    });
+    applyFind({ updateUrl: false });
+
+    if (pinId) {
+      var block = document.getElementById("find-your-name");
+      if (block) block.scrollIntoView();
+    }
+
+    document.querySelectorAll(".copy-link").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var share = btn.getAttribute("data-share") || "";
+        if (!share && canonical) {
+          var card = btn.closest(".homeowner-card");
+          if (card && card.id) share = canonical.replace(/\/?$/, "/") + "carolcorp/?h=" + encodeURIComponent(card.id) + "#find-your-name";
+        }
+        var done = function () {
+          var prev = btn.getAttribute("data-label") || "Copy link";
+          btn.textContent = "Copied";
+          btn.classList.add("is-copied");
+          setTimeout(function () {
+            btn.textContent = prev;
+            btn.classList.remove("is-copied");
+          }, 1600);
+        };
+        btn.setAttribute("data-label", btn.textContent);
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(share).then(done).catch(function () {
+            window.prompt("Copy this link", share);
+          });
+        } else {
+          window.prompt("Copy this link", share);
+        }
+      });
+    });
   }
 })();

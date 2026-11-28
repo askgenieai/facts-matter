@@ -12,6 +12,10 @@
 
 * { box-sizing: border-box; }
 
+html {
+  scroll-padding-top: 4.2rem;
+}
+
 html, body {
   margin: 0;
   padding: 0;
@@ -95,6 +99,14 @@ a:hover { text-decoration: underline; }
 .nav a[aria-current="page"] {
   color: var(--ink);
   text-decoration: none;
+}
+
+.nav-locked {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #b0b0b0;
+  cursor: default;
 }
 
 .search-form {
@@ -238,6 +250,24 @@ h1, h2, h3 {
   margin: 0;
   color: var(--muted);
   font-size: 0.88rem;
+}
+
+.door.locked {
+  opacity: 0.72;
+  cursor: default;
+}
+
+.door.locked:hover {
+  border-color: var(--line);
+}
+
+.soon {
+  margin-top: auto;
+  padding-top: 0.8rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--faint);
 }
 
 .panel {
@@ -490,6 +520,35 @@ textarea { min-height: 150px; resize: vertical; }
   max-width: 46rem;
 }
 
+.section-jump {
+  margin: -1rem 0 2rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.section-jump a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.section-jump a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.find-block {
+  margin: 0 0 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.find-block > h2,
+.wall-heading {
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem;
+}
+
 .find-form {
   margin: 0 0 1.2rem;
 }
@@ -509,9 +568,36 @@ textarea { min-height: 150px; resize: vertical; }
   background: var(--paper);
 }
 
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
 .homeowner-card h2 {
   margin: 0 0 0.25rem;
   font-size: 1.35rem;
+}
+
+.copy-link {
+  flex-shrink: 0;
+  border: 1px solid var(--ink);
+  background: #fff;
+  color: var(--ink);
+  padding: 0.35rem 0.65rem;
+  font: inherit;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.copy-link:hover,
+.copy-link.is-copied {
+  background: var(--ink);
+  color: #fff;
 }
 
 .homeowner-card .addr {
@@ -564,4 +650,5 @@ textarea { min-height: 150px; resize: vertical; }
   .doors { grid-template-columns: 1fr; }
   .scheme svg { min-width: 560px; }
   .docs li { flex-direction: column; gap: 0.3rem; }
+  .card-head { flex-wrap: wrap; }
 }

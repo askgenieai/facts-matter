@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-root="./">
+<html lang="en" data-root="./" data-canonical="https://askgenieai.github.io/facts-matter/">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,6 +8,7 @@
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#ffffff">
   <link rel="stylesheet" href="./css/site.css">
+  
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -16,11 +17,10 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav">
       <a href="./carolcorp/">CarolCorp</a>
-      <a href="./uwm/">UWM</a>
-      <a href="./rocket/">Rocket</a>
-      <a href="./homeowners/">Homeowners</a>
-      <a href="./lawsuits/">Lawsuits</a>
-      <a href="./press/">Press / LE</a>
+      <span class="nav-locked">UWM</span>
+      <span class="nav-locked">Rocket</span>
+      <span class="nav-locked">Lawsuits</span>
+      <span class="nav-locked">Press / LE</span>
       <form class="search-form" action="./search/" method="get" role="search">
         <input type="search" name="q" placeholder="Search" aria-label="Search the archive">
         <button type="submit">Search</button>
@@ -37,27 +37,31 @@
   </section>
     <section class="doors" aria-label="Sections"><a class="door" href="./carolcorp/">
       <span class="door-num">01</span>
-      <div><h2>CarolCorp Enterprise</h2><p>One wall: 36 self-deals, ICM, FBLIC, HOInvest400, double-selling, triple-stacking, Form D. Every document downloads in one click.</p></div>
-    </a><a class="door" href="./uwm/">
+      <div><h2>CarolCorp Enterprise</h2><p>Find your name inside the recorded paper. One wall: 36 self-deals, ICM, FBLIC, HOInvest400, double-selling, triple-stacking, Form D. Every document downloads in one click.</p></div>
+    </a><div class="door locked" aria-disabled="true">
       <span class="door-num">02</span>
       <div><h2>United Wholesale Mortgage</h2><p>Ghost stamps, escrow, payment theft, manufactured defaults, blank Transfer of Lien, RCKT 2025-CES1.</p></div>
-    </a><a class="door" href="./rocket/">
+      <span class="soon">Coming soon</span>
+    </div><div class="door locked" aria-disabled="true">
       <span class="door-num">03</span>
       <div><h2>Rocket Mortgage</h2><p>Closing-file defects, constitutional claims, securitization without notice.</p></div>
-    </a><a class="door" href="./homeowners/">
+      <span class="soon">Coming soon</span>
+    </div><a class="door" href="./carolcorp/#find-your-name">
       <span class="door-num">04</span>
-      <div><h2>Homeowners</h2><p>Find your name. Check a title. Read a defective assignment. Templates and AI prompts.</p></div>
-    </a><a class="door" href="./lawsuits/">
+      <div><h2>Homeowners</h2><p>Walk into CarolCorp. Search your name or street. Copy a link to those instruments and send it.</p></div>
+    </a><div class="door locked" aria-disabled="true">
       <span class="door-num">05</span>
       <div><h2>Filed lawsuits</h2><p>Each case: number, court, status, next date, complaint PDF.</p></div>
-    </a><a class="door" href="./press/">
+      <span class="soon">Coming soon</span>
+    </div><div class="door locked" aria-disabled="true">
       <span class="door-num">06</span>
       <div><h2>Press / Law Enforcement</h2><p>One-page summaries. Evidence on request. Brad@salisroofing.com.</p></div>
-    </a></section>
+      <span class="soon">Coming soon</span>
+    </div></section>
     <section class="panel">
       <h2>How this archive works</h2>
       <div class="prose">
-        <p>Each name in the top menu is a door. Inside that door are only the files for that subject. New doors can be added without rebuilding the rest of the site.</p>
+        <p>CarolCorp is open. A homeowner walks into that door, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. UWM, Rocket, Lawsuits, and Press / Law Enforcement are visible and stay locked until those files are published.</p>
         <p>Documents download in one click once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
       </div>
     </section>
@@ -67,6 +71,7 @@
     <p>This archive publishes public records, court filings, and lawfully obtained documents. It is not legal advice. It is not an offer to settle.</p>
     <p><a href="mailto:Brad@salisroofing.com">Brad@salisroofing.com</a></p>
   </footer>
+  
   <script src="./js/site.js"></script>
 </body>
 </html>
