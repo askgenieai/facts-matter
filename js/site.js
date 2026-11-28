@@ -49,10 +49,17 @@
         .map(function (item) {
           var href = item.href || "";
           if (!/^https?:/i.test(href)) href = root + href.replace(/^\.\//, "");
+          var kind = /\.pdf(?:$|[?#])/i.test(href)
+            ? "pdf"
+            : /\.(png|jpe?g|gif|webp)(?:$|[?#])/i.test(href)
+              ? "image"
+              : "";
           return (
             "<li><a href='" +
             escapeHtml(href) +
-            "'>" +
+            "'" +
+            (kind ? " data-viewer='" + kind + "'" : "") +
+            ">" +
             escapeHtml(item.title) +
             "</a><p>" +
             escapeHtml(item.blurb) +

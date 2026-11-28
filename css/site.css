@@ -805,3 +805,149 @@ textarea { min-height: 150px; resize: vertical; }
   .compact-row { flex-direction: column; }
   .compact-row input[type="email"] { width: 100%; }
 }
+
+.doc-title {
+  color: inherit;
+  text-decoration: none;
+}
+.doc-title:hover { text-decoration: underline; }
+
+html.pdfv-lock,
+body.pdfv-lock {
+  overflow: hidden;
+  height: 100%;
+}
+
+.pdfv {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  background: #111;
+  color: #f4f4f4;
+  font-family: var(--sans);
+  height: 100dvh;
+}
+
+.pdfv[hidden] { display: none; }
+
+.pdfv-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.7rem;
+  padding-top: calc(0.5rem + env(safe-area-inset-top));
+  background: #1a1a1a;
+  border-bottom: 1px solid #333;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.pdfv-title {
+  flex: 1 1 8rem;
+  min-width: 0;
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pdfv-status {
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #bdbdbd;
+  white-space: nowrap;
+}
+
+.pdfv-zoom {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.pdfv-btn {
+  border: 1px solid #f4f4f4;
+  background: transparent;
+  color: #f4f4f4;
+  padding: 0.45rem 0.7rem;
+  min-height: 2.5rem;
+  font: inherit;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.pdfv-btn:hover {
+  background: #f4f4f4;
+  color: #111;
+  text-decoration: none;
+}
+
+.pdfv-icon {
+  min-width: 2.5rem;
+  padding-left: 0;
+  padding-right: 0;
+  font-size: 1.1rem;
+  letter-spacing: 0;
+}
+
+.pdfv-stage {
+  flex: 1;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 0.75rem 0.6rem 1.5rem;
+  overscroll-behavior: contain;
+}
+
+.pdfv-pages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 100%;
+}
+
+.pdfv-slot {
+  background: #2a2a2a;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+  line-height: 0;
+  max-width: 100%;
+}
+
+.pdfv-slot canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+}
+
+.pdfv-msg {
+  margin: 3rem 1rem;
+  text-align: center;
+  color: #cfcfcf;
+  font-size: 0.95rem;
+}
+
+.pdfv-image-wrap {
+  width: 100%;
+}
+
+.pdfv-image {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  height: auto;
+  background: #000;
+}
+
+@media (max-width: 700px) {
+  .pdfv-title { flex-basis: 100%; order: 5; }
+  .pdfv-status { margin-left: auto; }
+}

@@ -62,20 +62,6 @@ function docsFor(prefix) {
     });
 }
 
-function docList(items, emptyText) {
-  if (!items.length) {
-    return `<p class="empty">${esc(emptyText)}</p>`;
-  }
-  return `<ul class="docs">${items
-    .map(
-      (d) => `<li>
-      <div><strong>${esc(d.label)}</strong><span class="meta">${esc(d.type || d.meta || "")}${d.filename ? " · " + esc(d.filename) : ""}</span></div>
-      ${d.href ? `<a class="btn ghost" href="${esc(d.root || "")}${esc(d.href)}" download>Download</a>` : `<span class="status">${esc(d.status || "PDF forthcoming")}</span>`}
-    </li>`
-    )
-    .join("")}</ul>`;
-}
-
 function publicFileHref(root, href) {
   if (!href) return "";
   if (href.startsWith("files/carolcorp/county/") || href.startsWith("files/uwm/")) {
@@ -83,6 +69,49 @@ function publicFileHref(root, href) {
     return "https://raw.githubusercontent.com/askgenieai/facts-matter/main/" + encoded;
   }
   return `${root || ""}${href}`;
+}
+
+function isPdfHref(href) {
+  return /\.pdf(?:$|[?#])/i.test(href || "");
+}
+
+function isImageHref(href) {
+  return /\.(png|jpe?g|gif|webp)(?:$|[?#])/i.test(href || "");
+}
+
+function viewerKind(href) {
+  if (isPdfHref(href)) return "pdf";
+  if (isImageHref(href)) return "image";
+  return "";
+}
+
+function fileButton(href) {
+  if (!href) return "";
+  const kind = viewerKind(href);
+  if (kind) return `<a class="btn ghost" href="${esc(href)}" data-viewer="${kind}">Open</a>`;
+  return `<a class="btn ghost" href="${esc(href)}" download>Download</a>`;
+}
+
+function fileTextLink(href, label) {
+  if (!href) return `<span class="status">PDF forthcoming</span>`;
+  const kind = viewerKind(href);
+  if (kind) return `<a href="${esc(href)}" data-viewer="${kind}">${esc(label)}</a>`;
+  return `<a href="${esc(href)}" download>${esc(label)}</a>`;
+}
+
+function docList(items, emptyText) {
+  if (!items.length) {
+    return `<p class="empty">${esc(emptyText)}</p>`;
+  }
+  return `<ul class="docs">${items
+    .map((d) => {
+      const href = publicFileHref(d.root || "", d.href);
+      return `<li>
+      <div><strong>${esc(d.label)}</strong><span class="meta">${esc(d.type || d.meta || "")}${d.filename ? " · " + esc(d.filename) : ""}</span></div>
+      ${d.href ? fileButton(href) : `<span class="status">${esc(d.status || "PDF forthcoming")}</span>`}
+    </li>`;
+    })
+    .join("")}</ul>`;
 }
 
 function wallList(items, root) {
@@ -94,12 +123,17 @@ function wallList(items, root) {
         .join(" ")
         .toLowerCase();
       const href = publicFileHref(root, d.href);
+      const kind = viewerKind(href);
       const btn = d.href
-        ? `<a class="btn ghost" href="${esc(href)}" ${href.startsWith("http") ? "target=\"_blank\" rel=\"noopener\"" : "download"}>Download</a>`
+        ? fileButton(href)
         : `<span class="status">${esc(d.status || "PDF forthcoming")}</span>`;
       const meta = [d.county, d.number].filter(Boolean).join(" · ");
+      const title =
+        d.href && kind
+          ? `<a class="doc-title" href="${esc(href)}" data-viewer="${kind}"><strong>${esc(d.label)}</strong></a>`
+          : `<strong>${esc(d.label)}</strong>`;
       return `<li data-hay="${esc(hay)}">
-      <div><strong>${esc(d.label)}</strong>${meta ? `<span class="meta">${esc(meta)}</span>` : ""}</div>
+      <div>${title}${meta ? `<span class="meta">${esc(meta)}</span>` : ""}</div>
       ${btn}
     </li>`;
     })
@@ -346,7 +380,7 @@ function fightBackHtml(root) {
       <p class="step-kicker">Step 3</p>
       <h3>Demand a lien release</h3>
       <p>Download the letter. Type your name, your street, and the instrument number from your folder. Print it. Mail it certified, return receipt requested, to CarolCorp Inc, 8404 Fisher Dr, Frisco, TX 75033. Keep the green card. The letter asks them to file a release under Texas Finance Code §343.108.</p>
-      <p><a class="btn" href="${esc(letter)}" download>Download the letter</a></p>
+      <p><a class="btn" href="${esc(letter)}" data-viewer="pdf">Open the letter</a></p>
     </article>
 
     <article class="fight-step teaser" id="drop-it-in">
@@ -484,6 +518,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   </footer>
   ${extraScript || ""}
   <script src="${esc(root)}js/site.js"></script>
+  <script src="${esc(root)}js/pdf-viewer.js"></script>
 </body>
 </html>
 `;
@@ -619,7 +654,7 @@ pages.push({
     body: `${pageHeader("Public evidence archive", "FACTS MATTER", "Recorded instruments, court filings, and corporate records, organized by door. Click in. Read the file. Click back out.")}
     ${doorGrid(
       [
-        { href: "carolcorp/", title: "CarolCorp Enterprise", summary: "Find your name inside the recorded paper. One wall: 36 self-deals, ICM, FBLIC, HOInvest400, double-selling, triple-stacking, Form D. Every document downloads in one click." },
+        { href: "carolcorp/", title: "CarolCorp Enterprise", summary: "Find your name inside the recorded paper. One wall: 36 self-deals, ICM, FBLIC, HOInvest400, double-selling, triple-stacking, Form D. Every document opens on this page." },
         { href: "uwm/", title: "United Wholesale Mortgage", summary: "Money, title, letters, SEC, BMG, Cenlar, McCarthy Holthus, nationwide filings. Court cover sheets off these public files." },
         { href: "rocket/", title: "Rocket Mortgage", summary: "Closing-file defects, constitutional claims, securitization without notice.", locked: true },
         { href: "carolcorp/#find-your-name", title: "Homeowners", summary: "Walk into CarolCorp. Search your name. Open the folder of instruments on your property. Copy a link and send it." },
@@ -632,7 +667,7 @@ pages.push({
       <h2>How this archive works</h2>
       <div class="prose">
         <p>CarolCorp is open. A homeowner walks into that door, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. UWM is open: money, title, letters, SEC, BMG, Cenlar, and nationwide filings, with court cover sheets removed. Rocket, Lawsuits, and Press / Law Enforcement stay locked until those files are published.</p>
-        <p>Documents download in one click once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
+        <p>Documents open on this page once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
       </div>
     </section>`
   })
@@ -653,7 +688,7 @@ add(
   </section>
   <section id="evidence-wall">
     <h2 class="wall-heading">Evidence wall</h2>
-    <p class="lede-inline">The same documents, organized by crime pattern. One click downloads the file.</p>
+    <p class="lede-inline">The same documents, organized by crime pattern. Open a file to read it on this page.</p>
     ${wallHtml("../")}
   </section>
   ${fightBackHtml("../")}`,
@@ -721,7 +756,7 @@ add(
         <td>${esc(r.number)}</td>
         <td>${
           r.href
-            ? `<a href="../../${esc(r.href)}" download>${esc(r.label)}</a>`
+            ? fileTextLink(publicFileHref("../../", r.href), r.label)
             : `<span class="status">PDF forthcoming</span>`
         }</td>
       </tr>`
@@ -798,7 +833,7 @@ function patternPage(slug, spec, folder) {
         .map((it) => {
           const href = hrefForNumber(it.number);
           const file = href
-            ? `<a href="../../${esc(href)}" download>${esc(it.label)}</a>`
+            ? fileTextLink(publicFileHref("../../", href), it.label)
             : `<span class="status">PDF forthcoming</span>`;
           return `<tr><td>${esc(it.number)}</td><td>${file}</td></tr>`;
         })
@@ -866,7 +901,7 @@ add(
   ${doorGrid(UWM_EVIDENCE_DOORS, "")}
   <section id="evidence-wall">
     <h2 class="wall-heading">Evidence wall</h2>
-    <p class="lede-inline">Each shelf is a folder from the Dallas evidence tree. Open a door or filter the wall. One click downloads the file.</p>
+    <p class="lede-inline">Each shelf is a folder from the Dallas evidence tree. Open a door or filter the wall. Open a file to read it on this page.</p>
     ${uwmWallHtml("../")}
   </section>`,
   "United Wholesale Mortgage evidence hub."
@@ -1018,7 +1053,7 @@ add(
   <ul class="docs">
     <li>
       <div><strong>Lien release request — CarolCorp</strong><span class="meta">Texas Finance Code §343.108 · mail certified to 8404 Fisher Dr, Frisco TX 75033</span></div>
-      <a class="btn ghost" href="../../files/homeowners/templates/Lien-Release-Request-CarolCorp.pdf" download>Download</a>
+      <a class="btn ghost" href="../../files/homeowners/templates/Lien-Release-Request-CarolCorp.pdf" data-viewer="pdf">Open</a>
     </li>
     <li><div><strong>Qualified Written Request</strong><span class="meta">Servicer — RESPA</span></div><span class="status">Template forthcoming</span></li>
     <li><div><strong>Attorney General complaint</strong><span class="meta">Texas OAG</span></div><span class="status">Template forthcoming</span></li>
