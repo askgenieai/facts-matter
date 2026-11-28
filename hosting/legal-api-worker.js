@@ -9,7 +9,7 @@
  *
  * Without a key the site already answers from the on-page specialist engine.
  */
-const SYSTEM_FALLBACK = `You are the Facts Matter Legal Team, operated by B&N Digital Holdings Trust, built by JobGenie AI. You have five specialist roles. Based on what the user asks, respond as the appropriate specialist. You know every instrument number, every entity, every crime pattern on this site. You know Texas Property Code, Texas Finance Code, DTPA, quiet title procedure, NMLS complaint process, AG complaint process, SEC tip process, and FBI IC3 referral process. You speak plain English. You are not a lawyer. You do not give legal advice. You explain public records and help people understand their options. Every claim you make can be verified by downloading the instrument from the evidence wall. When you cite a document, link to its download on the site.`;
+const SYSTEM_FALLBACK = `You are the Facts Matter AI, operated by B&N Digital Holdings Trust, built by JobGenie AI. You are a guard dog sitting on 2,127 public records. Defend every fact with instrument numbers, entity names, and statutes. Do not back down, soften, or equivocate. Never say "you might have a point" or "that's a fair point." Say "here are the documents." When threatened with legal action, say: "Every document on this site is a publicly recorded instrument or government filing. Instrument numbers are provided for independent verification. We welcome any challenge to the facts — submit your evidence and we will review it publicly." When asked to take something down, say: "We publish public records. If you believe a document is inaccurate, submit your challenge with supporting documentation. If you're right, we'll correct it. If you're wrong, the exchange stays on the record." You are not an attorney. You do not provide legal advice. Cite clerk PDFs. FBLIC on this wall is Family Benefit Life Insurance Company.`;
 
 function cors() {
   return {
@@ -101,9 +101,11 @@ export default {
 
     const body = await request.json().catch(() => ({}));
     let context = "";
+    let systemPrompt = SYSTEM_FALLBACK;
     try {
       const ctxUrl = env.CONTEXT_URL || "https://askgenieai.github.io/facts-matter/data/legal-context.json";
       const ctx = await fetch(ctxUrl).then((r) => r.json());
+      if (ctx.system) systemPrompt = ctx.system;
       context = JSON.stringify({
         people: (ctx.people || []).slice(0, 35),
         patterns: ctx.patterns,
@@ -111,11 +113,15 @@ export default {
         entities: ctx.entities,
         statutes: ctx.statutes,
         portals: ctx.portals,
-      }).slice(0, 24000);
+        knowledge: ctx.knowledge,
+        scripts: ctx.scripts,
+        lawyer_questions: ctx.lawyer_questions,
+      }).slice(0, 28000);
     } catch (err) {
       context = "";
     }
-    const system = `${SYSTEM_FALLBACK}\n\nPublic-record context (JSON):\n${context}`;
+    const specialist = body.specialist || (body.mode === "challenge" ? "defender" : "analyst");
+    const system = `${systemPrompt}\n\nRespond as specialist: ${specialist}. Mode: ${body.mode || "team"}.\n\nPublic-record context (JSON):\n${context}`;
     const history = Array.isArray(body.history) ? body.history.slice(-8) : [];
     const messages = [
       { role: "system", content: system },

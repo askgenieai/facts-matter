@@ -759,14 +759,16 @@ function chatHtml(mode) {
     ? [
         ["This instrument number is wrong", "The instrument number on the wall is wrong"],
         ["That assignment is valid", "That assignment is valid because both sides can be the same person"],
-        ["Form D matches the assignments", "The Form D sold amount matches the recorded assignments"]
+        ["Form D matches the assignments", "The Form D sold amount matches the recorded assignments"],
+        ["Take this down", "Take this down"],
+        ["I'll sue", "I will sue this site"]
       ]
     : [
         ["What's wrong with my title?", "What's wrong with my title?"],
         ["I want to file a complaint", "I want to file a complaint"],
         ["I want to demand a lien release", "I want to demand a lien release"],
         ["What should I do?", "What should I do?"],
-        ["Find more documents", "Find more documents"]
+        ["Find more on my property", "Find more on my property"]
       ];
   const btns = prompts
     .map(([label, ask]) => `<button type="button" data-ask="${esc(ask)}">${esc(label)}</button>`)
@@ -774,7 +776,7 @@ function chatHtml(mode) {
   const ph = challenge ? "Name the instrument or the claim" : "Name, street, or instrument number";
   const inputId = challenge ? "challenge-q" : "legal-q";
   return `<div class="chat" data-legal-chat="${esc(mode)}">
-    <div class="chat-bar"><span>${challenge ? "Public challenge" : "Legal Team"}</span><span class="chat-who">Standing by</span></div>
+    <div class="chat-bar"><span>${challenge ? "Public challenge" : "Facts Matter AI"}</span><span class="chat-who">Standing by</span></div>
     <div class="chat-log" aria-live="polite"></div>
     <div class="chat-prompts">${btns}</div>
     <form class="chat-form">
@@ -908,6 +910,8 @@ function writeLegalContext() {
     names: p.names,
     address: p.address,
     county: p.county,
+    legal: p.legal,
+    city: p.city,
     instruments: p.instruments,
     docs: (p.docs || []).map((d) => ({
       number: d.number,
@@ -918,7 +922,13 @@ function writeLegalContext() {
   }));
   const ctx = {
     canonical: site.canonical,
+    identity: legalTeam.identity || "Facts Matter AI",
     system: legalTeam.system || "",
+    scripts: legalTeam.scripts || {},
+    never_say: legalTeam.never_say || [],
+    lawyer_questions: legalTeam.lawyer_questions || [],
+    disclaimers: legalTeam.disclaimers || [],
+    knowledge: legalTeam.knowledge || {},
     api: legalTeam.api || {},
     specialists: legalTeam.specialists || [],
     statutes: legalTeam.statutes || [],
