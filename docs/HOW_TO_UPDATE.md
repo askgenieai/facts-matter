@@ -35,3 +35,17 @@ Homeowner folders: `python3 scripts/load-homeowner-folders.py` groups the same w
     python3 -m http.server 4173
 
 Open http://127.0.0.1:4173/
+
+## Public-records desk
+
+Six agents on the homepage notify published press offices and complaint units about records already on this site.
+
+- Data: `content/outreach/`
+- Runner: `.venv/bin/python scripts/outreach/tick.py --scan --compose`
+- Daily brief PDF: `/Users/brad/WAR_ROOM/FACTS_MATTER_BRIEFS/` (add `--brief`)
+- Send: copy `outreach-secrets.example.json` to `.outreach-secrets.json` (gitignored) with a Facts Matter mailbox app password, then `--send`. GitHub secrets `SMTP_TIPS_HOST` / `USER` / `PASS` / `EMAIL` do the same on the two-hour Action.
+- Rotate only among Facts Matter mailboxes listed in `content/outreach/senders.json`. Do not auto-create accounts. Do not use a personal mailbox.
+- LinkedIn is not scraped. Role inboxes only (press, media, tips, oig, complaints).
+- Cadence: one send per agent every 8 hours once a mailbox is configured (18 notices a day across six agents).
+- To rotate senders, add another Facts Matter mailbox to `content/outreach/senders.json` (Gmail app password or Proton SMTP). The desk does not register accounts by itself.
+

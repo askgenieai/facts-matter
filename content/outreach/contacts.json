@@ -1,0 +1,534 @@
+{
+  "updated": "2026-11-28T05:26:30+00:00",
+  "note": "Published press offices, complaint desks, and newsroom tips lines. Role inboxes only. No LinkedIn harvest. Dedup is by email across every agent, 30 days.",
+  "contacts": [
+    {
+      "id": "tx-ag-comms",
+      "agents": [
+        "carolcorp",
+        "bmg",
+        "rocket"
+      ],
+      "org": "Texas Attorney General — Communications",
+      "role": "Press office",
+      "email": "communications@oag.texas.gov",
+      "jurisdiction": "Texas",
+      "beat": "consumer protection, real-estate fraud, state enforcement",
+      "source_url": "https://www.texasattorneygeneral.gov/newsroom",
+      "priority": 1
+    },
+    {
+      "id": "dallas-da-media",
+      "agents": [
+        "carolcorp",
+        "bmg"
+      ],
+      "org": "Dallas County District Attorney — Media/Community Relations",
+      "role": "Press contact",
+      "email": "Claire.Crouch@DallasCounty.org",
+      "jurisdiction": "Dallas County, Texas",
+      "beat": "local prosecution, real-estate and financial crime",
+      "source_url": "https://www.dallascounty.org/government/district-attorney/contact-us.php",
+      "priority": 1
+    },
+    {
+      "id": "sec-dfw",
+      "agents": [
+        "carolcorp",
+        "uwm"
+      ],
+      "org": "U.S. Securities and Exchange Commission — Fort Worth Regional Office",
+      "role": "Regional office",
+      "email": "dfw@sec.gov",
+      "jurisdiction": "Texas, Arkansas, Oklahoma, Kansas",
+      "beat": "securities enforcement, unregistered offerings",
+      "source_url": "https://www.sec.gov/about/regional-offices/fort-worth-regional-office",
+      "priority": 1
+    },
+    {
+      "id": "sec-news",
+      "agents": [
+        "carolcorp",
+        "uwm"
+      ],
+      "org": "U.S. Securities and Exchange Commission — Public Affairs",
+      "role": "News desk",
+      "email": "news@sec.gov",
+      "jurisdiction": "United States",
+      "beat": "securities, public-company and offering records",
+      "source_url": "https://www.sec.gov/divisions.shtml",
+      "priority": 2
+    },
+    {
+      "id": "nmls-ombudsman",
+      "agents": [
+        "carolcorp",
+        "uwm",
+        "rocket"
+      ],
+      "org": "Nationwide Multistate Licensing System — Ombudsman",
+      "role": "Ombudsman desk",
+      "email": "ombudsman@nmls.org",
+      "jurisdiction": "United States",
+      "beat": "mortgage licensing, NMLS consumer-access issues",
+      "source_url": "https://mortgage.nationwidelicensingsystem.org/contact/Pages/Ombudsman.aspx",
+      "priority": 2
+    },
+    {
+      "id": "cfpb-press",
+      "agents": [
+        "uwm",
+        "cenlar",
+        "rocket"
+      ],
+      "org": "Consumer Financial Protection Bureau — Press",
+      "role": "Press inquiries",
+      "email": "press@cfpb.gov",
+      "jurisdiction": "United States",
+      "beat": "mortgage servicing, consumer-finance enforcement",
+      "source_url": "https://www.consumerfinance.gov/about-us/contact-us/",
+      "priority": 1
+    },
+    {
+      "id": "cfpb-engagement",
+      "agents": [
+        "uwm",
+        "cenlar",
+        "rocket"
+      ],
+      "org": "Consumer Financial Protection Bureau — Public Engagement",
+      "role": "Public engagement",
+      "email": "PublicEngagement@cfpb.gov",
+      "jurisdiction": "United States",
+      "beat": "consumer finance, mortgage servicing",
+      "source_url": "https://www.consumerfinance.gov/about-us/contact-us/",
+      "priority": 2
+    },
+    {
+      "id": "occ-media",
+      "agents": [
+        "uwm",
+        "cenlar"
+      ],
+      "org": "Office of the Comptroller of the Currency — Media Relations",
+      "role": "Media relations",
+      "email": "PublicAffairs3@occ.treas.gov",
+      "jurisdiction": "United States",
+      "beat": "national banks, federal savings associations, servicing",
+      "source_url": "https://occ.gov/about/policies/social-media-community-guidelines.html",
+      "priority": 1
+    },
+    {
+      "id": "occ-congress",
+      "agents": [
+        "uwm",
+        "cenlar"
+      ],
+      "org": "Office of the Comptroller of the Currency — Congressional Affairs",
+      "role": "Congressional liaison",
+      "email": "CongressionalLiaison@occ.treas.gov",
+      "jurisdiction": "United States",
+      "beat": "OCC-supervised institutions, congressional inquiries",
+      "source_url": "https://www.occ.gov/about/connect-with-us/congressional-relations/index-congressional-relations.html",
+      "priority": 3
+    },
+    {
+      "id": "senate-banking-press",
+      "agents": [
+        "uwm",
+        "rocket"
+      ],
+      "org": "U.S. Senate Committee on Banking, Housing, and Urban Affairs — Press",
+      "role": "Committee press",
+      "email": "jeff_naft@banking.senate.gov",
+      "jurisdiction": "United States",
+      "beat": "banking, housing, mortgage markets",
+      "source_url": "https://www.dailypress.senate.gov/contacts/commitee-press-contacts/",
+      "priority": 2
+    },
+    {
+      "id": "hud-oig-media",
+      "agents": [
+        "bmg",
+        "cenlar"
+      ],
+      "org": "HUD Office of Inspector General — Media Relations",
+      "role": "Communications division",
+      "email": "OIGMediaRelations@hudoig.gov",
+      "jurisdiction": "United States",
+      "beat": "HUD programs, housing fraud, Ginnie Mae",
+      "source_url": "https://www.hudoig.gov/about-hud-oig/contact-oig",
+      "priority": 1
+    },
+    {
+      "id": "hud-oig-whistle",
+      "agents": [
+        "bmg",
+        "cenlar"
+      ],
+      "org": "HUD Office of Inspector General — Whistleblower",
+      "role": "Whistleblower coordinator",
+      "email": "whistleblower@hudoig.gov",
+      "jurisdiction": "United States",
+      "beat": "fraud, waste, and abuse in HUD-funded programs",
+      "source_url": "https://www.hudoig.gov/about-hud-oig/contact-oig",
+      "priority": 2
+    },
+    {
+      "id": "tx-bar-media",
+      "agents": [
+        "mccarthy"
+      ],
+      "org": "State Bar of Texas — Public Affairs",
+      "role": "Public affairs director, published media desk",
+      "email": "Rebecca.Johnson@texasbar.com",
+      "jurisdiction": "Texas",
+      "beat": "State Bar initiatives, legal system, expert sources",
+      "source_url": "https://www.texasbar.com/media",
+      "priority": 2
+    },
+    {
+      "id": "tx-bar-cdc",
+      "agents": [
+        "mccarthy"
+      ],
+      "org": "State Bar of Texas — Chief Disciplinary Counsel Public Affairs",
+      "role": "Attorney disciplinary matters",
+      "email": "CDCPublicAffairs@Texasbar.com",
+      "jurisdiction": "Texas",
+      "beat": "attorney grievance process, public sanctions",
+      "source_url": "https://www.texasbar.com/media",
+      "priority": 1
+    },
+    {
+      "id": "ca-bar-media",
+      "agents": [
+        "mccarthy"
+      ],
+      "org": "State Bar of California — Media",
+      "role": "News media inquiries",
+      "email": "barcomm@calbar.ca.gov",
+      "jurisdiction": "California",
+      "beat": "attorney regulation, public trust",
+      "source_url": "https://www.calbar.ca.gov/contact-us",
+      "priority": 1
+    },
+    {
+      "id": "tx-tribune-tips",
+      "agents": [
+        "carolcorp",
+        "uwm",
+        "bmg",
+        "mccarthy"
+      ],
+      "org": "The Texas Tribune — Tips",
+      "role": "Newsroom tips",
+      "email": "tips@texastribune.org",
+      "jurisdiction": "Texas",
+      "beat": "Texas government, housing, accountability",
+      "source_url": "https://www.texastribune.org/",
+      "priority": 3
+    },
+    {
+      "id": "propublica-tips",
+      "agents": [
+        "uwm",
+        "cenlar",
+        "rocket",
+        "mccarthy"
+      ],
+      "org": "ProPublica — Tips",
+      "role": "Newsroom tips",
+      "email": "tips@propublica.org",
+      "jurisdiction": "United States",
+      "beat": "investigative reporting, consumer finance, housing",
+      "source_url": "https://www.propublica.org/tips/",
+      "priority": 3
+    },
+    {
+      "id": "ca-ag-press",
+      "agents": [
+        "bmg",
+        "rocket",
+        "mccarthy"
+      ],
+      "org": "California Attorney General — Press Office",
+      "role": "Press office",
+      "email": "agpressoffice@doj.ca.gov",
+      "jurisdiction": "California",
+      "beat": "consumer protection, housing, attorney regulation",
+      "source_url": "https://oag.ca.gov/news",
+      "priority": 1
+    },
+    {
+      "id": "wa-ag-press",
+      "agents": [
+        "bmg",
+        "rocket"
+      ],
+      "org": "Washington Attorney General — Media",
+      "role": "Communications director / media inquiries",
+      "email": "press@atg.wa.gov",
+      "jurisdiction": "Washington",
+      "beat": "consumer protection, housing",
+      "source_url": "https://www.atg.wa.gov/media-contacts",
+      "priority": 1
+    },
+    {
+      "id": "nv-ag-info",
+      "agents": [
+        "bmg"
+      ],
+      "org": "Nevada Attorney General — Information",
+      "role": "Published office inbox",
+      "email": "AgInfo@ag.nv.gov",
+      "jurisdiction": "Nevada",
+      "beat": "consumer protection, housing",
+      "source_url": "https://ag.nv.gov/Contact/Contact_Us/",
+      "priority": 2
+    },
+    {
+      "id": "az-ag-consumer",
+      "agents": [
+        "bmg",
+        "rocket"
+      ],
+      "org": "Arizona Attorney General — Consumer Information",
+      "role": "Consumer information desk",
+      "email": "consumerinfo@azag.gov",
+      "jurisdiction": "Arizona",
+      "beat": "consumer protection, housing",
+      "source_url": "https://www.azag.gov/complaints/consumer",
+      "priority": 2
+    },
+    {
+      "id": "tx-dob-consumer",
+      "agents": [
+        "uwm",
+        "cenlar"
+      ],
+      "org": "Texas Department of Banking — Consumer Complaints",
+      "role": "Consumer assistance",
+      "email": "consumer.complaints@dob.texas.gov",
+      "jurisdiction": "Texas",
+      "beat": "state-chartered banks, consumer banking complaints",
+      "source_url": "https://www.dob.texas.gov/banks-trust-companies/how-file-complaint",
+      "priority": 2
+    },
+    {
+      "id": "tx-sml-complaints",
+      "agents": [
+        "uwm",
+        "rocket",
+        "carolcorp"
+      ],
+      "org": "Texas Department of Savings and Mortgage Lending — Complaints",
+      "role": "Consumer responsiveness unit",
+      "email": "complaintsubmission@sml.texas.gov",
+      "jurisdiction": "Texas",
+      "beat": "mortgage companies, residential mortgage originators",
+      "source_url": "https://www.sml.texas.gov/consumers/complaints/",
+      "priority": 2
+    },
+    {
+      "id": "tx-sml-info",
+      "agents": [
+        "uwm",
+        "rocket"
+      ],
+      "org": "Texas Department of Savings and Mortgage Lending — Info",
+      "role": "Published information desk",
+      "email": "smlinfo@sml.texas.gov",
+      "jurisdiction": "Texas",
+      "beat": "mortgage licensing, consumer notices",
+      "source_url": "https://www.sml.texas.gov/consumers/complaints/",
+      "priority": 3
+    },
+    {
+      "id": "dmn-tips",
+      "agents": [
+        "carolcorp"
+      ],
+      "org": "The Dallas Morning News — Tips",
+      "role": "Newsroom tips",
+      "email": "tips@dallasnews.com",
+      "jurisdiction": "Dallas, Texas",
+      "beat": "North Texas government, real estate, accountability",
+      "source_url": "https://www.dallasnews.com/tips/",
+      "priority": 3
+    },
+    {
+      "id": "scan-carolcorp-corpinfo",
+      "agents": [
+        "carolcorp"
+      ],
+      "org": "Texas Secretary of State — Corporations",
+      "role": "Published contact on official page",
+      "email": "corpinfo@sos.texas.gov",
+      "jurisdiction": "",
+      "beat": "carolcorp",
+      "source_url": "https://www.sos.texas.gov/contact.shtml",
+      "priority": 4,
+      "found_at": "2026-11-28T05:25:28+00:00"
+    },
+    {
+      "id": "scan-carolcorp-notarycomplaints",
+      "agents": [
+        "carolcorp"
+      ],
+      "org": "Texas Secretary of State — Notary complaints",
+      "role": "Published contact on official page",
+      "email": "notarycomplaints@sos.texas.gov",
+      "jurisdiction": "",
+      "beat": "carolcorp",
+      "source_url": "https://www.sos.texas.gov/contact.shtml",
+      "priority": 4,
+      "found_at": "2026-11-28T05:25:28+00:00"
+    },
+    {
+      "id": "scan-carolcorp-dallasdapress",
+      "agents": [
+        "carolcorp"
+      ],
+      "org": "Dallas County District Attorney — Press",
+      "role": "Published press inbox",
+      "email": "dallasdapress@dallascounty.org",
+      "jurisdiction": "",
+      "beat": "carolcorp",
+      "source_url": "https://www.dallascounty.org/government/district-attorney/contact-us.php",
+      "priority": 4,
+      "found_at": "2026-11-28T05:25:30+00:00"
+    },
+    {
+      "id": "scan-uwm-whistleblower",
+      "agents": [
+        "uwm",
+        "cenlar",
+        "rocket"
+      ],
+      "org": "Consumer Financial Protection Bureau — Whistleblower",
+      "role": "Published whistleblower desk",
+      "email": "whistleblower@cfpb.gov",
+      "jurisdiction": "",
+      "beat": "uwm",
+      "source_url": "https://www.consumerfinance.gov/about-us/contact-us/",
+      "priority": 4,
+      "found_at": "2026-11-28T05:25:33+00:00"
+    }
+  ],
+  "scan_pages": [
+    {
+      "agent": "carolcorp",
+      "url": "https://www.texasattorneygeneral.gov/newsroom",
+      "label": "Texas AG newsroom"
+    },
+    {
+      "agent": "carolcorp",
+      "url": "https://www.sec.gov/about/regional-offices/fort-worth-regional-office",
+      "label": "SEC Fort Worth"
+    },
+    {
+      "agent": "carolcorp",
+      "url": "https://www.sos.texas.gov/contact.shtml",
+      "label": "Texas Secretary of State contacts"
+    },
+    {
+      "agent": "carolcorp",
+      "url": "https://www.dallascounty.org/government/district-attorney/contact-us.php",
+      "label": "Dallas County DA contact"
+    },
+    {
+      "agent": "uwm",
+      "url": "https://www.consumerfinance.gov/about-us/contact-us/",
+      "label": "CFPB contact"
+    },
+    {
+      "agent": "uwm",
+      "url": "https://occ.gov/news-events/media-resources/",
+      "label": "OCC media resources"
+    },
+    {
+      "agent": "mccarthy",
+      "url": "https://www.texasbar.com/media",
+      "label": "State Bar of Texas media"
+    },
+    {
+      "agent": "mccarthy",
+      "url": "https://www.calbar.ca.gov/contact-us",
+      "label": "State Bar of California contact"
+    },
+    {
+      "agent": "bmg",
+      "url": "https://www.hudoig.gov/about-hud-oig/contact-oig",
+      "label": "HUD OIG contact"
+    },
+    {
+      "agent": "bmg",
+      "url": "https://www.texasattorneygeneral.gov/newsroom",
+      "label": "Texas AG newsroom"
+    },
+    {
+      "agent": "cenlar",
+      "url": "https://www.consumerfinance.gov/about-us/contact-us/",
+      "label": "CFPB contact"
+    },
+    {
+      "agent": "cenlar",
+      "url": "https://occ.gov/about/policies/social-media-community-guidelines.html",
+      "label": "OCC media"
+    },
+    {
+      "agent": "rocket",
+      "url": "https://www.consumerfinance.gov/about-us/contact-us/",
+      "label": "CFPB contact"
+    },
+    {
+      "agent": "rocket",
+      "url": "https://www.texasattorneygeneral.gov/newsroom",
+      "label": "Texas AG newsroom"
+    },
+    {
+      "agent": "bmg",
+      "url": "https://oag.ca.gov/news",
+      "label": "California AG newsroom"
+    },
+    {
+      "agent": "bmg",
+      "url": "https://www.atg.wa.gov/media-contacts",
+      "label": "Washington AG media"
+    },
+    {
+      "agent": "uwm",
+      "url": "https://www.dob.texas.gov/contact-us",
+      "label": "Texas Department of Banking contact"
+    },
+    {
+      "agent": "uwm",
+      "url": "https://www.sml.texas.gov/consumers/complaints/",
+      "label": "Texas SML consumer complaints"
+    },
+    {
+      "agent": "carolcorp",
+      "url": "https://mortgage.nationwidelicensingsystem.org/contact/Pages/Ombudsman.aspx",
+      "label": "NMLS Ombudsman"
+    }
+  ],
+  "last_scan": {
+    "at": "2026-11-28T05:26:30+00:00",
+    "added": 7,
+    "errors": [
+      {
+        "url": "https://www.sec.gov/about/regional-offices/fort-worth-regional-office",
+        "error": "403 Client Error: Forbidden for url: https://www.sec.gov/about/regional-offices/fort-worth-regional-office"
+      },
+      {
+        "url": "https://www.texasbar.com/media",
+        "error": "503 Server Error: Service Unavailable for url: https://www.texasbar.com/media"
+      },
+      {
+        "url": "https://www.hudoig.gov/about-hud-oig/contact-oig",
+        "error": "403 Client Error: Forbidden for url: https://www.hudoig.gov/about-hud-oig/contact-oig"
+      }
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "updated": "2026-11-28T05:27:21+00:00",
+  "active_id": "uwm",
+  "smtp_ready": false,
+  "cadence_hours": 8,
+  "agents": [
+    {
+      "id": "carolcorp",
+      "name": "CarolCorp Agent",
+      "short": "CarolCorp",
+      "url": "carolcorp/",
+      "status": "idle",
+      "target": {
+        "org": "Dallas County District Attorney — Media/Community Relations"
+      },
+      "queue": [
+        {
+          "org": "Dallas County District Attorney — Media/Community Relations"
+        },
+        {
+          "org": "Texas Attorney General — Communications"
+        },
+        {
+          "org": "U.S. Securities and Exchange Commission — Fort Worth Regional Office"
+        }
+      ],
+      "last_sent": null,
+      "sent_count": 0,
+      "draft": {
+        "to_org": "Dallas County District Attorney — Media/Community Relations",
+        "to_role": "Press contact",
+        "subject": "Public records — CarolCorp — Facts Matter",
+        "body": "Dallas County District Attorney — Media/Community Relations,\n\nFacts Matter is a public-records archive of recorded instruments, court filings, and corporate records.\n\nPublic records documenting recorded assignment chains, self-dealing transfers, and Texas Secretary of State / Form D discrepancies are available for review at https://askgenieai.github.io/facts-matter/carolcorp/\n\nThose materials are clerk-recorded instruments and other public filings relevant to Dallas County, Texas and to a local prosecution, real-estate and financial crime desk. This message is a public-records notice. It is not a settlement communication and it is not legal advice.\n\nIf this is the wrong recipient, please route the notice to the unit that reviews local prosecution, real-estate and financial crime.\n\nFacts Matter Public Records Desk\nhttps://askgenieai.github.io/facts-matter/\n",
+        "url": "https://askgenieai.github.io/facts-matter/carolcorp/"
+      }
+    },
+    {
+      "id": "uwm",
+      "name": "UWM Agent",
+      "short": "UWM",
+      "url": "uwm/",
+      "status": "composing",
+      "target": {
+        "org": "Consumer Financial Protection Bureau — Press"
+      },
+      "queue": [
+        {
+          "org": "Consumer Financial Protection Bureau — Press"
+        },
+        {
+          "org": "Office of the Comptroller of the Currency — Media Relations"
+        },
+        {
+          "org": "U.S. Securities and Exchange Commission — Fort Worth Regional Office"
+        }
+      ],
+      "last_sent": null,
+      "sent_count": 0,
+      "draft": {
+        "to_org": "Consumer Financial Protection Bureau — Press",
+        "to_role": "Press inquiries",
+        "subject": "Public records — UWM — Facts Matter",
+        "body": "Consumer Financial Protection Bureau — Press,\n\nFacts Matter is a public-records archive of recorded instruments, court filings, and corporate records.\n\nPublic records documenting first-lien servicing exhibits, payment application, and nationwide mortgage-file records are available for review at https://askgenieai.github.io/facts-matter/uwm/\n\nThose materials are clerk-recorded instruments and other public filings relevant to United States and to a mortgage servicing, consumer-finance enforcement desk. This message is a public-records notice. It is not a settlement communication and it is not legal advice.\n\nIf this is the wrong recipient, please route the notice to the unit that reviews mortgage servicing, consumer-finance enforcement.\n\nFacts Matter Public Records Desk\nhttps://askgenieai.github.io/facts-matter/\n",
+        "url": "https://askgenieai.github.io/facts-matter/uwm/"
+      }
+    },
+    {
+      "id": "mccarthy",
+      "name": "McCarthy Holthus Agent",
+      "short": "McCarthy",
+      "url": "uwm/mccarthy-holthus/",
+      "status": "idle",
+      "target": {
+        "org": "California Attorney General — Press Office"
+      },
+      "queue": [
+        {
+          "org": "California Attorney General — Press Office"
+        },
+        {
+          "org": "State Bar of California — Media"
+        },
+        {
+          "org": "State Bar of Texas — Chief Disciplinary Counsel Public Affairs"
+        }
+      ],
+      "last_sent": null,
+      "sent_count": 0,
+      "draft": {
+        "to_org": "California Attorney General — Press Office",
+        "to_role": "Press office",
+        "subject": "Public records — McCarthy — Facts Matter",
+        "body": "California Attorney General — Press Office,\n\nFacts Matter is a public-records archive of recorded instruments, court filings, and corporate records.\n\nPublic records documenting foreclosure-mill court filings and published sanctions against McCarthy Holthus are available for review at https://askgenieai.github.io/facts-matter/uwm/mccarthy-holthus/\n\nThose materials are clerk-recorded instruments and other public filings relevant to California and to a consumer protection, housing, attorney regulation desk. This message is a public-records notice. It is not a settlement communication and it is not legal advice.\n\nIf this is the wrong recipient, please route the notice to the unit that reviews consumer protection, housing, attorney regulation.\n\nFacts Matter Public Records Desk\nhttps://askgenieai.github.io/facts-matter/\n",
+        "url": "https://askgenieai.github.io/facts-matter/uwm/mccarthy-holthus/"
+      }
+    },
+    {
+      "id": "bmg",
+      "name": "BMG Agent",
+      "short": "BMG",
+      "url": "uwm/bmg-national-pattern/",
+      "status": "idle",
+      "target": {
+        "org": "California Attorney General — Press Office"
+      },
+      "queue": [
+        {
+          "org": "California Attorney General — Press Office"
+        },
+        {
+          "org": "Dallas County District Attorney — Media/Community Relations"
+        },
+        {
+          "org": "HUD Office of Inspector General — Media Relations"
+        }
+      ],
+      "last_sent": null,
+      "sent_count": 0,
+      "draft": {
+        "to_org": "California Attorney General — Press Office",
+        "to_role": "Press office",
+        "subject": "Public records — BMG — Facts Matter",
+        "body": "California Attorney General — Press Office,\n\nFacts Matter is a public-records archive of recorded instruments, court filings, and corporate records.\n\nPublic records documenting Black, Mann & Graham foreclosure-pattern records across multiple states are available for review at https://askgenieai.github.io/facts-matter/uwm/bmg-national-pattern/\n\nThose materials are clerk-recorded instruments and other public filings relevant to California and to a consumer protection, housing, attorney regulation desk. This message is a public-records notice. It is not a settlement communication and it is not legal advice.\n\nIf this is the wrong recipient, please route the notice to the unit that reviews consumer protection, housing, attorney regulation.\n\nFacts Matter Public Records Desk\nhttps://askgenieai.github.io/facts-matter/\n",
+        "url": "https://askgenieai.github.io/facts-matter/uwm/bmg-national-pattern/"
+      }
+    },
+    {
+      "id": "cenlar",
+      "name": "Cenlar Agent",
+      "short": "Cenlar",
+      "url": "uwm/cenlar-fsb/",
+      "status": "idle",
+      "target": {
+        "org": "Consumer Financial Protection Bureau — Press"
+      },
+      "queue": [
+        {
+          "org": "Consumer Financial Protection Bureau — Press"
+        },
+        {
+          "org": "HUD Office of Inspector General — Media Relations"
+        },
+        {
+          "org": "Office of the Comptroller of the Currency — Media Relations"
+        }
+      ],
+      "last_sent": null,
+      "sent_count": 0,
+      "draft": {
+        "to_org": "Consumer Financial Protection Bureau — Press",
+        "to_role": "Press inquiries",
+        "subject": "Public records — Cenlar — Facts Matter",
+        "body": "Consumer Financial Protection Bureau — Press,\n\nFacts Matter is a public-records archive of recorded instruments, court filings, and corporate records.\n\nPublic records documenting Cenlar FSB servicing exhibits and related OCC / CFPB public records are available for review at https://askgenieai.github.io/facts-matter/uwm/cenlar-fsb/\n\nThose materials are clerk-recorded instruments and other public filings relevant to United States and to a mortgage servicing, consumer-finance enforcement desk. This message is a public-records notice. It is not a settlement communication and it is not legal advice.\n\nIf this is the wrong recipient, please route the notice to the unit that reviews mortgage servicing, consumer-finance enforcement.\n\nFacts Matter Public Records Desk\nhttps://askgenieai.github.io/facts-matter/\n",
+        "url": "https://askgenieai.github.io/facts-matter/uwm/cenlar-fsb/"
+      }
+    },
+    {
+      "id": "rocket",
+      "name": "Rocket Mortgage Agent",
+      "short": "Rocket",
+      "url": "rocket/",
+      "status": "idle",
+      "target": {
+        "org": "California Attorney General — Press Office"
+      },
+      "queue": [
+        {
+          "org": "California Attorney General — Press Office"
+        },
+        {
+          "org": "Consumer Financial Protection Bureau — Press"
+        },
+        {
+          "org": "Texas Attorney General — Communications"
+        }
+      ],
+      "last_sent": null,
+      "sent_count": 0,
+      "draft": {
+        "to_org": "California Attorney General — Press Office",
+        "to_role": "Press office",
+        "subject": "Public records — Rocket — Facts Matter",
+        "body": "California Attorney General — Press Office,\n\nFacts Matter is a public-records archive of recorded instruments, court filings, and corporate records.\n\nPublic records documenting second-lien closing-file records and related consumer-finance public filings are available for review at https://askgenieai.github.io/facts-matter/rocket/\n\nThose materials are clerk-recorded instruments and other public filings relevant to California and to a consumer protection, housing, attorney regulation desk. This message is a public-records notice. It is not a settlement communication and it is not legal advice.\n\nIf this is the wrong recipient, please route the notice to the unit that reviews consumer protection, housing, attorney regulation.\n\nFacts Matter Public Records Desk\nhttps://askgenieai.github.io/facts-matter/\n",
+        "url": "https://askgenieai.github.io/facts-matter/rocket/"
+      }
+    }
+  ]
+}

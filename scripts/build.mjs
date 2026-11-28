@@ -41,6 +41,24 @@ try {
 } catch {
   reels = {};
 }
+let outreachAgents = { agents: [] };
+try {
+  outreachAgents = readJson("content/outreach/agents.json");
+} catch {
+  outreachAgents = { agents: [] };
+}
+let outreachState = { agents: [] };
+try {
+  outreachState = readJson("content/outreach/state.json");
+} catch {
+  outreachState = { agents: [] };
+}
+let outreachLog = { sends: [] };
+try {
+  outreachLog = readJson("content/outreach/log.json");
+} catch {
+  outreachLog = { sends: [] };
+}
 
 function esc(s) {
   return String(s ?? "")
@@ -524,7 +542,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   </footer>
   ${extraScript || ""}
   <script src="${esc(root)}js/site.js"></script>
-  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}
+  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -595,6 +613,74 @@ function placeholderFolder(root, folder, label) {
     <h2>${esc(label)}</h2>
     ${docList(live, "Folder is ready. PDFs load in the next pass. Drop files into files/" + folder + " and rebuild.")}
   </section>`;
+}
+
+function outreachHtml(root) {
+  const spec = outreachAgents.agents || [];
+  if (!spec.length) return "";
+  const byId = Object.fromEntries((outreachState.agents || []).map((a) => [a.id, a]));
+  const active = outreachState.active_id || (spec[0] && spec[0].id);
+  const panels = spec
+    .map((agent) => {
+      const row = byId[agent.id] || {};
+      const status = row.status || "idle";
+      const on = agent.id === active;
+      const queue = (row.queue || []).map((q) => `<li>${esc(q.org || "")}</li>`).join("") || "<li>Queue empty</li>";
+      const draft = row.draft || {};
+      const target = (row.target && row.target.org) || "—";
+      return `<article class="ops-panel${on ? " is-on" : ""}" data-agent="${esc(agent.id)}" data-status="${esc(status)}" aria-expanded="${on ? "true" : "false"}">
+      <div class="ops-top">
+        <span class="ops-name">${esc(agent.name)}</span>
+        <span class="ops-status" data-status="${esc(status)}">${esc(status)}</span>
+      </div>
+      <p class="ops-row"><span>Target</span><span class="ops-target">${esc(target)}</span></p>
+      <p class="ops-row"><span>Last sent</span><span class="ops-last">${esc(row.last_sent || "—")}</span></p>
+      <p class="ops-row"><span>Sent</span><span class="ops-count">${esc(String(row.sent_count || 0))}</span></p>
+      <p class="ops-label">Next in queue</p>
+      <ol class="ops-queue">${queue}</ol>
+      <div class="ops-draft">
+        <p class="ops-draft-subject">${esc(draft.subject || "")}</p>
+        <pre class="ops-draft-body">${esc(draft.body || "")}</pre>
+      </div>
+    </article>`;
+    })
+    .join("");
+  const stateJson = JSON.stringify(outreachState).replace(/</g, "\\u003c");
+  return `<section class="ops" data-outreach aria-label="Public-records desk">
+    <div class="ops-head">
+      <p class="ops-kicker">Public-records desk</p>
+      <h2>Six agents, live</h2>
+      <p class="ops-meta">Published press offices and complaint units. Public records only. <a href="${esc(root)}outreach/">Sent log</a></p>
+      <p class="ops-smtp">${outreachState.smtp_ready ? "Mailbox ready" : "Composing — send waits on a Facts Matter mailbox"}</p>
+      <p class="ops-updated"></p>
+    </div>
+    <div class="ops-grid">${panels}</div>
+    <script type="application/json" class="ops-state">${stateJson}</script>
+  </section>`;
+}
+
+function outreachLogHtml() {
+  const rows = outreachLog.sends || [];
+  if (!rows.length) {
+    return `<p class="empty">No notices have been sent yet. The desk composes to published press and complaint offices. Sends start when a Facts Matter mailbox is configured.</p>`;
+  }
+  const body = rows
+    .slice()
+    .reverse()
+    .map(
+      (r) => `<tr>
+      <td>${esc((r.at || "").replace("T", " ").slice(0, 16))}</td>
+      <td>${esc(r.agent || "")}</td>
+      <td>${esc(r.org || "")}</td>
+      <td>${esc(r.subject || "")}</td>
+      <td>${r.url ? `<a href="${esc(r.url)}">Evidence</a>` : ""}</td>
+    </tr>`
+    )
+    .join("");
+  return `<div class="table-wrap"><table>
+    <thead><tr><th>When (UTC)</th><th>Agent</th><th>Office</th><th>Subject</th><th></th></tr></thead>
+    <tbody>${body}</tbody>
+  </table></div>`;
 }
 
 function pageHeader(kicker, title, lede) {
@@ -694,6 +780,7 @@ pages.push({
     title: "Public evidence archive",
     current: "",
     body: `${pageHeader("Public evidence archive", "FACTS MATTER", "Recorded instruments, court filings, and corporate records, organized by door. Click in. Read the file. Click back out.")}
+    ${outreachHtml("./")}
     ${doorGrid(
       [
         { href: "carolcorp/", title: "CarolCorp Enterprise", summary: "Find your name inside the recorded paper. One wall: 36 self-deals, ICM, FBLIC, HOInvest400, double-selling, triple-stacking, Form D. Every document opens on this page." },
@@ -1200,6 +1287,19 @@ add(
 );
 
 add(
+  "outreach/index.html",
+  "../",
+  "Sent log",
+  "",
+  [{ label: "Sent log" }],
+  `${pageHeader("Desk", "Sent log", "Every public-records notice the six-agent desk sends. Offices and subjects only — this page does not list personal mailboxes.")}
+  ${outreachLogHtml()}
+  <p class="note">Notices go to published press offices, complaint units, and newsroom tips lines. The archive does not use a personal mailbox. Content is public records on this site. Nothing from personal-harm files.</p>
+  <p><a class="btn ghost" href="../">Back to the doors</a></p>`,
+  "Public log of Facts Matter desk notices."
+);
+
+add(
   "search/index.html",
   "../",
   "Search",
@@ -1314,6 +1414,8 @@ for (const d of HOME_DOORS) {
   pushIdx(d.title, "./homeowners/" + d.href, d.summary, "homeowner title assignment");
 }
 pushIdx("Press / Law Enforcement", "./press/", "One-page summaries.", site.contact);
+pushIdx("Public-records desk", "./", "Six-agent desk notifying published press and complaint offices.", "outreach agents carolcorp uwm bmg cenlar rocket mccarthy");
+pushIdx("Sent log", "./outreach/", "Public log of Facts Matter desk notices.", "outreach sent email desk");
 pushIdx("SOS filings", "./carolcorp/sos/", "Texas Secretary of State records.", "sosdirect carolcorp pmg");
 for (const c of cases.cases) {
   pushIdx(c.title, "./lawsuits/" + c.id + "/", c.number + " — " + c.court, c.number + " " + c.judge);
@@ -1340,6 +1442,13 @@ for (const p of pages) {
   const dest = path.join(ROOT, p.file);
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   fs.writeFileSync(dest, p.html);
+}
+
+const dataOut = path.join(ROOT, "data", "outreach");
+fs.mkdirSync(dataOut, { recursive: true });
+for (const name of ["state.json", "log.json"]) {
+  const src = path.join(ROOT, "content", "outreach", name);
+  if (fs.existsSync(src)) fs.copyFileSync(src, path.join(dataOut, name));
 }
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");

@@ -1,0 +1,11 @@
+{
+  "from_name": "Facts Matter Public Records Desk",
+  "identities": [
+    {
+      "id": "tips",
+      "email": "factsmatter.tips@gmail.com",
+      "label": "Facts Matter Tips"
+    }
+  ],
+  "note": "Rotate only among configured Facts Matter mailboxes. Do not invent or auto-register accounts. Add more identities here, then put SMTP host/user/password in .outreach-secrets.json or GitHub secrets SMTP_<ID>_HOST / USER / PASS / PORT."
+}

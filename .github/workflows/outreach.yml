@@ -1,0 +1,61 @@
+name: Public-records desk
+
+on:
+  schedule:
+    - cron: "25 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: outreach-desk
+  cancel-in-progress: false
+
+jobs:
+  desk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/files/carolcorp/county
+            !/files/uwm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install
+        run: pip install -r scripts/outreach/requirements.txt
+      - name: Tick
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_TIPS_HOST: ${{ secrets.SMTP_TIPS_HOST }}
+          SMTP_TIPS_USER: ${{ secrets.SMTP_TIPS_USER }}
+          SMTP_TIPS_PASS: ${{ secrets.SMTP_TIPS_PASS }}
+          SMTP_TIPS_PORT: ${{ secrets.SMTP_TIPS_PORT }}
+          SMTP_TIPS_EMAIL: ${{ secrets.SMTP_TIPS_EMAIL }}
+        run: |
+          FLAGS="--scan --compose"
+          if [ -n "${SMTP_PASS}" ] || [ -n "${SMTP_TIPS_PASS}" ]; then
+            export FACTS_MATTER_SEND=1
+            FLAGS="$FLAGS --send"
+          fi
+          python scripts/outreach/tick.py $FLAGS
+      - name: Rebuild pages
+        run: npm run build
+      - name: Commit desk state
+        run: |
+          git config user.name "facts-matter-desk"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/outreach/state.json content/outreach/log.json content/outreach/contacts.json \
+            data/outreach/state.json data/outreach/log.json index.html outreach/index.html search-index.json
+          git diff --cached --quiet || git commit -m "Update public-records desk"
+          git push

@@ -2,6 +2,10 @@
 .vercel
 node_modules
 ._*
+.venv
+scripts/outreach/__pycache__/
 img/reel/sizes.json
 audio/reel/**/timestamps.json
 audio/reel/**/cues.json
+.outreach-secrets.json
+content/outreach/private-contacts.json

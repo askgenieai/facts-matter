@@ -5,6 +5,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "index-files": "node scripts/index-files.mjs",
-    "rebuild": "node scripts/index-files.mjs && node scripts/build.mjs"
+    "rebuild": "node scripts/index-files.mjs && node scripts/build.mjs",
+    "desk": ".venv/bin/python scripts/outreach/tick.py --scan --compose --brief"
   }
 }

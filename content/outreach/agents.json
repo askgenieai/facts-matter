@@ -1,0 +1,95 @@
+{
+  "site": "https://askgenieai.github.io/facts-matter/",
+  "from_name": "Facts Matter Public Records Desk",
+  "reply": "factsmatter.tips@gmail.com",
+  "cadence_hours": 8,
+  "dedup_days": 30,
+  "agents": [
+    {
+      "id": "carolcorp",
+      "name": "CarolCorp Agent",
+      "short": "CarolCorp",
+      "url": "carolcorp/",
+      "issue": "recorded assignment chains, self-dealing transfers, and Texas Secretary of State / Form D discrepancies",
+      "scan": [
+        "Texas Attorney General",
+        "Dallas County District Attorney",
+        "SEC regional office",
+        "NMLS",
+        "county clerks",
+        "real estate fraud reporters",
+        "notary oversight",
+        "Texas Secretary of State"
+      ]
+    },
+    {
+      "id": "uwm",
+      "name": "UWM Agent",
+      "short": "UWM",
+      "url": "uwm/",
+      "issue": "first-lien servicing exhibits, payment application, and nationwide mortgage-file records",
+      "scan": [
+        "CFPB",
+        "OCC",
+        "state banking regulators",
+        "mortgage fraud reporters",
+        "congressional banking committees"
+      ]
+    },
+    {
+      "id": "mccarthy",
+      "name": "McCarthy Holthus Agent",
+      "short": "McCarthy",
+      "url": "uwm/mccarthy-holthus/",
+      "issue": "foreclosure-mill court filings and published sanctions against McCarthy Holthus",
+      "scan": [
+        "State Bar of Texas",
+        "State Bar of California",
+        "legal ethics reporters",
+        "judicial conduct boards",
+        "law-firm accountability desks"
+      ]
+    },
+    {
+      "id": "bmg",
+      "name": "BMG Agent",
+      "short": "BMG",
+      "url": "uwm/bmg-national-pattern/",
+      "issue": "Black, Mann & Graham foreclosure-pattern records across multiple states",
+      "scan": [
+        "state attorneys general",
+        "county district attorneys",
+        "housing reporters",
+        "HUD OIG"
+      ]
+    },
+    {
+      "id": "cenlar",
+      "name": "Cenlar Agent",
+      "short": "Cenlar",
+      "url": "uwm/cenlar-fsb/",
+      "issue": "Cenlar FSB servicing exhibits and related OCC / CFPB public records",
+      "scan": [
+        "OCC",
+        "CFPB",
+        "state banking departments",
+        "consumer protection reporters",
+        "housing advocacy organizations"
+      ]
+    },
+    {
+      "id": "rocket",
+      "name": "Rocket Mortgage Agent",
+      "short": "Rocket",
+      "url": "rocket/",
+      "issue": "second-lien closing-file records and related consumer-finance public filings",
+      "scan": [
+        "CFPB",
+        "state attorneys general",
+        "constitutional law reporters",
+        "consumer advocacy groups",
+        "fintech reporters"
+      ]
+    }
+  ]
+}
