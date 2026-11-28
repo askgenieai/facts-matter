@@ -618,6 +618,36 @@ textarea { min-height: 150px; resize: vertical; }
   margin: 0 0 0.7rem;
 }
 
+.homeowner-folder {
+  margin: 0 0 0.4rem;
+}
+
+.folder-label {
+  margin: 0 0 0.65rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.folder-group h3 {
+  margin: 0.35rem 0 0.35rem;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.folder-group h3 .count {
+  color: var(--faint);
+  font-weight: 500;
+}
+
+.folder-group .docs {
+  margin-bottom: 0.85rem;
+}
+
 .search-results { list-style: none; padding: 0; margin: 1rem 0 0; }
 .search-results li {
   padding: 0.85rem 0;

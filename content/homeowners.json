@@ -1,5 +1,5 @@
 {
-  "note": "Names and addresses come from recorded PMG LLC to PMG Fund 1 assignments and the county index. This page is a public-record lookup. It is not a solicitation.",
+  "note": "Names and addresses come from recorded PMG LLC to PMG Fund 1 assignments and the county index. Each household folder is the clerk-pulled instruments on that property \u2014 the same PDFs as the wall, grouped by this house. This page is a public-record lookup. It is not a solicitation.",
   "people": [
     {
       "id": "jose-luis-vallejo-canar",
@@ -13,6 +13,7 @@
       "county": "Dallas",
       "legal": "Hubbard Hill No 1 Rev, Lot 14R, Block 3",
       "instruments": [
+        "202400221020",
         "202400223442",
         "202500047911",
         "202600109521",
@@ -20,31 +21,55 @@
       ],
       "docs": [
         {
+          "number": "202400221020",
+          "kind": "Deed of Trust",
+          "label": "202400221020 \u2014 DEED OF TRUST, Vallejo Canar Jose Luis to PMG LLC, Hubbard Hill No 1, Lot 14R, Blk 3, Garland",
+          "href": "files/carolcorp/county/Dallas/202400221020_DEED_OF_TRUST.pdf",
+          "filename": "202400221020_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "VALLEJO CANAR JOSE LUIS",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision- Town: GARLAND Name: HUBBARD HILL NO 1 Lot: 14R Block: 3, Reference - 73232 / 1720",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202400223442",
+          "kind": "Assignment",
           "label": "202400223442 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Hubbard Hill No 1, Lot 14R, Blk 3, Garland",
           "href": "files/carolcorp/assignments/Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         },
         {
           "number": "202500047911",
+          "kind": "Assignment",
           "label": "202500047911 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Hubbard Hill No 1, Lot 14R, Blk 3",
           "href": "files/carolcorp/assignments/Dallas-202500047911-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500047911-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500047911-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         },
         {
           "number": "202600109521",
+          "kind": "Correction",
           "label": "202600109521 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, correction of first Vallejo assignment, Hubbard Hill No 1, Lot 14R, Blk 3",
           "href": "files/carolcorp/assignments/Dallas-202600109521-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202600109521-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202600109521-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "CORRECTION AFFIDAVIT"
         },
         {
           "number": "202600106645",
+          "kind": "Cancellation",
           "label": "202600106645 \u2014 Vallejo cancellation of the first assignment, PMG LLC to Vallejo Canar",
           "href": "files/carolcorp/triple-stacking/Dallas-202600106645-Vallejo-cancellation-of-first-assignment.pdf",
-          "filename": "Dallas-202600106645-Vallejo-cancellation-of-first-assignment.pdf"
+          "filename": "Dallas-202600106645-Vallejo-cancellation-of-first-assignment.pdf",
+          "county": "Dallas",
+          "type": "CANCELLATION"
         }
       ],
-      "hay": "jose luis vallejo-canar yolani chaver zavala vallejocanar jose & zavala yolani chaver 4021 cedar creek dr, garland 75043-1912 4021 cedar creek dr garland 75043-1912 dallas hubbard hill no 1 rev, lot 14r, block 3 202400223442 202500047911 202600109521 202600106645"
+      "hay": "jose luis vallejo-canar yolani chaver zavala 4021 cedar creek dr, garland 75043-1912 garland 75043-1912 dallas hubbard hill no 1 rev, lot 14r, block 3 202400221020 202400223442 202500047911 202600109521 202600106645 deed of trust assignment assignment correction cancellation 202400221020 \u2014 deed of trust, vallejo canar jose luis to pmg llc, hubbard hill no 1, lot 14r, blk 3, garland 202400223442 \u2014 pmg llc to pmg fund 1, carol ussery both sides, hubbard hill no 1, lot 14r, blk 3, garland 202500047911 \u2014 pmg llc to pmg fund 1, carol ussery both sides, hubbard hill no 1, lot 14r, blk 3 202600109521 \u2014 pmg llc to pmg fund 1, carol ussery both sides, correction of first vallejo assignment, hubbard hill no 1, lot 14r, blk 3 202600106645 \u2014 vallejo cancellation of the first assignment, pmg llc to vallejo canar"
     },
     {
       "id": "faustino-canales-aguilera",
@@ -58,39 +83,66 @@
       "county": "Dallas",
       "legal": "Town North Estates, Lot 14, Block 3",
       "instruments": [
-        "202500043336",
-        "202600136330",
         "202500037411",
         "202200084533",
+        "202500043336",
+        "202600136330",
         "202500106854"
       ],
       "docs": [
         {
-          "number": "202500043336",
-          "label": "202500043336 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Town North Estates, Lot 14, Blk 3",
-          "href": "files/carolcorp/assignments/Dallas-202500043336-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500043336-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
-        },
-        {
-          "number": "202600136330",
-          "label": "202600136330 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Carcamo name on Aguilera legal, Town North Estates, Lot 14, Blk 3",
-          "href": "files/carolcorp/assignments/Dallas-202600136330-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202600136330-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "number": "202500037411",
+          "kind": "Deed of Trust",
+          "label": "202500037411 \u2014 DEED OF TRUST, Aguilera Faustino Canales to PMG LLC, Town North Estates, Lot 14, Blk 3",
+          "href": "files/carolcorp/county/Dallas/202500037411_DEED_OF_TRUST.pdf",
+          "filename": "202500037411_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "AGUILERA FAUSTINO CANALES",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: TOWN NORTH ESTATES Lot: 14 Block: 3 Township: FARMERS BRANCH Reference - 39/19",
+          "type": "DEED OF TRUST"
         },
         {
           "number": "202200084533",
+          "kind": "Assignment",
           "label": "202200084533 \u2014 Aguilera to FBLIC, Town North Lot 14 Blk 3",
           "href": "files/carolcorp/fblic-releases/Dallas-202200084533-Aguilera-to-FBLIC-assignment.pdf",
-          "filename": "Dallas-202200084533-Aguilera-to-FBLIC-assignment.pdf"
+          "filename": "Dallas-202200084533-Aguilera-to-FBLIC-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
+        },
+        {
+          "number": "202500043336",
+          "kind": "Assignment",
+          "label": "202500043336 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Town North Estates, Lot 14, Blk 3",
+          "href": "files/carolcorp/assignments/Dallas-202500043336-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "filename": "Dallas-202500043336-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
+        },
+        {
+          "number": "202600136330",
+          "kind": "Assignment",
+          "label": "202600136330 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Carcamo name on Aguilera legal, Town North Estates, Lot 14, Blk 3",
+          "href": "files/carolcorp/assignments/Dallas-202600136330-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "filename": "Dallas-202600136330-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         },
         {
           "number": "202500106854",
+          "kind": "Release",
           "label": "202500106854 \u2014 FBLIC to Aguilera Faustino Canales, Town North Estates, Lot 14",
           "href": "files/carolcorp/fblic-releases/Dallas-202500106854-FBLIC-release-AGUILERA-FAUSTINO-CANALES.pdf",
-          "filename": "Dallas-202500106854-FBLIC-release-AGUILERA-FAUSTINO-CANALES.pdf"
+          "filename": "Dallas-202500106854-FBLIC-release-AGUILERA-FAUSTINO-CANALES.pdf",
+          "county": "Dallas",
+          "grantor": "FAMILY BENEFIT LIFE INSURANCE COMPANY",
+          "grantee": "AGUILERA FAUSTINO CANALES",
+          "legal": "Subdivision - Name: TOWN NORTH ESTATES Lot: 14 Township: FARMERS BRANCH Reference - 9/19",
+          "type": "RELEASE OF LIEN"
         }
       ],
-      "hay": "faustino canales aguilera lorena salazar canas aguilera faustino c & karla 3457 ridgeoak way, farmers branch 75234 3457 ridgeoak way farmers branch 75234 dallas town north estates, lot 14, block 3 202500043336 202600136330 202500037411 202200084533 202500106854"
+      "hay": "faustino canales aguilera lorena salazar canas 3457 ridgeoak way, farmers branch 75234 farmers branch 75234 dallas town north estates, lot 14, block 3 202500037411 202200084533 202500043336 202600136330 202500106854 deed of trust assignment assignment assignment release 202500037411 \u2014 deed of trust, aguilera faustino canales to pmg llc, town north estates, lot 14, blk 3 202200084533 \u2014 aguilera to fblic, town north lot 14 blk 3 202500043336 \u2014 pmg llc to pmg fund 1, carol ussery both sides, town north estates, lot 14, blk 3 202600136330 \u2014 pmg llc to pmg fund 1, carol ussery both sides, carcamo name on aguilera legal, town north estates, lot 14, blk 3 202500106854 \u2014 fblic to aguilera faustino canales, town north estates, lot 14"
     },
     {
       "id": "kelvin-oneal-carcamo-canales",
@@ -103,17 +155,33 @@
       "county": "Dallas",
       "legal": "El Rosa, Lot 11, Block 9 (his DOT). Defective asg recorded on Town North Estates Lot 14 Blk 3 (Faustino's lot).",
       "instruments": [
+        "202600113897",
         "202600136330"
       ],
       "docs": [
         {
+          "number": "202600113897",
+          "kind": "Deed of Trust",
+          "label": "202600113897 \u2014 DEED OF TRUST, Canales Kelvin Oneal Carcamo to PMG LLC, El Rosa, Lot 11, Blk 9",
+          "href": "files/carolcorp/county/Dallas/202600113897_DEED_OF_TRUST.pdf",
+          "filename": "202600113897_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "CANALES KELVIN ONEAL CARCAMO",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: EL ROSA Lot: 11 Block: 9 Township: MESQUITE Reference - 39/83",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202600136330",
+          "kind": "Assignment",
           "label": "202600136330 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Carcamo name on Aguilera legal, Town North Estates, Lot 14, Blk 3",
           "href": "files/carolcorp/assignments/Dallas-202600136330-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202600136330-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202600136330-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "kelvin oneal carcamo canales canales kelvin oneal carcamo 1010 irene dr, mesquite 75149 1010 irene dr mesquite 75149 dallas el rosa, lot 11, block 9 (his dot). defective asg recorded on town north estates lot 14 blk 3 (faustino's lot). 202600136330"
+      "hay": "kelvin oneal carcamo canales 1010 irene dr, mesquite 75149 mesquite 75149 dallas el rosa, lot 11, block 9 (his dot). defective asg recorded on town north estates lot 14 blk 3 (faustino's lot). 202600113897 202600136330 deed of trust assignment 202600113897 \u2014 deed of trust, canales kelvin oneal carcamo to pmg llc, el rosa, lot 11, blk 9 202600136330 \u2014 pmg llc to pmg fund 1, carol ussery both sides, carcamo name on aguilera legal, town north estates, lot 14, blk 3"
     },
     {
       "id": "miguel-flores-zamora",
@@ -126,31 +194,66 @@
       "county": "Denton",
       "legal": "Sable Creek Addn II, Lot 23, Block O",
       "instruments": [
+        "2025-26847",
+        "2025-27064",
         "2025-27075",
         "2026-11460",
         "2026-11461"
       ],
       "docs": [
         {
+          "number": "2025-26847",
+          "kind": "Deed of Trust",
+          "label": "2025-26847 \u2014 DEED OF TRUST, Zamora Miguel Flores to PMG LLC, Sable Creek",
+          "href": "files/carolcorp/county/Denton/2025-26847_DEED_OF_TRUST.pdf",
+          "filename": "2025-26847_DEED_OF_TRUST.pdf",
+          "county": "Denton",
+          "grantor": "ZAMORA MIGUEL FLORES",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: SABLE CREEK",
+          "type": "DEED OF TRUST"
+        },
+        {
+          "number": "2025-27064",
+          "kind": "Deed of Trust",
+          "label": "2025-27064 \u2014 DEED OF TRUST, Zamora Miguel Flores to PMG LLC, Sable Creek Addn Ii, Lot 23, Blk O",
+          "href": "files/carolcorp/county/Denton/2025-27064_DEED_OF_TRUST.pdf",
+          "filename": "2025-27064_DEED_OF_TRUST.pdf",
+          "county": "Denton",
+          "grantor": "ZAMORA MIGUEL FLORES",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: SABLE CREEK ADDN II Lot: 23 Block: O Reference - X/389",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "2025-27075",
+          "kind": "Assignment",
           "label": "2025-27075 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Sable Creek Adddn Ii, Lot 23, Blk O",
           "href": "files/carolcorp/assignments/Denton-2025-27075-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Denton-2025-27075-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Denton-2025-27075-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Denton",
+          "type": "ASSIGNMENT OF LIEN"
         },
         {
           "number": "2026-11460",
+          "kind": "Assignment",
           "label": "2026-11460 \u2014 Zamora, Ussery as Member to PMG Fund 1, Sable Creek Lot 23 Blk O",
           "href": "files/carolcorp/double-selling/Denton-2026-11460-Zamora-Ussery-Member-to-PMG-Fund-1-assignment.pdf",
-          "filename": "Denton-2026-11460-Zamora-Ussery-Member-to-PMG-Fund-1-assignment.pdf"
+          "filename": "Denton-2026-11460-Zamora-Ussery-Member-to-PMG-Fund-1-assignment.pdf",
+          "county": "Denton",
+          "type": "ASSIGNMENT OF LIEN"
         },
         {
           "number": "2026-11461",
+          "kind": "Assignment",
           "label": "2026-11461 \u2014 Zamora, Ussery as Member to U.S. Bank Trust NA trustee, Sable Creek Lot 23 Blk O",
           "href": "files/carolcorp/double-selling/Denton-2026-11461-Zamora-Ussery-Member-to-US-Bank-Trust-assignment.pdf",
-          "filename": "Denton-2026-11461-Zamora-Ussery-Member-to-US-Bank-Trust-assignment.pdf"
+          "filename": "Denton-2026-11461-Zamora-Ussery-Member-to-US-Bank-Trust-assignment.pdf",
+          "county": "Denton",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "miguel flores zamora not pulled on denton cad portal. clerk grantor zamora miguel flores on both dots. 30 heron dr, sanger 76266 30 heron dr sanger 76266 denton sable creek addn ii, lot 23, block o 2025-27075 2026-11460 2026-11461"
+      "hay": "miguel flores zamora 30 heron dr, sanger 76266 sanger 76266 denton sable creek addn ii, lot 23, block o 2025-26847 2025-27064 2025-27075 2026-11460 2026-11461 deed of trust deed of trust assignment assignment assignment 2025-26847 \u2014 deed of trust, zamora miguel flores to pmg llc, sable creek 2025-27064 \u2014 deed of trust, zamora miguel flores to pmg llc, sable creek addn ii, lot 23, blk o 2025-27075 \u2014 pmg llc to pmg fund 1, carol ussery both sides, sable creek adddn ii, lot 23, blk o 2026-11460 \u2014 zamora, ussery as member to pmg fund 1, sable creek lot 23 blk o 2026-11461 \u2014 zamora, ussery as member to u.s. bank trust na trustee, sable creek lot 23 blk o"
     },
     {
       "id": "yovana-y-carrillo-fuentes",
@@ -163,24 +266,43 @@
       "county": "Dallas",
       "legal": "Cedardale Highlands, Lot 20R2, Block D (DOT has Block D; Fund 1 asg omits Block D)",
       "instruments": [
-        "202500227485",
-        "202500227453"
+        "202500214277",
+        "202500227453",
+        "202500227485"
       ],
       "docs": [
         {
-          "number": "202500227485",
-          "label": "202500227485 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Cedardale Highlands, Lot 20R2, Lancaster",
-          "href": "files/carolcorp/assignments/Dallas-202500227485-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500227485-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "number": "202500214277",
+          "kind": "Deed of Trust",
+          "label": "202500214277 \u2014 DEED OF TRUST, Fuentes Yovana Y Carrillo to PMG LLC, Cedardale Highlands, Lot 20R2, Blk D, Lancaster",
+          "href": "files/carolcorp/county/Dallas/202500214277_DEED_OF_TRUST.pdf",
+          "filename": "202500214277_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "FUENTES YOVANA Y CARRILLO",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: CEDARDALE HIGHLANDS Lot: 20R2 Block: D Township: LANCASTER",
+          "type": "DEED OF TRUST"
         },
         {
           "number": "202500227453",
+          "kind": "Assignment",
           "label": "202500227453 \u2014 Fuentes, PMG LLC to FNBA same day, Cedardale Highlands (legal includes Block D)",
           "href": "files/carolcorp/double-selling/Dallas-202500227453-Fuentes-PMG-to-FNBA-same-day-assignment.pdf",
-          "filename": "Dallas-202500227453-Fuentes-PMG-to-FNBA-same-day-assignment.pdf"
+          "filename": "Dallas-202500227453-Fuentes-PMG-to-FNBA-same-day-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
+        },
+        {
+          "number": "202500227485",
+          "kind": "Assignment",
+          "label": "202500227485 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Cedardale Highlands, Lot 20R2, Lancaster",
+          "href": "files/carolcorp/assignments/Dallas-202500227485-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "filename": "Dallas-202500227485-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "yovana y carrillo fuentes fuentes yovana y carrillo 1030 lyle st, lancaster 75134 1030 lyle st lancaster 75134 dallas cedardale highlands, lot 20r2, block d (dot has block d; fund 1 asg omits block d) 202500227485 202500227453"
+      "hay": "yovana y carrillo fuentes 1030 lyle st, lancaster 75134 lancaster 75134 dallas cedardale highlands, lot 20r2, block d (dot has block d; fund 1 asg omits block d) 202500214277 202500227453 202500227485 deed of trust assignment assignment 202500214277 \u2014 deed of trust, fuentes yovana y carrillo to pmg llc, cedardale highlands, lot 20r2, blk d, lancaster 202500227453 \u2014 fuentes, pmg llc to fnba same day, cedardale highlands (legal includes block d) 202500227485 \u2014 pmg llc to pmg fund 1, carol ussery both sides, cedardale highlands, lot 20r2, lancaster"
     },
     {
       "id": "antonio-pena-angon",
@@ -193,17 +315,43 @@
       "county": "Dallas",
       "legal": "Star Crest Estates No 3, Lot 14, Block 8",
       "instruments": [
-        "202500093123"
+        "202500090156",
+        "202500093123",
+        "202500152479"
       ],
       "docs": [
         {
+          "number": "202500090156",
+          "kind": "Deed of Trust",
+          "label": "202500090156 \u2014 DEED OF TRUST, Angon Antonio Pena to PMG LLC, Star Crest Estates No 3, Lot 14, Blk 8",
+          "href": "files/carolcorp/county/Dallas/202500090156_DEED_OF_TRUST.pdf",
+          "filename": "202500090156_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "ANGON ANTONIO PENA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: STAR CREST ESTATES NO 3 Lot: 14 Block: 8 Township: GARLAND Reference - 49/183",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500093123",
+          "kind": "Assignment",
           "label": "202500093123 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Star Crest Estates No 3, Lot 14, Blk 8",
           "href": "files/carolcorp/assignments/Dallas-202500093123-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500093123-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500093123-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
+        },
+        {
+          "number": "202500152479",
+          "kind": "Assignment",
+          "label": "202500152479 \u2014 Angon, PMG LLC to Advanta IRA Services, Star Crest Lot 14 Blk 8",
+          "href": "files/carolcorp/double-selling/Dallas-202500152479-Angon-PMG-to-Advanta-IRA-assignment.pdf",
+          "filename": "Dallas-202500152479-Angon-PMG-to-Advanta-IRA-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "antonio pena angon angon antonio pena on all three apns 603 john glenn dr (star crest collateral), garland 75040 603 john glenn dr (star crest collateral) garland 75040 dallas star crest estates no 3, lot 14, block 8 202500093123"
+      "hay": "antonio pena angon 603 john glenn dr (star crest collateral), garland 75040 garland 75040 dallas star crest estates no 3, lot 14, block 8 202500090156 202500093123 202500152479 deed of trust assignment assignment 202500090156 \u2014 deed of trust, angon antonio pena to pmg llc, star crest estates no 3, lot 14, blk 8 202500093123 \u2014 pmg llc to pmg fund 1, carol ussery both sides, star crest estates no 3, lot 14, blk 8 202500152479 \u2014 angon, pmg llc to advanta ira services, star crest lot 14 blk 8"
     },
     {
       "id": "miguel-carbajal",
@@ -216,24 +364,43 @@
       "county": "Dallas",
       "legal": "JD Snyder (Snider) Sur 1349, 0.92 ac",
       "instruments": [
-        "202600035974",
-        "202400188325"
+        "202400186674",
+        "202400188325",
+        "202600035974"
       ],
       "docs": [
         {
-          "number": "202600035974",
-          "label": "202600035974 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Jd Snyder Sur Survey: 1349 Acres: .92, Jd Snyder Sur Survey: 1349 Acres: .92",
-          "href": "files/carolcorp/assignments/Dallas-202600035974-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202600035974-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "number": "202400186674",
+          "kind": "Deed of Trust",
+          "label": "202400186674 \u2014 DEED OF TRUST, Carbajal Miguel to PMG LLC, Jd Snyder Sur Survey: 1349 Acres: .92",
+          "href": "files/carolcorp/county/Dallas/202400186674_DEED_OF_TRUST.pdf",
+          "filename": "202400186674_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "CARBAJAL MIGUEL",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Survey- Name: JD SNYDER SUR Survey: 1349 Acres: .92",
+          "type": "DEED OF TRUST"
         },
         {
           "number": "202400188325",
+          "kind": "Assignment",
           "label": "202400188325 \u2014 CarolCorp to UNKNOWN, JD Snyder Survey 1349",
           "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400188325-CarolCorp-to-UNKNOWN-assignment.pdf",
-          "filename": "Dallas-202400188325-CarolCorp-to-UNKNOWN-assignment.pdf"
+          "filename": "Dallas-202400188325-CarolCorp-to-UNKNOWN-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
+        },
+        {
+          "number": "202600035974",
+          "kind": "Assignment",
+          "label": "202600035974 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Jd Snyder Sur Survey: 1349 Acres: .92, Jd Snyder Sur Survey: 1349 Acres: .92",
+          "href": "files/carolcorp/assignments/Dallas-202600035974-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "filename": "Dallas-202600035974-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "miguel carbajal carbajal miguel (also a second dallas apn 9839 pebble valley \u2014 different tract) 11509 old elam rd, balch springs 75180 11509 old elam rd balch springs 75180 dallas jd snyder (snider) sur 1349, 0.92 ac 202600035974 202400188325"
+      "hay": "miguel carbajal 11509 old elam rd, balch springs 75180 balch springs 75180 dallas jd snyder (snider) sur 1349, 0.92 ac 202400186674 202400188325 202600035974 deed of trust assignment assignment 202400186674 \u2014 deed of trust, carbajal miguel to pmg llc, jd snyder sur survey: 1349 acres: .92 202400188325 \u2014 carolcorp to unknown, jd snyder survey 1349 202600035974 \u2014 pmg llc to pmg fund 1, carol ussery both sides, jd snyder sur survey: 1349 acres: .92, jd snyder sur survey: 1349 acres: .92"
     },
     {
       "id": "jesus-manuel-frayre-caldera",
@@ -246,24 +413,46 @@
       "county": "Dallas",
       "legal": "HL Swing Sur 1420, 0.138 ac",
       "instruments": [
-        "202600035973",
-        "202400163811"
+        "202400162487",
+        "202400163811",
+        "202600035973"
       ],
       "docs": [
         {
-          "number": "202600035973",
-          "label": "202600035973 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Hl Swing Sur Survey: 1420 Acres: .138, Hl Swing Sur Survey: 1420 Acres: .138",
-          "href": "files/carolcorp/assignments/Dallas-202600035973-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202600035973-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "number": "202400162487",
+          "kind": "Deed of Trust",
+          "label": "202400162487 \u2014 DEED OF TRUST, Caldera Jesus Manuel Frayre to PMG LLC, Hl Swing Sur Survey: 1420 Acres: .138",
+          "href": "files/carolcorp/county/Dallas/202400162487_DEED_OF_TRUST.pdf",
+          "filename": "202400162487_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "CALDERA JESUS MANUEL FRAYRE",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Survey- Name: HL SWING SUR Survey: 1420 Acres: .138",
+          "type": "DEED OF TRUST"
         },
         {
           "number": "202400163811",
+          "kind": "Assignment",
           "label": "202400163811 \u2014 CarolCorp to PMG Fund 1, Hl Swing Sur Survey: 1420 Acres: .138, Hl Swing Sur Survey: 1420 Acres: .138",
           "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400163811-CarolCorp-to-PMG-Fund-1-assignment.pdf",
-          "filename": "Dallas-202400163811-CarolCorp-to-PMG-Fund-1-assignment.pdf"
+          "filename": "Dallas-202400163811-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+          "county": "Dallas",
+          "grantor": "CAROLCORP INC",
+          "grantee": "PMG FUND 1 LLC",
+          "legal": "Survey- Name: HL SWING SUR Survey: 1420 Acres: .138",
+          "type": "ASSIGNMENT OF LIEN"
+        },
+        {
+          "number": "202600035973",
+          "kind": "Assignment",
+          "label": "202600035973 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Hl Swing Sur Survey: 1420 Acres: .138, Hl Swing Sur Survey: 1420 Acres: .138",
+          "href": "files/carolcorp/assignments/Dallas-202600035973-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "filename": "Dallas-202600035973-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "jesus manuel frayre caldera caldera jesus manuel frayre 101 retha st, seagoville 75159 101 retha st seagoville 75159 dallas hl swing sur 1420, 0.138 ac 202600035973 202400163811"
+      "hay": "jesus manuel frayre caldera 101 retha st, seagoville 75159 seagoville 75159 dallas hl swing sur 1420, 0.138 ac 202400162487 202400163811 202600035973 deed of trust assignment assignment 202400162487 \u2014 deed of trust, caldera jesus manuel frayre to pmg llc, hl swing sur survey: 1420 acres: .138 202400163811 \u2014 carolcorp to pmg fund 1, hl swing sur survey: 1420 acres: .138, hl swing sur survey: 1420 acres: .138 202600035973 \u2014 pmg llc to pmg fund 1, carol ussery both sides, hl swing sur survey: 1420 acres: .138, hl swing sur survey: 1420 acres: .138"
     },
     {
       "id": "nereyda-guadalupe-gaona-juarez",
@@ -277,17 +466,33 @@
       "county": "Denton",
       "legal": "Dove Hollow I, Lot 7, Block 1",
       "instruments": [
+        "2026-77442",
         "2026-77650"
       ],
       "docs": [
         {
+          "number": "2026-77442",
+          "kind": "Deed of Trust",
+          "label": "2026-77442 \u2014 DEED OF TRUST, Juarez Nereyda Guadalupe Gaona to PMG LLC, Dove Hollow I, Lot 7, Blk 1",
+          "href": "files/carolcorp/county/Denton/2026-77442_DEED_OF_TRUST.pdf",
+          "filename": "2026-77442_DEED_OF_TRUST.pdf",
+          "county": "Denton",
+          "grantor": "JUAREZ NEREYDA GUADALUPE GAONA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: DOVE HOLLOW I Lot: 7 Block: 1 Reference - H/94",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "2026-77650",
+          "kind": "Assignment",
           "label": "2026-77650 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Dove Hollow I, Lot 7, Blk 1",
           "href": "files/carolcorp/assignments/Denton-2026-77650-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Denton-2026-77650-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Denton-2026-77650-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Denton",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "nereyda guadalupe gaona juarez cesar gobea martinez not pulled. clerk grantor juarez nereyda guadalupe gaona on dot 2026-77442. 18051 brookfield dr, justin 76247 18051 brookfield dr justin 76247 denton dove hollow i, lot 7, block 1 2026-77650"
+      "hay": "nereyda guadalupe gaona juarez cesar gobea martinez 18051 brookfield dr, justin 76247 justin 76247 denton dove hollow i, lot 7, block 1 2026-77442 2026-77650 deed of trust assignment 2026-77442 \u2014 deed of trust, juarez nereyda guadalupe gaona to pmg llc, dove hollow i, lot 7, blk 1 2026-77650 \u2014 pmg llc to pmg fund 1, carol ussery both sides, dove hollow i, lot 7, blk 1"
     },
     {
       "id": "genoveva-mandujano-de-martinez",
@@ -301,17 +506,33 @@
       "county": "Dallas",
       "legal": "Bogans No 1, Lot 7B, Block 3",
       "instruments": [
+        "202500238211",
         "202600064799"
       ],
       "docs": [
         {
+          "number": "202500238211",
+          "kind": "Deed of Trust",
+          "label": "202500238211 \u2014 DEED OF TRUST, De Martinez Genoveva Mandujano to PMG LLC, Bogans No 1, Lot 7B, Blk 3",
+          "href": "files/carolcorp/county/Dallas/202500238211_DEED_OF_TRUST.pdf",
+          "filename": "202500238211_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "DE MARTINEZ GENOVEVA MANDUJANO",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: BOGANS NO 1 Lot: 7B Block: 3 Township: DALLAS Reference - 24/9",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202600064799",
+          "kind": "Assignment",
           "label": "202600064799 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Bogans No 1, Lot 7B, Blk 3",
           "href": "files/carolcorp/assignments/Dallas-202600064799-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202600064799-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202600064799-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "genoveva mandujano de martinez maria l salazar mandujano martinez genoveva mandujano de & maria l salazar 1806 morrell ave, dallas 75203 1806 morrell ave dallas 75203 dallas bogans no 1, lot 7b, block 3 202600064799"
+      "hay": "genoveva mandujano de martinez maria l salazar mandujano 1806 morrell ave, dallas 75203 dallas 75203 dallas bogans no 1, lot 7b, block 3 202500238211 202600064799 deed of trust assignment 202500238211 \u2014 deed of trust, de martinez genoveva mandujano to pmg llc, bogans no 1, lot 7b, blk 3 202600064799 \u2014 pmg llc to pmg fund 1, carol ussery both sides, bogans no 1, lot 7b, blk 3"
     },
     {
       "id": "clemente-ivan-gonzalez-hernandez",
@@ -324,24 +545,46 @@
       "county": "Dallas",
       "legal": "S2LOCK01, Lot 1, Block F, NCB 6231",
       "instruments": [
-        "202400229836",
-        "202400180533"
+        "202400176384",
+        "202400180533",
+        "202400229836"
       ],
       "docs": [
         {
-          "number": "202400229836",
-          "label": "202400229836 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, S2Lock01, Lot 1, Blk F",
-          "href": "files/carolcorp/assignments/Dallas-202400229836-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202400229836-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "number": "202400176384",
+          "kind": "Deed of Trust",
+          "label": "202400176384 \u2014 DEED OF TRUST, Hernandez Clemente Ivan Gonzalez to PMG LLC, S2Lock01, Lot 1, Blk F, Dallas",
+          "href": "files/carolcorp/county/Dallas/202400176384_DEED_OF_TRUST.pdf",
+          "filename": "202400176384_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "HERNANDEZ CLEMENTE IVAN GONZALEZ",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision- Town: DALLAS Name: S2LOCK01 Lot: 1 Block: F NCB: 6231,, Reference - 202300081938 / -",
+          "type": "DEED OF TRUST"
         },
         {
           "number": "202400180533",
+          "kind": "Assignment",
           "label": "202400180533 \u2014 CarolCorp to PMG Fund 1, S2Lock01, Lot 1, Blk F, Dallas",
           "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400180533-CarolCorp-to-PMG-Fund-1-assignment.pdf",
-          "filename": "Dallas-202400180533-CarolCorp-to-PMG-Fund-1-assignment.pdf"
+          "filename": "Dallas-202400180533-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+          "county": "Dallas",
+          "grantor": "CAROLCORP INC",
+          "grantee": "PMG FUND 1 LLC",
+          "legal": "Subdivision- Town: DALLAS Name: S2LOCK01 Lot: 1 Block: F NCB: 6231,, Reference - 202300081938 / -",
+          "type": "ASSIGNMENT OF LIEN"
+        },
+        {
+          "number": "202400229836",
+          "kind": "Assignment",
+          "label": "202400229836 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, S2Lock01, Lot 1, Blk F",
+          "href": "files/carolcorp/assignments/Dallas-202400229836-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "filename": "Dallas-202400229836-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "clemente ivan gonzalez hernandez hernandez clemente ivan g 6938 umphress rd, dallas 75217 6938 umphress rd dallas 75217 dallas s2lock01, lot 1, block f, ncb 6231 202400229836 202400180533"
+      "hay": "clemente ivan gonzalez hernandez 6938 umphress rd, dallas 75217 dallas 75217 dallas s2lock01, lot 1, block f, ncb 6231 202400176384 202400180533 202400229836 deed of trust assignment assignment 202400176384 \u2014 deed of trust, hernandez clemente ivan gonzalez to pmg llc, s2lock01, lot 1, blk f, dallas 202400180533 \u2014 carolcorp to pmg fund 1, s2lock01, lot 1, blk f, dallas 202400229836 \u2014 pmg llc to pmg fund 1, carol ussery both sides, s2lock01, lot 1, blk f"
     },
     {
       "id": "fredy-orlando-sontay-de-leon",
@@ -354,24 +597,46 @@
       "county": "Dallas",
       "legal": "Texana, Lot 6, Block 6",
       "instruments": [
-        "202400229844",
-        "202400159270"
+        "202400151614",
+        "202400159270",
+        "202400229844"
       ],
       "docs": [
         {
-          "number": "202400229844",
-          "label": "202400229844 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Texana, Lot 6, Blk 6",
-          "href": "files/carolcorp/assignments/Dallas-202400229844-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202400229844-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "number": "202400151614",
+          "kind": "Deed of Trust",
+          "label": "202400151614 \u2014 DEED OF TRUST, De Leon Fredy Orlando Sontay to PMG LLC, Texana, Lot 6, Blk 6, Irving",
+          "href": "files/carolcorp/county/Dallas/202400151614_DEED_OF_TRUST.pdf",
+          "filename": "202400151614_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "DE LEON FREDY ORLANDO SONTAY",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision- Town: IRVING Name: TEXANA Lot: 6 Block: 6, Reference - 26 / 141",
+          "type": "DEED OF TRUST"
         },
         {
           "number": "202400159270",
+          "kind": "Assignment",
           "label": "202400159270 \u2014 CarolCorp to PMG Fund 1, Texana, Lot 6, Blk 6, Irving",
           "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400159270-CarolCorp-to-PMG-Fund-1-assignment.pdf",
-          "filename": "Dallas-202400159270-CarolCorp-to-PMG-Fund-1-assignment.pdf"
+          "filename": "Dallas-202400159270-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+          "county": "Dallas",
+          "grantor": "CAROLCORP INC",
+          "grantee": "PMG FUND 1 LLC",
+          "legal": "Subdivision- Town: IRVING Name: TEXANA Lot: 6 Block: 6, Reference - 26 / 141",
+          "type": "ASSIGNMENT OF LIEN"
+        },
+        {
+          "number": "202400229844",
+          "kind": "Assignment",
+          "label": "202400229844 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Texana, Lot 6, Blk 6",
+          "href": "files/carolcorp/assignments/Dallas-202400229844-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "filename": "Dallas-202400229844-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "fredy orlando sontay de leon deleon fredy orlando sontay 1127 lexington dr, irving 75061 1127 lexington dr irving 75061 dallas texana, lot 6, block 6 202400229844 202400159270"
+      "hay": "fredy orlando sontay de leon 1127 lexington dr, irving 75061 irving 75061 dallas texana, lot 6, block 6 202400151614 202400159270 202400229844 deed of trust assignment assignment 202400151614 \u2014 deed of trust, de leon fredy orlando sontay to pmg llc, texana, lot 6, blk 6, irving 202400159270 \u2014 carolcorp to pmg fund 1, texana, lot 6, blk 6, irving 202400229844 \u2014 pmg llc to pmg fund 1, carol ussery both sides, texana, lot 6, blk 6"
     },
     {
       "id": "anani-hernandez-ronces",
@@ -384,24 +649,46 @@
       "county": "Dallas",
       "legal": "Singing Hills No Four, Lot 11, Block U, NCB 6897",
       "instruments": [
-        "202600035972",
-        "202400145968"
+        "202400138620",
+        "202400145968",
+        "202600035972"
       ],
       "docs": [
         {
-          "number": "202600035972",
-          "label": "202600035972 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Singing Hills No Four, Lot 11, Blk U",
-          "href": "files/carolcorp/assignments/Dallas-202600035972-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202600035972-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "number": "202400138620",
+          "kind": "Deed of Trust",
+          "label": "202400138620 \u2014 DEED OF TRUST, Ronces Anani Hernandez to PMG LLC, Singing Hills No Four, Lot 11, Blk U, Dallas",
+          "href": "files/carolcorp/county/Dallas/202400138620_DEED_OF_TRUST.pdf",
+          "filename": "202400138620_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "RONCES ANANI HERNANDEZ",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision- Town: DALLAS Name: SINGING HILLS NO FOUR Lot: 11 Block: U NCB: 6897,, Reference - 44 / 203",
+          "type": "DEED OF TRUST"
         },
         {
           "number": "202400145968",
+          "kind": "Assignment",
           "label": "202400145968 \u2014 CarolCorp to PMG Fund 1, Singing Hills No Four, Lot 11, Blk U, Dallas",
           "href": "files/carolcorp/carolcorp-to-fund1/Dallas-202400145968-CarolCorp-to-PMG-Fund-1-assignment.pdf",
-          "filename": "Dallas-202400145968-CarolCorp-to-PMG-Fund-1-assignment.pdf"
+          "filename": "Dallas-202400145968-CarolCorp-to-PMG-Fund-1-assignment.pdf",
+          "county": "Dallas",
+          "grantor": "CAROLCORP INC",
+          "grantee": "PMG FUND 1 LLC",
+          "legal": "Subdivision- Town: DALLAS Name: SINGING HILLS NO FOUR Lot: 11 Block: U NCB: 6897,, Reference - 44 / 203",
+          "type": "ASSIGNMENT OF LIEN"
+        },
+        {
+          "number": "202600035972",
+          "kind": "Assignment",
+          "label": "202600035972 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Singing Hills No Four, Lot 11, Blk U",
+          "href": "files/carolcorp/assignments/Dallas-202600035972-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "filename": "Dallas-202600035972-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "anani hernandez ronces ronces anani hernandez 1722 trade winds dr, dallas 75241 1722 trade winds dr dallas 75241 dallas singing hills no four, lot 11, block u, ncb 6897 202600035972 202400145968"
+      "hay": "anani hernandez ronces 1722 trade winds dr, dallas 75241 dallas 75241 dallas singing hills no four, lot 11, block u, ncb 6897 202400138620 202400145968 202600035972 deed of trust assignment assignment 202400138620 \u2014 deed of trust, ronces anani hernandez to pmg llc, singing hills no four, lot 11, blk u, dallas 202400145968 \u2014 carolcorp to pmg fund 1, singing hills no four, lot 11, blk u, dallas 202600035972 \u2014 pmg llc to pmg fund 1, carol ussery both sides, singing hills no four, lot 11, blk u"
     },
     {
       "id": "daniel-rivera-leija",
@@ -415,17 +702,33 @@
       "county": "Dallas",
       "legal": "Brookside Acres, Lot 9, Block 13. CAD split: improvements 00000622969000100 Leija; land pt LT 9 00000622969000000 Carreno.",
       "instruments": [
+        "202400226412",
         "202400237717"
       ],
       "docs": [
         {
+          "number": "202400226412",
+          "kind": "Deed of Trust",
+          "label": "202400226412 \u2014 DEED OF TRUST, Leija Daniel Rivera to PMG LLC, Brookside Acres, Lot 9, Blk 13",
+          "href": "files/carolcorp/county/Dallas/202400226412_DEED_OF_TRUST.pdf",
+          "filename": "202400226412_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "LEIJA DANIEL RIVERA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: BROOKSIDE ACRES Lot: 9 Block: 13 Township: DALLAS Reference - 46/251",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202400237717",
+          "kind": "Assignment",
           "label": "202400237717 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Brookside Acres, Lot 9, Blk 13",
           "href": "files/carolcorp/assignments/Dallas-202400237717-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202400237717-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202400237717-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "daniel rivera leija judith s rivera leija daniel rivera & judith s (improvements $410,510) 722 southgate ln, dallas 75217-4172 722 southgate ln dallas 75217-4172 dallas brookside acres, lot 9, block 13. cad split: improvements 00000622969000100 leija; land pt lt 9 00000622969000000 carreno. 202400237717"
+      "hay": "daniel rivera leija judith s rivera 722 southgate ln, dallas 75217-4172 dallas 75217-4172 dallas brookside acres, lot 9, block 13. cad split: improvements 00000622969000100 leija; land pt lt 9 00000622969000000 carreno. 202400226412 202400237717 deed of trust assignment 202400226412 \u2014 deed of trust, leija daniel rivera to pmg llc, brookside acres, lot 9, blk 13 202400237717 \u2014 pmg llc to pmg fund 1, carol ussery both sides, brookside acres, lot 9, blk 13"
     },
     {
       "id": "juan-carlos-carreno",
@@ -439,17 +742,33 @@
       "county": "Dallas",
       "legal": "Kaj Nielsen / Brookside Acres Blk 13 pt LT 9 ACS 1.1015",
       "instruments": [
+        "202400226412",
         "202400237717"
       ],
       "docs": [
         {
+          "number": "202400226412",
+          "kind": "Deed of Trust",
+          "label": "202400226412 \u2014 DEED OF TRUST, Leija Daniel Rivera to PMG LLC, Brookside Acres, Lot 9, Blk 13",
+          "href": "files/carolcorp/county/Dallas/202400226412_DEED_OF_TRUST.pdf",
+          "filename": "202400226412_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "LEIJA DANIEL RIVERA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: BROOKSIDE ACRES Lot: 9 Block: 13 Township: DALLAS Reference - 46/251",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202400237717",
+          "kind": "Assignment",
           "label": "202400237717 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Brookside Acres, Lot 9, Blk 13",
           "href": "files/carolcorp/assignments/Dallas-202400237717-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202400237717-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202400237717-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "juan carlos carreno maribel lara ramirez carreno juan carlos & ramirez maribel lara 722 southgate ln (land pt lot 9) / mailing 379 crusader dr, dallas 75217 722 southgate ln (land pt lot 9) / mailing 379 crusader dr dallas 75217 dallas kaj nielsen / brookside acres blk 13 pt lt 9 acs 1.1015 202400237717"
+      "hay": "juan carlos carreno maribel lara ramirez 722 southgate ln (land pt lot 9) / mailing 379 crusader dr, dallas 75217 dallas 75217 dallas kaj nielsen / brookside acres blk 13 pt lt 9 acs 1.1015 202400226412 202400237717 deed of trust assignment 202400226412 \u2014 deed of trust, leija daniel rivera to pmg llc, brookside acres, lot 9, blk 13 202400237717 \u2014 pmg llc to pmg fund 1, carol ussery both sides, brookside acres, lot 9, blk 13"
     },
     {
       "id": "ana-beatriz-ramirez-rodriguez",
@@ -463,17 +782,33 @@
       "county": "Dallas (house). Assignment recorded in Denton.",
       "legal": "Country North Estates, Block 8, Lot 1 (DCAD: COUNTRY NORTH ESTATES / BLK 8 LOT 1 / TIERRA CALLE ST)",
       "instruments": [
+        "202500021041",
         "2025-10846"
       ],
       "docs": [
         {
+          "number": "202500021041",
+          "kind": "Deed of Trust",
+          "label": "202500021041 \u2014 DEED OF TRUST, Rodriguez Ana Beatriz Ramirez to PMG LLC, Country North Estates, Lot 1, Blk 8",
+          "href": "files/carolcorp/county/Dallas/202500021041_DEED_OF_TRUST.pdf",
+          "filename": "202500021041_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "RODRIGUEZ ANA BEATRIZ RAMIREZ",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: COUNTRY NORTH ESTATES Lot: 1 Block: 8 Township: CARROLLTON Reference - 72193/1700",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "2025-10846",
+          "kind": "Assignment",
           "label": "2025-10846 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Country North Estates, Lot 1, Blk 8",
           "href": "files/carolcorp/assignments/Denton-2025-10846-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Denton-2025-10846-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Denton-2025-10846-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Denton",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "ana beatriz ramirez rodriguez tomas moreno tejeda rodriguez ana beatriz r & tejeda tomas moreno 1400 tierra calle, carrollton 75006 1400 tierra calle carrollton 75006 dallas (house). assignment recorded in denton. country north estates, block 8, lot 1 (dcad: country north estates / blk 8 lot 1 / tierra calle st) 2025-10846"
+      "hay": "ana beatriz ramirez rodriguez tomas moreno tejeda 1400 tierra calle, carrollton 75006 carrollton 75006 dallas (house). assignment recorded in denton. country north estates, block 8, lot 1 (dcad: country north estates / blk 8 lot 1 / tierra calle st) 202500021041 2025-10846 deed of trust assignment 202500021041 \u2014 deed of trust, rodriguez ana beatriz ramirez to pmg llc, country north estates, lot 1, blk 8 2025-10846 \u2014 pmg llc to pmg fund 1, carol ussery both sides, country north estates, lot 1, blk 8"
     },
     {
       "id": "hugo-leonardo-guevara-sanchez",
@@ -487,17 +822,33 @@
       "county": "Dallas",
       "legal": "WC Billingsley Sur 135, 1.00 ac (WM C BILLINGSLY ABST 135 PG 055 TR 16)",
       "instruments": [
+        "202500007925",
         "202500008716"
       ],
       "docs": [
         {
+          "number": "202500007925",
+          "kind": "Deed of Trust",
+          "label": "202500007925 \u2014 DEED OF TRUST, Sanchez Hugo Leonardo Guevara to PMG LLC, Wc Billingsley Sur Survey: 135 Acres: 1",
+          "href": "files/carolcorp/county/Dallas/202500007925_DEED_OF_TRUST.pdf",
+          "filename": "202500007925_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "SANCHEZ HUGO LEONARDO GUEVARA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Survey - Name: WC BILLINGSLEY SUR Survey: 135 Acres: 1",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500008716",
+          "kind": "Assignment",
           "label": "202500008716 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Wc Billingsley Sur Survey: 135 Acres: 1, Wc Billingsley Sur Survey: 135 Acres: 1",
           "href": "files/carolcorp/assignments/Dallas-202500008716-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500008716-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500008716-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "hugo leonardo guevara sanchez graciela edith abaca sanchez hugo leonardo g & abaca graciela edith 1350 bear creek rd, cedar hill 75104 1350 bear creek rd cedar hill 75104 dallas wc billingsley sur 135, 1.00 ac (wm c billingsly abst 135 pg 055 tr 16) 202500008716"
+      "hay": "hugo leonardo guevara sanchez graciela edith abaca 1350 bear creek rd, cedar hill 75104 cedar hill 75104 dallas wc billingsley sur 135, 1.00 ac (wm c billingsly abst 135 pg 055 tr 16) 202500007925 202500008716 deed of trust assignment 202500007925 \u2014 deed of trust, sanchez hugo leonardo guevara to pmg llc, wc billingsley sur survey: 135 acres: 1 202500008716 \u2014 pmg llc to pmg fund 1, carol ussery both sides, wc billingsley sur survey: 135 acres: 1, wc billingsley sur survey: 135 acres: 1"
     },
     {
       "id": "maria-guadalupe-castaneda-hernandez",
@@ -510,17 +861,33 @@
       "county": "Dallas",
       "legal": "South Oak, Lot 31, Block A/8805",
       "instruments": [
+        "202400212634",
         "202400214223"
       ],
       "docs": [
         {
+          "number": "202400212634",
+          "kind": "Deed of Trust",
+          "label": "202400212634 \u2014 DEED OF TRUST, Hernandez Maria Guadalupe Castaneda to PMG LLC, South Oak, Lot 31, Blk A, Dallas",
+          "href": "files/carolcorp/county/Dallas/202400212634_DEED_OF_TRUST.pdf",
+          "filename": "202400212634_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "HERNANDEZ MARIA GUADALUPE CASTANEDA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision- Town: DALLAS Name: SOUTH OAK Lot: 31 Block: A NCB: 8805,, Reference - 2004113 / 100",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202400214223",
+          "kind": "Assignment",
           "label": "202400214223 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, South Oak, Lot 31, Blk A, Dallas",
           "href": "files/carolcorp/assignments/Dallas-202400214223-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202400214223-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202400214223-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "maria guadalupe castaneda hernandez hernandez maria guadalupe 2018 bumelia ct, dallas 75253 2018 bumelia ct dallas 75253 dallas south oak, lot 31, block a/8805 202400214223"
+      "hay": "maria guadalupe castaneda hernandez 2018 bumelia ct, dallas 75253 dallas 75253 dallas south oak, lot 31, block a/8805 202400212634 202400214223 deed of trust assignment 202400212634 \u2014 deed of trust, hernandez maria guadalupe castaneda to pmg llc, south oak, lot 31, blk a, dallas 202400214223 \u2014 pmg llc to pmg fund 1, carol ussery both sides, south oak, lot 31, blk a, dallas"
     },
     {
       "id": "cristian-abel-hernandez",
@@ -534,17 +901,33 @@
       "county": "Dallas",
       "legal": "New World No 2, Lot 14, Block 26",
       "instruments": [
+        "202500172413",
         "202500173122"
       ],
       "docs": [
         {
+          "number": "202500172413",
+          "kind": "Deed of Trust",
+          "label": "202500172413 \u2014 DEED OF TRUST, Rodriguez Cristian Abel Hernandez to PMG LLC, New World 2, Lot 14, Blk 26, Garland",
+          "href": "files/carolcorp/county/Dallas/202500172413_DEED_OF_TRUST.pdf",
+          "filename": "202500172413_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "RODRIGUEZ CRISTIAN ABEL HERNANDEZ",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: NEW WORLD 2 Lot: 14 Block: 26 Township: GARLAND",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500173122",
+          "kind": "Assignment",
           "label": "202500173122 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, New World No 2, Lot 14, Blk 26",
           "href": "files/carolcorp/assignments/Dallas-202500173122-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500173122-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500173122-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "cristian abel hernandez stephanie athziri juarez martinez martinez stephanie a juarez 918 greenbriar dr, garland 75043 918 greenbriar dr garland 75043 dallas new world no 2, lot 14, block 26 202500173122"
+      "hay": "cristian abel hernandez stephanie athziri juarez martinez 918 greenbriar dr, garland 75043 garland 75043 dallas new world no 2, lot 14, block 26 202500172413 202500173122 deed of trust assignment 202500172413 \u2014 deed of trust, rodriguez cristian abel hernandez to pmg llc, new world 2, lot 14, blk 26, garland 202500173122 \u2014 pmg llc to pmg fund 1, carol ussery both sides, new world no 2, lot 14, blk 26"
     },
     {
       "id": "alfredo-sanchez-chavez",
@@ -558,17 +941,33 @@
       "county": "Dallas",
       "legal": "New Castle 1, Block G, Lot 4",
       "instruments": [
+        "202400166823",
         "202400198093"
       ],
       "docs": [
         {
+          "number": "202400166823",
+          "kind": "Deed of Trust",
+          "label": "202400166823 \u2014 DEED OF TRUST, Chavez Alfredo Sanchez to PMG LLC, New Castle, Lot 4, Blk G, Grand Prairie",
+          "href": "files/carolcorp/county/Dallas/202400166823_DEED_OF_TRUST.pdf",
+          "filename": "202400166823_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "CHAVEZ ALFREDO SANCHEZ",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision- Town: GRAND PRAIRIE Name: NEW CASTLE Lot: 4 Block: G, Reference - 311 / 1075",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202400198093",
+          "kind": "Assignment",
           "label": "202400198093 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, New Castle, Lot 4, Blk G, Grand Prairie",
           "href": "files/carolcorp/assignments/Dallas-202400198093-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202400198093-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202400198093-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "alfredo sanchez chavez cecelia campos bocanegra chavez alfredo sanchez & cecelia campos bocanegra 814 cambridge pl, grand prairie 75051 814 cambridge pl (cad). ocr on the assignment reads '814 ca ce' / cadence. grand prairie 75051 dallas new castle 1, block g, lot 4 202400198093"
+      "hay": "alfredo sanchez chavez cecelia campos bocanegra 814 cambridge pl, grand prairie 75051 grand prairie 75051 dallas new castle 1, block g, lot 4 202400166823 202400198093 deed of trust assignment 202400166823 \u2014 deed of trust, chavez alfredo sanchez to pmg llc, new castle, lot 4, blk g, grand prairie 202400198093 \u2014 pmg llc to pmg fund 1, carol ussery both sides, new castle, lot 4, blk g, grand prairie"
     },
     {
       "id": "ranulfo-garza-mireles",
@@ -581,17 +980,33 @@
       "county": "Dallas",
       "legal": "Hearthstone Phase 2, Lot 4, Block L",
       "instruments": [
+        "202400212972",
         "202400214224"
       ],
       "docs": [
         {
+          "number": "202400212972",
+          "kind": "Deed of Trust",
+          "label": "202400212972 \u2014 DEED OF TRUST, Mireles Ranulfo Garza to PMG LLC, Hearthstone Phase 2, Lot 4, Blk L, Lancaster",
+          "href": "files/carolcorp/county/Dallas/202400212972_DEED_OF_TRUST.pdf",
+          "filename": "202400212972_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "MIRELES RANULFO GARZA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision- Town: LANCASTER Name: HEARTHSTONE PHASE 2 Lot: 4 Block: L, Reference - 2005149 / 115",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202400214224",
+          "kind": "Assignment",
           "label": "202400214224 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Hearthstone Phase 2, Lot 4, Blk L, Lancaster",
           "href": "files/carolcorp/assignments/Dallas-202400214224-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202400214224-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202400214224-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "ranulfo garza mireles mireles ranulfo garza 1247 alhambra dr, lancaster 75146 1247 alhambra dr lancaster 75146 dallas hearthstone phase 2, lot 4, block l 202400214224"
+      "hay": "ranulfo garza mireles 1247 alhambra dr, lancaster 75146 lancaster 75146 dallas hearthstone phase 2, lot 4, block l 202400212972 202400214224 deed of trust assignment 202400212972 \u2014 deed of trust, mireles ranulfo garza to pmg llc, hearthstone phase 2, lot 4, blk l, lancaster 202400214224 \u2014 pmg llc to pmg fund 1, carol ussery both sides, hearthstone phase 2, lot 4, blk l, lancaster"
     },
     {
       "id": "norma-aracely-arteaga-perez",
@@ -604,17 +1019,33 @@
       "county": "Dallas",
       "legal": "Los Encinos, Lot 33, Block 1",
       "instruments": [
+        "202500007162",
         "202500008403"
       ],
       "docs": [
         {
+          "number": "202500007162",
+          "kind": "Deed of Trust",
+          "label": "202500007162 \u2014 DEED OF TRUST, Perez Norma Aracely Arteaga to PMG LLC, Los Encinos, Lot 33, Blk 1",
+          "href": "files/carolcorp/county/Dallas/202500007162_DEED_OF_TRUST.pdf",
+          "filename": "202500007162_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "PEREZ NORMA ARACELY ARTEAGA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: LOS ENCINOS Lot: 33 Block: 1 Township: DALLAS Reference - 98147/1",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500008403",
+          "kind": "Assignment",
           "label": "202500008403 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Los Encinos, Lot 33, Blk 1",
           "href": "files/carolcorp/assignments/Dallas-202500008403-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500008403-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500008403-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "norma aracely arteaga perez perez norma aracely arteaga 503 guaymas plaza, dallas 75211 503 guaymas plaza dallas 75211 dallas los encinos, lot 33, block 1 202500008403"
+      "hay": "norma aracely arteaga perez 503 guaymas plaza, dallas 75211 dallas 75211 dallas los encinos, lot 33, block 1 202500007162 202500008403 deed of trust assignment 202500007162 \u2014 deed of trust, perez norma aracely arteaga to pmg llc, los encinos, lot 33, blk 1 202500008403 \u2014 pmg llc to pmg fund 1, carol ussery both sides, los encinos, lot 33, blk 1"
     },
     {
       "id": "elen-jakeline-murcia-valle",
@@ -628,17 +1059,46 @@
       "county": "Dallas",
       "legal": "Prestonwood Estates 7th Sec, Lot 36F, Block C",
       "instruments": [
-        "202500034988"
+        "202400256288",
+        "202500034988",
+        "202400256287"
       ],
       "docs": [
         {
+          "number": "202400256288",
+          "kind": "Deed of Trust",
+          "label": "202400256288 \u2014 DEED OF TRUST, Valle Elen Jakeline Murcia to PMG LLC, Seventh Section Prestonwood Estates, Lot 36F, Blk C",
+          "href": "files/carolcorp/county/Dallas/202400256288_DEED_OF_TRUST.pdf",
+          "filename": "202400256288_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "VALLE ELEN JAKELINE MURCIA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: SEVENTH SECTION PRESTONWOOD ESTATES Lot: 36F Block: C Township: DALLAS Reference - 71251/1969",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500034988",
+          "kind": "Assignment",
           "label": "202500034988 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Seventh Section Prestonwood Estates, Lot 36F, Blk C",
           "href": "files/carolcorp/assignments/Dallas-202500034988-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500034988-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500034988-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
+        },
+        {
+          "number": "202400256287",
+          "kind": "Affidavit",
+          "label": "202400256287 \u2014 AFFIDAVIT, Valle Elen Jakeline Murcia to PMG LLC, Seventh Section Prestonwood Estates, Lot 36F, Blk C",
+          "href": "files/carolcorp/county/Dallas/202400256287_AFFIDAVIT.pdf",
+          "filename": "202400256287_AFFIDAVIT.pdf",
+          "county": "Dallas",
+          "grantor": "VALLE ELEN JAKELINE MURCIA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: SEVENTH SECTION PRESTONWOOD ESTATES Lot: 36F Block: C Township: DALLAS Reference - 71251/1969",
+          "type": "AFFIDAVIT"
         }
       ],
-      "hay": "elen jakeline murcia valle ordonez lopez (ocr) murcia elen jakeline 7126 fernmeadow cir, dallas 75248 7126 fernmeadow cir dallas 75248 dallas prestonwood estates 7th sec, lot 36f, block c 202500034988"
+      "hay": "elen jakeline murcia valle ordonez lopez (ocr) 7126 fernmeadow cir, dallas 75248 dallas 75248 dallas prestonwood estates 7th sec, lot 36f, block c 202400256288 202500034988 202400256287 deed of trust assignment affidavit 202400256288 \u2014 deed of trust, valle elen jakeline murcia to pmg llc, seventh section prestonwood estates, lot 36f, blk c 202500034988 \u2014 pmg llc to pmg fund 1, carol ussery both sides, seventh section prestonwood estates, lot 36f, blk c 202400256287 \u2014 affidavit, valle elen jakeline murcia to pmg llc, seventh section prestonwood estates, lot 36f, blk c"
     },
     {
       "id": "feliciano-juarez-diaz",
@@ -652,17 +1112,33 @@
       "county": "Dallas",
       "legal": "Lancaster Hills Inst 6, Lot 6, Block R",
       "instruments": [
+        "202500058201",
         "202500059220"
       ],
       "docs": [
         {
+          "number": "202500058201",
+          "kind": "Deed of Trust",
+          "label": "202500058201 \u2014 DEED OF TRUST, Diaz Feliciano Juarez to PMG LLC, Installment Number 6 Of The Lancaster Hills, Lot 6, Blk R",
+          "href": "files/carolcorp/county/Dallas/202500058201_DEED_OF_TRUST.pdf",
+          "filename": "202500058201_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "DIAZ FELICIANO JUAREZ",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: INSTALLMENT NUMBER 6 OF THE LANCASTER HILLS Lot: 6 Block: R Township: LANCASTER Reference - 70226/2398",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500059220",
+          "kind": "Assignment",
           "label": "202500059220 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Installment Number 6 Of The Lancaster Hills, Lot 6, Blk R",
           "href": "files/carolcorp/assignments/Dallas-202500059220-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500059220-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500059220-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "feliciano juarez diaz nancy palma charrez diaz feliciano juarez & charrez nancy palma 2622 concord ln, lancaster 75134 2622 concord ln lancaster 75134 dallas lancaster hills inst 6, lot 6, block r 202500059220"
+      "hay": "feliciano juarez diaz nancy palma charrez 2622 concord ln, lancaster 75134 lancaster 75134 dallas lancaster hills inst 6, lot 6, block r 202500058201 202500059220 deed of trust assignment 202500058201 \u2014 deed of trust, diaz feliciano juarez to pmg llc, installment number 6 of the lancaster hills, lot 6, blk r 202500059220 \u2014 pmg llc to pmg fund 1, carol ussery both sides, installment number 6 of the lancaster hills, lot 6, blk r"
     },
     {
       "id": "carlos-de-jesus-aragon-garcia",
@@ -675,17 +1151,33 @@
       "county": "Dallas",
       "legal": "Cedar Crest Village 6, Lot 12, Block N",
       "instruments": [
+        "202500081817",
         "202500082906"
       ],
       "docs": [
         {
+          "number": "202500081817",
+          "kind": "Deed of Trust",
+          "label": "202500081817 \u2014 DEED OF TRUST, Garcia Carlos De Jesus Aragon to PMG LLC, Cedar Crest Village 6, Lot 12, Blk N",
+          "href": "files/carolcorp/county/Dallas/202500081817_DEED_OF_TRUST.pdf",
+          "filename": "202500081817_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "GARCIA CARLOS DE JESUS ARAGON",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: CEDAR CREST VILLAGE 6 Lot: 12 Block: N Township: DALLAS Reference - 18/339",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500082906",
+          "kind": "Assignment",
           "label": "202500082906 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Cedar Crest Village 6, Lot 12, Blk N",
           "href": "files/carolcorp/assignments/Dallas-202500082906-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500082906-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500082906-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "carlos de jesus aragon garcia garcia carlos de jesus aragon 1522 cove dr, dallas 75216 1522 cove dr (situs) / mailing 1510 cove dr dallas 75216 dallas cedar crest village 6, lot 12, block n 202500082906"
+      "hay": "carlos de jesus aragon garcia 1522 cove dr, dallas 75216 dallas 75216 dallas cedar crest village 6, lot 12, block n 202500081817 202500082906 deed of trust assignment 202500081817 \u2014 deed of trust, garcia carlos de jesus aragon to pmg llc, cedar crest village 6, lot 12, blk n 202500082906 \u2014 pmg llc to pmg fund 1, carol ussery both sides, cedar crest village 6, lot 12, blk n"
     },
     {
       "id": "rogelio-ortega-mendoza",
@@ -698,17 +1190,33 @@
       "county": "Dallas",
       "legal": "Ames Meadow Phase IV, Lot 19, Block M",
       "instruments": [
+        "202500076769",
         "202500077703"
       ],
       "docs": [
         {
+          "number": "202500076769",
+          "kind": "Deed of Trust",
+          "label": "202500076769 \u2014 DEED OF TRUST, Mendoza Rogelio Ortega to PMG LLC, Ames Meadow Phase Iv, Lot 19, Blk M",
+          "href": "files/carolcorp/county/Dallas/202500076769_DEED_OF_TRUST.pdf",
+          "filename": "202500076769_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "MENDOZA ROGELIO ORTEGA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: AMES MEADOW PHASE IV Lot: 19 Block: M Township: LANCASTER Reference - 2004068/63",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500077703",
+          "kind": "Assignment",
           "label": "202500077703 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Ames Meadow Phase Iv, Lot 19, Blk M",
           "href": "files/carolcorp/assignments/Dallas-202500077703-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500077703-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500077703-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "rogelio ortega mendoza mendoza rogelio ortega 2929 margeaux dr, lancaster 75134 2929 margeaux dr lancaster 75134 dallas ames meadow phase iv, lot 19, block m 202500077703"
+      "hay": "rogelio ortega mendoza 2929 margeaux dr, lancaster 75134 lancaster 75134 dallas ames meadow phase iv, lot 19, block m 202500076769 202500077703 deed of trust assignment 202500076769 \u2014 deed of trust, mendoza rogelio ortega to pmg llc, ames meadow phase iv, lot 19, blk m 202500077703 \u2014 pmg llc to pmg fund 1, carol ussery both sides, ames meadow phase iv, lot 19, blk m"
     },
     {
       "id": "carlos-alfredo-zelaya",
@@ -722,17 +1230,33 @@
       "county": "Dallas",
       "legal": "NORTHGATE WEST FIRST INSTALLMENT Lot 2 Block 1 (DOT 202500081966). CAD pin 26582500020260000 is 622 Moonlight / Star Crest Estates 2 \u2014 NOT the collateral.",
       "instruments": [
+        "202500081966",
         "202500082565"
       ],
       "docs": [
         {
+          "number": "202500081966",
+          "kind": "Deed of Trust",
+          "label": "202500081966 \u2014 DEED OF TRUST, Zelaya Carlos Alfredo Zelaya to PMG LLC, Northgate West First Installment, Lot 2, Blk 1",
+          "href": "files/carolcorp/county/Dallas/202500081966_DEED_OF_TRUST.pdf",
+          "filename": "202500081966_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "ZELAYA CARLOS ALFREDO ZELAYA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: NORTHGATE WEST FIRST INSTALLMENT Lot: 2 Block: 1 Township: IRVING Reference - 36/185",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500082565",
+          "kind": "Assignment",
           "label": "202500082565 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Northgate West First Installment, Lot 2, Blk 1",
           "href": "files/carolcorp/assignments/Dallas-202500082565-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500082565-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500082565-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "carlos alfredo zelaya iliana patricia alas ramos / liliana alas ramos zelaya carlos alfredo & ramos liliana alas at 622 moonlight (homestead, int 202300164808 \u2014 older deed, not the pmg dot) northgate west first installment, lot 2, block 1, irving, irving (collateral) / garland (mailing) 75062 / 75040 collateral: northgate west first installment, lot 2, block 1, irving (street not cad-confirmed; ocr addington). mailing/other house: 622 moonlight dr, garland 75040 (star crest estates 2) \u2014 different legal. irving (collateral) / garland (mailing) 75062 / 75040 dallas northgate west first installment lot 2 block 1 (dot 202500081966). cad pin 26582500020260000 is 622 moonlight / star crest estates 2 \u2014 not the collateral. 202500082565"
+      "hay": "carlos alfredo zelaya iliana patricia alas ramos / liliana alas ramos northgate west first installment, lot 2, block 1, irving, irving (collateral) / garland (mailing) 75062 / 75040 irving (collateral) / garland (mailing) 75062 / 75040 dallas northgate west first installment lot 2 block 1 (dot 202500081966). cad pin 26582500020260000 is 622 moonlight / star crest estates 2 \u2014 not the collateral. 202500081966 202500082565 deed of trust assignment 202500081966 \u2014 deed of trust, zelaya carlos alfredo zelaya to pmg llc, northgate west first installment, lot 2, blk 1 202500082565 \u2014 pmg llc to pmg fund 1, carol ussery both sides, northgate west first installment, lot 2, blk 1"
     },
     {
       "id": "rafael-lopez-mendez",
@@ -746,17 +1270,33 @@
       "county": "Dallas",
       "legal": "Northgate Extension No 2, Lot 11, Block 10",
       "instruments": [
+        "202500104380",
         "202500104854"
       ],
       "docs": [
         {
+          "number": "202500104380",
+          "kind": "Deed of Trust",
+          "label": "202500104380 \u2014 DEED OF TRUST, Mendez Rafael Lopez to PMG LLC, Northgate Extension No 2, Lot 11, Blk 10",
+          "href": "files/carolcorp/county/Dallas/202500104380_DEED_OF_TRUST.pdf",
+          "filename": "202500104380_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "MENDEZ RAFAEL LOPEZ",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: NORTHGATE EXTENSION NO 2 Lot: 11 Block: 10 Township: IRVING Reference - 46/181",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500104854",
+          "kind": "Assignment",
           "label": "202500104854 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Northgate Extension No 2, Lot 11, Blk 10",
           "href": "files/carolcorp/assignments/Dallas-202500104854-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500104854-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500104854-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "rafael lopez mendez maria de jesus anaya salgado mendez rafael lopez & salgado maria de jesus anaya 3540 colgate ln, irving 75062 3540 colgate ln irving 75062 dallas northgate extension no 2, lot 11, block 10 202500104854"
+      "hay": "rafael lopez mendez maria de jesus anaya salgado 3540 colgate ln, irving 75062 irving 75062 dallas northgate extension no 2, lot 11, block 10 202500104380 202500104854 deed of trust assignment 202500104380 \u2014 deed of trust, mendez rafael lopez to pmg llc, northgate extension no 2, lot 11, blk 10 202500104854 \u2014 pmg llc to pmg fund 1, carol ussery both sides, northgate extension no 2, lot 11, blk 10"
     },
     {
       "id": "jorge-olvera-nunez",
@@ -770,17 +1310,33 @@
       "county": "Dallas",
       "legal": "Braewood Section One, Lot 32, Block J",
       "instruments": [
+        "202500112636",
         "202500116486"
       ],
       "docs": [
         {
+          "number": "202500112636",
+          "kind": "Deed of Trust",
+          "label": "202500112636 \u2014 DEED OF TRUST, Nunez Jorge Olvera to PMG LLC, Braewood Section One, Lot 32, Blk J",
+          "href": "files/carolcorp/county/Dallas/202500112636_DEED_OF_TRUST.pdf",
+          "filename": "202500112636_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "NUNEZ JORGE OLVERA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: BRAEWOOD SECTION ONE Lot: 32 Block: J Township: MESQUITE Reference - 71228/2272",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500116486",
+          "kind": "Assignment",
           "label": "202500116486 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Braewood Section One, Lot 32, Blk J",
           "href": "files/carolcorp/assignments/Dallas-202500116486-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500116486-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500116486-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "jorge olvera nunez josefina acosta perez nunez jorge olvera & perez josefina acosta 3231 manchester dr, mesquite 75150-3552 3231 manchester dr mesquite 75150-3552 dallas braewood section one, lot 32, block j 202500116486"
+      "hay": "jorge olvera nunez josefina acosta perez 3231 manchester dr, mesquite 75150-3552 mesquite 75150-3552 dallas braewood section one, lot 32, block j 202500112636 202500116486 deed of trust assignment 202500112636 \u2014 deed of trust, nunez jorge olvera to pmg llc, braewood section one, lot 32, blk j 202500116486 \u2014 pmg llc to pmg fund 1, carol ussery both sides, braewood section one, lot 32, blk j"
     },
     {
       "id": "sergio-alvarez-torrijos",
@@ -794,18 +1350,33 @@
       "county": "Dallas",
       "legal": "Freeway East Rev, Lot 20, Block F",
       "instruments": [
-        "202500131190",
-        "201600344147"
+        "202500130495",
+        "202500131190"
       ],
       "docs": [
         {
+          "number": "202500130495",
+          "kind": "Deed of Trust",
+          "label": "202500130495 \u2014 DEED OF TRUST, Torrijos Sergio Alvarez to PMG LLC, Freeway East, Lot 20, Blk F",
+          "href": "files/carolcorp/county/Dallas/202500130495_DEED_OF_TRUST.pdf",
+          "filename": "202500130495_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "TORRIJOS SERGIO ALVAREZ",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: FREEWAY EAST Lot: 20 Block: F Township: BALCH SPRINGS Reference - 71009/516",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500131190",
+          "kind": "Assignment",
           "label": "202500131190 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Freeway East, Lot 20, Blk F",
           "href": "files/carolcorp/assignments/Dallas-202500131190-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500131190-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500131190-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "sergio alvarez torrijos blanca flor menjivar torrijos sergio alvarez & menjivar blanca flor menjivar 12124 duchess dr, balch springs 75180 12124 duchess dr balch springs 75180 dallas freeway east rev, lot 20, block f 202500131190 201600344147"
+      "hay": "sergio alvarez torrijos blanca flor menjivar 12124 duchess dr, balch springs 75180 balch springs 75180 dallas freeway east rev, lot 20, block f 202500130495 202500131190 deed of trust assignment 202500130495 \u2014 deed of trust, torrijos sergio alvarez to pmg llc, freeway east, lot 20, blk f 202500131190 \u2014 pmg llc to pmg fund 1, carol ussery both sides, freeway east, lot 20, blk f"
     },
     {
       "id": "adelaido-vasquez-jijon",
@@ -818,17 +1389,33 @@
       "county": "Dallas",
       "legal": "Fordham Heights, Lot 5, Block C",
       "instruments": [
+        "202500135284",
         "202500137193"
       ],
       "docs": [
         {
+          "number": "202500135284",
+          "kind": "Deed of Trust",
+          "label": "202500135284 \u2014 DEED OF TRUST, Jijon Adelaido Vasquez to PMG LLC, Fordham Heights, Lot 5, Blk C",
+          "href": "files/carolcorp/county/Dallas/202500135284_DEED_OF_TRUST.pdf",
+          "filename": "202500135284_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "JIJON ADELAIDO VASQUEZ",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: FORDHAM HEIGHTS Lot: 5 Block: C Township: DALLAS Reference - 6/198",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500137193",
+          "kind": "Assignment",
           "label": "202500137193 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Fordham Heights, Lot 5, Blk C",
           "href": "files/carolcorp/assignments/Dallas-202500137193-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500137193-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500137193-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "adelaido vasquez jijon jijon adelaido vasquez 2126 hudspeth ave, dallas 75216 2126 hudspeth ave dallas 75216 dallas fordham heights, lot 5, block c 202500137193"
+      "hay": "adelaido vasquez jijon 2126 hudspeth ave, dallas 75216 dallas 75216 dallas fordham heights, lot 5, block c 202500135284 202500137193 deed of trust assignment 202500135284 \u2014 deed of trust, jijon adelaido vasquez to pmg llc, fordham heights, lot 5, blk c 202500137193 \u2014 pmg llc to pmg fund 1, carol ussery both sides, fordham heights, lot 5, blk c"
     },
     {
       "id": "armando-denova-cruz",
@@ -842,17 +1429,33 @@
       "county": "Dallas",
       "legal": "East Glen Phase II, Lot 3, Block J",
       "instruments": [
+        "202500140175",
         "202500141753"
       ],
       "docs": [
         {
+          "number": "202500140175",
+          "kind": "Deed of Trust",
+          "label": "202500140175 \u2014 DEED OF TRUST, Cruz Armando Denova to PMG LLC, East Glen Phase Ii, Lot 3, Blk J",
+          "href": "files/carolcorp/county/Dallas/202500140175_DEED_OF_TRUST.pdf",
+          "filename": "202500140175_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "CRUZ ARMANDO DENOVA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: EAST GLEN PHASE II Lot: 3 Block: J Township: MESQUITE Reference - 85087/2226",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202500141753",
+          "kind": "Assignment",
           "label": "202500141753 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, East Glen Phase Ii, Lot 3, Blk J",
           "href": "files/carolcorp/assignments/Dallas-202500141753-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202500141753-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202500141753-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "armando denova cruz ruiz cerqueda cruz armando denova 326 chancellorsville rd, mesquite 75149 326 chancellorsville rd (cad). ocr chapel dr. mesquite 75149 dallas east glen phase ii, lot 3, block j 202500141753"
+      "hay": "armando denova cruz ruiz cerqueda 326 chancellorsville rd, mesquite 75149 mesquite 75149 dallas east glen phase ii, lot 3, block j 202500140175 202500141753 deed of trust assignment 202500140175 \u2014 deed of trust, cruz armando denova to pmg llc, east glen phase ii, lot 3, blk j 202500141753 \u2014 pmg llc to pmg fund 1, carol ussery both sides, east glen phase ii, lot 3, blk j"
     },
     {
       "id": "jesus-cabello-rodriguez",
@@ -866,17 +1469,33 @@
       "county": "Dallas",
       "legal": "Cantura Cove, Lot 61, Block 4",
       "instruments": [
+        "202400231188",
         "202400237718"
       ],
       "docs": [
         {
+          "number": "202400231188",
+          "kind": "Deed of Trust",
+          "label": "202400231188 \u2014 DEED OF TRUST, Rodriguez Jesus Cabello to PMG LLC, Cantura Cove, Lot 61, Blk 4",
+          "href": "files/carolcorp/county/Dallas/202400231188_DEED_OF_TRUST.pdf",
+          "filename": "202400231188_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "RODRIGUEZ JESUS CABELLO",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: CANTURA COVE Lot: 61 Block: 4 Township: MESQUITE Reference - 99211/2763",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202400237718",
+          "kind": "Assignment",
           "label": "202400237718 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Cantura Cove, Lot 61, Blk 4",
           "href": "files/carolcorp/assignments/Dallas-202400237718-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202400237718-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202400237718-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "jesus cabello rodriguez lopez garcia rodriguez jesus cabello 2809 cantura dr, mesquite 75181 2809 cantura dr mesquite 75181 dallas cantura cove, lot 61, block 4 202400237718"
+      "hay": "jesus cabello rodriguez lopez garcia 2809 cantura dr, mesquite 75181 mesquite 75181 dallas cantura cove, lot 61, block 4 202400231188 202400237718 deed of trust assignment 202400231188 \u2014 deed of trust, rodriguez jesus cabello to pmg llc, cantura cove, lot 61, blk 4 202400237718 \u2014 pmg llc to pmg fund 1, carol ussery both sides, cantura cove, lot 61, blk 4"
     },
     {
       "id": "gloria-icela-villa",
@@ -889,17 +1508,33 @@
       "county": "Dallas",
       "legal": "Falcons Lair Phase 4A, Lot 25, Block B",
       "instruments": [
+        "202600162751",
         "202600170506"
       ],
       "docs": [
         {
+          "number": "202600162751",
+          "kind": "Deed of Trust",
+          "label": "202600162751 \u2014 DEED OF TRUST, Villa Gloria Icela to PMG LLC, Falcons Lair Phase 4A, Lot 25, Blk B",
+          "href": "files/carolcorp/county/Dallas/202600162751_DEED_OF_TRUST.pdf",
+          "filename": "202600162751_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "VILLA GLORIA ICELA",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: FALCONS LAIR PHASE 4A Lot: 25 Block: B Township: MESQUITE Reference - 2003047/1",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202600170506",
+          "kind": "Assignment",
           "label": "202600170506 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Falcons Lair Phase 4A, Lot 25, Blk B",
           "href": "files/carolcorp/assignments/Dallas-202600170506-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202600170506-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202600170506-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "gloria icela villa villa gloria icela 2432 spoonbill ct, mesquite 75181-2933 2432 spoonbill ct (cad). ocr 26 spoonbill. mesquite 75181-2933 dallas falcons lair phase 4a, lot 25, block b 202600170506"
+      "hay": "gloria icela villa 2432 spoonbill ct, mesquite 75181-2933 mesquite 75181-2933 dallas falcons lair phase 4a, lot 25, block b 202600162751 202600170506 deed of trust assignment 202600162751 \u2014 deed of trust, villa gloria icela to pmg llc, falcons lair phase 4a, lot 25, blk b 202600170506 \u2014 pmg llc to pmg fund 1, carol ussery both sides, falcons lair phase 4a, lot 25, blk b"
     },
     {
       "id": "rosa-elva-soto-delgado",
@@ -912,17 +1547,33 @@
       "county": "Dallas",
       "legal": "Parkview II, Lot 3, Block Q",
       "instruments": [
+        "202600168051",
         "202600195713"
       ],
       "docs": [
         {
+          "number": "202600168051",
+          "kind": "Deed of Trust",
+          "label": "202600168051 \u2014 DEED OF TRUST, Delgado Rosa Elva Soto to PMG LLC, Parkview Ii, Lot 3, Blk Q",
+          "href": "files/carolcorp/county/Dallas/202600168051_DEED_OF_TRUST.pdf",
+          "filename": "202600168051_DEED_OF_TRUST.pdf",
+          "county": "Dallas",
+          "grantor": "DELGADO ROSA ELVA SOTO",
+          "grantee": "PRIVATE MORTGAGE GROUP LLC",
+          "legal": "Subdivision - Name: PARKVIEW II Lot: 3 Block: Q Township: MESQUITE Reference - 92204/1704",
+          "type": "DEED OF TRUST"
+        },
+        {
           "number": "202600195713",
+          "kind": "Assignment",
           "label": "202600195713 \u2014 PMG LLC to PMG Fund 1, Carol Ussery both sides, Parkview Ii, Lot 3, Blk Q, Mesquite",
           "href": "files/carolcorp/assignments/Dallas-202600195713-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
-          "filename": "Dallas-202600195713-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+          "filename": "Dallas-202600195713-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+          "county": "Dallas",
+          "type": "ASSIGNMENT OF LIEN"
         }
       ],
-      "hay": "rosa elva soto delgado delgado rosa elva soto 809 yosemite trl, mesquite 75149-7516 809 yosemite trl mesquite 75149-7516 dallas parkview ii, lot 3, block q 202600195713"
+      "hay": "rosa elva soto delgado 809 yosemite trl, mesquite 75149-7516 mesquite 75149-7516 dallas parkview ii, lot 3, block q 202600168051 202600195713 deed of trust assignment 202600168051 \u2014 deed of trust, delgado rosa elva soto to pmg llc, parkview ii, lot 3, blk q 202600195713 \u2014 pmg llc to pmg fund 1, carol ussery both sides, parkview ii, lot 3, blk q, mesquite"
     }
   ]
 }

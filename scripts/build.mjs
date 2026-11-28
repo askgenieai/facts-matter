@@ -160,22 +160,61 @@ function shareUrlFor(id) {
   return `${site.canonical}carolcorp/?h=${encodeURIComponent(id)}#find-your-name`;
 }
 
+const FOLDER_KIND_ORDER = [
+  "Deed of Trust",
+  "Deed",
+  "Assignment",
+  "Correction",
+  "Cancellation",
+  "Release",
+  "Appointment",
+  "Affidavit",
+  "Lis Pendens",
+  "Modification",
+  "Power of Attorney",
+  "Other"
+];
+
+function folderHtml(docs, root) {
+  if (!docs.length) return `<p class="empty">No recorded instruments for this property are on the wall yet.</p>`;
+  const groups = new Map();
+  for (const d of docs) {
+    const k = d.kind || "Other";
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(d);
+  }
+  const ordered = FOLDER_KIND_ORDER.filter((k) => groups.has(k)).concat(
+    [...groups.keys()].filter((k) => !FOLDER_KIND_ORDER.includes(k))
+  );
+  const n = docs.length;
+  const body = ordered
+    .map(
+      (k) => `<div class="folder-group">
+      <h3>${esc(k)} <span class="count">${groups.get(k).length}</span></h3>
+      ${wallList(groups.get(k), root)}
+    </div>`
+    )
+    .join("");
+  return `<div class="homeowner-folder">
+    <p class="folder-label">${n} recorded instrument${n === 1 ? "" : "s"} on this property</p>
+    ${body}
+  </div>`;
+}
+
 function findNameHtml(root) {
   const people = homeownerList.people || [];
   const cards = people
     .map((p) => {
       const name = (p.names || []).join(" & ");
-      const docs = (p.docs || []).length
-        ? wallList(p.docs, root)
-        : `<p class="empty">No wall PDF is linked to this name yet.</p>`;
+      const n = (p.docs || []).length;
       return `<article class="homeowner-card" data-hay="${esc(p.hay || "")}" id="${esc(p.id)}">
       <div class="card-head">
         <h2>${esc(name)}</h2>
         <button type="button" class="copy-link" data-share="${esc(shareUrlFor(p.id))}">Copy link</button>
       </div>
       <p class="addr">${esc(p.address || "")}</p>
-      <p class="meta">${esc(p.county || "")} County${p.legal ? " · " + esc(p.legal) : ""}</p>
-      ${docs}
+      <p class="meta">${esc(p.county || "")} County${p.legal ? " · " + esc(p.legal) : ""}${n ? " · " + n + " instrument" + (n === 1 ? "" : "s") : ""}</p>
+      ${folderHtml(p.docs || [], root)}
     </article>`;
     })
     .join("");
@@ -398,7 +437,7 @@ pages.push({
         { href: "carolcorp/", title: "CarolCorp Enterprise", summary: "Find your name inside the recorded paper. One wall: 36 self-deals, ICM, FBLIC, HOInvest400, double-selling, triple-stacking, Form D. Every document downloads in one click." },
         { href: "uwm/", title: "United Wholesale Mortgage", summary: "Ghost stamps, escrow, payment theft, manufactured defaults, blank Transfer of Lien, RCKT 2025-CES1.", locked: true },
         { href: "rocket/", title: "Rocket Mortgage", summary: "Closing-file defects, constitutional claims, securitization without notice.", locked: true },
-        { href: "carolcorp/#find-your-name", title: "Homeowners", summary: "Walk into CarolCorp. Search your name or street. Copy a link to those instruments and send it." },
+        { href: "carolcorp/#find-your-name", title: "Homeowners", summary: "Walk into CarolCorp. Search your name. Open the folder of instruments on your property. Copy a link and send it." },
         { href: "lawsuits/", title: "Filed lawsuits", summary: "Each case: number, court, status, next date, complaint PDF.", locked: true },
         { href: "press/", title: "Press / Law Enforcement", summary: "One-page summaries. Evidence on request. Brad@salisroofing.com.", locked: true }
       ],
@@ -420,16 +459,16 @@ add(
   "CarolCorp Enterprise",
   "carolcorp",
   [{ label: "CarolCorp Enterprise" }],
-  `${pageHeader("01", "CarolCorp Enterprise", "Open the door. Find your name inside the recorded paper. The wall below is the whole operation — 36 self-deals, ICM, FBLIC, HOInvest400, double-selling, triple-stacking, Form D. Each file downloads in one click.")}
+  `${pageHeader("01", "CarolCorp Enterprise", "Open the door. Find your name inside the recorded paper. Your folder is the instruments on your property. The wall below is the whole operation.")}
   <p class="section-jump"><a href="#find-your-name">Find your name</a> · <a href="#evidence-wall">Evidence wall</a></p>
   <section class="find-block" id="find-your-name">
     <h2>Find your name</h2>
-    <p class="lede-inline">${esc(homeownerList.note || "Search by homeowner name or street. Matching files are the same public-record PDFs on this wall.")} Copy the link on a result and send it. That URL opens this household’s instruments with no search again.</p>
+    <p class="lede-inline">${esc(homeownerList.note || "Search by homeowner name or street. Each result is a folder of the clerk-pulled instruments on that property — the same PDFs as the wall below.")} Copy the link on a result and send it. That URL opens this household’s folder with no search again.</p>
     ${findNameHtml("../")}
   </section>
   <section id="evidence-wall">
     <h2 class="wall-heading">Evidence wall</h2>
-    <p class="lede-inline">Every loaded CarolCorp document, organized by shelf.</p>
+    <p class="lede-inline">The same documents, organized by crime pattern. One click downloads the file.</p>
     ${wallHtml("../")}
   </section>`,
   "CarolCorp evidence wall and Find Your Name: 36 self-deals, ICM, FBLIC, HOInvest400, Form D."

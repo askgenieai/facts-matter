@@ -22,7 +22,9 @@ The live site is generated from `content/` plus PDFs in `files/`.
 
 Hundreds of files are fine. Keep each PDF under GitHub’s 100 MB file cap. A later pass can move bulk evidence to object storage if the repo grows past Pages’ comfort zone.
 
-CarolCorp wall + Find Your Name: copy public-record PDFs from `SYKES_ARSENAL_BACKUP` with `python3 scripts/load-wall.py`, then `npm run rebuild`. That script skips Rule 408 names and does not dump the full county tree.
+CarolCorp wall: remaining backup files go on with `python3 scripts/load-rest.py`, then `npm run rebuild`. Do not run `load-wall.py` after that — it rewrites the wall and drops later shelves.
+
+Homeowner folders: `python3 scripts/load-homeowner-folders.py` groups the same wall PDFs by property into `content/homeowners.json`. Then `npm run rebuild`. No second copy of the files.
 
 ## Search
 
