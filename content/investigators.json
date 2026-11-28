@@ -1,0 +1,128 @@
+{
+  "title": "INVESTIGATORS",
+  "kicker": "If you're an investigator, start here",
+  "lede": "Nine desks. Public-record packets already on this site. Official portals that take complaints. This page is a map, not a settlement communication, and it is not legal advice.",
+  "agencies": [
+    {
+      "id": "fbi-ic3",
+      "name": "FBI Internet Crime Complaint Center",
+      "short": "FBI IC3",
+      "role": "Federal — wire fraud / internet crime",
+      "summary": "File the same public-record packet used on the CarolCorp and UWM walls. Save the IC3 confirmation number.",
+      "note": "Portal: ic3.gov. Packet: recorded assignments, payment-trace exhibits, and the How to Fight Back checklist.",
+      "portal": "https://www.ic3.gov",
+      "evidence": [
+        { "href": "carolcorp/#fight-back", "label": "Fight Back packet" },
+        { "href": "uwm/", "label": "UWM evidence" },
+        { "href": "carolcorp/", "label": "CarolCorp wall" }
+      ]
+    },
+    {
+      "id": "sec-tcr",
+      "name": "SEC Tips, Complaints & Referrals",
+      "short": "SEC TCR",
+      "role": "Federal — securities / Form D",
+      "summary": "PMG Fund I, LLC is a Regulation D offering. Form D still prints $0 sold and 0 investors against assigned volume.",
+      "note": "Name PMG Fund I, LLC. CIK 0001974172. File 021-481155.",
+      "portal": "https://www.sec.gov/tcr",
+      "evidence": [
+        { "href": "carolcorp/sec-form-d/", "label": "Form D door" },
+        { "href": "uwm/", "label": "UWM / SEC shelves" }
+      ]
+    },
+    {
+      "id": "hud-oig",
+      "name": "HUD Office of Inspector General",
+      "short": "HUD OIG",
+      "role": "Federal — housing / FHA / hotline",
+      "summary": "HUD OIG takes fraud, waste, and abuse tips. UWM and Cenlar servicing exhibits and United Shore OIG material sit on the UWM wall.",
+      "note": "Hotline packet: servicing exhibits, escrow, manufactured-default timeline.",
+      "portal": "https://www.hudoig.gov/hotline",
+      "evidence": [
+        { "href": "uwm/", "label": "UWM evidence" },
+        { "href": "uwm/cenlar-fsb/", "label": "Cenlar FSB" }
+      ]
+    },
+    {
+      "id": "cfpb",
+      "name": "Consumer Financial Protection Bureau",
+      "short": "CFPB",
+      "role": "Federal — servicing / foreclosure mill",
+      "summary": "CFPB takes consumer complaints on mortgage servicing and foreclosure counsel. McCarthy Holthus has a public complaint trail; UWM is the servicer on the first-lien file.",
+      "note": "Attach the McCarthy Holthus receipts and the UWM payment-trace exhibits.",
+      "portal": "https://www.consumerfinance.gov/complaint/",
+      "evidence": [
+        { "href": "uwm/mccarthy-holthus/", "label": "McCarthy Holthus evidence" },
+        { "href": "uwm/", "label": "UWM evidence" }
+      ]
+    },
+    {
+      "id": "occ",
+      "name": "Office of the Comptroller of the Currency",
+      "short": "OCC",
+      "role": "Federal — national banks / Cenlar",
+      "summary": "OCC supervises national banks and federal savings associations. Cenlar FSB servicing exhibits belong on this desk.",
+      "note": "Consumer assistance: helpwithmybank.gov.",
+      "portal": "https://www.helpwithmybank.gov/",
+      "evidence": [
+        { "href": "uwm/cenlar-fsb/", "label": "Cenlar FSB" },
+        { "href": "uwm/", "label": "UWM evidence" }
+      ]
+    },
+    {
+      "id": "tx-ag",
+      "name": "Texas Attorney General — Consumer Protection",
+      "short": "Texas AG",
+      "role": "State — consumer protection / DTPA",
+      "summary": "File a consumer complaint. Attach the recorded assignment, the title report, and the instrument numbers from Find Your Name.",
+      "note": "Texas AG consumer-protection complaint portal.",
+      "portal": "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint",
+      "evidence": [
+        { "href": "carolcorp/#fight-back", "label": "Fight Back packet" },
+        { "href": "carolcorp/", "label": "CarolCorp wall" },
+        { "href": "rights/", "label": "Know Your Rights" }
+      ]
+    },
+    {
+      "id": "collin-da",
+      "name": "Collin County District Attorney",
+      "short": "Collin DA",
+      "role": "Local — real-estate / financial crime",
+      "summary": "CarolCorp sits in Frisco. Send a printed packet marked real-estate fraud. If the house is in Dallas or Denton, send the same packet to that county’s DA too.",
+      "note": "2100 Bloomdale Rd, Suite 100, McKinney, TX 75071. DAInfo@collincountytx.gov. Phone 972-548-4323.",
+      "portal": "https://collincountyda.com/",
+      "evidence": [
+        { "href": "carolcorp/", "label": "CarolCorp wall" },
+        { "href": "carolcorp/#fight-back", "label": "Fight Back packet" }
+      ]
+    },
+    {
+      "id": "dallas-da",
+      "name": "Dallas County District Attorney",
+      "short": "Dallas DA",
+      "role": "Local — Dallas County prosecutions",
+      "summary": "Dallas County holds the bulk of the PMG LLC → PMG Fund 1 assignments and the UWM first-lien file at 10018 Church Road. DC-26-22025 is already on the lawsuits door.",
+      "note": "Dallas County District Attorney — Frank Crowley Courts Building.",
+      "portal": "https://www.dallascounty.org/departments/da/",
+      "evidence": [
+        { "href": "lawsuits/dc-26-22025/", "label": "DC-26-22025" },
+        { "href": "carolcorp/", "label": "CarolCorp wall" },
+        { "href": "uwm/", "label": "UWM evidence" }
+      ]
+    },
+    {
+      "id": "state-bar",
+      "name": "Texas State Bar — Chief Disciplinary Counsel",
+      "short": "State Bar",
+      "role": "Attorney regulation — BMG / McCarthy Holthus",
+      "summary": "Black Mann & Graham: closing counsel, named trustee, and fee recipient on the same transaction. McCarthy Holthus: UWM foreclosure counsel. Both packets are on this site.",
+      "note": "BMG: 5K State Bar Supplement. McCarthy: 2026-11-25 bar grievance (Heather Gram-Chavez 24092440). Zero BMG State Bar disciplinary history — until now.",
+      "portal": "https://www.texasbar.com/AM/Template.cfm?Section=Grievance_Info_and_Mor",
+      "evidence": [
+        { "href": "uwm/bmg/", "label": "BMG evidence" },
+        { "href": "uwm/bmg-national-pattern/", "label": "BMG national pattern" },
+        { "href": "uwm/mccarthy-holthus/", "label": "McCarthy Holthus evidence" }
+      ]
+    }
+  ]
+}

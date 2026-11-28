@@ -5,7 +5,7 @@ Operator handoff for Grok sessions working this repo. **Read this file and `STAT
 These two files are in git so the next session sees them. They are excluded from the GitHub Pages artifact — they are not a public door.
 
 Repo: `/Users/brad/Projects/facts-matter` (`askgenieai/facts-matter`, branch `main`).  
-Live: https://askgenieai.github.io/facts-matter/ (HTTP 404 as of 2026-11-28 14:53 CST — GitHub account/repo not visible)
+Live: https://askgenieai.github.io/facts-matter/ (HTTP 404 as of 2026-11-28 16:58 CST — GitHub account/repo not visible)
 
 ## Protocol
 
@@ -17,6 +17,30 @@ Live: https://askgenieai.github.io/facts-matter/ (HTTP 404 as of 2026-11-28 14:5
 6. Do not live-send Colony or War Room mail unless Brad arms send (`FACTS_MATTER_COLONY_SEND=1`).
 7. Do not invent homeowner emails. Do not put discovered emails on GitHub Pages.
 8. Before ending: append a session block (newest first), update `STATUS.md`, commit if the job shipped.
+
+---
+
+## Session: 2026-11-28 16:58 CST
+
+### Completed
+- Homepage **live outreach ticker** at the top of `/` (detonator clock, fuse, departures board of next 5, mute-by-default tick). Cadence from War Room (`cadence_hours` 7, `next_send`). Queue = Find Your Name household names/cities interleaved with published agency desks. **Mailbox unarmed → `ARMED: STANDBY` (amber). Status is COMPOSING → HOLD → NEXT. Does not flash SENT/DELIVERED while Recruiter is unarmed.**
+- Site-wide command-center overhaul: dark `#07090b`, mono headers, red section rules, CRT scanlines, square doors. `css/command.css` + `:root` tokens in `css/site.css`. PDF viewer stays above the CRT overlay.
+- Front-page doors (all visible): CarolCorp, UWM, Rocket (content loading), **Black Mann & Graham LLP**, **McCarthy Holthus LLP**, Homeowners, Lawsuits (unlocked), Investigators (new, 9 agency panels), Press / LE (unlocked). Command deck under that keeps Ops / Legal / War Room / Intel / Colony / Challenge / Rights.
+- BMG door: triple-role subtitle, 2,500+ families, State Bar package → `/investigators/#state-bar` plus `/uwm/bmg/` and `/uwm/bmg-national-pattern/`.
+- McCarthy door: $75k *In re Allen* sanctions, Obduskey/SCOTUS, 10 states, CFPB, DFW filings → `/uwm/mccarthy-holthus/` and investigator packets.
+- New page `/investigators/` (FBI IC3, SEC TCR, HUD OIG, CFPB, OCC, Texas AG, Collin DA, Dallas DA, Texas State Bar).
+- Nav adds Investigators, Lawsuits, Press.
+- Verified locally (Playwright @ `http://127.0.0.1:8765/`): clock ticking, STANDBY amber, 9 primary doors, BMG/McCarthy/investigators clicks, CarolCorp/Ops/Donate still dark, PayPal forms intact, mobile ticker.
+
+### Pages
+- Intended live: https://askgenieai.github.io/facts-matter/ — **still HTTP 404**. `git ls-remote origin` still Repository not found. Do not drop this URL as live.
+
+### Do not
+- Fake SENT / DELIVERED on the ticker while Recruiter is unarmed.
+- Arm Recruiter / live-send.
+- Commit `.github/workflows/mirrors.yml`.
+- Re-auth `gh` from this session without Brad in the browser.
+- Put donor emails or invented homeowner emails on Pages.
 
 ---
 

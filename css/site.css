@@ -1,13 +1,17 @@
 :root {
-  --bg: #ffffff;
-  --ink: #121212;
-  --muted: #4a4a4a;
-  --faint: #6b6b6b;
-  --line: #e6e6e6;
-  --paper: #f7f7f5;
-  --focus: #121212;
-  --serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+  --bg: #07090b;
+  --ink: #c8f0c8;
+  --muted: #8fbf8f;
+  --faint: #6f9a6f;
+  --line: #1c3a24;
+  --paper: #0c100e;
+  --focus: #7cff9a;
+  --alert: #ff3b3b;
+  --hold: #e6c35a;
+  --green: #7cff9a;
+  --serif: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
   --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 }
 
 * { box-sizing: border-box; }
@@ -66,7 +70,7 @@ a:hover { text-decoration: underline; }
   border-bottom: 1px solid var(--line);
   position: sticky;
   top: 0;
-  background: rgba(255, 255, 255, 0.96);
+  background: rgba(7, 9, 11, 0.96);
   z-index: 30;
 }
 

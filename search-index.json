@@ -714,6 +714,78 @@
     "hay": "press / law enforcement one-page summaries. brad@salisroofing.com"
   },
   {
+    "title": "Investigators",
+    "href": "./investigators/",
+    "blurb": "If you're an investigator, start here. Nine agency panels.",
+    "hay": "investigators if you're an investigator, start here. nine agency panels. fbi ic3 sec tcr hud oig cfpb occ texas ag collin da dallas da state bar bmg mccarthy"
+  },
+  {
+    "title": "Black Mann & Graham LLP",
+    "href": "./uwm/bmg/",
+    "blurb": "Closing counsel, named trustee, fee recipient. 2,500+ families.",
+    "hay": "black mann & graham llp closing counsel, named trustee, fee recipient. 2,500+ families. bmg black mann graham triple-role state bar"
+  },
+  {
+    "title": "McCarthy Holthus LLP",
+    "href": "./uwm/mccarthy-holthus/",
+    "blurb": "The foreclosure mill behind the machine.",
+    "hay": "mccarthy holthus llp the foreclosure mill behind the machine. mccarthy holthus foreclosure mill obduskey cfpb sanctions"
+  },
+  {
+    "title": "FBI Internet Crime Complaint Center",
+    "href": "./investigators/#fbi-ic3",
+    "blurb": "File the same public-record packet used on the CarolCorp and UWM walls. Save the IC3 confirmation number.",
+    "hay": "fbi internet crime complaint center file the same public-record packet used on the carolcorp and uwm walls. save the ic3 confirmation number. fbi ic3"
+  },
+  {
+    "title": "SEC Tips, Complaints & Referrals",
+    "href": "./investigators/#sec-tcr",
+    "blurb": "PMG Fund I, LLC is a Regulation D offering. Form D still prints $0 sold and 0 investors against assigned volume.",
+    "hay": "sec tips, complaints & referrals pmg fund i, llc is a regulation d offering. form d still prints $0 sold and 0 investors against assigned volume. sec tcr"
+  },
+  {
+    "title": "HUD Office of Inspector General",
+    "href": "./investigators/#hud-oig",
+    "blurb": "HUD OIG takes fraud, waste, and abuse tips. UWM and Cenlar servicing exhibits and United Shore OIG material sit on the UWM wall.",
+    "hay": "hud office of inspector general hud oig takes fraud, waste, and abuse tips. uwm and cenlar servicing exhibits and united shore oig material sit on the uwm wall. hud oig"
+  },
+  {
+    "title": "Consumer Financial Protection Bureau",
+    "href": "./investigators/#cfpb",
+    "blurb": "CFPB takes consumer complaints on mortgage servicing and foreclosure counsel. McCarthy Holthus has a public complaint trail; UWM is the servicer on the first-lien file.",
+    "hay": "consumer financial protection bureau cfpb takes consumer complaints on mortgage servicing and foreclosure counsel. mccarthy holthus has a public complaint trail; uwm is the servicer on the first-lien file. cfpb"
+  },
+  {
+    "title": "Office of the Comptroller of the Currency",
+    "href": "./investigators/#occ",
+    "blurb": "OCC supervises national banks and federal savings associations. Cenlar FSB servicing exhibits belong on this desk.",
+    "hay": "office of the comptroller of the currency occ supervises national banks and federal savings associations. cenlar fsb servicing exhibits belong on this desk. occ"
+  },
+  {
+    "title": "Texas Attorney General — Consumer Protection",
+    "href": "./investigators/#tx-ag",
+    "blurb": "File a consumer complaint. Attach the recorded assignment, the title report, and the instrument numbers from Find Your Name.",
+    "hay": "texas attorney general — consumer protection file a consumer complaint. attach the recorded assignment, the title report, and the instrument numbers from find your name. texas ag"
+  },
+  {
+    "title": "Collin County District Attorney",
+    "href": "./investigators/#collin-da",
+    "blurb": "CarolCorp sits in Frisco. Send a printed packet marked real-estate fraud. If the house is in Dallas or Denton, send the same packet to that county’s DA too.",
+    "hay": "collin county district attorney carolcorp sits in frisco. send a printed packet marked real-estate fraud. if the house is in dallas or denton, send the same packet to that county’s da too. collin da"
+  },
+  {
+    "title": "Dallas County District Attorney",
+    "href": "./investigators/#dallas-da",
+    "blurb": "Dallas County holds the bulk of the PMG LLC → PMG Fund 1 assignments and the UWM first-lien file at 10018 Church Road. DC-26-22025 is already on the lawsuits door.",
+    "hay": "dallas county district attorney dallas county holds the bulk of the pmg llc → pmg fund 1 assignments and the uwm first-lien file at 10018 church road. dc-26-22025 is already on the lawsuits door. dallas da"
+  },
+  {
+    "title": "Texas State Bar — Chief Disciplinary Counsel",
+    "href": "./investigators/#state-bar",
+    "blurb": "Black Mann & Graham: closing counsel, named trustee, and fee recipient on the same transaction. McCarthy Holthus: UWM foreclosure counsel. Both packets are on this site.",
+    "hay": "texas state bar — chief disciplinary counsel black mann & graham: closing counsel, named trustee, and fee recipient on the same transaction. mccarthy holthus: uwm foreclosure counsel. both packets are on this site. state bar"
+  },
+  {
     "title": "Keep the Machine Running",
     "href": "./donate/",
     "blurb": "Donate so the AI keeps scanning, the evidence stays public, and the outreach keeps going.",

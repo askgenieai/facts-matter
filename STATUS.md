@@ -2,28 +2,27 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 404 as of 2026-11-28 14:53 CST**. `github.com/askgenieai/facts-matter` and `api.github.com/users/askgenieai` also 404. Local HEAD `e79f985` has the Crawl4AI ops page. Do not treat the Pages URL as live until it returns HTTP 200 with `ENGINE: Crawl4AI`.  
-HEAD when last updated: `e79f985` (Hunter Crawl4AI) 2026-11-28 14:55 CST.  
+Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 404 as of 2026-11-28 16:58 CST**. `github.com/askgenieai/facts-matter` and `api.github.com/users/askgenieai` also 404. Local tree has the homepage ticker + command-center theme. Do not treat the Pages URL as live until it returns HTTP 200.  
+HEAD when last updated: local `main` after ticker/overhaul commit (2026-11-28 16:58 CST). Confirm SHA after commit.  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves).
 
 ## Front page
 
 | Door | Front page | Behind the URL | Do not |
 |---|---|---|---|
+| **Live outreach ticker** | **BUILT** (top of `/`) | Detonator clock + next-5 board. Cadence 7h from War Room. Unarmed = **ARMED: STANDBY** (amber), COMPOSING→HOLD→NEXT. Queue = public household names/cities + published agency desks. Sound muted by default. | Fake SENT/DELIVERED while unarmed. Invent emails. Arm Recruiter. |
 | Donate | **LIVE** (buttons) | `/donate/` + homepage `#keep-running` + footer + FYN/fight-back prompts. PayPal forms to `factsmatter.tips@gmail.com`. Thank-you `/donate/thanks/?tier=`. | Invent hosted_button_id. Put donor emails on Pages. Claim 501(c)(3) or that PayPal KYC is done. |
 | Operations | **BUILT / Pages 404** | Local `/ops/` Hunter panel **ENGINE: Crawl4AI**. GitHub Pages `/ops/` is HTTP 404 until the `askgenieai/facts-matter` repo is reachable again. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. Recruiter envelopes HOLD until armed. | Fake sent counts. LinkedIn scrape. Voice drops. SENT ✓ while unarmed. Arm Recruiter. Claim live ops on a 404. |
-| CarolCorp — Evidence Room | **LIVE** | 2,127 wall listings, 22 shelves, Find Your Name (35), How to Fight Back | Re-upload county / rewrite `wall.json` |
-| Legal Team | **LIVE** | `/legal/` — six specialists, on-site engine | Need a worker URL + API key only for hosted LLM |
-| War Room | **LIVE** | `/war-room/` — countdown / queue / drip compose | Live-send |
-| Intelligence | **LIVE** | `/intelligence/` — scan feed | Auto-publish clerk PDFs to the wall |
-| Colony | **LIVE** | `/colony/` hunt-recruit-build-guard; `/colony/households/` 35-household board | Arm Recruiter without Brad |
-| Challenge | **LIVE** | `/challenge/` | Soften the Guard Dog |
-| Know Your Rights | **LIVE** | `/rights/` | |
-| **UWM** | **LIVE — OPEN** | `/uwm/` 25 shelves, narrated reel, PDF viewer. **6,788 files / 7.68 GB** in `files/uwm/`. Wall 6,774 listings. | Re-upload. Treat as Coming Soon. |
-| Homeowners | **LIVE (routes)** | `carolcorp/#find-your-name` and `/homeowners/find-your-name/` redirect in | A second Find Your Name wall |
-| Rocket Mortgage | **LOCKED** (Coming Soon on home) | `/rocket/` stubs + `files/rocket/closing/UWM-second-lien.pdf` | Mix into CarolCorp or UWM |
-| Filed lawsuits | **LOCKED** on home | Inner pages exist: `/lawsuits/` (NDTX 3:26-cv-03913-S, DC-26-22025, adversary UWM, adversary CarolCorp, chapter 13, Rocket) | Invent cause numbers |
-| Press / LE | **LOCKED** on home | `/press/` page exists | |
+| 1 CarolCorp Enterprise | **OPEN** | 2,127 wall listings, 22 shelves, Find Your Name (35), How to Fight Back | Re-upload county / rewrite `wall.json` |
+| 2 UWM | **OPEN** | `/uwm/` 25 shelves, narrated reel, PDF viewer. **6,788 files / 7.68 GB** in `files/uwm/`. Wall 6,774 listings. | Re-upload. Treat as Coming Soon. |
+| 3 Rocket Mortgage | **LOADING** on home | `/rocket/` stubs + `files/rocket/closing/UWM-second-lien.pdf` | Mix into CarolCorp or UWM |
+| 4 Black Mann & Graham LLP | **OPEN** (new home door) | `/uwm/bmg/` + `/uwm/bmg-national-pattern/` + `/investigators/#state-bar` | Hide inside CarolCorp |
+| 5 McCarthy Holthus LLP | **OPEN** (new home door) | `/uwm/mccarthy-holthus/` + investigator packets | Hide inside UWM-only nav |
+| 6 Homeowners | **OPEN** | `carolcorp/#find-your-name` and `/homeowners/find-your-name/` redirect in | A second Find Your Name wall |
+| 7 Lawsuits | **OPEN** | `/lawsuits/` (NDTX 3:26-cv-03913-S, DC-26-22025, adversary UWM, adversary CarolCorp, chapter 13, Rocket) | Invent cause numbers |
+| 8 Investigators | **OPEN** (new) | `/investigators/` — 9 agency panels (FBI IC3, SEC TCR, HUD OIG, CFPB, OCC, Texas AG, Collin DA, Dallas DA, State Bar) | Invent agencies. File Agency 1–9 from this page |
+| 9 Press / LE | **OPEN** | `/press/` reporter packages + contact | |
+| Legal / War Room / Intel / Colony / Challenge / Rights | Command deck on home | Same inner URLs as before | Soften the Guard Dog. Live-send. Auto-publish clerk PDFs |
 
 ## Evidence on disk
 
