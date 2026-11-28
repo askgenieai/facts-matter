@@ -40,6 +40,10 @@ Open http://127.0.0.1:4173/
 
 The site-wide disclaimer lives in `content/site.json` (`disclaimer_footer`, `banner`, `tips`). The builder puts the full footer on every page and a one-line source banner on door pages.
 
+## Operations floor
+
+Live command center at `/ops/` plus a homepage teaser. Counters bind to `data/colony/public.json`, war-room, outreach, intelligence, and challenges. Scan/compose lines draw from `data/ops/seed.json` (public homeowners, entities, agencies, instruments). If `data/ops/live.json` has events, those replace the simulation. Do not fake sent counts. Recruiter stays unarmed until `FACTS_MATTER_COLONY_SEND=1`.
+
 ## Public-records desk
 
 Six agents on the homepage notify published press offices and complaint units about records already on this site.

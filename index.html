@@ -17,6 +17,7 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav">
       <a href="./carolcorp/">CarolCorp</a>
+      <a href="./ops/">Ops</a>
       <a href="./uwm/">UWM</a>
       <a href="./legal/">Legal Team</a>
       <a href="./war-room/">War Room</a>
@@ -41,6 +42,26 @@
     <section class="badge" aria-label="Public-record notice">
       <p>If you're on this site, you earned it. Every document here is a public record pulled from a county clerk's office, a court filing, or a government database. If you believe something here is wrong, contact us — we'll review it. But if you're on here, chances are it's true, and you're about to be famous for the wrong reasons.</p>
     </section>
+    <section class="ops-teaser" data-ops-floor="teaser" data-ops aria-label="Live operations">
+    <div class="ops-teaser-head">
+      <h2><span class="ops-live-dot" aria-hidden="true"></span>Operations — live</h2>
+      <p class="ops-mode" data-ops-mode>TELEMETRY + SCAN SIM</p>
+    </div>
+    <div class="ops-teaser-stats">
+      <p class="ops-stat"><span>Documents</span><strong data-ops-docs>2,127</strong></p>
+      <p class="ops-stat"><span>Homeowners</span><strong data-ops-homes>35</strong></p>
+      <p class="ops-stat"><span>Outreach sent</span><strong data-ops-sent>0</strong></p>
+      <p class="ops-stat"><span>Complaints via site</span><strong data-ops-filed>0</strong></p>
+      <p class="ops-stat"><span>Downloads</span><strong data-ops-downloads>not counted</strong></p>
+      <p class="ops-stat"><span>Uptime</span><strong data-ops-uptime>—</strong></p>
+    </div>
+    <p class="ops-teaser-feed" data-ops-teaser-feed>SYNCING TELEMETRY…</p>
+    <div class="ops-teaser-row">
+      <p class="ops-teaser-clock" data-ops-countdown>00:00:00</p>
+      <p class="ops-live-pace" data-ops-armed>MAILBOX NOT ARMED</p>
+      <p><a class="btn" href="./ops/">Open the command center</a></p>
+    </div>
+  </section>
     <section class="challenge-home" aria-label="Challenge">
       <h2>Think Something Here Is Wrong? Step Up. Challenge It.</h2>
       <p class="lede">Every document on this site is a public record. If you believe something is inaccurate, submit your challenge below. Our AI Legal Team will review it, pull the supporting instruments, and respond publicly. If you're right, we'll correct it. If you're wrong, the exchange stays on the record.</p>
@@ -57,44 +78,47 @@
       <h3>On the record</h3>
       <div data-challenge-log><p class="empty">No public challenges on the permanent record yet. Submit one above. This browser keeps a local copy until the Legal API worker is keyed.</p></div>
     </section>
-    <p class="dept-kicker">Five departments + the Colony</p>
-    <section class="doors" aria-label="Sections"><a class="door" href="./carolcorp/">
+    <p class="dept-kicker">Operations + five departments + the Colony</p>
+    <section class="doors" aria-label="Sections"><a class="door" href="./ops/">
       <span class="door-num">01</span>
+      <div><h2>Operations</h2><p>Live command center. Hunter, Recruiter, War Room, Intelligence, Guard Dog, Legal Team. The machine is running.</p></div>
+    </a><a class="door" href="./carolcorp/">
+      <span class="door-num">02</span>
       <div><h2>The Evidence Room</h2><p>Find your name. 2,127 documents, 22 shelves. Recorded instruments, court filings, and government databases. Already live. Unchanged.</p></div>
     </a><a class="door" href="./legal/">
-      <span class="door-num">02</span>
+      <span class="door-num">03</span>
       <div><h2>The Legal Team</h2><p>Five specialists. One mission. Your title. Ask what is wrong, file a complaint, demand a release, or map the next step.</p></div>
     </a><a class="door" href="./war-room/">
-      <span class="door-num">03</span>
+      <span class="door-num">04</span>
       <div><h2>The War Room</h2><p>Countdown, queue, escalation weeks, activity log. Automated public-record notices.</p></div>
     </a><a class="door" href="./intelligence/">
-      <span class="door-num">04</span>
+      <span class="door-num">05</span>
       <div><h2>Intelligence</h2><p>Scheduled scans of news, Wayback, and dockets. New hits post here. Clerk PDFs still go on the wall by hand.</p></div>
     </a><a class="door" href="./colony/">
-      <span class="door-num">05</span>
+      <span class="door-num">06</span>
       <div><h2>The Colony</h2><p>Hunter, Recruiter, Builder, Guard Dog. Contact Finder for the 35 Find Your Name households. Hunter lead names stay off this site.</p></div>
     </a><a class="door" href="./challenge/">
-      <span class="door-num">06</span>
+      <span class="door-num">07</span>
       <div><h2>Public Affairs — The Challenge</h2><p>Think something here is wrong? Step up. The exchange stays on the record.</p></div>
     </a><a class="door" href="./rights/">
-      <span class="door-num">07</span>
+      <span class="door-num">08</span>
       <div><h2>Know Your Rights</h2><p>Plain English: notes, deeds of trust, assignments, quiet title, DTPA, MERS, the clerk index.</p></div>
     </a><a class="door" href="./uwm/">
-      <span class="door-num">08</span>
+      <span class="door-num">09</span>
       <div><h2>United Wholesale Mortgage</h2><p>Money, title, letters, SEC, BMG, Cenlar, McCarthy Holthus, nationwide filings.</p></div>
     </a><a class="door" href="./carolcorp/#find-your-name">
-      <span class="door-num">09</span>
+      <span class="door-num">10</span>
       <div><h2>Homeowners</h2><p>Walk into CarolCorp. Search your name. Open the folder of instruments on your property.</p></div>
     </a><div class="door locked" aria-disabled="true">
-      <span class="door-num">10</span>
+      <span class="door-num">11</span>
       <div><h2>Rocket Mortgage</h2><p>Closing-file defects, constitutional claims, securitization without notice.</p></div>
       <span class="soon">Coming soon</span>
     </div><div class="door locked" aria-disabled="true">
-      <span class="door-num">11</span>
+      <span class="door-num">12</span>
       <div><h2>Filed lawsuits</h2><p>Each case: number, court, status, next date, complaint PDF.</p></div>
       <span class="soon">Coming soon</span>
     </div><div class="door locked" aria-disabled="true">
-      <span class="door-num">12</span>
+      <span class="door-num">13</span>
       <div><h2>Press / Law Enforcement</h2><p>One-page summaries. Evidence on request.</p></div>
       <span class="soon">Coming soon</span>
     </div></section>
@@ -117,7 +141,7 @@
     <section class="panel">
       <h2>How this archive works</h2>
       <div class="prose">
-        <p>CarolCorp is the Evidence Room: a homeowner walks in, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. The Legal Team reads that wall with you. The War Room clocks the notices. Intelligence watches for new paper. The Colony hunts, recruits, and verifies. The Challenge is public. Know Your Rights is the plain-English map.</p>
+        <p>CarolCorp is the Evidence Room: a homeowner walks in, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. Operations is the live floor — Hunter, Recruiter, War Room, Intelligence, Guard Dog, Legal Team — on one screen. The Legal Team reads that wall with you. The War Room clocks the notices. Intelligence watches for new paper. The Colony hunts, recruits, and verifies. The Challenge is public. Know Your Rights is the plain-English map.</p>
         <p>UWM is open. Rocket, Lawsuits, and Press / Law Enforcement stay locked until those files are published. Documents open on this page once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
       </div>
     </section>
@@ -139,5 +163,6 @@
   <script src="./js/legal-team.js"></script>
   <script src="./js/war-room.js"></script>
   <script src="./js/colony.js"></script>
+  <script src="./js/ops.js"></script>
 </body>
 </html>

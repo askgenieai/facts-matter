@@ -3,13 +3,14 @@
 Update this file every session. The next session should be able to act from this page alone.
 
 Live site: https://askgenieai.github.io/facts-matter/  
-HEAD when last updated: `ccbc008` (Contact Finder) + changelog session 2026-11-28 01:10 CST.  
+HEAD when last updated: live Operations dashboard session 2026-11-28 01:25 CST (commit after this file).  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves).
 
 ## Front page
 
 | Door | Front page | Behind the URL | Do not |
 |---|---|---|---|
+| Operations | **LIVE** | `/ops/` command center + homepage teaser. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. | Fake sent counts. LinkedIn scrape. Voice drops. Arm Recruiter. |
 | CarolCorp — Evidence Room | **LIVE** | 2,127 wall listings, 22 shelves, Find Your Name (35), How to Fight Back | Re-upload county / rewrite `wall.json` |
 | Legal Team | **LIVE** | `/legal/` — six specialists, on-site engine | Need a worker URL + API key only for hosted LLM |
 | War Room | **LIVE** | `/war-room/` — countdown / queue / drip compose | Live-send |

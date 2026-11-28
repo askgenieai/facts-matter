@@ -119,6 +119,12 @@ try {
 } catch {
   householdsPublic = { households: [], summary: {} };
 }
+let opsConfig = {};
+try {
+  opsConfig = readJson("content/ops.json");
+} catch {
+  opsConfig = {};
+}
 
 function esc(s) {
   return String(s ?? "")
@@ -556,7 +562,7 @@ function schemeSvg() {
 </div>`;
 }
 
-const DOOR_IDS = new Set(["carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights", "colony"]);
+const DOOR_IDS = new Set(["carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights", "colony", "ops"]);
 
 function sourceBanner() {
   return `<p class="source-banner">All content is sourced from public records. <span class="source-banner-rest">See something wrong? <a href="mailto:${esc(site.tips)}">Let us know</a>.</span></p>`;
@@ -575,7 +581,9 @@ function disclaimerFooter(root, current) {
         ? site.disclaimer_war
         : current === "colony"
           ? site.disclaimer_colony
-          : "";
+          : current === "ops"
+            ? site.disclaimer_ops
+            : "";
   return `<footer class="site-footer" role="contentinfo">
     <div class="site-footer-inner">
       <p class="site-footer-kicker">Disclaimer</p>
@@ -632,7 +640,7 @@ ${banner}    <div class="wrap">
   ${disclaimerFooter(root, current)}
   ${extraScript || ""}
   <script src="${esc(root)}js/site.js"></script>
-  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}
+  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -990,6 +998,135 @@ function colonyTeaser(root) {
   </section>`;
 }
 
+function opsStat(label, value, attr) {
+  return `<p class="ops-stat"><span>${esc(label)}</span><strong${attr ? ` ${attr}` : ""}>${esc(String(value))}</strong></p>`;
+}
+
+function opsTeaserHtml(root) {
+  const size = colonyPublic.colony || {};
+  const rec = colonyPublic.recruiter || {};
+  const docs = size.documents ?? 2127;
+  const homes = size.homeowners ?? 35;
+  const sent = rec.sent || 0;
+  return `<section class="ops-teaser" data-ops-floor="teaser" data-ops aria-label="Live operations">
+    <div class="ops-teaser-head">
+      <h2><span class="ops-live-dot" aria-hidden="true"></span>Operations — live</h2>
+      <p class="ops-mode" data-ops-mode>TELEMETRY + SCAN SIM</p>
+    </div>
+    <div class="ops-teaser-stats">
+      ${opsStat("Documents", Number(docs).toLocaleString(), "data-ops-docs")}
+      ${opsStat("Homeowners", homes, "data-ops-homes")}
+      ${opsStat("Outreach sent", sent, "data-ops-sent")}
+      ${opsStat("Complaints via site", "0", "data-ops-filed")}
+      ${opsStat("Downloads", "not counted", "data-ops-downloads")}
+      ${opsStat("Uptime", "—", "data-ops-uptime")}
+    </div>
+    <p class="ops-teaser-feed" data-ops-teaser-feed>SYNCING TELEMETRY…</p>
+    <div class="ops-teaser-row">
+      <p class="ops-teaser-clock" data-ops-countdown>00:00:00</p>
+      <p class="ops-live-pace" data-ops-armed>${rec.send_armed ? "MAILBOX ARMED" : "MAILBOX NOT ARMED"}</p>
+      <p><a class="btn" href="${esc(root)}ops/">Open the command center</a></p>
+    </div>
+  </section>`;
+}
+
+function opsFloorHtml(root) {
+  const size = colonyPublic.colony || {};
+  const hunter = colonyPublic.hunter || {};
+  const rec = colonyPublic.recruiter || {};
+  const guard = colonyPublic.guard || {};
+  const docs = size.documents ?? 2127;
+  const homes = size.homeowners ?? 35;
+  const monitors = (opsConfig.monitors || []).length;
+  const statutes = (legalTeam.statutes || []).length || 4;
+  const shield = `<svg class="ops-shield" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V5l-8-3zm0 2.18 6 2.25v4.57c0 4.14-2.62 7.73-6 8.87-3.38-1.14-6-4.73-6-8.87V6.43l6-2.25z"/></svg>`;
+  return `<section class="ops-floor" data-ops-floor="full" data-ops aria-label="Live operations">
+    <header class="ops-hero">
+      <div>
+        <p class="ops-kicker">Command center</p>
+        <h1>Operations</h1>
+        <p>${esc(opsConfig.lede || site.disclaimer_ops || "")}</p>
+      </div>
+      <p class="ops-mode" data-ops-mode>TELEMETRY + SCAN SIM</p>
+    </header>
+    <div class="ops-stats">
+      ${opsStat("Documents on wall", Number(docs).toLocaleString(), "data-ops-docs")}
+      ${opsStat("Homeowners tracked", homes, "data-ops-homes")}
+      ${opsStat("Outreach sent", rec.sent || 0, "data-ops-sent")}
+      ${opsStat("Complaints via site", "0", "data-ops-filed")}
+      ${opsStat("Downloads", "not counted", "data-ops-downloads")}
+      ${opsStat("Uptime", "—", "data-ops-uptime")}
+    </div>
+    <div class="ops-live-grid">
+      <article class="ops-live-panel" data-panel="hunter">
+        <div class="ops-live-top">
+          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>Hunter</span>
+          <span class="ops-live-status">ACTIVE</span>
+        </div>
+        <p class="ops-live-metrics">Leads this week: <strong data-ops-leads>${esc(String(hunter.leads_found_week || 0))}</strong> · Contactable: <strong data-ops-contactable>${esc(String(hunter.contactable_leads || 0))}</strong></p>
+        <ul class="ops-live-feed" data-ops-feed="hunter"><li class="ops-live-line is-now"><time>SYNC</time><span>Hunter coming online…</span></li></ul>
+      </article>
+      <article class="ops-live-panel" data-panel="recruiter">
+        <div class="ops-live-top">
+          <span class="ops-live-name"><span class="ops-live-dot is-hold" aria-hidden="true"></span>Recruiter</span>
+          <span class="ops-live-status" data-ops-armed>${rec.send_armed ? "ARMED" : "NOT ARMED"}</span>
+        </div>
+        <p class="ops-live-metrics">Homeowners contacted: <strong data-ops-contacted>${esc(String(rec.household_sent || 0))} of ${esc(String(rec.household_queued || homes))}</strong> · Response rate: <strong data-ops-response>—</strong></p>
+        <ul class="ops-live-feed" data-ops-feed="recruiter"><li class="ops-live-line is-hold is-now"><time>HOLD</time><span>Mailbox not armed. Composing against the 35 public households.</span></li></ul>
+      </article>
+      <article class="ops-live-panel" data-panel="intel">
+        <div class="ops-live-top">
+          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>Intelligence</span>
+          <span class="ops-live-status">MONITORING</span>
+        </div>
+        <p class="ops-live-metrics">Sources monitored: <strong data-ops-sources>${esc(String(monitors))}</strong> · Findings: <strong data-ops-intel-findings>${esc(String(intelFeed.new_findings || 0))}</strong></p>
+        <div data-ops-alerts></div>
+        <ul class="ops-live-feed" data-ops-feed="intel"><li class="ops-live-line is-now"><time>SYNC</time><span>Watch list loading…</span></li></ul>
+      </article>
+      <article class="ops-live-panel" data-panel="war">
+        <div class="ops-live-top">
+          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>War Room</span>
+          <span class="ops-live-status">CLOCK LIVE</span>
+        </div>
+        <p class="ops-live-clock" data-ops-countdown>00:00:00</p>
+        <p class="ops-live-tier" data-ops-tier>WEEK 1: HOMEOWNERS</p>
+        <p class="ops-live-pace" data-ops-pace>${esc(warState.pace_label || "One notice every 6–8 hours")}</p>
+        <p class="ops-live-quiet">Next five in queue</p>
+        <ol class="ops-live-queue" data-ops-queue><li>Loading queue…</li></ol>
+        <p class="ops-live-quiet">Activity log</p>
+        <ul class="ops-live-log" data-ops-war-log></ul>
+        <p class="ops-live-quiet">Preparing</p>
+        <ul class="ops-live-feed" data-ops-feed="war"></ul>
+      </article>
+      <article class="ops-live-panel" data-panel="guard">
+        <div class="ops-live-top">
+          <span class="ops-live-name">${shield} Guard Dog</span>
+          <span class="ops-live-status">DEFENDING</span>
+        </div>
+        <p class="ops-live-metrics">Defending <strong data-ops-defending>${esc(Number(docs).toLocaleString())}</strong> documents · Active challenges: <strong data-ops-challenges>${esc(String(guard.challenges || 0))}</strong></p>
+        <p class="ops-live-quiet">Last challenge rebutted: <strong data-ops-last-challenge>none on the record</strong> · Rebutted: <strong data-ops-rebutted>${esc(String(guard.rebutted || 0))}</strong></p>
+        <div data-ops-exchange></div>
+        <ul class="ops-live-feed" data-ops-feed="guard"><li class="ops-live-line is-now"><time>SYNC</time><span>Shield holding.</span></li></ul>
+      </article>
+      <article class="ops-live-panel" data-panel="legal">
+        <div class="ops-live-top">
+          <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>Legal Team</span>
+          <span class="ops-live-status">ON DESK</span>
+        </div>
+        <div class="ops-live-legal">
+          ${opsStat("Complaint drafts today", "0", "data-ops-drafts")}
+          ${opsStat("Lien-release letters ready", homes, "data-ops-letters")}
+          ${opsStat("Quiet-title facts mapped", homes, "data-ops-quiet")}
+          ${opsStat("Consultations", "standing by", "data-ops-consults")}
+          ${opsStat("Statutes on desk", statutes, "data-ops-statutes")}
+        </div>
+        <ul class="ops-live-feed" data-ops-feed="legal"><li class="ops-live-line is-now"><time>SYNC</time><span>Specialists reading the wall…</span></li></ul>
+      </article>
+    </div>
+    <p class="ops-floor-note">${esc(opsConfig.disclaimer || site.disclaimer_ops || "")} <a href="${esc(root)}colony/">Colony</a> · <a href="${esc(root)}war-room/">War Room</a> · <a href="${esc(root)}intelligence/">Intel</a> · <a href="${esc(root)}legal/">Legal Team</a> · <a href="${esc(root)}challenge/">Challenge</a></p>
+  </section>`;
+}
+
 function intakeHtml() {
   return `<div class="intake-warn">
     <p>The Builder treats every file as a threat until it is verified. Screenshots are rejected. Unrecorded paper is rejected. Rule 408 documents (master letter, demand letter, settlement terms, what happens next, what this costs you) never go on the wall.</p>
@@ -1202,6 +1339,89 @@ function articleBodyHtml(a) {
   return `<article class="article"><div class="prose">${(a.body || []).map((p) => `<p>${esc(p)}</p>`).join("")}</div></article>`;
 }
 
+function writeOpsSeed() {
+  const streetOf = (address) => String(address || "").split(",")[0].trim();
+  const people = homeownerList.people || [];
+  const households = people.map((p) => ({
+    id: p.id,
+    name: (p.names || [])[0] || p.id,
+    street: streetOf(p.address),
+    city: String(p.city || "").split("(")[0].trim(),
+    county: p.county || "",
+    instrument: (p.instruments || [])[0] || "",
+    legal: p.legal || ""
+  }));
+  const entities = (players.people || []).map((p) => ({ name: p.name, role: p.role }));
+  let contacts = { contacts: [] };
+  try {
+    contacts = readJson("content/outreach/contacts.json");
+  } catch {
+    contacts = { contacts: [] };
+  }
+  const agencies = (contacts.contacts || []).map((c) => c.org).filter(Boolean);
+  const wall_groups = (wall.groups || []).map((g) => ({
+    id: g.id,
+    title: g.title,
+    count: (g.items || []).length
+  }));
+  const instruments = [];
+  const seen = new Set();
+  for (const p of people) {
+    for (const n of p.instruments || []) {
+      if (!n || seen.has(n)) continue;
+      seen.add(n);
+      instruments.push({
+        number: n,
+        county: p.county || "",
+        label: `${(p.names || [])[0] || ""} — ${n}`
+      });
+    }
+  }
+  for (const g of wall.groups || []) {
+    for (const it of g.items || []) {
+      if (!it.number || seen.has(it.number)) continue;
+      seen.add(it.number);
+      instruments.push({
+        number: it.number,
+        county: it.county || "",
+        label: it.label || it.number
+      });
+      if (instruments.length >= 90) break;
+    }
+    if (instruments.length >= 90) break;
+  }
+  const statutes = (legalTeam.statutes || []).map((s) => ({ cite: s.cite, plain: s.plain }));
+  const seed = {
+    generated_at: new Date().toISOString(),
+    launch_at: opsConfig.launch_at || warState.started_at || "2026-11-28T06:00:00Z",
+    households,
+    entities,
+    agencies,
+    wall_groups,
+    instruments,
+    statutes,
+    queries: intelFeed.queries || [],
+    monitors: opsConfig.monitors || []
+  };
+  const dir = path.join(ROOT, "data", "ops");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "seed.json"), JSON.stringify(seed));
+  fs.writeFileSync(path.join(dir, "config.json"), JSON.stringify(opsConfig));
+  fs.writeFileSync(
+    path.join(dir, "live.json"),
+    JSON.stringify(
+      {
+        mode: "auto",
+        note: "Non-empty events replace the scan simulation. Counters still come from colony/war-room/intel JSON.",
+        updated: "",
+        events: []
+      },
+      null,
+      2
+    )
+  );
+}
+
 function writeLegalContext() {
   const people = (homeownerList.people || []).map((p) => ({
     id: p.id,
@@ -1385,6 +1605,7 @@ pages.push({
     <section class="badge" aria-label="Public-record notice">
       <p>${esc(site.badge)}</p>
     </section>
+    ${opsTeaserHtml("./")}
     <section class="challenge-home" aria-label="Challenge">
       <h2>${esc(site.challenge_header)}</h2>
       <p class="lede">${esc(site.challenge_sub)}</p>
@@ -1392,9 +1613,10 @@ pages.push({
       <h3>On the record</h3>
       ${challengeLogHtml()}
     </section>
-    <p class="dept-kicker">Five departments + the Colony</p>
+    <p class="dept-kicker">Operations + five departments + the Colony</p>
     ${doorGrid(
       [
+        { href: "ops/", title: "Operations", summary: "Live command center. Hunter, Recruiter, War Room, Intelligence, Guard Dog, Legal Team. The machine is running." },
         { href: "carolcorp/", title: "The Evidence Room", summary: "Find your name. 2,127 documents, 22 shelves. Recorded instruments, court filings, and government databases. Already live. Unchanged." },
         { href: "legal/", title: "The Legal Team", summary: "Five specialists. One mission. Your title. Ask what is wrong, file a complaint, demand a release, or map the next step." },
         { href: "war-room/", title: "The War Room", summary: "Countdown, queue, escalation weeks, activity log. Automated public-record notices." },
@@ -1415,7 +1637,7 @@ pages.push({
     <section class="panel">
       <h2>How this archive works</h2>
       <div class="prose">
-        <p>CarolCorp is the Evidence Room: a homeowner walks in, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. The Legal Team reads that wall with you. The War Room clocks the notices. Intelligence watches for new paper. The Colony hunts, recruits, and verifies. The Challenge is public. Know Your Rights is the plain-English map.</p>
+        <p>CarolCorp is the Evidence Room: a homeowner walks in, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. Operations is the live floor — Hunter, Recruiter, War Room, Intelligence, Guard Dog, Legal Team — on one screen. The Legal Team reads that wall with you. The War Room clocks the notices. Intelligence watches for new paper. The Colony hunts, recruits, and verifies. The Challenge is public. Know Your Rights is the plain-English map.</p>
         <p>UWM is open. Rocket, Lawsuits, and Press / Law Enforcement stay locked until those files are published. Documents open on this page once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
       </div>
     </section>`
@@ -1922,6 +2144,19 @@ add(
   "Public log of Facts Matter desk notices."
 );
 
+pages.push({
+  file: "ops/index.html",
+  html: layout({
+    root: "../",
+    title: "Operations",
+    description: "Live Facts Matter command center — Hunter, Recruiter, War Room, Intelligence, Guard Dog, Legal Team.",
+    current: "ops",
+    extraHead: '<meta name="theme-color" content="#07090b">',
+    crumb: crumb("../", [{ label: "Operations" }]),
+    body: opsFloorHtml("../")
+  })
+});
+
 add(
   "legal/index.html",
   "../",
@@ -2154,6 +2389,7 @@ for (const d of HOME_DOORS) {
   pushIdx(d.title, "./homeowners/" + d.href, d.summary, "homeowner title assignment");
 }
 pushIdx("Press / Law Enforcement", "./press/", "One-page summaries.", site.contact);
+pushIdx("Operations", "./ops/", "Live command center. Hunter, Recruiter, War Room, Intelligence, Guard Dog, Legal Team.", "ops live activity colony hunter recruiter war room");
 pushIdx("Legal Team", "./legal/", "Five specialists. One mission. Your title.", "analyst complaint drafter letter writer advisor investigator 343.108");
 pushIdx("War Room", "./war-room/", "Countdown, queue, escalation, activity log.", "drip homeowners fbi sec irs collin da nmls");
 pushIdx("Intelligence", "./intelligence/", "Scheduled scans of news, Wayback, and dockets.", "carolcorp pmg ussery fblic hoinvest400 wayback");
@@ -2210,6 +2446,7 @@ copyData("intelligence", ["feed.json"]);
 copyData("challenges", ["log.json"]);
 copyData("colony", ["public.json", "agents.json", "households-public.json"]);
 writeLegalContext();
+writeOpsSeed();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");
 fs.writeFileSync(

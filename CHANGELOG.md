@@ -20,6 +20,27 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 01:25 CST
+
+### Completed
+- Live **Operations** command center. Full page `/ops/` + homepage teaser + nav **Ops**.
+- Six panels: Hunter, Recruiter, War Room, Intelligence, Guard Dog, Legal Team, plus colony stats bar.
+- Counters bind to real telemetry (`data/colony/public.json`, war-room, outreach log, intelligence feed, challenges). Recruiter **0 of 35**, outreach sent **0**, mailbox **not armed**, challenges **0**, wall **2,127**.
+- Scan/compose feeds simulate from public seed: 35 Find Your Name households (name/street/city/instrument), entities, 29 published agency desks, wall groups, 47 monitors. No invented people. No emails/phones.
+- If `data/ops/live.json` has events, feeds switch from simulation to that telemetry. GitHub Pages has no WebSocket; the floor polls JSON.
+- Did **not** fake “14 of 35 contacted,” 43% response, voice drops, LinkedIn harvest, or sent agency packages.
+
+### Live
+- https://askgenieai.github.io/facts-matter/ops/
+- Homepage teaser under the badge.
+
+### Do not
+- Arm Recruiter / live-send.
+- Treat scan lines as filed complaints.
+- Commit `.github/workflows/mirrors.yml`.
+
+---
+
 ## Session: 2026-11-28 01:10 CST
 
 ### Completed

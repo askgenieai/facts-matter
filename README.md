@@ -10,6 +10,7 @@ This is a static site. GitHub Pages serves `main` from `/`.
 
 ## Doors
 
+- Operations (`/ops/`) — live command center
 - CarolCorp Enterprise
 - United Wholesale Mortgage
 - Rocket Mortgage

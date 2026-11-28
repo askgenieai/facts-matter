@@ -1,0 +1,6 @@
+{
+  "mode": "auto",
+  "note": "Non-empty events replace the scan simulation. Counters still come from colony/war-room/intel JSON.",
+  "updated": "",
+  "events": []
+}
