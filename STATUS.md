@@ -3,7 +3,7 @@
 Update this file every session. The next session should be able to act from this page alone.
 
 Live site: https://askgenieai.github.io/facts-matter/  
-HEAD when last updated: donate system (this session) 2026-11-28 01:55 CST — replace with commit SHA after push.  
+HEAD when last updated: `09c8799` (PayPal donate + colony budget) 2026-11-28 01:55 CST.  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves).
 
 ## Front page
