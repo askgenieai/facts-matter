@@ -31,6 +31,7 @@ git add -A && git commit -m "Add evidence" && git push origin main
 See `docs/HOW_TO_UPDATE.md`.
 
 Press / law enforcement: Brad@salisroofing.com  
-Tips inbox (submit form): factsmatter.tips@gmail.com
+Tips inbox (submit form): factsmatter.tips@gmail.com  
+Donate: https://askgenieai.github.io/facts-matter/donate/
 
 Do not publish settlement communications (master letter, demand letter, settlement terms, what happens next, what this costs you).

@@ -19,6 +19,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import budget
 from common import (
     PUBLIC_PATH,
     SEEN_PATH,
@@ -308,6 +309,14 @@ def google_reviews_scan() -> tuple[list[dict], str]:
     key = (os.environ.get("GOOGLE_PLACES_API_KEY") or "").strip()
     if not key:
         return [], "skipped — set GOOGLE_PLACES_API_KEY"
+    gate = budget.authorize(
+        "hunter",
+        "people_search_lookups",
+        0.50,
+        "Google Places text search + details for review scan",
+    )
+    if not gate.get("ok"):
+        return [], f"skipped — budget: {gate.get('reason')}"
     out: list[dict] = []
     notes = []
     for q in ("SN Servicing Dallas", "CarolCorp Frisco", "Private Mortgage Group Dallas"):

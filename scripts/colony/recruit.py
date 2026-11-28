@@ -19,6 +19,7 @@ from email.message import EmailMessage
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import budget
 from common import (
     AGENTS_PATH,
     CANONICAL,
@@ -99,6 +100,14 @@ def sms_body(lead: dict) -> str:
 
 
 def send_sendgrid(to_email: str, subject: str, body: str, from_email: str) -> None:
+    gate = budget.authorize(
+        "recruiter",
+        "email_api_credits",
+        0.001,
+        "SendGrid public-records notice",
+    )
+    if not gate.get("ok"):
+        raise budget.BudgetBlocked(gate.get("reason") or "blocked")
     key = os.environ.get("SENDGRID_API_KEY") or ""
     payload = {
         "personalizations": [{"to": [{"email": to_email}]}],
@@ -140,6 +149,14 @@ def send_smtp(to_email: str, subject: str, body: str) -> None:
 
 
 def twilio_sms(to_phone: str, body: str) -> None:
+    gate = budget.authorize(
+        "recruiter",
+        "sms_api_credits",
+        0.08,
+        "Twilio SMS public-records notice",
+    )
+    if not gate.get("ok"):
+        raise budget.BudgetBlocked(gate.get("reason") or "blocked")
     sid = os.environ.get("TWILIO_ACCOUNT_SID") or ""
     token = os.environ.get("TWILIO_AUTH_TOKEN") or ""
     frm = os.environ.get("TWILIO_FROM") or ""
@@ -156,6 +173,14 @@ def twilio_sms(to_phone: str, body: str) -> None:
 
 
 def twilio_voice(to_phone: str, script: str) -> None:
+    gate = budget.authorize(
+        "recruiter",
+        "sms_api_credits",
+        0.08,
+        "Twilio voice public-records notice",
+    )
+    if not gate.get("ok"):
+        raise budget.BudgetBlocked(gate.get("reason") or "blocked")
     sid = os.environ.get("TWILIO_ACCOUNT_SID") or ""
     token = os.environ.get("TWILIO_AUTH_TOKEN") or ""
     frm = os.environ.get("TWILIO_VOICE_FROM") or os.environ.get("TWILIO_FROM") or ""
@@ -350,8 +375,12 @@ def recruit_households(send_flag: bool, suppression: dict, events: list, sg: boo
 def send_email(to_email: str, subject: str, body: str) -> str:
     sg, smtp, _ = transport_ready()
     if sg:
-        send_sendgrid(to_email, subject, body, os.environ.get("SENDGRID_FROM") or UNSUB)
-        return "sendgrid"
+        try:
+            send_sendgrid(to_email, subject, body, os.environ.get("SENDGRID_FROM") or UNSUB)
+            return "sendgrid"
+        except budget.BudgetBlocked:
+            if not smtp:
+                raise
     if smtp:
         send_smtp(to_email, subject, body)
         return "smtp"

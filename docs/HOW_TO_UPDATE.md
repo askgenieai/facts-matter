@@ -40,6 +40,14 @@ Open http://127.0.0.1:4173/
 
 The site-wide disclaimer lives in `content/site.json` (`disclaimer_footer`, `banner`, `tips`). The builder puts the full footer on every page and a one-line source banner on door pages.
 
+## Donations
+
+Public donate page: `/donate/`. Thank-you: `/donate/thanks/?tier=5`. Homepage section sits under the doors (`#keep-running`). Footer Donate on every page. Find Your Name and How to Fight Back each have a prompt.
+
+PayPal business email is `factsmatter.tips@gmail.com` until Brad finishes Business KYC. Hosted button IDs go in `content/donate.json` → `paypal.hosted_button_ids`. Do not invent a hosted_button_id. Donations are gifts to B&N Digital Holdings Trust. They are not tax-deductible unless a 501(c)(3) determination is published.
+
+Colony spend rules: `content/colony/budget-rules.json`. Agents call `scripts/colony/budget.py` `authorize()` before Hunter.io, SendGrid, Twilio, or Places. Transaction and donation logs live in `~/WAR_ROOM/FACTS_MATTER_SECURITY/budget/` — never on GitHub Pages. Open the desk with that folder’s `serve.sh` (localhost:8788).
+
 ## Operations floor
 
 Animated command center at `/ops/` plus a homepage teaser. CSS/SVG/JS agents (Hunter, Recruiter, Builder, Guard Dog, Intelligence, Legal Team), central War Room countdown, DFW map of the 35 public properties. Counters bind to `data/colony/public.json`, war-room, outreach, intelligence, and challenges. Scan/compose lines draw from `data/ops/seed.json` (public homeowners, entities, agencies, instruments, map points). If `data/ops/live.json` has events, those replace the simulation. Recruiter envelopes go to the HOLD tray until the mailbox is armed. Do not fake sent counts, LinkedIn hits, or voice drops. Recruiter stays unarmed until `FACTS_MATTER_COLONY_SEND=1`.

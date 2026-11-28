@@ -1,0 +1,62 @@
+{
+  "title": "Keep the Machine Running",
+  "lede": "Every dollar keeps the AI scanning, the evidence public, and the outreach going. If this helped you, help the next person.",
+  "thanks": "Your donation keeps Facts Matter running. The AI is working right now.",
+  "legal": "Donations fund Facts Matter operations — hosting, lookup credits, mail, and the public evidence wall. They are gifts to B&N Digital Holdings Trust operating Facts Matter. They are not payment for a lawyer. This is not legal advice. Unless we publish a 501(c)(3) determination, donations are not tax-deductible.",
+  "paypal": {
+    "enabled": true,
+    "business": "factsmatter.tips@gmail.com",
+    "merchant_id": "",
+    "currency": "USD",
+    "item_name": "Facts Matter — B&N Digital Holdings Trust",
+    "no_recurring": "1",
+    "hosted_button_ids": {
+      "2": "",
+      "5": "",
+      "10": "",
+      "25": "",
+      "50": "",
+      "custom": ""
+    }
+  },
+  "tiers": [
+    {
+      "amount": 2,
+      "id": "lights",
+      "label": "Keep the lights on",
+      "perk": "Keep the lights on"
+    },
+    {
+      "amount": 5,
+      "id": "scan",
+      "label": "Document scan",
+      "perk": "AI scans your documents (upload form appears after donation)",
+      "unlock": "upload"
+    },
+    {
+      "amount": 10,
+      "id": "workup",
+      "label": "Full case workup",
+      "perk": "Full case workup: AI scans, identifies defects, drafts complaints, builds your folder",
+      "unlock": "upload"
+    },
+    {
+      "amount": 25,
+      "id": "watch",
+      "label": "Active monitoring",
+      "perk": "Active monitoring: your property added to watch list, your case joins the outreach rotation",
+      "unlock": "watch"
+    },
+    {
+      "amount": 50,
+      "id": "deploy",
+      "label": "Full deployment",
+      "perk": "Full deployment: everything above plus motions drafted, exhibit folder built, demand letters ready",
+      "unlock": "watch"
+    }
+  ],
+  "prompts": {
+    "find_your_name": "Did this help? Pay it forward.",
+    "fight_back": "Help us help the next homeowner."
+  }
+}

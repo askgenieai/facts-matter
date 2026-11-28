@@ -47,6 +47,7 @@
     "One attempt per channel per person. Family is a bridge to the homeowner, not a target.",
     "One follow-up maximum, then the cold list.",
     "Nothing reaches the public wall without all five intake steps.",
-    "Rule 408 documents never go on the wall."
+    "Rule 408 documents never go on the wall.",
+    "Every paid API call goes through budget.authorize() before spend. Approved categories only. Max $20 per transaction. Daily spend cannot exceed 50% of the recorded PayPal balance. Logs live off GitHub Pages."
   ]
 }

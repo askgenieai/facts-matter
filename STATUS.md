@@ -3,13 +3,14 @@
 Update this file every session. The next session should be able to act from this page alone.
 
 Live site: https://askgenieai.github.io/facts-matter/  
-HEAD when last updated: `dd1c798` (visual Operations command center) 2026-11-28 01:40 CST.  
+HEAD when last updated: donate system (this session) 2026-11-28 01:55 CST — replace with commit SHA after push.  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves).
 
 ## Front page
 
 | Door | Front page | Behind the URL | Do not |
 |---|---|---|---|
+| Donate | **LIVE** (buttons) | `/donate/` + homepage `#keep-running` + footer + FYN/fight-back prompts. PayPal forms to `factsmatter.tips@gmail.com`. Thank-you `/donate/thanks/?tier=`. | Invent hosted_button_id. Put donor emails on Pages. Claim 501(c)(3) or that PayPal KYC is done. |
 | Operations | **LIVE** | `/ops/` animated command center (Hunter, Recruiter, Builder, Guard, Intel, Legal, War Room, DFW map) + homepage teaser. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. Recruiter envelopes HOLD until armed. | Fake sent counts. LinkedIn scrape. Voice drops. SENT ✓ while unarmed. Arm Recruiter. |
 | CarolCorp — Evidence Room | **LIVE** | 2,127 wall listings, 22 shelves, Find Your Name (35), How to Fight Back | Re-upload county / rewrite `wall.json` |
 | Legal Team | **LIVE** | `/legal/` — six specialists, on-site engine | Need a worker URL + API key only for hosted LLM |
@@ -29,6 +30,14 @@ Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrit
 - **CarolCorp** `files/carolcorp/`: ~1,794 files, ~3.2 GB (county index ~2.7 GB). Pages artifact **excludes** `files/carolcorp/county/`; those PDFs are raw GitHub.
 - **UWM** `files/uwm/`: 6,788 files, 7.68 GB, git-tracked, Pages artifact **excludes** `files/uwm/`; PDFs are raw GitHub. Empty folder: `transfer-of-lien`.
 - **Rocket** `files/rocket/`: one PDF (`UWM-second-lien.pdf`) plus gitkeeps.
+
+## PayPal / colony budget (2026-11-28)
+
+- PayPal Business: **not created**. Candidate email `factsmatter.tips@gmail.com`. Operator name B&N Digital Holdings Trust / DBA Facts Matter.
+- Public rules: `content/colony/budget-rules.json` (copied to `data/colony/`).
+- Spend gate: `scripts/colony/budget.py`. Last known balance **$0** → paid APIs refuse and log.
+- Private desk + logs: `~/WAR_ROOM/FACTS_MATTER_SECURITY/budget/` (`serve.sh`, localhost:8788). Token in `config.json`. Setup in `SETUP.md`.
+- Donations are gifts. Not tax-deductible unless a 501(c)(3) determination is published.
 
 ## Colony / Contact Finder (2026-11-28)
 
@@ -56,6 +65,7 @@ Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrit
 | Legal Team hosted LLM | Worker URL + `GROQ_API_KEY` or `XAI_API_KEY` or `OPENAI_API_KEY` (site.json legal `api.chat`) |
 | Visit conversion | private `visit_webhook` (never bake ntfy into public JS) |
 | Hosting mirrors | Netlify / Vercel / Wrangler login |
+| PayPal Business | Brad KYC at paypal.com/bizsignup with tips mailbox, then hosted_button_ids + desk `set-balance` |
 
 ## Hard stops
 

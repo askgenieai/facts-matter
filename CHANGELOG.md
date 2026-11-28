@@ -20,6 +20,31 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 01:55 CST
+
+### Completed
+- PayPal **donate system** on the public site. Buttons post to `factsmatter.tips@gmail.com` as the PayPal business email (B&N Digital Holdings Trust / DBA Facts Matter).
+- Homepage section **Keep the Machine Running** under the doors. Tiers $2 / $5 / $10 / $25 / $50 / custom. Footer **Donate** on every page. Find Your Name prompt: “Did this help? Pay it forward.” How to Fight Back prompt: “Help us help the next homeowner.”
+- Thank-you `/donate/thanks/?tier=`: $5+ upload form, $25+ watch-list form, plus “Your donation keeps Facts Matter running. The AI is working right now.”
+- Colony **budget-rules.json** + `scripts/colony/budget.py`. Agents call `authorize()` before Hunter.io, SendGrid, Twilio, Places. Max $20/tx, daily cap 50% of recorded balance, balance 0 refuses paid spend. Logs are private.
+- Private admin desk: `~/WAR_ROOM/FACTS_MATTER_SECURITY/budget/` (`serve.sh` → http://127.0.0.1:8788/). Not on GitHub Pages.
+
+### PayPal account
+- **NOT CREATED.** `factsmatter.info` was never registered. Brad finishes Business KYC at paypal.com/bizsignup with the tips mailbox, trust name, EIN, ID, bank. Then paste hosted_button_ids into `content/donate.json` and record the opening balance on the desk.
+
+### Live
+- https://askgenieai.github.io/facts-matter/donate/
+- https://askgenieai.github.io/facts-matter/#keep-running
+
+### Do not
+- Claim the PayPal Business account is open.
+- Put donor emails, transaction logs, or the desk token on GitHub Pages.
+- Arm Recruiter / live-send.
+- Commit `.github/workflows/mirrors.yml`.
+- Buy `factsmatter.info` by hijacking HomeGenie Cloudflare tunnels.
+
+---
+
 ## Session: 2026-11-28 01:40 CST
 
 ### Completed

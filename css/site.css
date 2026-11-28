@@ -2855,3 +2855,137 @@ html:has([data-ops-floor="full"]) .site-footer-legal {
   .ops-type { width: 50%; font-size: 0.52rem; }
 }
 
+.donate-block {
+  margin: 2.4rem 0 2.8rem;
+  padding: 2rem 0 0.4rem;
+  border-top: 1px solid var(--line);
+}
+
+.donate-block > h2 {
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem;
+}
+
+.donate-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0 1rem;
+}
+
+.donate-card {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  padding: 1.15rem 1.15rem 1.05rem;
+  display: flex;
+  flex-direction: column;
+  min-height: 16rem;
+}
+
+.donate-card h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.15rem;
+}
+
+.donate-card p {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  flex: 1;
+}
+
+.donate-amt {
+  font-family: var(--serif);
+  font-size: 1.7rem;
+  letter-spacing: 0.02em;
+  margin: 0 0 0.2rem;
+  color: var(--ink);
+}
+
+.paypal-donate {
+  margin-top: auto;
+}
+
+.paypal-donate input[type="image"] {
+  max-width: 160px;
+  height: auto;
+}
+
+.donate-custom-label {
+  margin-bottom: 0.35rem;
+}
+
+.donate-custom-input {
+  flex: 1;
+  width: auto;
+  margin-bottom: 0;
+}
+
+.donate-legal {
+  max-width: 44rem;
+}
+
+.donate-prompt {
+  margin: 1.4rem 0 0;
+  padding: 1.1rem 1.15rem;
+  border: 1px solid var(--ink);
+  background: #fff;
+}
+
+.thanks-pick[hidden],
+.thanks-panel[hidden],
+.donate-prompt[hidden] {
+  display: none !important;
+}
+
+.donate-prompt-copy {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  margin: 0 0 0.8rem;
+}
+
+.donate-prompt .btn {
+  margin-right: 0.6rem;
+  margin-bottom: 0.6rem;
+}
+
+.footer-donate {
+  margin: 1.1rem 0 0.4rem;
+}
+
+.donate-btn-sm {
+  display: inline-block;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.7rem;
+}
+
+.thanks-panel {
+  margin: 1.6rem 0;
+  padding: 1.2rem 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.thanks-pick {
+  margin: 0.8rem 0 1.2rem;
+}
+
+.thanks-pick-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.thanks-pick .btn {
+  background: #fff;
+  color: var(--ink);
+}
+
+@media (max-width: 900px) {
+  .donate-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 700px) {
+  .donate-grid { grid-template-columns: 1fr; }
+  .donate-card { min-height: 0; }
+}
+

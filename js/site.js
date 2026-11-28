@@ -214,6 +214,8 @@
         else if (!n) status.textContent = "No match for “" + find.value + "”.";
         else status.textContent = n + " match" + (n === 1 ? "" : "es") + ".";
       }
+      var donatePrompt = document.getElementById("find-donate");
+      if (donatePrompt) donatePrompt.hidden = !(n >= 1 && (pin || tokens.length));
       if (opts.updateUrl) {
         if (n === 1 && lastId) setShareUrl(lastId);
         else if (!tokens.length) setShareUrl("");

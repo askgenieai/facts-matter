@@ -14,6 +14,9 @@ content/colony/recruiter-state.json
 content/colony/private-households.json
 content/colony/private-visits.json
 content/colony/mail/
+content/colony/transactions.json
+content/colony/donations.json
+content/colony/.budget-secrets.json
 img/reel/sizes.json
 audio/reel/**/timestamps.json
 audio/reel/**/cues.json

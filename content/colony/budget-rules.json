@@ -1,0 +1,31 @@
+{
+  "operator": "B&N Digital Holdings Trust",
+  "dba": "Facts Matter",
+  "max_per_transaction": 20,
+  "daily_spending_cap_percent": 50,
+  "low_balance_alert": 50,
+  "require_admin_approval_above": 50,
+  "approved_categories": [
+    "domain_registration",
+    "email_api_credits",
+    "sms_api_credits",
+    "proxy_ips",
+    "people_search_lookups",
+    "hosting_costs"
+  ],
+  "blocked_categories": [
+    "everything_else"
+  ],
+  "unit_costs": {
+    "people_search_lookups": 0.1,
+    "email_api_credits": 0.001,
+    "sms_api_credits": 0.08,
+    "proxy_ips": 1.0,
+    "domain_registration": 12.0,
+    "hosting_costs": 0
+  },
+  "transaction_log": "transactions.json",
+  "donation_log": "donations.json",
+  "alert_email": "factsmatter.tips@gmail.com",
+  "notes": "Colony agents must call budget.authorize() before any paid API. Logs live in WAR_ROOM/FACTS_MATTER_SECURITY/budget/ — never on GitHub Pages. last_known_balance starts at 0 until Brad records a PayPal balance on the private desk."
+}

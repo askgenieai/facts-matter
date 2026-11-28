@@ -20,6 +20,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import budget
 from common import (
     CANONICAL,
     HOMEOWNERS_PATH,
@@ -243,6 +244,14 @@ def relevant(hit: dict, person: dict, household: dict) -> bool:
 def hunter_find(person: dict) -> list[str]:
     key = (os.environ.get("HUNTER_API_KEY") or "").strip()
     if not key:
+        return []
+    gate = budget.authorize(
+        "hunter",
+        "people_search_lookups",
+        0.10,
+        "Hunter.io email finder",
+    )
+    if not gate.get("ok"):
         return []
     bits = person["name"].split()
     if len(bits) < 2:

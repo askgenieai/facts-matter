@@ -125,6 +125,12 @@ try {
 } catch {
   opsConfig = {};
 }
+let donate = {};
+try {
+  donate = readJson("content/donate.json");
+} catch {
+  donate = {};
+}
 
 function esc(s) {
   return String(s ?? "")
@@ -411,7 +417,8 @@ function findNameHtml(root) {
       <input id="find-name" type="search" placeholder="Name or street" autocomplete="off">
     </form>
     <p class="empty" id="find-status"></p>
-    <div id="find-results">${cards}</div>`;
+    <div id="find-results">${cards}</div>
+    ${donatePromptHtml(root, "find_your_name")}`;
 }
 
 function fightBackHtml(root) {
@@ -525,6 +532,8 @@ function fightBackHtml(root) {
       </form>
     </article>
 
+    ${donatePromptHtml(root, "fight_back")}
+
     <p class="empty">This page is a how-to for a homeowner who just found a recorded instrument on the house. It is not legal advice. A Texas lawyer should read your chain before you file a lawsuit.</p>
   </section>`;
 }
@@ -547,6 +556,182 @@ function doorGrid(doors, root) {
     .join("")}</section>`;
 }
 
+function donateReturnUrl(amount) {
+  const tier = amount == null || amount === "" ? "custom" : String(amount);
+  return `${site.canonical}donate/thanks/?tier=${encodeURIComponent(tier)}`;
+}
+
+function paypalDonateForm({ amount, id, compact } = {}) {
+  const pp = donate.paypal || {};
+  const business = pp.business || site.tips;
+  const currency = pp.currency || "USD";
+  const item = pp.item_name || "Facts Matter — B&N Digital Holdings Trust";
+  const hostedMap = pp.hosted_button_ids || {};
+  const isCustom = amount == null || amount === "custom";
+  const hostedKey = isCustom ? "custom" : String(amount);
+  const hosted = hostedMap[hostedKey] || hostedMap[id] || "";
+  const amt = isCustom ? "" : Number(amount).toFixed(2);
+  const ret = donateReturnUrl(isCustom ? "custom" : amount);
+  const cancel = `${site.canonical}donate/`;
+  const btnLabel = isCustom ? "Donate" : `Donate $${Number(amount)}`;
+  const img = compact
+    ? "https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif"
+    : "https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif";
+  const formId = id || (isCustom ? "custom" : String(amount));
+  if (hosted) {
+    return `<form class="paypal-donate" action="https://www.paypal.com/donate" method="post" target="_top" data-donate-form="${esc(formId)}">
+      <input type="hidden" name="hosted_button_id" value="${esc(hosted)}">
+      <input type="hidden" name="return" value="${esc(ret)}">
+      <input type="hidden" name="cancel_return" value="${esc(cancel)}">
+      <input type="image" src="${esc(img)}" name="submit" title="PayPal — the safer, easier way to pay online" alt="${esc(btnLabel)}">
+      <img alt="" src="https://www.paypal.com/en_US/i/scr/pixel.gif" width="1" height="1">
+    </form>`;
+  }
+  const amountField = isCustom
+    ? `<input type="hidden" name="amount" value="" data-donate-amount>`
+    : `<input type="hidden" name="amount" value="${esc(amt)}">`;
+  const customFields = isCustom
+    ? `<label class="donate-custom-label" for="donate-custom-amt">Custom amount (USD)</label>
+    <div class="compact-row">
+      <input id="donate-custom-amt" class="donate-custom-input" type="number" min="1" step="1" inputmode="decimal" placeholder="Amount" required>
+      <button class="btn" type="submit">${esc(btnLabel)}</button>
+    </div>`
+    : `<input type="image" src="${esc(img)}" name="submit" title="PayPal — the safer, easier way to pay online" alt="${esc(btnLabel)}">`;
+  return `<form class="paypal-donate${isCustom ? " paypal-donate-custom" : ""}" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" data-donate-form="${esc(formId)}"${isCustom ? " data-donate-custom" : ""}>
+    <input type="hidden" name="cmd" value="_donations">
+    <input type="hidden" name="business" value="${esc(business)}">
+    <input type="hidden" name="item_name" value="${esc(item)}">
+    <input type="hidden" name="item_number" value="${esc(formId)}">
+    <input type="hidden" name="currency_code" value="${esc(currency)}">
+    <input type="hidden" name="no_recurring" value="${esc(pp.no_recurring || "1")}">
+    <input type="hidden" name="no_shipping" value="1">
+    <input type="hidden" name="rm" value="1">
+    ${amountField}
+    <input type="hidden" name="return" value="${esc(ret)}" data-donate-return>
+    <input type="hidden" name="cancel_return" value="${esc(cancel)}">
+    ${customFields}
+    <img alt="" src="https://www.paypal.com/en_US/i/scr/pixel.gif" width="1" height="1">
+  </form>`;
+}
+
+function donateGridHtml() {
+  const tiers = donate.tiers || [];
+  const cards = tiers
+    .map(
+      (t) => `<article class="donate-card" id="donate-${esc(t.id)}">
+      <p class="donate-amt">$${esc(String(t.amount))}</p>
+      <h3>${esc(t.label)}</h3>
+      <p>${esc(t.perk)}</p>
+      ${paypalDonateForm({ amount: t.amount, id: t.id })}
+    </article>`
+    )
+    .join("");
+  return `<div class="donate-grid">
+    ${cards}
+    <article class="donate-card donate-card-custom" id="donate-custom">
+      <p class="donate-amt">Custom</p>
+      <h3>Give what you can</h3>
+      <p>Any amount keeps the scanners and the wall online.</p>
+      ${paypalDonateForm({ amount: null, id: "custom" })}
+    </article>
+  </div>`;
+}
+
+function donateSectionHtml() {
+  const title = donate.title || "Keep the Machine Running";
+  const lede = donate.lede || "";
+  const legal = donate.legal || site.disclaimer_donate || "";
+  return `<section class="donate-block" id="keep-running" data-donate>
+    <h2>${esc(title)}</h2>
+    <p class="lede-inline">${esc(lede)}</p>
+    ${donateGridHtml()}
+    <p class="empty donate-legal">${esc(legal)}</p>
+  </section>`;
+}
+
+function donatePromptHtml(root, key) {
+  const text =
+    (donate.prompts || {})[key] || "If this helped you, help the next person.";
+  const hidden = key === "find_your_name" ? " hidden" : "";
+  const id = key === "find_your_name" ? "find-donate" : "fight-donate";
+  return `<aside class="donate-prompt" id="${id}" data-donate${hidden}>
+    <p class="donate-prompt-copy">${esc(text)}</p>
+    <p><a class="btn" href="${esc(root)}donate/">Donate</a></p>
+    ${paypalDonateForm({ amount: 5, id: "scan", compact: true })}
+  </aside>`;
+}
+
+function thanksHtml(root) {
+  const tips = site.tips;
+  const nextUpload = `${site.canonical}donate/thanks/?sent=1&form=upload`;
+  const nextWatch = `${site.canonical}donate/thanks/?sent=1&form=watch`;
+  const legal = donate.legal || site.disclaimer_donate || "";
+  return `<section class="donate-thanks" data-donate data-thanks>
+    <p class="kicker">Thank you</p>
+    <h1>Keep the Machine Running</h1>
+    <p class="lede" data-thanks-msg>${esc(donate.thanks || "Your donation keeps Facts Matter running. The AI is working right now.")}</p>
+    <p class="empty" id="thanks-tier"></p>
+    <p class="flash" id="flash" hidden>Received. The operator inbox has it. The AI review queue is next. Nothing goes on the public wall until it is verified.</p>
+    <div class="thanks-pick" id="thanks-pick" hidden>
+      <p>If PayPal did not pass the amount, pick the gift you sent. This unlocks the matching form.</p>
+      <div class="thanks-pick-btns">
+        <button class="btn" type="button" data-set-tier="2">$2</button>
+        <button class="btn" type="button" data-set-tier="5">$5</button>
+        <button class="btn" type="button" data-set-tier="10">$10</button>
+        <button class="btn" type="button" data-set-tier="25">$25</button>
+        <button class="btn" type="button" data-set-tier="50">$50</button>
+      </div>
+    </div>
+    <section class="thanks-panel" id="thanks-upload" hidden>
+      <h2>Send your documents</h2>
+      <p>Upload mortgage documents for AI analysis. Files go to the operator inbox. They are not a filed complaint and they stay off the public wall until the Builder five-step check. This is not legal advice.</p>
+      <form action="https://formsubmit.co/${esc(tips)}" method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="_subject" value="Facts Matter — donor document scan">
+        <input type="hidden" name="_next" value="${esc(nextUpload)}">
+        <input type="hidden" name="_captcha" value="false">
+        <input class="honey" type="text" name="_honey" tabindex="-1" autocomplete="off">
+        <label for="donor-name">Name</label>
+        <input id="donor-name" name="name" type="text" required autocomplete="name">
+        <label for="donor-email">Email</label>
+        <input id="donor-email" name="email" type="email" required autocomplete="email">
+        <label for="donor-address">Property address</label>
+        <input id="donor-address" name="address" type="text">
+        <label for="donor-county">County</label>
+        <input id="donor-county" name="county" type="text">
+        <label for="donor-message">What should the scan look for</label>
+        <textarea id="donor-message" name="message"></textarea>
+        <label for="donor-file">PDF of the mortgage documents</label>
+        <input id="donor-file" name="attachment" type="file" accept="application/pdf">
+        <label><input type="checkbox" name="not_legal_advice" value="yes" required> I understand this is not legal advice and not a filed complaint.</label>
+        <button class="btn" type="submit">Send documents</button>
+      </form>
+    </section>
+    <section class="thanks-panel" id="thanks-watch" hidden>
+      <h2>Add a property to the watch list</h2>
+      <p>Your address joins the monitoring waitlist and the outreach rotation queue. Recruiter stays off until the mailbox is armed. This is not legal advice.</p>
+      <form action="https://formsubmit.co/${esc(tips)}" method="POST">
+        <input type="hidden" name="_subject" value="Facts Matter — donor watch list">
+        <input type="hidden" name="_next" value="${esc(nextWatch)}">
+        <input type="hidden" name="_captcha" value="false">
+        <input class="honey" type="text" name="_honey" tabindex="-1" autocomplete="off">
+        <label for="watch-name">Name</label>
+        <input id="watch-name" name="name" type="text" required autocomplete="name">
+        <label for="watch-email">Email</label>
+        <input id="watch-email" name="email" type="email" required autocomplete="email">
+        <label for="watch-address">Property address</label>
+        <input id="watch-address" name="address" type="text" required>
+        <label for="watch-county">County</label>
+        <input id="watch-county" name="county" type="text">
+        <label for="watch-notes">Anything we should watch for</label>
+        <textarea id="watch-notes" name="message"></textarea>
+        <button class="btn" type="submit">Add to watch list</button>
+      </form>
+    </section>
+    <p class="empty">${esc(legal)}</p>
+    <p><a class="btn ghost" href="${esc(root)}donate/">Give again</a> <a class="btn ghost" href="${esc(root)}">Back to the doors</a></p>
+  </section>`;
+}
+
 function schemeSvg() {
   return `<div class="scheme" role="img" aria-label="CarolCorp assignment pipeline">
   <div class="flow">
@@ -562,7 +747,7 @@ function schemeSvg() {
 </div>`;
 }
 
-const DOOR_IDS = new Set(["carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights", "colony", "ops"]);
+const DOOR_IDS = new Set(["carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights", "colony", "ops", "donate"]);
 
 function sourceBanner() {
   return `<p class="source-banner">All content is sourced from public records. <span class="source-banner-rest">See something wrong? <a href="mailto:${esc(site.tips)}">Let us know</a>.</span></p>`;
@@ -583,7 +768,9 @@ function disclaimerFooter(root, current) {
           ? site.disclaimer_colony
           : current === "ops"
             ? site.disclaimer_ops
-            : "";
+            : current === "donate"
+              ? site.disclaimer_donate
+              : "";
   return `<footer class="site-footer" role="contentinfo">
     <div class="site-footer-inner">
       <p class="site-footer-kicker">Disclaimer</p>
@@ -591,6 +778,7 @@ function disclaimerFooter(root, current) {
       ${wall ? `<p>${esc(wall)}</p>` : ""}
       ${extra ? `<p>${esc(extra)}</p>` : ""}
       <p>Have a documented story? <a href="${esc(root)}submit/">Submit it</a>. Contact: <a href="mailto:${esc(site.tips)}">${esc(site.tips)}</a></p>
+      <p class="footer-donate"><a class="btn ghost donate-btn-sm" href="${esc(root)}donate/">Donate</a></p>
       <p class="site-footer-legal">${esc(site.disclaimer_copy || "")}</p>
     </div>
   </footer>`;
@@ -640,7 +828,7 @@ ${banner}    <div class="wrap">
   ${disclaimerFooter(root, current)}
   ${extraScript || ""}
   <script src="${esc(root)}js/site.js"></script>
-  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}
+  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -1848,6 +2036,7 @@ pages.push({
       ],
       "./"
     )}
+    ${donateSectionHtml()}
     ${warRoomTeaser("./")}
     ${colonyTeaser("./")}
     <section class="panel">
@@ -2491,6 +2680,30 @@ for (const a of education.articles || []) {
 }
 
 add(
+  "donate/index.html",
+  "../",
+  donate.title || "Keep the Machine Running",
+  "donate",
+  [{ label: "Donate" }],
+  `${pageHeader("Donate", donate.title || "Keep the Machine Running", donate.lede || "")}
+  <div data-donate>
+  ${donateGridHtml()}
+  <p class="empty donate-legal">${esc(donate.legal || site.disclaimer_donate || "")}</p>
+  </div>`,
+  donate.lede || "Keep the Machine Running"
+);
+
+add(
+  "donate/thanks/index.html",
+  "../../",
+  "Thank you",
+  "donate",
+  [{ href: "donate/", label: "Donate" }, { label: "Thank you" }],
+  thanksHtml("../../"),
+  donate.thanks || "Thank you"
+);
+
+add(
   "search/index.html",
   "../",
   "Search",
@@ -2605,6 +2818,8 @@ for (const d of HOME_DOORS) {
   pushIdx(d.title, "./homeowners/" + d.href, d.summary, "homeowner title assignment");
 }
 pushIdx("Press / Law Enforcement", "./press/", "One-page summaries.", site.contact);
+pushIdx("Keep the Machine Running", "./donate/", "Donate so the AI keeps scanning, the evidence stays public, and the outreach keeps going.", "donate paypal gift machine running");
+pushIdx("Thank you", "./donate/thanks/", "Your donation keeps Facts Matter running. The AI is working right now.", "donate thanks upload watch");
 pushIdx("Operations", "./ops/", "Animated command center. Hunter, Recruiter, Builder, Guard Dog, Intelligence, Legal Team, War Room, DFW map.", "ops live activity colony hunter recruiter builder guard dog war room map");
 pushIdx("Legal Team", "./legal/", "Five specialists. One mission. Your title.", "analyst complaint drafter letter writer advisor investigator 343.108");
 pushIdx("War Room", "./war-room/", "Countdown, queue, escalation, activity log.", "drip homeowners fbi sec irs collin da nmls");
@@ -2660,7 +2875,7 @@ copyData("outreach", ["state.json", "log.json"]);
 copyData("war-room", ["state.json", "log.json"]);
 copyData("intelligence", ["feed.json"]);
 copyData("challenges", ["log.json"]);
-copyData("colony", ["public.json", "agents.json", "households-public.json"]);
+copyData("colony", ["public.json", "agents.json", "households-public.json", "budget-rules.json"]);
 writeLegalContext();
 writeOpsSeed();
 
