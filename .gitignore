@@ -6,6 +6,11 @@ node_modules
 scripts/outreach/__pycache__/
 scripts/drip/__pycache__/
 scripts/intelligence/__pycache__/
+scripts/colony/__pycache__/
+content/colony/private-leads.json
+content/colony/private-staging.json
+content/colony/suppression.json
+content/colony/recruiter-state.json
 img/reel/sizes.json
 audio/reel/**/timestamps.json
 audio/reel/**/cues.json

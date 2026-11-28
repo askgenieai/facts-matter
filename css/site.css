@@ -492,8 +492,21 @@ label {
   margin: 0 0 0.35rem;
 }
 
+main form label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  font-size: 0.92rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+  margin: 0.4rem 0 0.9rem;
+}
+main form input[type="checkbox"] { margin-top: 0.25rem; }
+
 main form input[type="text"],
 main form input[type="email"],
+main form input[type="file"],
 main form textarea {
   width: 100%;
   border: 1px solid var(--line);
@@ -1502,14 +1515,110 @@ textarea { min-height: 150px; resize: vertical; }
 
 .article .prose p { margin: 0 0 1rem; }
 
+.colony-loop {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.55rem;
+  margin: 0 0 1.8rem;
+  list-style: none;
+  padding: 0;
+  counter-reset: loop;
+}
+.colony-loop li {
+  border: 1px solid var(--line);
+  padding: 0.85rem 0.9rem;
+  background: #fff;
+  counter-increment: loop;
+}
+.colony-loop li::before {
+  content: counter(loop);
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--faint);
+  margin-bottom: 0.35rem;
+}
+.colony-agents {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+  margin: 0 0 1.6rem;
+}
+.colony-agent {
+  border: 1px solid var(--line);
+  padding: 1rem 1.05rem;
+  background: #fff;
+}
+.colony-agent strong {
+  display: block;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 1.25rem;
+  margin: 0 0 0.45rem;
+}
+.colony-agent p { margin: 0 0 0.55rem; color: var(--muted); font-size: 0.92rem; }
+.colony-agent p:last-child { margin: 0; }
+.colony-survive {
+  font-size: 0.82rem;
+  color: var(--faint);
+}
+.colony-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+  margin: 0 0 1.6rem;
+}
+.colony-metric {
+  border: 1px solid var(--ink);
+  padding: 0.9rem 1rem;
+}
+.colony-metric span {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--faint);
+  margin-bottom: 0.3rem;
+}
+.colony-metric strong {
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+.colony-rails { list-style: none; padding: 0; margin: 0 0 1.6rem; }
+.colony-rails li {
+  border-bottom: 1px solid var(--line);
+  padding: 0.55rem 0;
+  font-size: 0.95rem;
+}
+.colony-template {
+  white-space: pre-wrap;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 1rem 1.1rem;
+  font-size: 0.92rem;
+}
+.intake-warn {
+  border: 1px solid var(--ink);
+  padding: 1rem 1.1rem;
+  margin: 0 0 1.4rem;
+  background: var(--paper);
+}
+.intake-steps { list-style: decimal; padding-left: 1.3rem; margin: 0 0 1.4rem; }
+.intake-steps li { margin: 0.35rem 0; }
+
 @media (max-width: 860px) {
   .specialists { grid-template-columns: 1fr 1fr; }
   .war-clock { grid-template-columns: 1fr; }
+  .colony-loop { grid-template-columns: 1fr 1fr; }
+  .colony-metrics { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 700px) {
   .specialists { grid-template-columns: 1fr; }
   .chat-form { flex-direction: column; }
   .intel-stat { flex-direction: column; gap: 0.4rem; }
+  .colony-loop, .colony-agents, .colony-metrics { grid-template-columns: 1fr; }
 }
 
 html.pdfv-lock,

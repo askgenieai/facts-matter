@@ -1,0 +1,50 @@
+{
+  "title": "The Colony",
+  "kicker": "Growth engine",
+  "lede": "Four agents in a loop. The Hunter finds people. The Recruiter brings them in. The Builder verifies paper before it touches the wall. The Guard Dog defends every instrument already on it.",
+  "loop": [
+    "Hunter finds people",
+    "Recruiter brings them in",
+    "Builder verifies and stages evidence",
+    "Guard Dog defends the bigger wall",
+    "Attention feeds the Hunter"
+  ],
+  "agents": [
+    {
+      "id": "hunter",
+      "name": "The Hunter",
+      "job": "Find people sitting on a defective title who do not know the paper is public yet.",
+      "survival": "If the Hunter stops finding people, the colony stops growing. Stagnation is death. Every scan is logged, including zero hits."
+    },
+    {
+      "id": "recruiter",
+      "name": "The Recruiter",
+      "job": "One automated public-records notice. Email first. Voice and text wait on consent keys. One follow-up after 72 hours. Then the cold list.",
+      "survival": "Every lead that walks away is a miss. Conversion is survival. Harassment is not."
+    },
+    {
+      "id": "builder",
+      "name": "The Builder",
+      "job": "Intake is a five-step lock. Clerk stamp or verified court filing. Index check. Pattern match. Quarantine. Audit trail. One bad document is a virus.",
+      "survival": "Credibility is survival. The Builder would rather reject ten good files than let one bad file onto the wall."
+    },
+    {
+      "id": "guard",
+      "name": "The Guard Dog",
+      "job": "Defend every fact on the wall with instruments and statutes. Never back down. Already live on Legal Team and Challenge.",
+      "survival": "The evidence is the purpose. Without it, the dog does not exist."
+    }
+  ],
+  "template": "Public records show a potential title defect connected to your property at [address]. Recorded instruments involving [entity] may affect your title. You can review and download the documents at factsmatter.info — search your name or street address. This is an automated notification from Facts Matter, operated by B&N Digital Holdings Trust.",
+  "rails": [
+    "No outreach to anyone under 18.",
+    "No outreach to anyone on the suppression list.",
+    "Every notice identifies as an automated notification from B&N Digital Holdings Trust.",
+    "Public records only.",
+    "CAN-SPAM: unsubscribe in every email.",
+    "TCPA: no voice drop to a cell without consent.",
+    "One follow-up maximum, then the cold list.",
+    "Nothing reaches the public wall without all five intake steps.",
+    "Rule 408 documents never go on the wall."
+  ]
+}

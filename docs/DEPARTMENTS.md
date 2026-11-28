@@ -10,7 +10,8 @@ Evidence wall, Find Your Name, and the 22 shelves were not rebuilt. New departme
 - Intelligence page: last-scan line and feed
 - Know Your Rights (11 plain-English articles)
 - New disclaimers, badge, and footer on every page
-- GitHub Actions: `drip.yml` every 2 hours, `intelligence.yml` every 6 hours (scan + compose public state)
+- GitHub Actions: `drip.yml` every 2 hours, `intelligence.yml` every 6 hours, `colony.yml` every 6 hours (public counts only)
+- Colony pages at `/colony/`, `/colony/intake/`, `/colony/desk/` — see `docs/COLONY.md`
 
 The Legal Team answers from recorded instruments even without an API key. The War Room clock runs even before mail is keyed.
 

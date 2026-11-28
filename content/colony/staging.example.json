@@ -1,0 +1,19 @@
+{
+  "note": "Copy to private-staging.json (gitignored). Builder verify reads this queue. Nothing here is on the public wall.",
+  "items": [
+    {
+      "id": "example-recorded",
+      "submitted_at": "2026-11-28T00:00:00Z",
+      "submitter": "homeowner",
+      "county": "Dallas",
+      "instrument": "202400038129",
+      "case_number": "",
+      "filename": "Dallas-202400038129-assignment.pdf",
+      "claimed_type": "recorded instrument",
+      "entity": "PMG Fund 1",
+      "address": "",
+      "clerk_index_checked": false,
+      "status": "submitted"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+name: Colony hunt
+
+on:
+  schedule:
+    - cron: "12 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: colony-hunt
+  cancel-in-progress: false
+
+jobs:
+  hunt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/files/carolcorp/county
+            !/files/uwm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Colony tick
+        env:
+          COLONY_LEADS_WEBHOOK: ${{ secrets.COLONY_LEADS_WEBHOOK }}
+          COLONY_SUPPRESSION_JSON: ${{ secrets.COLONY_SUPPRESSION_JSON }}
+          COLONY_LEADS_JSON: ${{ secrets.COLONY_LEADS_JSON }}
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          COURTLISTENER_TOKEN: ${{ secrets.COURTLISTENER_TOKEN }}
+          SENDGRID_API_KEY: ${{ secrets.SENDGRID_API_KEY }}
+          SENDGRID_FROM: ${{ secrets.SENDGRID_FROM }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_TIPS_EMAIL: ${{ secrets.SMTP_TIPS_EMAIL }}
+          TWILIO_ACCOUNT_SID: ${{ secrets.TWILIO_ACCOUNT_SID }}
+          TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
+          TWILIO_FROM: ${{ secrets.TWILIO_FROM }}
+          TWILIO_VOICE_FROM: ${{ secrets.TWILIO_VOICE_FROM }}
+          FACTS_MATTER_COLONY_SEND: ${{ secrets.FACTS_MATTER_COLONY_SEND }}
+        run: python scripts/colony/tick.py
+      - name: Rebuild pages
+        run: npm run build
+      - name: Commit public Colony counts
+        run: |
+          git config user.name "facts-matter-desk"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/colony/public.json content/colony/seen.json \
+            data/colony/public.json data/colony/agents.json \
+            colony/index.html colony/intake/index.html colony/desk/index.html \
+            index.html search-index.json
+          git diff --cached --quiet || git commit -m "Update Colony scan log"
+          git push

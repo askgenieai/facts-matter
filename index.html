@@ -21,6 +21,7 @@
       <a href="./legal/">Legal Team</a>
       <a href="./war-room/">War Room</a>
       <a href="./intelligence/">Intel</a>
+      <a href="./colony/">Colony</a>
       <a href="./challenge/">Challenge</a>
       <a href="./rights/">Rights</a>
       <form class="search-form" action="./search/" method="get" role="search">
@@ -56,7 +57,7 @@
       <h3>On the record</h3>
       <div data-challenge-log><p class="empty">No public challenges on the permanent record yet. Submit one above. This browser keeps a local copy until the Legal API worker is keyed.</p></div>
     </section>
-    <p class="dept-kicker">Five departments</p>
+    <p class="dept-kicker">Five departments + the Colony</p>
     <section class="doors" aria-label="Sections"><a class="door" href="./carolcorp/">
       <span class="door-num">01</span>
       <div><h2>The Evidence Room</h2><p>Find your name. 2,127 documents, 22 shelves. Recorded instruments, court filings, and government databases. Already live. Unchanged.</p></div>
@@ -69,28 +70,31 @@
     </a><a class="door" href="./intelligence/">
       <span class="door-num">04</span>
       <div><h2>Intelligence</h2><p>Scheduled scans of news, Wayback, and dockets. New hits post here. Clerk PDFs still go on the wall by hand.</p></div>
-    </a><a class="door" href="./challenge/">
+    </a><a class="door" href="./colony/">
       <span class="door-num">05</span>
+      <div><h2>The Colony</h2><p>Hunter, Recruiter, Builder, Guard Dog. The growth loop. Public counts only — lead names stay off this site.</p></div>
+    </a><a class="door" href="./challenge/">
+      <span class="door-num">06</span>
       <div><h2>Public Affairs — The Challenge</h2><p>Think something here is wrong? Step up. The exchange stays on the record.</p></div>
     </a><a class="door" href="./rights/">
-      <span class="door-num">06</span>
+      <span class="door-num">07</span>
       <div><h2>Know Your Rights</h2><p>Plain English: notes, deeds of trust, assignments, quiet title, DTPA, MERS, the clerk index.</p></div>
     </a><a class="door" href="./uwm/">
-      <span class="door-num">07</span>
+      <span class="door-num">08</span>
       <div><h2>United Wholesale Mortgage</h2><p>Money, title, letters, SEC, BMG, Cenlar, McCarthy Holthus, nationwide filings.</p></div>
     </a><a class="door" href="./carolcorp/#find-your-name">
-      <span class="door-num">08</span>
+      <span class="door-num">09</span>
       <div><h2>Homeowners</h2><p>Walk into CarolCorp. Search your name. Open the folder of instruments on your property.</p></div>
     </a><div class="door locked" aria-disabled="true">
-      <span class="door-num">09</span>
+      <span class="door-num">10</span>
       <div><h2>Rocket Mortgage</h2><p>Closing-file defects, constitutional claims, securitization without notice.</p></div>
       <span class="soon">Coming soon</span>
     </div><div class="door locked" aria-disabled="true">
-      <span class="door-num">10</span>
+      <span class="door-num">11</span>
       <div><h2>Filed lawsuits</h2><p>Each case: number, court, status, next date, complaint PDF.</p></div>
       <span class="soon">Coming soon</span>
     </div><div class="door locked" aria-disabled="true">
-      <span class="door-num">11</span>
+      <span class="door-num">12</span>
       <div><h2>Press / Law Enforcement</h2><p>One-page summaries. Evidence on request.</p></div>
       <span class="soon">Coming soon</span>
     </div></section>
@@ -105,10 +109,15 @@
     </div>
     <p><a class="btn" href="./war-room/">Open the War Room</a></p>
   </section>
+    <section class="panel" data-colony>
+    <h2>The Colony</h2>
+    <p>Hunter, Recruiter, Builder, Guard Dog. Last scan: <strong data-last-scan>2026-11-28T06:47:47Z</strong>. <span data-leads-week>27</span> leads this week (counts only).</p>
+    <p><a class="btn" href="./colony/">Open the Colony</a></p>
+  </section>
     <section class="panel">
       <h2>How this archive works</h2>
       <div class="prose">
-        <p>CarolCorp is the Evidence Room: a homeowner walks in, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. The Legal Team reads that wall with you. The War Room clocks the notices. Intelligence watches for new paper. The Challenge is public. Know Your Rights is the plain-English map.</p>
+        <p>CarolCorp is the Evidence Room: a homeowner walks in, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. The Legal Team reads that wall with you. The War Room clocks the notices. Intelligence watches for new paper. The Colony hunts, recruits, and verifies. The Challenge is public. Know Your Rights is the plain-English map.</p>
         <p>UWM is open. Rocket, Lawsuits, and Press / Law Enforcement stay locked until those files are published. Documents open on this page once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
       </div>
     </section>
@@ -129,5 +138,6 @@
   <script src="./js/pdf-viewer.js"></script>
   <script src="./js/legal-team.js"></script>
   <script src="./js/war-room.js"></script>
+  <script src="./js/colony.js"></script>
 </body>
 </html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../" data-canonical="https://askgenieai.github.io/facts-matter/">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Builder intake — FACTS MATTER</title>
+  <meta name="description" content="Submit a clerk-stamped record to the Facts Matter Builder.">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="../../css/site.css">
+  
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <a class="wordmark" href="../../">Facts Matter</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav">
+      <a href="../../carolcorp/">CarolCorp</a>
+      <a href="../../uwm/">UWM</a>
+      <a href="../../legal/">Legal Team</a>
+      <a href="../../war-room/">War Room</a>
+      <a href="../../intelligence/">Intel</a>
+      <a href="../../colony/" aria-current="page">Colony</a>
+      <a href="../../challenge/">Challenge</a>
+      <a href="../../rights/">Rights</a>
+      <form class="search-form" action="../../search/" method="get" role="search">
+        <input type="search" name="q" placeholder="Search" aria-label="Search the archive">
+        <button type="submit">Search</button>
+      </form>
+    </nav>
+  </header>
+  <main id="main">
+    <p class="source-banner">All content is sourced from public records. <span class="source-banner-rest">See something wrong? <a href="mailto:factsmatter.tips@gmail.com">Let us know</a>.</span></p>
+    <div class="wrap">
+      <p class="crumb"><a href="../../">Home</a> / <a href="../../colony/">Colony</a> / Intake</p>
+      <section class="hero">
+    <p class="kicker">The Builder</p>
+    <h1>Submit a stamped record</h1>
+    <p class="lede">Clerk-stamped originals and verified court filings only. The Builder would rather reject ten good files than let one bad file onto the wall.</p>
+  </section>
+  <p class="flash" id="flash" hidden>Received. The Builder will verify before anything reaches the wall.</p>
+  <div class="intake-warn">
+    <p>The Builder treats every file as a threat until it is verified. Screenshots are rejected. Unrecorded paper is rejected. Rule 408 documents (master letter, demand letter, settlement terms, what happens next, what this costs you) never go on the wall.</p>
+  </div>
+  <ol class="intake-steps">
+    <li>Source verification — clerk stamp and instrument number, or a verified court filing with a case number and docket.</li>
+    <li>Cross-reference — the instrument number must exist in the county clerk public index.</li>
+    <li>Pattern match — known entities or known properties. Unrelated files go to a holding queue, not the wall.</li>
+    <li>Quarantine — admin-only staging. Analysis first. Promotion is a human drop into files/.</li>
+    <li>Audit trail — source office, date pulled, submitter, date verified, verification method.</li>
+  </ol>
+  <form action="https://formsubmit.co/factsmatter.tips@gmail.com" method="POST" enctype="multipart/form-data">
+    <input type="hidden" name="_subject" value="FACTS MATTER Builder intake">
+    <input type="hidden" name="_next" value="https://askgenieai.github.io/facts-matter/colony/intake/?sent=1">
+    <input type="hidden" name="_captcha" value="false">
+    <label for="name">Your name</label>
+    <input id="name" name="name" type="text" required>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required>
+    <label for="county">County or court</label>
+    <input id="county" name="county" type="text" required>
+    <label for="instrument">Instrument number (recorded paper)</label>
+    <input id="instrument" name="instrument" type="text">
+    <label for="case_number">Case number (court filing)</label>
+    <input id="case_number" name="case_number" type="text">
+    <label for="address">Property address on the instrument</label>
+    <input id="address" name="address" type="text">
+    <label for="entity">Named entity on the paper</label>
+    <input id="entity" name="entity" type="text">
+    <label for="claimed_type">What this is</label>
+    <input id="claimed_type" name="claimed_type" type="text" placeholder="recorded assignment, court petition, …">
+    <label for="clerk_url">Clerk index or docket URL</label>
+    <input id="clerk_url" name="clerk_url" type="text">
+    <label for="message">What the face of the document shows</label>
+    <textarea id="message" name="message" required></textarea>
+    <label for="attachment">PDF of the clerk-stamped original or the court filing</label>
+    <input id="attachment" name="attachment" type="file" accept="application/pdf">
+    <label><input type="checkbox" name="certify_source" value="yes" required> I certify this is a clerk-stamped original or a verified court filing. Not a screenshot.</label>
+    <label><input type="checkbox" name="not_rule_408" value="yes" required> This is not a demand letter, settlement term, or other Rule 408 document.</label>
+    <button class="btn" type="submit">Submit to the Builder</button>
+  </form>
+  <p class="empty">Files land in the operator inbox, then private staging. Nothing reaches the public wall until all five steps pass.</p>
+    </div>
+  </main>
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer-inner">
+      <p class="site-footer-kicker">Disclaimer</p>
+      <p>Facts Matter is operated by B&amp;N Digital Holdings Trust. Built by JobGenie AI. This site publishes public records obtained from county clerk offices, court filings, SEC EDGAR, and other government databases. Nothing on this site constitutes legal advice. If you believe any information is inaccurate, <a href="mailto:factsmatter.tips@gmail.com">contact us with documentation</a> and we will review it.</p>
+      
+      <p>Colony outreach is an automated public-records notification from B&amp;N Digital Holdings Trust. It is not legal advice. Recipients can unsubscribe. Documents reach the public wall only after source verification, clerk-index check, pattern match, quarantine, and an audit trail. Rule 408 documents never go on the wall.</p>
+      <p>Have a documented story? <a href="../../submit/">Submit it</a>. Contact: <a href="mailto:factsmatter.tips@gmail.com">factsmatter.tips@gmail.com</a></p>
+      <p class="site-footer-legal">© 2026 B&amp;N Digital Holdings Trust. Built by JobGenie AI. This site publishes public records and lawfully obtained documents. It is not legal advice. It is not an offer to settle. All facts are independently verifiable through the county clerk offices and courts referenced.</p>
+    </div>
+  </footer>
+  
+  <script src="../../js/site.js"></script>
+  <script src="../../js/pdf-viewer.js"></script>
+</body>
+</html>

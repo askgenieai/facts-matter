@@ -1,0 +1,6 @@
+{
+  "note": "Copy to suppression.json (gitignored). Emails, phones, and URLs on this list never receive Colony outreach.",
+  "emails": [],
+  "phones": [],
+  "urls": []
+}

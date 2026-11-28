@@ -6,6 +6,7 @@
     "build": "node scripts/build.mjs",
     "index-files": "node scripts/index-files.mjs",
     "rebuild": "node scripts/index-files.mjs && node scripts/build.mjs",
-    "desk": ".venv/bin/python scripts/outreach/tick.py --scan --compose --brief"
+    "desk": ".venv/bin/python scripts/outreach/tick.py --scan --compose --brief",
+    "colony": "python3 scripts/colony/tick.py"
   }
 }

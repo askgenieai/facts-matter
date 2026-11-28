@@ -101,6 +101,18 @@ try {
 } catch {
   challengeLog = { exchanges: [] };
 }
+let colonyAgents = { agents: [], loop: [], rails: [] };
+try {
+  colonyAgents = readJson("content/colony/agents.json");
+} catch {
+  colonyAgents = { agents: [], loop: [], rails: [] };
+}
+let colonyPublic = {};
+try {
+  colonyPublic = readJson("content/colony/public.json");
+} catch {
+  colonyPublic = {};
+}
 
 function esc(s) {
   return String(s ?? "")
@@ -538,7 +550,7 @@ function schemeSvg() {
 </div>`;
 }
 
-const DOOR_IDS = new Set(["carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights"]);
+const DOOR_IDS = new Set(["carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights", "colony"]);
 
 function sourceBanner() {
   return `<p class="source-banner">All content is sourced from public records. <span class="source-banner-rest">See something wrong? <a href="mailto:${esc(site.tips)}">Let us know</a>.</span></p>`;
@@ -555,7 +567,9 @@ function disclaimerFooter(root, current) {
       ? site.disclaimer_legal
       : current === "war-room"
         ? site.disclaimer_war
-        : "";
+        : current === "colony"
+          ? site.disclaimer_colony
+          : "";
   return `<footer class="site-footer" role="contentinfo">
     <div class="site-footer-inner">
       <p class="site-footer-kicker">Disclaimer</p>
@@ -612,7 +626,7 @@ ${banner}    <div class="wrap">
   ${disclaimerFooter(root, current)}
   ${extraScript || ""}
   <script src="${esc(root)}js/site.js"></script>
-  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}
+  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -891,6 +905,187 @@ function challengeLogHtml() {
   return `<div data-challenge-log>${inner}</div>`;
 }
 
+function colonyMetric(label, value, attr) {
+  return `<div class="colony-metric"><span>${esc(label)}</span><strong${attr ? ` ${attr}` : ""}>${esc(String(value ?? "0"))}</strong></div>`;
+}
+
+function colonyHtml(root) {
+  const agents = (colonyAgents.agents || [])
+    .map(
+      (a) => `<article class="colony-agent" id="${esc(a.id)}">
+      <strong>${esc(a.name)}</strong>
+      <p>${esc(a.job)}</p>
+      <p class="colony-survive">${esc(a.survival)}</p>
+    </article>`
+    )
+    .join("");
+  const loop = (colonyAgents.loop || [])
+    .map((step) => `<li>${esc(step)}</li>`)
+    .join("");
+  const rails = (colonyAgents.rails || []).map((r) => `<li>${esc(r)}</li>`).join("");
+  const hunter = colonyPublic.hunter || {};
+  const rec = colonyPublic.recruiter || {};
+  const builder = colonyPublic.builder || {};
+  const guard = colonyPublic.guard || {};
+  const size = colonyPublic.colony || {};
+  const last = hunter.last_scan || "waiting on first scan";
+  const scans = (colonyPublic.scans || []).slice(0, 12);
+  const scanRows = scans.length
+    ? scans
+        .map((s) => {
+          const src = s.sources || {};
+          const bits = Object.keys(src)
+            .map((k) => `${k} ${src[k]}`)
+            .join(" · ");
+          return `<tr><td>${esc(String(s.at || "").replace("T", " ").slice(0, 16))} UTC</td><td>${esc(s.hits ?? 0)}</td><td>${esc(bits || "zero")}</td></tr>`;
+        })
+        .join("")
+    : `<tr><td colspan="3">No scans logged yet. The Hunter runs every six hours, including zero-hit runs.</td></tr>`;
+  return `<section data-colony>
+    <ol class="colony-loop">${loop}</ol>
+    <div class="colony-agents">${agents}</div>
+    <h2>Public growth counts</h2>
+    <p class="lede-inline">Lead names, emails, and household URLs are not on this site. Last scan: <strong data-last-scan>${esc(last)}</strong></p>
+    <div class="colony-metrics">
+      ${colonyMetric("Scans logged", hunter.scans_logged || 0, "data-scans-logged")}
+      ${colonyMetric("Leads this week", hunter.leads_found_week || 0, "data-leads-week")}
+      ${colonyMetric("Outreach sent", rec.sent || 0, "data-sent")}
+      ${colonyMetric("Documents on wall", size.documents || 0, "data-docs")}
+      ${colonyMetric("Find Your Name", size.homeowners || 0, "data-homeowners")}
+      ${colonyMetric("Builder rejected", builder.rejected || 0, "data-rejected")}
+      ${colonyMetric("Holding queue", builder.holding || 0, "data-holding")}
+      ${colonyMetric("Challenges rebutted", guard.rebutted || 0, "data-rebutted")}
+    </div>
+    <p><a class="btn" href="${esc(root)}colony/intake/">Submit a stamped record</a> <a class="btn ghost" href="${esc(root)}colony/desk/">Public desk</a> <a class="btn ghost" href="${esc(root)}legal/">Guard Dog</a></p>
+    <h2>Notice template</h2>
+    <pre class="colony-template">${esc(colonyAgents.template || "")}</pre>
+    <h2>Safety rails</h2>
+    <ul class="colony-rails">${rails}</ul>
+    <h2>Scan log</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>When</th><th>Hits</th><th>Sources</th></tr></thead>
+      <tbody>${scanRows}</tbody>
+    </table></div>
+    <p class="empty">${esc(site.disclaimer_colony || "")}</p>
+  </section>`;
+}
+
+function colonyTeaser(root) {
+  const hunter = colonyPublic.hunter || {};
+  const last = hunter.last_scan || "waiting on first scan";
+  return `<section class="panel" data-colony>
+    <h2>The Colony</h2>
+    <p>Hunter, Recruiter, Builder, Guard Dog. Last scan: <strong data-last-scan>${esc(last)}</strong>. <span data-leads-week>${esc(String(hunter.leads_found_week || 0))}</span> leads this week (counts only).</p>
+    <p><a class="btn" href="${esc(root)}colony/">Open the Colony</a></p>
+  </section>`;
+}
+
+function intakeHtml() {
+  return `<div class="intake-warn">
+    <p>The Builder treats every file as a threat until it is verified. Screenshots are rejected. Unrecorded paper is rejected. Rule 408 documents (master letter, demand letter, settlement terms, what happens next, what this costs you) never go on the wall.</p>
+  </div>
+  <ol class="intake-steps">
+    <li>Source verification — clerk stamp and instrument number, or a verified court filing with a case number and docket.</li>
+    <li>Cross-reference — the instrument number must exist in the county clerk public index.</li>
+    <li>Pattern match — known entities or known properties. Unrelated files go to a holding queue, not the wall.</li>
+    <li>Quarantine — admin-only staging. Analysis first. Promotion is a human drop into files/.</li>
+    <li>Audit trail — source office, date pulled, submitter, date verified, verification method.</li>
+  </ol>
+  <form action="https://formsubmit.co/${esc(site.tips)}" method="POST" enctype="multipart/form-data">
+    <input type="hidden" name="_subject" value="FACTS MATTER Builder intake">
+    <input type="hidden" name="_next" value="${esc(site.canonical)}colony/intake/?sent=1">
+    <input type="hidden" name="_captcha" value="false">
+    <label for="name">Your name</label>
+    <input id="name" name="name" type="text" required>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required>
+    <label for="county">County or court</label>
+    <input id="county" name="county" type="text" required>
+    <label for="instrument">Instrument number (recorded paper)</label>
+    <input id="instrument" name="instrument" type="text">
+    <label for="case_number">Case number (court filing)</label>
+    <input id="case_number" name="case_number" type="text">
+    <label for="address">Property address on the instrument</label>
+    <input id="address" name="address" type="text">
+    <label for="entity">Named entity on the paper</label>
+    <input id="entity" name="entity" type="text">
+    <label for="claimed_type">What this is</label>
+    <input id="claimed_type" name="claimed_type" type="text" placeholder="recorded assignment, court petition, …">
+    <label for="clerk_url">Clerk index or docket URL</label>
+    <input id="clerk_url" name="clerk_url" type="text">
+    <label for="message">What the face of the document shows</label>
+    <textarea id="message" name="message" required></textarea>
+    <label for="attachment">PDF of the clerk-stamped original or the court filing</label>
+    <input id="attachment" name="attachment" type="file" accept="application/pdf">
+    <label><input type="checkbox" name="certify_source" value="yes" required> I certify this is a clerk-stamped original or a verified court filing. Not a screenshot.</label>
+    <label><input type="checkbox" name="not_rule_408" value="yes" required> This is not a demand letter, settlement term, or other Rule 408 document.</label>
+    <button class="btn" type="submit">Submit to the Builder</button>
+  </form>
+  <p class="empty">Files land in the operator inbox, then private staging. Nothing reaches the public wall until all five steps pass.</p>`;
+}
+
+function deskHtml() {
+  const hunter = colonyPublic.hunter || {};
+  const rec = colonyPublic.recruiter || {};
+  const builder = colonyPublic.builder || {};
+  const guard = colonyPublic.guard || {};
+  const size = colonyPublic.colony || {};
+  const wow = size.wow || {};
+  const last = hunter.last_scan || "waiting on first scan";
+  const scans = (colonyPublic.scans || []).slice(0, 20);
+  const scanRows = scans.length
+    ? scans
+        .map((s) => {
+          const src = s.sources || {};
+          const bits = Object.keys(src)
+            .map((k) => `${k} ${src[k]}`)
+            .join(" · ");
+          const note = s.notes ? Object.values(s.notes).join("; ") : "";
+          return `<tr><td>${esc(String(s.at || "").replace("T", " ").slice(0, 16))} UTC</td><td>${esc(s.hits ?? 0)}</td><td>${esc(s.research ?? 0)}</td><td>${esc(bits)}</td><td>${esc(note)}</td></tr>`;
+        })
+        .join("")
+    : `<tr><td colspan="5">Waiting on first scan.</td></tr>`;
+  return `<section data-colony>
+    <div class="intake-warn">
+      <p>This public desk is counts only. Lead names, emails, phones, and source URLs that identify a household are stored in the operator’s private Colony folder, not on GitHub Pages.</p>
+    </div>
+    <p>Last scan: <strong data-last-scan>${esc(last)}</strong></p>
+    <h2>Hunter</h2>
+    <div class="colony-metrics">
+      ${colonyMetric("Scans / log", hunter.scans_logged || 0, "data-scans-logged")}
+      ${colonyMetric("Leads this week", hunter.leads_found_week || 0, "data-leads-week")}
+      ${colonyMetric("Research", hunter.research_leads || 0, "data-research")}
+      ${colonyMetric("Contactable", hunter.contactable_leads || 0, "data-contactable")}
+    </div>
+    <h2>Recruiter</h2>
+    <div class="colony-metrics">
+      ${colonyMetric("Sent", rec.sent || 0, "data-sent")}
+      ${colonyMetric("Follow-ups", rec.followups || 0, "data-followups")}
+      ${colonyMetric("Suppressed", rec.suppressed || 0, "")}
+      ${colonyMetric("Cold list", rec.cold || 0, "")}
+    </div>
+    <h2>Builder</h2>
+    <div class="colony-metrics">
+      ${colonyMetric("Submitted", builder.submitted || 0, "data-submitted")}
+      ${colonyMetric("Rejected", builder.rejected || 0, "data-rejected")}
+      ${colonyMetric("Holding", builder.holding || 0, "data-holding")}
+      ${colonyMetric("Quarantine", builder.quarantine || 0, "data-quarantine")}
+    </div>
+    <h2>Guard Dog</h2>
+    <div class="colony-metrics">
+      ${colonyMetric("Challenges", guard.challenges || 0, "data-challenges")}
+      ${colonyMetric("Rebutted", guard.rebutted || 0, "data-rebutted")}
+      ${colonyMetric("Wall documents", size.documents || 0, "data-docs")}
+      ${colonyMetric("WoW documents", wow.documents || 0, "data-wow-docs")}
+    </div>
+    <h2>Scan log</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>When</th><th>Hits</th><th>Research</th><th>Sources</th><th>Notes</th></tr></thead>
+      <tbody>${scanRows}</tbody>
+    </table></div>
+  </section>`;
+}
+
 function rightsListHtml(root) {
   return `<ul class="rights-list">${(education.articles || [])
     .map(
@@ -1094,13 +1289,14 @@ pages.push({
       <h3>On the record</h3>
       ${challengeLogHtml()}
     </section>
-    <p class="dept-kicker">Five departments</p>
+    <p class="dept-kicker">Five departments + the Colony</p>
     ${doorGrid(
       [
         { href: "carolcorp/", title: "The Evidence Room", summary: "Find your name. 2,127 documents, 22 shelves. Recorded instruments, court filings, and government databases. Already live. Unchanged." },
         { href: "legal/", title: "The Legal Team", summary: "Five specialists. One mission. Your title. Ask what is wrong, file a complaint, demand a release, or map the next step." },
         { href: "war-room/", title: "The War Room", summary: "Countdown, queue, escalation weeks, activity log. Automated public-record notices." },
         { href: "intelligence/", title: "Intelligence", summary: "Scheduled scans of news, Wayback, and dockets. New hits post here. Clerk PDFs still go on the wall by hand." },
+        { href: "colony/", title: "The Colony", summary: "Hunter, Recruiter, Builder, Guard Dog. The growth loop. Public counts only — lead names stay off this site." },
         { href: "challenge/", title: "Public Affairs — The Challenge", summary: "Think something here is wrong? Step up. The exchange stays on the record." },
         { href: "rights/", title: "Know Your Rights", summary: "Plain English: notes, deeds of trust, assignments, quiet title, DTPA, MERS, the clerk index." },
         { href: "uwm/", title: "United Wholesale Mortgage", summary: "Money, title, letters, SEC, BMG, Cenlar, McCarthy Holthus, nationwide filings." },
@@ -1112,10 +1308,11 @@ pages.push({
       "./"
     )}
     ${warRoomTeaser("./")}
+    ${colonyTeaser("./")}
     <section class="panel">
       <h2>How this archive works</h2>
       <div class="prose">
-        <p>CarolCorp is the Evidence Room: a homeowner walks in, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. The Legal Team reads that wall with you. The War Room clocks the notices. Intelligence watches for new paper. The Challenge is public. Know Your Rights is the plain-English map.</p>
+        <p>CarolCorp is the Evidence Room: a homeowner walks in, finds their own name in the recorded paper, and sees the rest of the operation on the same wall. The Legal Team reads that wall with you. The War Room clocks the notices. Intelligence watches for new paper. The Colony hunts, recruits, and verifies. The Challenge is public. Know Your Rights is the plain-English map.</p>
         <p>UWM is open. Rocket, Lawsuits, and Press / Law Enforcement stay locked until those files are published. Documents open on this page once they are loaded. Search looks across names, instrument numbers, addresses, and case numbers.</p>
       </div>
     </section>`
@@ -1657,6 +1854,40 @@ add(
 );
 
 add(
+  "colony/index.html",
+  "../",
+  "The Colony",
+  "colony",
+  [{ label: "Colony" }],
+  `${pageHeader(colonyAgents.kicker || "Growth engine", colonyAgents.title || "The Colony", colonyAgents.lede || "")}
+  ${colonyHtml("../")}`,
+  "Facts Matter Colony — Hunter, Recruiter, Builder, Guard Dog."
+);
+
+add(
+  "colony/intake/index.html",
+  "../../",
+  "Builder intake",
+  "colony",
+  [{ href: "colony/", label: "Colony" }, { label: "Intake" }],
+  `${pageHeader("The Builder", "Submit a stamped record", "Clerk-stamped originals and verified court filings only. The Builder would rather reject ten good files than let one bad file onto the wall.")}
+  <p class="flash" id="flash" hidden>Received. The Builder will verify before anything reaches the wall.</p>
+  ${intakeHtml()}`,
+  "Submit a clerk-stamped record to the Facts Matter Builder."
+);
+
+add(
+  "colony/desk/index.html",
+  "../../",
+  "Colony desk",
+  "colony",
+  [{ href: "colony/", label: "Colony" }, { label: "Desk" }],
+  `${pageHeader("Growth engine", "Public desk", "Hunter, Recruiter, Builder, Guard Dog — counts only. Household names stay off this page.")}
+  ${deskHtml()}`,
+  "Facts Matter Colony public metrics."
+);
+
+add(
   "challenge/index.html",
   "../",
   "The Challenge",
@@ -1812,6 +2043,9 @@ pushIdx("Press / Law Enforcement", "./press/", "One-page summaries.", site.conta
 pushIdx("Legal Team", "./legal/", "Five specialists. One mission. Your title.", "analyst complaint drafter letter writer advisor investigator 343.108");
 pushIdx("War Room", "./war-room/", "Countdown, queue, escalation, activity log.", "drip homeowners fbi sec irs collin da nmls");
 pushIdx("Intelligence", "./intelligence/", "Scheduled scans of news, Wayback, and dockets.", "carolcorp pmg ussery fblic hoinvest400 wayback");
+pushIdx("The Colony", "./colony/", "Hunter, Recruiter, Builder, Guard Dog.", "colony hunt recruit intake builder guard dog");
+pushIdx("Builder intake", "./colony/intake/", "Submit a clerk-stamped original or verified court filing.", "builder intake instrument");
+pushIdx("Colony desk", "./colony/desk/", "Public growth counts. No lead names.", "colony metrics hunter recruiter");
 pushIdx("The Challenge", "./challenge/", "Think something here is wrong? Step up.", "challenge public record instrument");
 pushIdx("Know Your Rights", "./rights/", "Plain English for a homeowner reading a recorded file.", "promissory note deed of trust mers quiet title dtpa");
 for (const a of education.articles || []) {
@@ -1859,6 +2093,7 @@ copyData("outreach", ["state.json", "log.json"]);
 copyData("war-room", ["state.json", "log.json"]);
 copyData("intelligence", ["feed.json"]);
 copyData("challenges", ["log.json"]);
+copyData("colony", ["public.json", "agents.json"]);
 writeLegalContext();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");

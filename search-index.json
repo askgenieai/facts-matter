@@ -732,6 +732,24 @@
     "hay": "intelligence scheduled scans of news, wayback, and dockets. carolcorp pmg ussery fblic hoinvest400 wayback"
   },
   {
+    "title": "The Colony",
+    "href": "./colony/",
+    "blurb": "Hunter, Recruiter, Builder, Guard Dog.",
+    "hay": "the colony hunter, recruiter, builder, guard dog. colony hunt recruit intake builder guard dog"
+  },
+  {
+    "title": "Builder intake",
+    "href": "./colony/intake/",
+    "blurb": "Submit a clerk-stamped original or verified court filing.",
+    "hay": "builder intake submit a clerk-stamped original or verified court filing. builder intake instrument"
+  },
+  {
+    "title": "Colony desk",
+    "href": "./colony/desk/",
+    "blurb": "Public growth counts. No lead names.",
+    "hay": "colony desk public growth counts. no lead names. colony metrics hunter recruiter"
+  },
+  {
     "title": "The Challenge",
     "href": "./challenge/",
     "blurb": "Think something here is wrong? Step up.",

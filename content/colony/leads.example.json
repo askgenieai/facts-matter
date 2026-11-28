@@ -1,0 +1,18 @@
+{
+  "note": "Copy to private-leads.json (gitignored) or WAR_ROOM/FACTS_MATTER_SECURITY/colony/private-leads.json. Never commit real names, emails, or source URLs that identify a household. Recruiter only messages leads with outreach=true, a public-record address, an email, adult=true, and not on the suppression list. Reddit and review hits stay research.",
+  "leads": [
+    {
+      "id": "example-research",
+      "kind": "research",
+      "outreach": false,
+      "source": "reddit",
+      "name": "",
+      "location": "",
+      "url": "",
+      "said": "",
+      "entity": "SN Servicing",
+      "pattern": "",
+      "status": "queued"
+    }
+  ]
+}

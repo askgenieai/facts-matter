@@ -12,6 +12,7 @@
   "disclaimer_wall": "Every document on this site is a recorded public instrument or government filing. Instrument numbers are provided for independent verification at your county clerk's office.",
   "disclaimer_legal": "This AI assistant provides information based on publicly recorded documents. It is not an attorney and does not provide legal advice. Consult a licensed attorney for advice specific to your situation.",
   "disclaimer_war": "Automated notifications reference publicly recorded instruments and government filings. Recipients are notified because their name appears on public records associated with potential title defects.",
+  "disclaimer_colony": "Colony outreach is an automated public-records notification from B&N Digital Holdings Trust. It is not legal advice. Recipients can unsubscribe. Documents reach the public wall only after source verification, clerk-index check, pattern match, quarantine, and an audit trail. Rule 408 documents never go on the wall.",
   "badge": "If you're on this site, you earned it. Every document here is a public record pulled from a county clerk's office, a court filing, or a government database. If you believe something here is wrong, contact us — we'll review it. But if you're on here, chances are it's true, and you're about to be famous for the wrong reasons.",
   "challenge_header": "Think Something Here Is Wrong? Step Up. Challenge It.",
   "challenge_sub": "Every document on this site is a public record. If you believe something is inaccurate, submit your challenge below. Our AI Legal Team will review it, pull the supporting instruments, and respond publicly. If you're right, we'll correct it. If you're wrong, the exchange stays on the record.",
@@ -22,6 +23,7 @@
     { "id": "legal", "href": "legal/", "label": "Legal Team" },
     { "id": "war-room", "href": "war-room/", "label": "War Room" },
     { "id": "intelligence", "href": "intelligence/", "label": "Intel" },
+    { "id": "colony", "href": "colony/", "label": "Colony" },
     { "id": "challenge", "href": "challenge/", "label": "Challenge" },
     { "id": "rights", "href": "rights/", "label": "Rights" }
   ]
