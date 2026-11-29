@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T22:56:53Z",
-  "incoming_traffic": true,
+  "updated": "2026-11-29T23:26:52Z",
+  "incoming_traffic": false,
   "spike_threshold": 10,
   "samples": [
     {
@@ -273,13 +273,23 @@
       "pageviews_last_hour": 20,
       "ok": true,
       "incoming_traffic": true
+    },
+    {
+      "at": "2026-11-29T23:26:52Z",
+      "live": 1,
+      "today_pageviews": 85,
+      "unique_visitors": 45,
+      "unique_last_hour": 4,
+      "pageviews_last_hour": 6,
+      "ok": true,
+      "incoming_traffic": false
     }
   ],
   "latest": {
-    "at": "2026-11-29T22:56:53Z",
-    "live": 0,
+    "at": "2026-11-29T23:26:52Z",
+    "live": 1,
     "unique_visitors": 45,
-    "unique_last_hour": 14,
-    "today_pageviews": 81
+    "unique_last_hour": 4,
+    "today_pageviews": 85
   }
 }
