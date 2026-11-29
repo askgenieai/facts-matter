@@ -12,12 +12,11 @@
   } catch (e) {}
   if (!lines.length) {
     lines = [
-      "39 Correction Instruments. One Company. 40 Families.",
       "Exposing Foreclosure Fraud in Dallas-Fort Worth — With Receipts.",
+      "39 Correction Instruments. One Company. 40 Families.",
       "They Forged It. We Found It. Now Everyone Can See It.",
       "2,127 Public Records. 35 Homeowner Folders. Search Your Name.",
       "Every Document Here Is a Public Record. Every Crime Has a Statute.",
-      "If You're On This Site, You Earned It.",
       "Built by AI. Powered by Public Records. Unstoppable."
     ];
   }

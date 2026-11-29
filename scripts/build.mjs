@@ -3509,12 +3509,12 @@ function targetDoorsHtml(root) {
 }
 
 function findNameHomeHtml(root) {
-  return `<section class="fm-fyn-home" id="find-your-name" aria-label="Find your name">
-    <p class="fm-fyn-kicker">FIND YOUR NAME</p>
-    <h2>Type your name or address</h2>
+  return `<section class="fm-fyn-home is-lead" id="find-your-name" aria-label="Search your address or name">
+    <p class="fm-fyn-kicker">SEARCH YOUR ADDRESS</p>
+    <h2>Search your address or name</h2>
     <form class="fm-fyn-form" action="${esc(root)}carolcorp/" method="get" data-fyn-home role="search">
-      <label class="sr-only" for="home-find-q">Name or address</label>
-      <input id="home-find-q" type="search" name="q" placeholder="Type your name or address" autocomplete="off">
+      <label class="sr-only" for="home-find-q">Search your address or name</label>
+      <input id="home-find-q" type="search" name="q" placeholder="Search your address or name" autocomplete="off">
       <button class="btn" type="submit">Search</button>
     </form>
     <p class="fm-fyn-links"><a href="${esc(root)}carolcorp/#find-your-name">Open Find Your Name</a> · <a href="${esc(root)}search/">Full archive search</a></p>
@@ -3527,6 +3527,26 @@ function frontBadgeHtml() {
   </section>`;
 }
 
+function happenedHtml() {
+  return `<section class="fm-happened" id="heres-what-happened" aria-label="Here's what happened">
+    <p class="fm-happened-kicker">HERE'S WHAT HAPPENED</p>
+    <h2>Here's What Happened</h2>
+    <p>Companies involved in your mortgage transaction filed defective title documents. We found the public records that prove it. Search your address above to see if your property is affected.</p>
+  </section>`;
+}
+
+function canDoHtml(root) {
+  return `<section class="fm-can-do" id="what-you-can-do" aria-label="What you can do">
+    <p class="fm-can-do-kicker">WHAT YOU CAN DO</p>
+    <h2>What You Can Do</h2>
+    <p class="fm-can-do-links">
+      <a class="btn" href="${esc(root)}carolcorp/#fight-back">Fight Back</a>
+      <a class="btn ghost" href="${esc(root)}investigators/">Investigators</a>
+      <a class="btn ghost" href="mailto:${esc(site.tips)}">${esc(site.tips)}</a>
+    </p>
+  </section>`;
+}
+
 // Home
 pages.push({
   file: "index.html",
@@ -3534,15 +3554,17 @@ pages.push({
     root: "./",
     title: "War room",
     current: "home",
-    body: `${headlinesHtml()}
-    ${tickerHtml()}
+    body: `${findNameHomeHtml("./")}
+    ${frontBadgeHtml()}
+    ${headlinesHtml()}
+    ${happenedHtml()}
     ${statsBarHtml()}
+    ${targetDoorsHtml("./")}
+    ${canDoHtml("./")}
+    ${tickerHtml()}
     ${capabilitiesHtml()}
     ${escalationHtml("./")}
-    ${targetDoorsHtml("./")}
-    ${watchPanelHtml("all", "./")}
-    ${findNameHomeHtml("./")}
-    ${frontBadgeHtml()}`
+    ${watchPanelHtml("all", "./")}`
   })
 });
 

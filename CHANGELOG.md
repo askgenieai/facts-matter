@@ -20,6 +20,21 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-29 ~15:05 CST
+
+### Homepage reorder for homeowners
+- Homepage only. Search box moved to the top of `/` (under header + source banner). Label is **Search your address or name**. Open Find Your Name link kept.
+- New **Here's What Happened** block (plain-English three sentences). New **What You Can Do** links: Fight Back, Investigators, `factsmatter.tips@gmail.com`.
+- Stats bar and five target doors stay above the fold. Live outreach ticker, AI Colony, escalation timeline, and combined agent feed moved below the fold.
+- Rotator first line is **Exposing Foreclosure Fraud in Dallas-Fort Worth — With Receipts.** Removed “If You're On This Site, You Earned It.”
+- Badge copy is public-record notice only. Removed “If you're on this site, you earned it” and “you're about to be famous for the wrong reasons.”
+- Dark theme, colors, and other pages left as they were. `npm run build` only; other baked doors restored to HEAD so this commit is homepage-only.
+
+### Do not
+- Strip ticker / colony / timeline / feed. Touch CarolCorp / UWM / Ops / Investigators generators. Fake ENGAGED. Auto-pay Quo A2P $19.50.
+
+---
+
 ## Session: 2026-11-29 ~14:50 CST
 
 ### Overnight check
