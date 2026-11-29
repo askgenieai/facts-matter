@@ -19,7 +19,7 @@ The Legal Team answers from recorded instruments even without an API key. The Wa
 
 | Job | Secret / account | What it does |
 |---|---|---|
-| Smarter Legal Team answers | `GROQ_API_KEY` (free) or `XAI_API_KEY` or `OPENAI_API_KEY` | Worker at `hosting/legal-api-worker.js`. Put the Worker URL in `content/legal-team.json` → `api.chat`. |
+| Smarter Legal Team / Facts Matter AI | Mac Big Pickle proxy (`scripts/assistant/start-big-pickle.sh`) | Free `opencode/big-pickle` via OpenCode serve + `/chat` proxy. Public URL goes in `content/legal-team.json` → `api.chat`. Keyword engine is the fallback when the Mac is down. Hosted Worker still needs `OPENCODE_API_KEY` (or Groq/xAI) after `wrangler login` — free Big Pickle is OpenCode-client only. |
 | Public challenge log that survives refresh | Cloudflare Worker KV binding `CHALLENGES` | Same worker, `POST /challenge`. |
 | War Room actually sending mail | `SENDGRID_API_KEY` + `SENDGRID_FROM`, or existing SMTP secrets | `scripts/drip/tick.py` sends only when `FACTS_MATTER_DRIP_SEND=1` (the Action sets this when a key is present). |
 | Contact list with real inboxes | GitHub secret `DRIP_CONTACTS_JSON` or gitignored `content/war-room/private-contacts.json` | Copy `content/war-room/contacts.example.json`. Household inboxes stay off the public repo. Operation `operation[]` list is the CC randomizer. |
@@ -42,4 +42,4 @@ npx wrangler secret put GROQ_API_KEY
 
 Then set `content/legal-team.json` `api.chat` to `https://facts-matter-legal.<account>.workers.dev/chat` and rebuild.
 
-Optional: `npx wrangler secret put XAI_API_KEY` (model `grok-4.7`) or `OPENAI_API_KEY`.
+Optional: `npx wrangler secret put OPENCODE_API_KEY` (model `big-pickle`; HTTP free-tier 429s — live $0 path is the Mac proxy), `XAI_API_KEY` (model `grok-4.7`) or `OPENAI_API_KEY`.

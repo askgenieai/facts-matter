@@ -19,7 +19,10 @@
     '<button class="fm-assist-launch" type="button" aria-expanded="false" aria-controls="fm-assist-panel">' +
     '<span class="fm-assist-pulse" aria-hidden="true"></span>' +
     '<span class="fm-assist-avatar" aria-hidden="true">█</span>' +
+    '<span class="fm-assist-launch-copy">' +
     '<span class="fm-assist-launch-label">Facts Matter AI</span>' +
+    '<span class="fm-assist-launch-sub">Ask about your title</span>' +
+    "</span>" +
     "</button>" +
     '<section class="fm-assist-panel" id="fm-assist-panel" hidden>' +
     '<header class="fm-assist-head">' +
@@ -75,8 +78,9 @@
     return '<p class="fm-assist-cursor">composing<span class="fm-assist-blink">_</span></p>';
   }
 
-  function finish(text, local) {
+  function finish(text, local, typing) {
     function paint(html) {
+      if (typing && typing.parentNode) typing.parentNode.removeChild(typing);
       addMsg("bot", html);
       history.push({ role: "assistant", content: String(html).replace(/<[^>]+>/g, " ") });
       if (local.people && local.people[0] && local.people[0].id && window.FactsMatterVisit) {
@@ -87,7 +91,11 @@
       paint(local.html);
       return;
     }
-    fetch(api, {
+    var ctrl = typeof AbortController === "function" ? new AbortController() : null;
+    var timer = setTimeout(function () {
+      if (ctrl) ctrl.abort();
+    }, 75000);
+    var req = {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -96,7 +104,9 @@
         message: text,
         history: history.slice(-8)
       })
-    })
+    };
+    if (ctrl) req.signal = ctrl.signal;
+    fetch(api, req)
       .then(function (r) {
         return r.json();
       })
@@ -106,6 +116,9 @@
       })
       .catch(function () {
         paint(local.html);
+      })
+      .then(function () {
+        clearTimeout(timer);
       });
   }
 
@@ -118,8 +131,7 @@
     var local = engine.answer(text);
     var wait = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 480;
     setTimeout(function () {
-      if (typing && typing.parentNode) typing.parentNode.removeChild(typing);
-      finish(text, local);
+      finish(text, local, typing);
     }, wait);
   }
 

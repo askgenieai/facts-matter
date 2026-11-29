@@ -4,6 +4,9 @@ compatibility_date = "2026-11-28"
 
 [vars]
 CONTEXT_URL = "https://askgenieai.github.io/facts-matter/data/legal-context.json"
+KB_URL = "https://askgenieai.github.io/facts-matter/data/assistant-kb.json"
+OPENCODE_BASE = "https://opencode.ai/inference/openai/v1"
+OPENCODE_MODEL = "big-pickle"
 
 # Optional: wrangler kv namespace create CHALLENGES
 # then set id below.

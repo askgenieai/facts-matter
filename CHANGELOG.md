@@ -20,6 +20,19 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-29 ~15:45 CST
+
+### Facts Matter AI → Big Pickle
+- On-site widget (`js/assistant.js`) posts to `https://facts-ai.homegenieai.com/chat` when `legal-team.json` `api.chat` is set. Every request feeds `data/assistant-kb.json` plus the verbatim Facts Matter AI system prompt. Keyword engine is the fallback if the proxy is down or times out (75s).
+- Free Big Pickle only answers inside the OpenCode client. The Mac proxy runs `opencode run --pure -m opencode/big-pickle` (stdin prompt, JSON events). OpenCode HTTP `/inference` and `opencode serve` both return FreeUsageLimitError. Cost **$0**. No new OpenCode/Elfsight/Groq account.
+- Public URL is a **new** named tunnel `facts-matter-ai` (`4fcf97d0-…`) on `facts-ai.homegenieai.com`. HomeGenie `homegenie-voice` (voice/gym) was not touched. Credentials stay in `~/WAR_ROOM/FACTS_MATTER_SECURITY/assistant/` (not git). LaunchAgent `com.factsmatter.big-pickle` keeps the proxy + tunnel up.
+- Widget is larger: stacked **Facts Matter AI** / **Ask about your title**, stronger green glow, bigger panel, still fixed bottom-right on every page.
+
+### Do not
+- Put API keys in public JS. Expose OpenCode serve. Hijack `homegenie-voice`. Resubscribe OpenCode Go. Fake ENGAGED. Auto-pay Quo A2P $19.50. Commit `mirrors.yml`.
+
+---
+
 ## Session: 2026-11-29 ~15:20 CST
 
 ### Readability (all pages) + on-site AI

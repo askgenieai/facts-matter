@@ -4,7 +4,7 @@
   "live_label": "LIVE",
   "placeholder": "Street, name, instrument, or question",
   "disclaimer_short": "This is not legal advice. Consult a licensed attorney. All content is public records.",
-  "api_note": "Leave legal-team.json api.chat blank for the on-site engine. Never put XAI_API_KEY, GROQ_API_KEY, or any secret in public JS. Optional SpaceXAI path is a server-side Worker at api.x.ai with grok-4.7.",
+  "api_note": "legal-team.json api.chat is the public Big Pickle /chat proxy. Never put OPENCODE_API_KEY, XAI_API_KEY, GROQ_API_KEY, or any secret in public JS. Keyword engine is the fallback when the Mac proxy is down.",
   "prompts": [
     ["What happened to my property?", "What happened to my property?"],
     ["What is a correction instrument?", "What is a correction instrument?"],
