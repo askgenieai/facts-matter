@@ -20,6 +20,19 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 23:54 CST
+
+### Completed
+- Operator authorized live send. Test SMS to last4 **4272** delivered via **Quo**.
+- Recruiter then sent **1** homeowner public-records SMS via Quo (STOP in body). **CONTACTED 1 / NOT REACHED 34.** household_sent=1.
+- Apify free-plan skip-trace only yielded 5 usable wireless numbers, all on that one household. 34 households still have no sendable phone. Email transport still empty.
+- Operator SMS skip list stored privately as `FACTS_MATTER_OPERATOR_SMS`. If email is next and SendGrid/SMTP is down, Recruiter now falls through to SMS.
+
+### Do not
+- Fake the other 34 as SENT. Publish skip-traced phones. Auto-pay Quo A2P $19.50. Re-run Apify at another $4 unless asked.
+
+---
+
 ## Session: 2026-11-28 ~23:50 CST
 
 ### Completed

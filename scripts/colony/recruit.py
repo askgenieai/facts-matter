@@ -417,6 +417,18 @@ def first_phone(person: dict) -> str:
     return str(row)
 
 
+def operator_numbers() -> set[str]:
+    raw = (os.environ.get("FACTS_MATTER_OPERATOR_SMS") or "").strip()
+    if not raw:
+        return set()
+    digits = "".join(ch for ch in raw if ch.isdigit())
+    if len(digits) == 11 and digits.startswith("1"):
+        return {"+" + digits}
+    if len(digits) == 10:
+        return {"+1" + digits}
+    return {raw}
+
+
 def channel_for_person(household: dict) -> tuple[dict | None, str]:
     from find_contacts import next_channel
 
@@ -492,8 +504,8 @@ def recruit_households(send_flag: bool, suppression: dict, events: list, sg: boo
         attempt = {"channel": ch, "at": iso(), "status": "composed", "to": person.get("name")}
         consume = False
         if ch.endswith("_email") and person.get("emails"):
-            attempt["to"] = person["emails"][0]["email"]
             if send_flag and (sg or smtp):
+                attempt["to"] = person["emails"][0]["email"]
                 try:
                     send_email(person["emails"][0]["email"], "Public records — Facts Matter", draft)
                     attempt["status"] = "sent"
@@ -502,15 +514,31 @@ def recruit_households(send_flag: bool, suppression: dict, events: list, sg: boo
                     consume = True
                 except (urllib.error.URLError, OSError, RuntimeError) as exc:
                     attempt["status"] = "bounce"
-                    attempt["error"] = str(exc)
+                    attempt["error"] = type(exc).__name__
                     consume = True
-                    print("household send failed", h.get("id"), exc, file=sys.stderr)
+                    print("household send failed", h.get("id"), type(exc).__name__, file=sys.stderr)
+            elif send_flag and sms_ready and first_phone(person) and first_phone(person) not in operator_numbers():
+                phone = first_phone(person)
+                try:
+                    via = send_sms(phone, sms_body({"address": h.get("address")}))
+                    attempt["channel"] = "homeowner_sms"
+                    attempt["status"] = "sent"
+                    attempt["via"] = via
+                    h["status"] = bump_status(h.get("status"), "CONTACTED")
+                    sent += 1
+                    consume = True
+                except (urllib.error.URLError, OSError, RuntimeError) as exc:
+                    attempt["channel"] = "homeowner_sms"
+                    attempt["status"] = "bounce"
+                    attempt["error"] = type(exc).__name__
+                    consume = True
+                    print("household sms failed", h.get("id"), type(exc).__name__, file=sys.stderr)
             else:
                 queued += 1
                 attempt["status"] = "queued"
         elif ch.endswith("_sms"):
             phone = first_phone(person)
-            if not phone:
+            if not phone or phone in operator_numbers():
                 skipped += 1
                 continue
             if send_flag and sms_ready:

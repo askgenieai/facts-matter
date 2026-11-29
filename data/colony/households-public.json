@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:50:22Z",
+  "updated": "2026-11-29T05:55:58Z",
   "summary": {
     "total": 35,
     "direct_email": 1,
@@ -8,8 +8,8 @@
     "social_profile": 0,
     "needs_mail": 34,
     "status": {
-      "NOT_REACHED": 35,
-      "CONTACTED": 0,
+      "NOT_REACHED": 34,
+      "CONTACTED": 1,
       "DELIVERED": 0,
       "ENGAGED": 0,
       "ACTIVE": 0
@@ -99,7 +99,7 @@
       ],
       "city": "Farmers Branch",
       "county": "Dallas",
-      "status": "NOT_REACHED",
+      "status": "CONTACTED",
       "direct_email": true,
       "secondary_named": true,
       "secondary_email": false,
