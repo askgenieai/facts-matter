@@ -3,7 +3,7 @@
 Update this file every session. The next session should be able to act from this page alone.
 
 Live site: https://askgenieai.github.io/facts-matter/ — confirm 200 after this Pages push. `gh` is authenticated as **askgenieai**.  
-HEAD when last updated: dump view + scam walk (2026-11-28 19:45 CST).  
+HEAD when last updated: `b04ed52` dump view + scam walk (2026-11-28 19:45 CST).  
 Rebuild: `npm run build` (HTML only). Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
 
 Mute on `/carolcorp/` Exhibit Reel narrator: **LIVE**.  
@@ -14,6 +14,7 @@ Dump view + How the scam works: **local PASS**; Pages TBD this push.
 | Door | Front page | Behind the URL | Do not |
 |---|---|---|---|
 | **Live outreach ticker** | **BUILT** (top of `/`) | Detonator clock + next-5 board. Cadence 7h from War Room. Unarmed = **ARMED: STANDBY** (amber), COMPOSING→HOLD→NEXT. Queue = public household names/cities + published agency desks. Sound muted by default. | Fake SENT/DELIVERED while unarmed. Invent emails. Arm Recruiter. |
+| **WE'RE WATCHING** | **LIVE** (this push) | Full-width named dashboards first on `/carolcorp/`, `/uwm/`, `/rocket/`, `/uwm/bmg/`, `/uwm/mccarthy-holthus/`. Homepage combined feed under the ticker. Hunt overlay + intel CHANGE DETECTED + household SCANNING. UWMC last close $1.18 ▼ 91.8% from ATH. | Fake live scans. Invent CFPB 803+. Publish 2889 Cantura. Claim TinyFish. Fake SENT. |
 | Donate | **LIVE** (buttons) | `/donate/` + homepage `#keep-running` + footer + FYN/fight-back prompts. PayPal forms to `factsmatter.tips@gmail.com`. Thank-you `/donate/thanks/?tier=`. | Invent hosted_button_id. Put donor emails on Pages. Claim 501(c)(3) or that PayPal KYC is done. |
 | Operations | **OPEN** | `/ops/` Hunter panel **ENGINE: Crawl4AI**. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. Recruiter envelopes HOLD until armed. | Fake sent counts. LinkedIn scrape. Voice drops. SENT ✓ while unarmed. Arm Recruiter. |
 | 1 CarolCorp Enterprise | **OPEN** | 2,127 wall listings, 22 shelves, **dump view** (654 thumbs, 36 self-deals closet), **How the scam works** (`#scam-walk`, 7 steps + CTA), Find Your Name (35), How to Fight Back | Re-upload county / rewrite `wall.json`. Fake SOS screenshot. Five counties. $655,473.09 as scheme total. |
