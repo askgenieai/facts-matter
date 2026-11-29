@@ -2,11 +2,12 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46211684624`). `gh` is authenticated as **askgenieai**.  
-HEAD when last updated: `ec6b834` (Facts Matter AI widget) 2026-11-28 19:31 CST.  
-Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves). Assistant tests: `node scripts/test-assistant.mjs`.
+Live site: https://askgenieai.github.io/facts-matter/ — confirm 200 after this Pages push. `gh` is authenticated as **askgenieai**.  
+HEAD when last updated: dump view + scam walk (2026-11-28 19:45 CST).  
+Rebuild: `npm run build` (HTML only). Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
 
-Mute on `/carolcorp/` Exhibit Reel narrator: **LIVE** with this Pages push (MUTE mutes + shows UNMUTE; UNMUTE plays + shows MUTE). Shared `js/intro.js` also covers UWM / BMG / McCarthy intros.
+Mute on `/carolcorp/` Exhibit Reel narrator: **LIVE**.  
+Dump view + How the scam works: **local PASS**; Pages TBD this push.
 
 ## Front page
 
@@ -15,7 +16,7 @@ Mute on `/carolcorp/` Exhibit Reel narrator: **LIVE** with this Pages push (MUTE
 | **Live outreach ticker** | **BUILT** (top of `/`) | Detonator clock + next-5 board. Cadence 7h from War Room. Unarmed = **ARMED: STANDBY** (amber), COMPOSING→HOLD→NEXT. Queue = public household names/cities + published agency desks. Sound muted by default. | Fake SENT/DELIVERED while unarmed. Invent emails. Arm Recruiter. |
 | Donate | **LIVE** (buttons) | `/donate/` + homepage `#keep-running` + footer + FYN/fight-back prompts. PayPal forms to `factsmatter.tips@gmail.com`. Thank-you `/donate/thanks/?tier=`. | Invent hosted_button_id. Put donor emails on Pages. Claim 501(c)(3) or that PayPal KYC is done. |
 | Operations | **OPEN** | `/ops/` Hunter panel **ENGINE: Crawl4AI**. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. Recruiter envelopes HOLD until armed. | Fake sent counts. LinkedIn scrape. Voice drops. SENT ✓ while unarmed. Arm Recruiter. |
-| 1 CarolCorp Enterprise | **OPEN** | 2,127 wall listings, 22 shelves, Find Your Name (35), How to Fight Back | Re-upload county / rewrite `wall.json` |
+| 1 CarolCorp Enterprise | **OPEN** | 2,127 wall listings, 22 shelves, **dump view** (654 thumbs, 36 self-deals closet), **How the scam works** (`#scam-walk`, 7 steps + CTA), Find Your Name (35), How to Fight Back | Re-upload county / rewrite `wall.json`. Fake SOS screenshot. Five counties. $655,473.09 as scheme total. |
 | 2 UWM | **OPEN** | `/uwm/` 25 shelves, narrated reel, PDF viewer. **6,788 files / 7.68 GB** in `files/uwm/`. Wall 6,774 listings. | Re-upload. Treat as Coming Soon. |
 | 3 Rocket Mortgage | **LOADING** on home | `/rocket/` stubs + `files/rocket/closing/UWM-second-lien.pdf` | Mix into CarolCorp or UWM |
 | 4 Black Mann & Graham LLP | **OPEN** (new home door) | `/uwm/bmg/` + `/uwm/bmg-national-pattern/` + `/investigators/#state-bar` | Hide inside CarolCorp |

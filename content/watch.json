@@ -1,0 +1,631 @@
+{
+  "updated": "2026-11-28T20:49:13Z",
+  "disclaimer": "Hunter watch of public-record sources. Last Crawl4AI pass packed at rebuild. Scan lines overlay published households, players, and intelligence items. Not legal advice.",
+  "kicker": "WE'RE WATCHING",
+  "home": {
+    "title": "ALL TARGETS — LIVE MONITORING",
+    "subtitle": "CarolCorp · UWM · Rocket Mortgage · Black Mann & Graham LLP · McCarthy Holthus LLP",
+    "monitor_name": "FIVE NAMED TARGETS",
+    "total_sources": 47
+  },
+  "targets": {
+    "carolcorp": {
+      "id": "carolcorp",
+      "href": "carolcorp/",
+      "title": "CAROL L. USSERY — LIVE MONITORING",
+      "subtitle": "8404 Fisher Dr, Frisco TX 75033 — CarolCorp LLC — PMG LLC — PMG Fund 1",
+      "monitor_name": "CAROL L. USSERY",
+      "total_sources": 47,
+      "changes_week": 5,
+      "sources": [
+        {
+          "id": "pmg",
+          "label": "privatemortgagegroup.com",
+          "verb": "WATCHING",
+          "note": "5 changes detected",
+          "dot": "red",
+          "pulse": true,
+          "kind": "alert",
+          "hunt": "pmg_site"
+        },
+        {
+          "id": "nmls",
+          "label": "NMLS License #244917",
+          "verb": "WATCHING",
+          "note": "last check from Hunt",
+          "dot": "green",
+          "pulse": true,
+          "kind": "watch",
+          "hunt": "nmls"
+        },
+        {
+          "id": "sos-carolcorp",
+          "label": "Texas SOS: CarolCorp LLC",
+          "verb": "WATCHING",
+          "note": "entity status active",
+          "dot": "green",
+          "pulse": true,
+          "kind": "watch"
+        },
+        {
+          "id": "sos-fund1",
+          "label": "Texas SOS: PMG Fund 1 LLC",
+          "verb": "WATCHING",
+          "note": "no filing found",
+          "dot": "yellow",
+          "kind": "pending"
+        },
+        {
+          "id": "sos-fund2",
+          "label": "Texas SOS: PMG Fund 2 LLC",
+          "verb": "WATCHING",
+          "note": "no filing found",
+          "dot": "yellow",
+          "kind": "pending"
+        },
+        {
+          "id": "sos-jennington",
+          "label": "Texas SOS: Jennington Group",
+          "verb": "WATCHING",
+          "dot": "green",
+          "pulse": true,
+          "kind": "watch"
+        },
+        {
+          "id": "sos-goldcoast",
+          "label": "Texas SOS: Gold Coast Equity LLC",
+          "verb": "WATCHING",
+          "dot": "green",
+          "pulse": true,
+          "kind": "watch"
+        },
+        {
+          "id": "clerk-dallas",
+          "label": "Dallas County Clerk",
+          "verb": "SCANNING",
+          "note": "new instruments daily",
+          "dot": "green",
+          "kind": "scan",
+          "hunt": "county_clerks"
+        },
+        {
+          "id": "clerk-denton",
+          "label": "Denton County Clerk",
+          "verb": "SCANNING",
+          "dot": "green",
+          "kind": "scan",
+          "hunt": "county_clerks"
+        },
+        {
+          "id": "clerk-collin",
+          "label": "Collin County Clerk",
+          "verb": "SCANNING",
+          "dot": "green",
+          "kind": "scan",
+          "hunt": "county_clerks"
+        },
+        {
+          "id": "clerk-tarrant",
+          "label": "Tarrant County Clerk",
+          "verb": "SCANNING",
+          "dot": "green",
+          "kind": "scan",
+          "hunt": "county_clerks"
+        },
+        {
+          "id": "clerk-rockwall",
+          "label": "Rockwall County Clerk",
+          "verb": "SCANNING",
+          "dot": "green",
+          "kind": "scan",
+          "hunt": "county_clerks"
+        },
+        {
+          "id": "pacer-ndtx",
+          "label": "PACER NDTX",
+          "verb": "MONITORING",
+          "note": "active cases",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "sayre",
+          "label": "Amy Sayre Notary Commission",
+          "verb": "WATCHING",
+          "dot": "green",
+          "pulse": true,
+          "kind": "watch"
+        },
+        {
+          "id": "shasteen",
+          "label": "Shastain NMLS Record",
+          "verb": "WATCHING",
+          "note": "Michael Shasteen NMLS 1098861",
+          "dot": "green",
+          "pulse": true,
+          "kind": "watch"
+        },
+        {
+          "id": "sn",
+          "label": "SN Servicing Corp",
+          "verb": "MONITORING",
+          "note": "$900K breach flagged",
+          "dot": "red",
+          "pulse": true,
+          "kind": "alert"
+        },
+        {
+          "id": "wayback",
+          "label": "Wayback Machine",
+          "verb": "ARCHIVING",
+          "note": "every version saved",
+          "dot": "green",
+          "kind": "watch",
+          "hunt": "pmg_site"
+        },
+        {
+          "id": "news-carolcorp",
+          "label": "Google News: \"CarolCorp\"",
+          "verb": "SCANNING",
+          "note": "0 new articles",
+          "dot": "green",
+          "kind": "scan",
+          "hunt": "news"
+        }
+      ],
+      "feed": [
+        {
+          "kind": "alert",
+          "text": "CHANGE DETECTED — privatemortgagegroup.com modified — HTTPS handshake failed"
+        },
+        {
+          "kind": "scan",
+          "text": "SCANNING — Dallas County clerk, 2809 Cantura Dr"
+        },
+        {
+          "kind": "scan",
+          "text": "SCANNING — CFPB database, matching Krystyna Alexander"
+        },
+        {
+          "kind": "alert",
+          "text": "CHANGE DETECTED — SN Servicing Corp data breach $900K"
+        },
+        {
+          "kind": "watch",
+          "text": "ARCHIVING — Wayback snapshot 20240224235721 of privatemortgagegroup.com"
+        }
+      ]
+    },
+    "uwm": {
+      "id": "uwm",
+      "href": "uwm/",
+      "title": "UNITED WHOLESALE MORTGAGE — LIVE MONITORING",
+      "subtitle": "585 S. Boulevard E, Pontiac MI 48341 — UWM Holdings Corp (NYSE: UWMC)",
+      "monitor_name": "UNITED WHOLESALE MORTGAGE LLC",
+      "total_sources": 28,
+      "changes_week": 2,
+      "stock": {
+        "symbol": "UWMC",
+        "last": 1.18,
+        "as_of": "2026-11-27",
+        "source": "NYSE last close",
+        "peak": 14.38,
+        "peak_label": "ATH Dec 28 2020",
+        "peak_52w": 6.15,
+        "pct_from_peak": -91.8,
+        "pct_from_52w": -80.8
+      },
+      "sources": [
+        {
+          "id": "uwm-site",
+          "label": "uwm.com",
+          "verb": "WATCHING",
+          "dot": "green",
+          "pulse": true,
+          "kind": "watch"
+        },
+        {
+          "id": "uwm-ir",
+          "label": "UWM Investor Relations",
+          "verb": "WATCHING",
+          "note": "earnings, 10-K, 8-K",
+          "dot": "green",
+          "pulse": true,
+          "kind": "watch"
+        },
+        {
+          "id": "edgar-pj8",
+          "label": "SEC EDGAR: GSMBS 2021-PJ8",
+          "verb": "MONITORING",
+          "note": "EX-33 certifications",
+          "dot": "green",
+          "kind": "watch",
+          "hunt": "sec_edgar"
+        },
+        {
+          "id": "edgar-schneider",
+          "label": "SEC EDGAR: David Schneider",
+          "verb": "MONITORING",
+          "note": "SOX certifications",
+          "dot": "green",
+          "kind": "watch",
+          "hunt": "sec_edgar"
+        },
+        {
+          "id": "nyse-uwmc",
+          "label": "NYSE: UWMC Stock Price",
+          "verb": "TRACKING",
+          "note": "last close packed at rebuild",
+          "dot": "red",
+          "pulse": true,
+          "kind": "alert"
+        },
+        {
+          "id": "occ",
+          "label": "OCC Enforcement Actions",
+          "verb": "MONITORING",
+          "note": "EA-2021-043 terminated",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "cenlar",
+          "label": "Cenlar FSB",
+          "verb": "MONITORING",
+          "note": "subservicer",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "pacer-all",
+          "label": "PACER: All federal courts",
+          "verb": "SCANNING",
+          "note": "UWM cases nationwide",
+          "dot": "green",
+          "kind": "scan"
+        },
+        {
+          "id": "cfpb-uwm",
+          "label": "CFPB Complaints: UWM",
+          "verb": "SCANNING",
+          "note": "2,535 as United Shore Financial Services, LLC",
+          "dot": "yellow",
+          "kind": "scan",
+          "hunt": "cfpb"
+        },
+        {
+          "id": "mh-counsel",
+          "label": "McCarthy Holthus LLP",
+          "verb": "MONITORING",
+          "note": "foreclosure counsel",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "mers",
+          "label": "MERS Registry",
+          "verb": "MONITORING",
+          "note": "investor code changes",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "shellpoint",
+          "label": "Shellpoint/NewRez",
+          "verb": "MONITORING",
+          "note": "servicing transfer",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "news-uwm",
+          "label": "Google News: \"United Wholesale\"",
+          "verb": "SCANNING",
+          "dot": "green",
+          "kind": "scan",
+          "hunt": "news"
+        },
+        {
+          "id": "trade-press",
+          "label": "HousingWire / National Mortgage News",
+          "verb": "SCANNING",
+          "dot": "green",
+          "kind": "scan",
+          "hunt": "industry_news"
+        }
+      ],
+      "feed": [
+        {
+          "kind": "alert",
+          "text": "TRACKING — UWMC last close $1.18 — down 91.8% from peak"
+        },
+        {
+          "kind": "scan",
+          "text": "SCANNING — CFPB database, United Shore Financial Services, LLC — 2,535 complaints"
+        },
+        {
+          "kind": "watch",
+          "text": "MONITORING — SEC EDGAR GSMBS 2021-PJ8 EX-33 certifications"
+        },
+        {
+          "kind": "scan",
+          "text": "SCANNING — PACER, United Wholesale Mortgage cases nationwide"
+        }
+      ]
+    },
+    "rocket": {
+      "id": "rocket",
+      "href": "rocket/",
+      "title": "ROCKET MORTGAGE — LIVE MONITORING",
+      "subtitle": "1050 Woodward Ave, Detroit MI 48226 — Rocket Companies (NYSE: RKT)",
+      "monitor_name": "ROCKET MORTGAGE LLC",
+      "total_sources": 16,
+      "changes_week": 4,
+      "stock": {
+        "symbol": "RKT",
+        "last": 15.06,
+        "as_of": "2026-11-27",
+        "source": "NYSE last close",
+        "peak": 24.36,
+        "peak_label": "52-week high",
+        "pct_from_peak": -38.2
+      },
+      "sources": [
+        {
+          "id": "rocket-site",
+          "label": "rocketmortgage.com",
+          "verb": "WATCHING",
+          "dot": "green",
+          "pulse": true,
+          "kind": "watch"
+        },
+        {
+          "id": "rocket-edgar",
+          "label": "SEC EDGAR: Securitized trusts",
+          "verb": "MONITORING",
+          "note": "ghost stamp evidence",
+          "dot": "green",
+          "kind": "watch",
+          "hunt": "sec_edgar"
+        },
+        {
+          "id": "rocket-pacer",
+          "label": "PACER: All federal courts",
+          "verb": "SCANNING",
+          "note": "Rocket cases",
+          "dot": "green",
+          "kind": "scan"
+        },
+        {
+          "id": "rocket-cfpb",
+          "label": "CFPB Complaints: Rocket",
+          "verb": "SCANNING",
+          "note": "10,100 as Rocket Mortgage, LLC",
+          "dot": "yellow",
+          "kind": "scan",
+          "hunt": "cfpb"
+        },
+        {
+          "id": "nyse-rkt",
+          "label": "NYSE: RKT Stock Price",
+          "verb": "TRACKING",
+          "note": "last close packed at rebuild",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "news-rocket",
+          "label": "Google News: \"Rocket Mortgage\"",
+          "verb": "SCANNING",
+          "dot": "green",
+          "kind": "scan",
+          "hunt": "news"
+        },
+        {
+          "id": "class-actions",
+          "label": "Class action filings",
+          "verb": "MONITORING",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "escrow",
+          "label": "Escrow analysis patterns",
+          "verb": "ANALYZING",
+          "dot": "green",
+          "kind": "scan"
+        }
+      ],
+      "feed": [
+        {
+          "kind": "alert",
+          "text": "CHANGE DETECTED — Rocket Mortgage pays $6.75M to NYDFS over alleged cybersecurity lapses"
+        },
+        {
+          "kind": "scan",
+          "text": "SCANNING — CFPB complaint database, Rocket Mortgage, LLC — 10,100 complaints"
+        },
+        {
+          "kind": "watch",
+          "text": "TRACKING — RKT last close $15.06 (NYSE 2026-11-27)"
+        },
+        {
+          "kind": "scan",
+          "text": "ANALYZING — escrow analysis patterns on the published second-lien file"
+        }
+      ]
+    },
+    "bmg": {
+      "id": "bmg",
+      "href": "uwm/bmg/",
+      "title": "BLACK MANN & GRAHAM LLP — LIVE MONITORING",
+      "subtitle": "Attorneys at Law — Closing Counsel / Named Trustee / Fee Recipient",
+      "monitor_name": "BLACK MANN & GRAHAM LLP",
+      "total_sources": 12,
+      "changes_week": 0,
+      "status_line": "Zero disciplinary actions on record — until now.",
+      "sources": [
+        {
+          "id": "txbar",
+          "label": "State Bar of Texas",
+          "verb": "WATCHING",
+          "note": "0 disciplinary history",
+          "dot": "yellow",
+          "pulse": true,
+          "kind": "pending"
+        },
+        {
+          "id": "bmg-pacer",
+          "label": "PACER: BMG cases",
+          "verb": "SCANNING",
+          "note": "nationwide",
+          "dot": "green",
+          "kind": "scan"
+        },
+        {
+          "id": "bmg-clerks",
+          "label": "County clerks: BMG as trustee",
+          "verb": "SCANNING",
+          "note": "5 counties",
+          "dot": "green",
+          "kind": "scan",
+          "hunt": "county_clerks"
+        },
+        {
+          "id": "bmg-partners",
+          "label": "Attorney bar status: all partners",
+          "verb": "WATCHING",
+          "dot": "green",
+          "pulse": true,
+          "kind": "watch"
+        },
+        {
+          "id": "bmg-site",
+          "label": "bmglaw.com",
+          "verb": "WATCHING",
+          "dot": "green",
+          "pulse": true,
+          "kind": "watch"
+        },
+        {
+          "id": "news-bmg",
+          "label": "Google News: \"Black Mann Graham\"",
+          "verb": "SCANNING",
+          "dot": "green",
+          "kind": "scan",
+          "hunt": "news"
+        },
+        {
+          "id": "bmg-families",
+          "label": "2,500+ affected families",
+          "verb": "MAPPING",
+          "dot": "green",
+          "kind": "scan"
+        }
+      ],
+      "feed": [
+        {
+          "kind": "alert",
+          "text": "STATUS — Zero disciplinary actions on record — until now"
+        },
+        {
+          "kind": "scan",
+          "text": "SCANNING — county clerks, BMG as named trustee, 5 counties"
+        },
+        {
+          "kind": "watch",
+          "text": "WATCHING — State Bar of Texas, 0 disciplinary history on the public record"
+        },
+        {
+          "kind": "scan",
+          "text": "MAPPING — 2,500+ affected families on the published BMG shelves"
+        }
+      ]
+    },
+    "mccarthy": {
+      "id": "mccarthy",
+      "href": "uwm/mccarthy-holthus/",
+      "title": "McCARTHY HOLTHUS LLP — LIVE MONITORING",
+      "subtitle": "The Foreclosure Mill",
+      "monitor_name": "McCARTHY HOLTHUS LLP",
+      "total_sources": 14,
+      "changes_week": 1,
+      "sources": [
+        {
+          "id": "mh-site",
+          "label": "mccarthyholthus.com",
+          "verb": "WATCHING",
+          "dot": "green",
+          "pulse": true,
+          "kind": "watch"
+        },
+        {
+          "id": "mh-pacer",
+          "label": "PACER: MH cases",
+          "verb": "SCANNING",
+          "note": "nationwide",
+          "dot": "green",
+          "kind": "scan"
+        },
+        {
+          "id": "mh-cfpb",
+          "label": "CFPB Complaints",
+          "verb": "SCANNING",
+          "dot": "green",
+          "kind": "scan",
+          "hunt": "cfpb"
+        },
+        {
+          "id": "mh-bar",
+          "label": "State bar records: all states",
+          "verb": "WATCHING",
+          "dot": "green",
+          "pulse": true,
+          "kind": "watch"
+        },
+        {
+          "id": "mh-sanctions",
+          "label": "Sanctions history",
+          "verb": "DOCUMENTED",
+          "note": "In re Allen $75k",
+          "dot": "red",
+          "pulse": true,
+          "kind": "alert"
+        },
+        {
+          "id": "news-mh",
+          "label": "Google News",
+          "verb": "SCANNING",
+          "dot": "green",
+          "kind": "scan",
+          "hunt": "news"
+        },
+        {
+          "id": "mh-filings",
+          "label": "Active foreclosure filings",
+          "verb": "MONITORING",
+          "dot": "green",
+          "kind": "watch"
+        }
+      ],
+      "feed": [
+        {
+          "kind": "alert",
+          "text": "DOCUMENTED — In re Allen $75,000 sanctions on the published McCarthy Holthus shelf"
+        },
+        {
+          "kind": "scan",
+          "text": "SCANNING — PACER, McCarthy Holthus cases nationwide"
+        },
+        {
+          "kind": "watch",
+          "text": "WATCHING — mccarthyholthus.com"
+        },
+        {
+          "kind": "scan",
+          "text": "MONITORING — active foreclosure filings on the published receipts index"
+        }
+      ]
+    }
+  }
+}

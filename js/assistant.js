@@ -67,6 +67,9 @@
       }, 40);
     }
   }
+  window.FactsMatterAssistantOpen = function () {
+    setOpen(true);
+  };
 
   function typingHtml() {
     return '<p class="fm-assist-cursor">composing<span class="fm-assist-blink">_</span></p>';

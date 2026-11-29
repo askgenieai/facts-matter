@@ -1,0 +1,150 @@
+{
+  "kicker": "CarolCorp",
+  "title": "How the scam works",
+  "lede": "Seven steps. The recorded documents. Scroll or click through.",
+  "steps": [
+    {
+      "id": "purchase",
+      "n": 1,
+      "kicker": "STEP 1",
+      "headline": "THE PURCHASE",
+      "body": "A family buys a home through Private Mortgage Group. The deed of trust names PMG LLC as lender. This face is Dallas 202400221020 — Jose Luis Vallejo-Canar and Yolani Chaver Zavala, 4021 Cedar Creek Drive, Garland, to Private Mortgage Group, LLC.",
+      "docs": [
+        {
+          "src": "img/walk/01-purchase-dot.jpg",
+          "caption": "Dallas 202400221020 — Deed of Trust. Family names and PMG LLC highlighted.",
+          "href": "files/carolcorp/county/Dallas/202400221020_DEED_OF_TRUST.pdf"
+        }
+      ]
+    },
+    {
+      "id": "selfdeal",
+      "n": 2,
+      "kicker": "STEP 2",
+      "headline": "THE SELF-DEAL",
+      "body": "Carol Ussery assigns that deed of trust from PMG LLC to PMG Fund 1. The face names Fund 1 as the company receiving it. The signature page is Carol Ussery for Private Mortgage Group, LLC — the company giving it. Same person. Both sides of the recorded transfer. This one is Dallas 202400223442, the Vallejo file. There are 36 like it.",
+      "docs": [
+        {
+          "src": "img/walk/02-selfdeal-face.jpg",
+          "caption": "Dallas 202400223442 — Assignment face. PMG Fund 1 receives the Vallejo deed of trust.",
+          "href": "files/carolcorp/assignments/Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+        },
+        {
+          "src": "img/walk/02-selfdeal-sign.jpg",
+          "caption": "Same instrument, page 2. Carol Ussery signs for PMG LLC.",
+          "href": "files/carolcorp/assignments/Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+        }
+      ]
+    },
+    {
+      "id": "shell",
+      "n": 3,
+      "kicker": "STEP 3",
+      "headline": "THE SHELL GAME",
+      "body": "PMG Fund 1 takes the paper. The SEC Form D for PMG Fund I, LLC prints $0 sold and 0 investors. Texas Secretary of State entity filings for Fund 1 are not in this archive — that folder is empty. The public filing we have is the Form D.",
+      "docs": [
+        {
+          "src": "img/walk/03-formd-cover.jpg",
+          "caption": "SEC Form D cover — PMG Fund I, LLC. Amount sold $0. Investors 0.",
+          "href": "files/carolcorp/sec/2023-05-08_SEC_PMG_Fund_I_Form_D.pdf"
+        },
+        {
+          "src": "img/walk/03-formd-sold.jpg",
+          "caption": "Form D Item 13 — Total Amount Sold $0 USD.",
+          "href": "files/carolcorp/sec/2023-05-08_SEC_PMG_Fund_I_Form_D.pdf"
+        },
+        {
+          "src": "img/walk/03-sos-archive.jpg",
+          "caption": "Archive status: files/carolcorp/sos/ is empty. Not a SOS screenshot. Search SOSDirect yourself.",
+          "href": "https://www.sos.state.tx.us/corp/sosda/index.shtml"
+        }
+      ]
+    },
+    {
+      "id": "correction",
+      "n": 4,
+      "kicker": "STEP 4",
+      "headline": "THE CORRECTION",
+      "body": "When a defect hits the clerk file, they record a correction. Dallas 202600109521 is a corrective assignment of the first Vallejo transfer. The wall holds 40 recorded corrections and cancellations. The exhibit on that shelf is titled “39 times they tried to fix their own paperwork.”",
+      "docs": [
+        {
+          "src": "img/walk/04-correction.jpg",
+          "caption": "Dallas 202600109521 — Corrective assignment. 39 more like this on the wall.",
+          "href": "files/carolcorp/corrections/Dallas-202600109521-PMG-correction-agreement.pdf"
+        }
+      ],
+      "stamp": "39 MORE LIKE THIS"
+    },
+    {
+      "id": "doublesell",
+      "n": 5,
+      "kicker": "STEP 5",
+      "headline": "THE DOUBLE-SELL",
+      "body": "Some properties are assigned to PMG Fund 1 and to a completely different entity — the same obligation, two directions. Yovana Y Carrillo Fuentes, 1030 Lyle St, Lancaster. Same day, October 28, 2025. Same loan number 250908005. One assignment to First National Bank of America. One assignment to PMG Fund 1.",
+      "docs": [
+        {
+          "src": "img/walk/05-fuentes-fnba.jpg",
+          "caption": "Dallas 202500227453 — PMG to First National Bank of America.",
+          "href": "files/carolcorp/double-selling/Dallas-202500227453-Fuentes-PMG-to-FNBA-same-day-assignment.pdf"
+        },
+        {
+          "src": "img/walk/05-fuentes-fund1.jpg",
+          "caption": "Dallas 202500227485 — PMG to PMG Fund 1. Same day. Same family.",
+          "href": "files/carolcorp/double-selling/Dallas-202500227485-Fuentes-PMG-to-Fund-1-assignment.pdf"
+        }
+      ]
+    },
+    {
+      "id": "foreclosure",
+      "n": 6,
+      "kicker": "STEP 6",
+      "headline": "THE FORECLOSURE",
+      "body": "When a homeowner falls behind, the mill still posts a substitute trustee. Left: the Vallejo self-dealing assignment — Carol Ussery already signed both sides of that chain. Right: Denton 2026-46001, a 2026 appointment of substitute trustee. SN Servicing signs as attorney in fact for U.S. Bank Trust. They try anyway.",
+      "docs": [
+        {
+          "src": "img/walk/06-chain.jpg",
+          "caption": "Dallas 202400223442 — the self-dealing Vallejo assignment.",
+          "href": "files/carolcorp/assignments/Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+        },
+        {
+          "src": "img/walk/06-foreclosure.jpg",
+          "caption": "Denton 2026-46001 page 2 — appointment of substitute trustee.",
+          "href": "files/carolcorp/county/Denton/2026-46001_APPOINTMENT_OF_TRUSTEE_SUBSTITUTE_TRUSTEE.pdf"
+        },
+        {
+          "src": "img/walk/06-foreclosure-sign.jpg",
+          "caption": "Same instrument, page 3. SN Servicing signs as attorney in fact.",
+          "href": "files/carolcorp/county/Denton/2026-46001_APPOINTMENT_OF_TRUSTEE_SUBSTITUTE_TRUSTEE.pdf"
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "n": 7,
+      "kicker": "STEP 7",
+      "headline": "THE SCALE",
+      "body": "This isn’t one property. It’s 35 families. 1,727 instruments across Dallas, Collin, and Denton. Two pipelines. One scheme. The map is the recorded machine.",
+      "docs": [
+        {
+          "src": "img/walk/07-enterprise.jpg",
+          "caption": "The enterprise map — 1,727 instruments, three counties, two pipelines.",
+          "href": "files/carolcorp/players/CarolCorp-crime-ring-map.pdf"
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "n": 8,
+      "kicker": "NOW YOU’VE SEEN IT",
+      "headline": "What do you want to do?",
+      "body": "The documents stay on this page. Pick a door.",
+      "final": true,
+      "ctas": [
+        { "label": "Find your name", "href": "#find-your-name" },
+        { "label": "File a complaint", "href": "#file-complaints" },
+        { "label": "Download the evidence", "href": "#evidence-wall", "dump": "self-dealing" },
+        { "label": "Talk to the AI", "href": "#scam-walk", "ai": true }
+      ]
+    }
+  ]
+}

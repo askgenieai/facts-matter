@@ -20,6 +20,27 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 19:45 CST
+
+### Completed
+- **Evidence dump view** on the CarolCorp wall (`#evidence-wall`). LIST VIEW stays the investigator list (one instrument per line, OPEN). DUMP VIEW is a dark corkboard of first-page (self-deals: signature page) thumbnails, slightly overlapping, red string, hover callouts (instrument / Carol Ussery both sides / grantor→grantee), click opens the in-page PDF viewer.
+- Toggle is LIST VIEW | DUMP VIEW in the wall bar. Selected chip picks the shelf. All + DUMP shows the 36 self-deals. County chips: “COUNTY INDEX — USE LIST VIEW” (no 1,470 thumbs). Counter: “YOU ARE LOOKING AT 36 DOCUMENTS WHERE ONE PERSON SIGNS BOTH SIDES.”
+- 654 thumbs in `img/dump/` (19 shelves). Manifest `data/dump-wall.json`. Generator `scripts/make-dump-and-walk.py` (does not touch `wall.json`).
+- **How the scam works** walkthrough on `/carolcorp/#scam-walk` (after the theater, before Find Your Name). 7 story steps + final CTA. Honest copy: Form D $0 / 0 investors; SOS folder empty (archive card, not a fake SOS screenshot); 35 families; 1,727 instruments; Dallas / Collin / Denton. No $655,473.09 as a 35-family total. STEP 4 stamp “39 MORE LIKE THIS.” Final buttons: Find your name, File a complaint, Download the evidence (opens dump of 36 self-deals), Talk to the AI (opens the widget).
+- Playwright @ `http://127.0.0.1:8765/carolcorp/`: 36 dump tiles, hover callout, PDF overlay, county message, double-selling 7 + pair strings, list restore (22 groups), walk steps 1–7 + final, mobile dump board shows Carol Ussery on the signature page.
+
+### Pages
+- Push this commit to `main`. Confirm https://askgenieai.github.io/facts-matter/carolcorp/ returns 200 and dump thumbs + walk stills load before calling it live.
+
+### Do not
+- Rebuild `wall.json` / run `load-wall.py`.
+- Commit `.github/workflows/mirrors.yml`.
+- Arm Recruiter / live-send.
+- Fake a Texas SOS screenshot. Say PMG Fund 1 “exists only on these documents.” Call it 5 counties. Use $655,473.09 as a scheme total (that figure is the Church Rd payoff labeled on the map).
+- Publish HOMEOWNER_TARGET_LIST.
+
+---
+
 ## Session: 2026-11-28 19:26 CST
 
 ### Completed

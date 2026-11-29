@@ -23,6 +23,18 @@ try {
 } catch {
   wall = { groups: [], missing: [] };
 }
+let scamWalk = { steps: [] };
+try {
+  scamWalk = readJson("content/scam-walk.json");
+} catch {
+  scamWalk = { steps: [] };
+}
+let watchSpec = { targets: {}, home: {} };
+try {
+  watchSpec = readJson("content/watch.json");
+} catch {
+  watchSpec = { targets: {}, home: {} };
+}
 let uwmWall = { groups: [] };
 try {
   uwmWall = readJson("content/uwm-wall.json");
@@ -273,9 +285,28 @@ const WALL_CHIPS = {
   "county-denton": "Denton index"
 };
 
+function dumpStageHtml() {
+  if (!fs.existsSync(path.join(ROOT, "js/dump.js"))) return "";
+  return `<div class="dump-stage" data-dump-stage hidden>
+    <p class="dump-count"></p>
+    <p class="dump-note"></p>
+    <div class="dump-board-wrap">
+      <svg class="dump-strings" aria-hidden="true"></svg>
+      <div class="dump-board"></div>
+    </div>
+  </div>`;
+}
+
 function wallHtml(root) {
   const groups = wall.groups || [];
+  const dumpToggle = fs.existsSync(path.join(ROOT, "js/dump.js"))
+    ? `<div class="wall-view-toggle" role="group" aria-label="Wall view">
+      <button type="button" class="chip view-chip is-on" data-wall-view="list">List view</button>
+      <button type="button" class="chip view-chip" data-wall-view="dump">Dump view</button>
+    </div>`
+    : "";
   const filters = `<div class="wall-bar">
+    ${dumpToggle}
     <div class="wall-filters" role="toolbar" aria-label="Filter the wall">
       <button type="button" class="chip is-on" data-wall="all">All <span class="n">${groups.reduce((n, g) => n + g.items.length, 0)}</span></button>
       ${groups
@@ -301,7 +332,66 @@ function wallHtml(root) {
   const missing = (wall.missing || []).length
     ? `<section class="panel"><h2>Not in this backup</h2><ul>${(wall.missing || []).map((m) => `<li>${esc(m)}</li>`).join("")}</ul></section>`
     : "";
-  return filters + body + missing;
+  return filters + dumpStageHtml() + body + missing;
+}
+
+function scamWalkHtml(root) {
+  if (!fs.existsSync(path.join(ROOT, "js/walk.js"))) return "";
+  const steps = scamWalk.steps || [];
+  if (!steps.length) return "";
+  const panels = steps
+    .map((s, idx) => {
+      const final = s.final;
+      const docs = (s.docs || [])
+        .map((d) => {
+          const href = /^https?:/i.test(d.href || "") ? d.href : publicFileHref(root, d.href);
+          const kind = viewerKind(href);
+          const img = `${root}${d.src}`;
+          const open = href
+            ? `<a class="sw-open" href="${esc(href)}"${kind ? ` data-viewer="${kind}"` : ' target="_blank" rel="noopener"'}>Open the document</a>`
+            : "";
+          return `<figure class="sw-doc">
+            <a href="${esc(href || img)}"${kind ? ` data-viewer="${kind}"` : ""}><img src="${esc(img)}" alt="${esc(d.caption || "")}" loading="${idx === 0 ? "eager" : "lazy"}"></a>
+            <figcaption>${esc(d.caption || "")} ${open}</figcaption>
+          </figure>`;
+        })
+        .join("");
+      const stamp = s.stamp ? `<p class="sw-stamp">${esc(s.stamp)}</p>` : "";
+      const ctas = (s.ctas || [])
+        .map((c) => {
+          const href = /^#/.test(c.href) || /^https?:/i.test(c.href) ? c.href : root + c.href;
+          const dump = c.dump ? ` data-sw-dump="${esc(c.dump)}"` : "";
+          const ai = c.ai ? ` data-sw-ai="1"` : "";
+          return `<a class="btn" href="${esc(href)}"${dump}${ai}>${esc(c.label)}</a>`;
+        })
+        .join("");
+      return `<article class="sw-step${idx === 0 ? " is-on" : ""}" data-step="${s.n}"${final ? " data-sw-final" : ""}${idx ? " hidden" : ""}>
+        <p class="sw-kicker">${esc(s.kicker || "")}</p>
+        <h2>${esc(s.headline || "")}</h2>
+        <p class="sw-body">${esc(s.body || "")}</p>
+        ${stamp}
+        <div class="sw-docs sw-docs-${Math.min((s.docs || []).length, 3)}">${docs}</div>
+        ${ctas ? `<p class="sw-ctas">${ctas}</p>` : ""}
+      </article>`;
+    })
+    .join("");
+  return `<section class="scam-walk" id="scam-walk" data-scam-walk>
+    <div class="scam-walk-inner">
+    <div class="sw-progress">
+      <p class="sw-progress-label">STEP 1 OF 7</p>
+      <div class="sw-bar" aria-hidden="true"><span class="sw-bar-fill"></span></div>
+    </div>
+    <p class="kicker">${esc(scamWalk.kicker || "CarolCorp")}</p>
+    <h2 class="sw-title">${esc(scamWalk.title || "How the scam works")}</h2>
+    <p class="lede-inline">${esc(scamWalk.lede || "")}</p>
+    <div class="sw-track">${panels}</div>
+    <p class="sw-nav">
+      <button type="button" class="btn ghost" data-sw-prev>Back</button>
+      <button type="button" class="btn" data-sw-next>Next</button>
+    </p>
+    <p class="sw-hint">Scroll, click Next, or use the arrow keys.</p>
+    </div>
+  </section>`;
 }
 
 function shareUrlFor(id) {
@@ -820,7 +910,7 @@ function disclaimerFooter(root, current) {
   </footer>`;
 }
 
-function layout({ root, title, description, current, crumb, body, extraHead, extraScript }) {
+function layout({ root, title, description, current, crumb, body, extraHead, extraScript, lead = "" }) {
   const nav = site.nav
     .map((n) => {
       if (n.locked) return `<span class="nav-locked">${esc(n.label)}</span>`;
@@ -857,7 +947,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
     </nav>
   </header>
   <main id="main">
-${banner}    <div class="wrap">
+${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
       ${crumb || ""}
       ${body}
     </div>
@@ -867,7 +957,7 @@ ${banner}    <div class="wrap">
   <script src="${esc(root)}js/site.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js"></script>
-  <script src="${esc(root)}js/assistant.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/dump.js"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -2282,7 +2372,7 @@ function redirectPage(file, root, title, dest, mapHashToH) {
 
 const pages = [];
 
-function add(file, root, title, current, crumbs, body, description) {
+function add(file, root, title, current, crumbs, body, description, lead) {
   pages.push({
     file,
     html: layout({
@@ -2291,9 +2381,149 @@ function add(file, root, title, current, crumbs, body, description) {
       description,
       current,
       crumb: crumb(root, crumbs),
-      body
+      body,
+      lead: lead || ""
     })
   });
+}
+
+function watchTreeHtml(target) {
+  const sources = (target && target.sources) || [];
+  return sources
+    .map((s, i) => {
+      const last = i === sources.length - 1;
+      const branch = last ? "└──" : "├──";
+      const dot = s.dot || (s.kind === "alert" ? "red" : s.kind === "pending" ? "yellow" : "green");
+      const pulse = s.pulse ? " is-pulse" : "";
+      const kind = s.kind || "watch";
+      const note = s.note ? ` — ${s.note}` : "";
+      return `<li class="fm-watch-row is-${esc(kind)}" data-watch-src="${esc(s.id)}" data-watch-label="${esc(s.label)}">
+        <span class="fm-watch-branch">${branch}</span>
+        <span class="fm-watch-dot is-${esc(dot)}${pulse}" aria-hidden="true"></span>
+        <span class="fm-watch-label">${esc(s.label)}</span>
+        <span class="fm-watch-verb" data-watch-verb>${esc(s.verb)}${esc(note)}</span>
+      </li>`;
+    })
+    .join("");
+}
+
+function watchFeedHtml(lines) {
+  const items = (lines || []).slice(0, 6);
+  if (!items.length) return "";
+  return items
+    .map((f) => {
+      const kind = f.kind || "scan";
+      return `<li class="fm-watch-line is-${esc(kind)}"><span class="fm-watch-ts">LIVE</span><span class="fm-watch-msg">${esc(f.text)}</span></li>`;
+    })
+    .join("");
+}
+
+function watchStockHtml(stock) {
+  if (!stock || !stock.symbol) return "";
+  const pct = Number(stock.pct_from_peak);
+  const down = isFinite(pct) && pct < 0;
+  const pctAbs = isFinite(pct) ? `${Math.abs(pct).toFixed(1)}%` : "";
+  const peak = stock.peak != null ? ` · peak $${Number(stock.peak).toFixed(2)} ${stock.peak_label || ""}` : "";
+  return `<p class="fm-watch-stock" data-watch-stock>
+    <span class="fm-watch-sym">${esc(stock.symbol)}</span>
+    <span class="fm-watch-px">$${Number(stock.last).toFixed(2)}</span>
+    <span class="fm-watch-chg">${down ? "▼" : "▲"} ${esc(pctAbs)} FROM PEAK</span>
+    <small>Last close ${esc(stock.as_of || "")}${esc(peak)}${stock.source ? ` · ${esc(stock.source)}` : ""}. Live quote when the exchange feed answers; otherwise last close.</small>
+  </p>`;
+}
+
+function watchPanelHtml(id, root) {
+  const combined = id === "all";
+  const t = combined ? watchSpec.home || {} : (watchSpec.targets || {})[id];
+  if (!t) return "";
+  const title = t.title || "LIVE MONITORING";
+  const sub = t.subtitle || "";
+  const name = t.monitor_name || title;
+  let tree = "";
+  let stock = "";
+  let status = "";
+  let chips = "";
+  let feedLines = t.feed || [];
+  if (combined) {
+    const targets = ["carolcorp", "uwm", "rocket", "bmg", "mccarthy"]
+      .map((k) => (watchSpec.targets || {})[k])
+      .filter(Boolean);
+    chips = `<p class="fm-watch-chips">${targets
+      .map(
+        (x) =>
+          `<a class="fm-watch-chip" href="${esc(root + (x.href || ""))}">${esc(x.monitor_name)}</a>`
+      )
+      .join("")}</p>`;
+    feedLines = targets.flatMap((x) => (x.feed || []).slice(0, 2));
+    tree = "";
+  } else {
+    tree = `<ul class="fm-watch-tree" data-watch-tree>${watchTreeHtml(t)}</ul>`;
+    stock = watchStockHtml(t.stock);
+    status = t.status_line ? `<p class="fm-watch-status" data-watch-status>${esc(t.status_line)}</p>` : "";
+  }
+  const total = combined
+    ? Object.values(watchSpec.targets || {}).reduce((n, x) => n + ((x.sources || []).length), 0)
+    : t.total_sources || (t.sources || []).length;
+  const changes = combined
+    ? Object.values(watchSpec.targets || {}).reduce((n, x) => n + Number(x.changes_week || 0), 0)
+    : Number(t.changes_week || 0);
+  return `<section class="fm-watch${combined ? " is-home" : ""}" data-watch="${esc(id)}" aria-label="Live monitoring">
+    <div class="fm-watch-scan" aria-hidden="true"></div>
+    <div class="fm-watch-inner">
+      <p class="fm-watch-kicker">WE'RE WATCHING</p>
+      <h2 class="fm-watch-title">${esc(title)}</h2>
+      <p class="fm-watch-sub">${esc(sub)}</p>
+      <p class="fm-watch-target">MONITORING TARGET: <strong>${esc(name)}</strong></p>
+      ${chips}
+      ${tree}
+      ${stock}
+      ${status}
+      <p class="fm-watch-totals">TOTAL SOURCES: <span data-watch-total>${esc(String(total))}</span> | LAST FULL SCAN: <span data-watch-last>Hunt pass</span> | CHANGES THIS WEEK: <span data-watch-changes>${esc(String(changes))}</span></p>
+      <p class="fm-watch-feed-label">LIVE FEED</p>
+      <ol class="fm-watch-feed" data-watch-feed aria-live="polite">${watchFeedHtml(feedLines)}</ol>
+      <p class="fm-watch-note">${esc(watchSpec.disclaimer || "Hunter watch of public-record sources. Not legal advice.")}</p>
+    </div>
+  </section>`;
+}
+
+function writeWatchData() {
+  const spec = JSON.parse(JSON.stringify(watchSpec));
+  let hunt = {};
+  try {
+    hunt = readJson("content/colony/hunt-state.json");
+  } catch {
+    hunt = {};
+  }
+  let feed = { items: [] };
+  try {
+    feed = readJson("content/intelligence/feed.json");
+  } catch {
+    feed = { items: [] };
+  }
+  const streetOf = (address) => String(address || "").split(",")[0].trim();
+  spec.hunt = {
+    updated: hunt.updated || spec.updated,
+    last: hunt.last || {},
+    hashes: hunt.hashes || {}
+  };
+  spec.intel = (feed.items || []).slice(0, 40).map((it) => ({
+    at: it.at || "",
+    title: it.title || "",
+    query: it.query || "",
+    kind: it.kind || "",
+    source: it.source || ""
+  }));
+  spec.households = (homeownerList.people || []).map((p) => ({
+    name: (p.names || [])[0] || p.id,
+    street: streetOf(p.address),
+    city: p.city || "",
+    county: p.county || ""
+  }));
+  spec.players = (players.people || []).map((p) => p.name).filter(Boolean);
+  spec.packed_at = new Date().toISOString();
+  const dir = path.join(ROOT, "data");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "watch.json"), JSON.stringify(spec));
 }
 
 // Home
@@ -2304,6 +2534,7 @@ pages.push({
     title: "Public evidence archive",
     current: "",
     body: `${tickerHtml()}
+    ${watchPanelHtml("all", "./")}
     ${pageHeader("Public evidence archive", "FACTS MATTER", "A live operation. Recorded instruments, court filings, and corporate records, organized by door. The clock is running.")}
     <section class="badge" aria-label="Public-record notice">
       <p>${esc(site.badge)}</p>
@@ -2441,8 +2672,9 @@ add(
   "carolcorp",
   [{ label: "CarolCorp Enterprise" }],
   `${pageHeader("01", "CarolCorp Enterprise", "Open the door. Find your name inside the recorded paper. Your folder is the instruments on your property. The wall below is the whole operation. Then fight back.")}
-  <p class="section-jump"><a href="#find-your-name">Find your name</a> · <a href="#evidence-wall">Evidence wall</a> · <a href="#fight-back">How to fight back</a></p>
+  <p class="section-jump">${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="#find-your-name">Find your name</a> · <a href="#evidence-wall">Evidence wall</a> · <a href="#fight-back">How to fight back</a></p>
   ${theaterHtml("carolcorp", "carolcorp", "../")}
+  ${scamWalkHtml("../")}
   <section class="find-block" id="find-your-name">
     <h2>Find your name</h2>
     <p class="lede-inline">${esc(homeownerList.note || "Search by homeowner name or street. Each result is a folder of the clerk-pulled instruments on that property — the same PDFs as the wall below.")} Copy the link on a result and send it. That URL opens this household’s folder with no search again.</p>
@@ -2455,7 +2687,8 @@ add(
     ${wallHtml("../")}
   </section>
   ${fightBackHtml("../")}`,
-  "CarolCorp evidence wall, Find Your Name, and How to Fight Back."
+  "CarolCorp evidence wall, Find Your Name, and How to Fight Back.",
+  watchPanelHtml("carolcorp", "../")
 );
 
 add(
@@ -2668,7 +2901,8 @@ add(
     <p class="lede-inline">Each shelf is a folder from the Dallas evidence tree. Open a door or filter the wall. Open a file to read it on this page.</p>
     ${uwmWallHtml("../")}
   </section>`,
-  "United Wholesale Mortgage evidence hub."
+  "United Wholesale Mortgage evidence hub.",
+  watchPanelHtml("uwm", "../")
 );
 
 for (const g of uwmWall.groups || []) {
@@ -2691,7 +2925,8 @@ for (const g of uwmWall.groups || []) {
       <p class="lede-inline">${n} file${n === 1 ? "" : "s"}</p>
       ${uwmShelfBody(g, "../../")}
     </section>`,
-    g.title
+    g.title,
+    introId ? watchPanelHtml(introId, "../../") : ""
   );
 }
 
@@ -2718,7 +2953,8 @@ add(
   `${pageHeader("03", "Rocket Mortgage", "Second-lien file. Structure is up. Do not mix this instrument with the CarolCorp chain or the UWM first-lien file.")}
   ${doorGrid(ROCKET_DOORS, "")}
   ${placeholderFolder("../", "rocket/", "Files in this door")}`,
-  "Rocket Mortgage evidence hub."
+  "Rocket Mortgage evidence hub.",
+  watchPanelHtml("rocket", "../")
 );
 
 for (const d of ROCKET_DOORS) {
@@ -3276,11 +3512,12 @@ copyData("outreach", ["state.json", "log.json"]);
 copyData("war-room", ["state.json", "log.json"]);
 copyData("intelligence", ["feed.json"]);
 copyData("challenges", ["log.json"]);
-copyData("colony", ["public.json", "agents.json", "households-public.json", "budget-rules.json", "hunt-targets.json"]);
+copyData("colony", ["public.json", "agents.json", "households-public.json", "budget-rules.json", "hunt-targets.json", "hunt-state.json"]);
 writeLegalContext();
 writeAssistantKb();
 writeOpsSeed();
 writeTickerData();
+writeWatchData();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");
 fs.writeFileSync(

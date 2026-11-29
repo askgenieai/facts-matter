@@ -3003,3 +3003,289 @@ html:has([data-ops-floor="full"]) .site-footer-legal {
   .donate-card { min-height: 0; }
 }
 
+/* Evidence dump view + scam walkthrough */
+.wall-view-toggle {
+  display: flex;
+  gap: 0.35rem;
+  margin: 0 0 0.7rem;
+}
+.view-chip.is-on {
+  background: var(--alert, #c00);
+  border-color: var(--alert, #c00);
+  color: #fff;
+}
+
+.dump-stage {
+  position: relative;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  margin-bottom: 2rem;
+  padding: 1.2rem 1.2rem 2.2rem;
+  background:
+    radial-gradient(ellipse at top, rgba(80, 20, 20, 0.35), transparent 55%),
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.015) 0 1px, transparent 1px 7px),
+    #0a0706;
+  min-height: 72vh;
+  overflow: visible;
+}
+#evidence-wall.dump-on .wall-group { display: none; }
+.dump-count {
+  font-family: var(--mono, ui-monospace, monospace);
+  font-size: clamp(0.95rem, 2.4vw, 1.35rem);
+  letter-spacing: 0.08em;
+  color: #ffd24a;
+  text-align: center;
+  margin: 0.2rem 0 0.4rem;
+}
+.dump-note {
+  text-align: center;
+  color: #cbb;
+  font-size: 0.88rem;
+  max-width: 46rem;
+  margin: 0 auto 1rem;
+}
+.dump-board-wrap {
+  position: relative;
+  min-height: 58vh;
+}
+.dump-strings {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  pointer-events: none;
+  z-index: 2;
+}
+.dump-strings path {
+  fill: none;
+  stroke: #e11;
+  stroke-width: 1.6;
+  opacity: 0.55;
+}
+.dump-board {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 0.15rem;
+  padding: 1.4rem 0.6rem 2rem;
+  align-items: start;
+}
+.dump-hub {
+  grid-column: 1 / -1;
+  justify-self: center;
+  z-index: 4;
+  margin: 0 0 0.4rem;
+}
+.dump-hub span {
+  display: inline-block;
+  background: #b10;
+  color: #fff;
+  font-family: var(--mono, ui-monospace, monospace);
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+  padding: 0.45rem 0.8rem;
+  transform: rotate(-2deg);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+}
+.dump-tile {
+  position: relative;
+  display: block;
+  margin: -16px -10px;
+  transform: rotate(var(--rot, 0deg));
+  background: #1a1410;
+  border: 3px solid #e8d7b0;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.55);
+  z-index: 3;
+  text-decoration: none;
+  color: inherit;
+}
+.dump-tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  background: #111;
+}
+.dump-pin {
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  margin-left: -6px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #ff6b6b, #a00);
+  box-shadow: 0 2px 0 #400;
+}
+.dump-callout {
+  display: none;
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  background: rgba(12, 8, 6, 0.92);
+  color: #ffe9a6;
+  padding: 0.4rem 0.45rem;
+  font-size: 0.68rem;
+  line-height: 1.25;
+}
+.dump-callout strong { display: block; color: #fff; font-size: 0.72rem; }
+.dump-callout em { display: block; font-style: normal; color: #ffd24a; }
+.dump-tile:hover,
+.dump-tile:focus-visible {
+  z-index: 40;
+  transform: rotate(0deg) scale(1.55);
+  border-color: #ff3b3b;
+  outline: none;
+}
+.dump-tile:hover .dump-callout,
+.dump-tile:focus-visible .dump-callout { display: block; }
+@media (prefers-reduced-motion: reduce) {
+  .dump-tile,
+  .dump-tile:hover,
+  .dump-tile:focus-visible { transform: none; }
+  .dump-strings { display: none; }
+}
+
+.scam-walk {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  margin-bottom: 2.4rem;
+  padding: 1.4rem 1.2rem 2.2rem;
+  background: #08090b;
+  color: #d8f0d8;
+}
+.scam-walk-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.sw-hint {
+  font-size: 0.78rem;
+  color: #7a8a7a;
+  margin: 0.55rem 0 0;
+}
+.scam-walk .sw-title {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  letter-spacing: 0.04em;
+  margin: 0 0 0.4rem;
+}
+.sw-progress {
+  position: sticky;
+  top: 3.4rem;
+  z-index: 21;
+  background: rgba(8, 9, 11, 0.92);
+  padding: 0.4rem 0 0.7rem;
+}
+.sw-progress-label {
+  font-family: var(--mono, ui-monospace, monospace);
+  letter-spacing: 0.16em;
+  font-size: 0.78rem;
+  color: #ffd24a;
+  margin: 0 0 0.35rem;
+}
+.sw-bar {
+  height: 4px;
+  background: #1c3a24;
+}
+.sw-bar-fill {
+  display: block;
+  height: 100%;
+  width: 14%;
+  background: #ff3b3b;
+}
+.sw-kicker {
+  letter-spacing: 0.2em;
+  font-size: 0.72rem;
+  color: #ff3b3b;
+  margin: 0.8rem 0 0.3rem;
+}
+.sw-step {
+  min-height: 70vh;
+}
+.sw-step[data-sw-final] {
+  min-height: 0;
+}
+.sw-step.is-on {
+  animation: sw-in 0.45s ease;
+}
+@keyframes sw-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sw-step.is-on { animation: none; }
+}
+.sw-step h2 {
+  font-size: clamp(1.6rem, 4vw, 2.8rem);
+  margin: 0 0 0.6rem;
+  letter-spacing: 0.03em;
+}
+.sw-body {
+  max-width: 46rem;
+  font-size: 1.05rem;
+  line-height: 1.45;
+  margin: 0 0 1rem;
+}
+.sw-stamp {
+  display: inline-block;
+  background: #b10;
+  color: #fff;
+  font-family: var(--mono, ui-monospace, monospace);
+  letter-spacing: 0.12em;
+  padding: 0.4rem 0.7rem;
+  margin: 0 0 1rem;
+}
+.sw-docs {
+  display: grid;
+  gap: 0.8rem;
+  margin: 0 0 1.2rem;
+}
+.sw-docs-1 { grid-template-columns: 1fr; }
+.sw-docs-2 { grid-template-columns: 1fr 1fr; }
+.sw-docs-3 { grid-template-columns: 1fr 1fr 1fr; }
+.sw-doc {
+  margin: 0;
+  background: #111;
+  border: 1px solid #2a2a2a;
+}
+.sw-doc img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 72vh;
+  object-fit: contain;
+  background: #000;
+}
+.sw-doc figcaption {
+  padding: 0.55rem 0.7rem 0.7rem;
+  font-size: 0.82rem;
+  color: #bbb;
+}
+.sw-open {
+  display: inline-block;
+  margin-left: 0.4rem;
+  color: #7cff9a;
+}
+.sw-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.sw-nav {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.4rem 0 0;
+}
+@media (max-width: 800px) {
+  .sw-docs-2,
+  .sw-docs-3 { grid-template-columns: 1fr; }
+  .dump-board { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+  .dump-tile:hover,
+  .dump-tile:focus-visible { transform: rotate(0deg) scale(1.25); }
+}
+

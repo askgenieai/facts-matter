@@ -134,7 +134,7 @@
   var wallQ = document.getElementById("wall-q");
   function applyWall() {
     if (!groups.length) return;
-    var on = document.querySelector(".chip.is-on");
+    var on = document.querySelector(".chip.is-on[data-wall]");
     var gid = on ? on.getAttribute("data-wall") : "all";
     var q = ((wallQ && wallQ.value) || "").trim().toLowerCase();
     groups.forEach(function (g) {
