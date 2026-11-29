@@ -20,6 +20,18 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-29 ~02:15 CST
+
+### Completed
+- Dead Cloudflare temporary Worker `facts-matter-track.dear-pasta.workers.dev` is gone (claim expired). Wrangler is not logged in. Vercel MCP cannot create a collector project (403). Did not use `--temporary`. Did not git-link the archive. Did not touch HomeGenie tunnels.
+- Replacement visitor counter: GitHub Pages beacon POSTs pageview JSON to an ntfy.sh topic (`content/site.json` `track_url`). Path is stripped of query strings. Heartbeats are off on ntfy. `tonight_watch.py` polls the topic, keeps a private vid/sid cache, and writes counts-only samples to `traffic-log.json`.
+- Unique visitors = unique `vid`s. INCOMING TRAFFIC still hidden until unique_last_hour > 10. Frisco geo-IP desk is dark until a real Worker/Vercel function exists.
+
+### Do not
+- Fake visitor counts. Put IPs, phones, household query strings, or the Frisco watch topic on Pages. Redeploy another 60-minute Cloudflare preview. Auto-pay Quo A2P $19.50.
+
+---
+
 ## Session: 2026-11-29 ~02:00 CST
 
 ### Completed

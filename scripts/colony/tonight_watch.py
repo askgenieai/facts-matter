@@ -36,11 +36,14 @@ from find_contacts import normalize_phone, public_row, summarize  # noqa: E402
 from recruit import operator_numbers, quo_headers, quo_ready  # noqa: E402
 
 TRACK_CONFIG = Path.home() / "WAR_ROOM" / "FACTS_MATTER_SECURITY" / "track" / "config.json"
-WORKER = "https://facts-matter-track.dear-pasta.workers.dev"
+HITS_CACHE = TRACK_CONFIG.parent / "hits-cache.json"
+WORKER_FALLBACK = "https://facts-matter-track.dear-pasta.workers.dev"
 OUTREACH_LOG = WAR_ROOM_COLONY / "outreach-log.json"
 TRAFFIC_LOG = COLONY / "traffic-log.json"
 SPIKE_VISITORS = 10
 HOUR_MS = 60 * 60 * 1000
+LIVE_MS = 120 * 1000
+NTFY_SINCE = "48h"
 
 
 def last4(phone: str) -> str:
@@ -136,6 +139,214 @@ def tally_outreach(data: dict, households: list[dict]) -> dict:
     }
 
 
+def empty_sample() -> dict:
+    return {
+        "at": iso(),
+        "live": 0,
+        "today_pageviews": 0,
+        "unique_visitors": 0,
+        "unique_last_hour": 0,
+        "pageviews_last_hour": 0,
+        "ok": False,
+    }
+
+
+def worker_base(cfg: dict) -> str:
+    url = str(cfg.get("worker_url") or cfg.get("track_url") or WORKER_FALLBACK).strip()
+    return url.rstrip("/")
+
+
+def ntfy_topic_url(cfg: dict) -> str:
+    url = worker_base(cfg)
+    for suffix in ("/json", "/hit", "/admin", "/api"):
+        if url.endswith(suffix):
+            url = url[: -len(suffix)]
+    return url.rstrip("/")
+
+
+def http_text(url: str, headers: dict, timeout: int = 30) -> tuple[int, str, str]:
+    req = urllib.request.Request(url, headers=headers, method="GET")
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.status, resp.read().decode("utf-8", "replace"), ""
+    except urllib.error.HTTPError as exc:
+        body = ""
+        try:
+            body = exc.read().decode("utf-8", "replace")[:240]
+        except Exception:
+            body = ""
+        return exc.code, "", body or str(exc.code)
+    except (urllib.error.URLError, TimeoutError, OSError) as exc:
+        return 0, "", str(exc)[:160]
+
+
+def parse_ntfy_body(raw: str) -> list[dict]:
+    text = (raw or "").strip()
+    if not text:
+        return []
+    if text.startswith("["):
+        try:
+            data = json.loads(text)
+        except json.JSONDecodeError:
+            return []
+        return [row for row in data if isinstance(row, dict)]
+    rows: list[dict] = []
+    for line in text.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            row = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(row, dict):
+            rows.append(row)
+    return rows
+
+
+def load_hits_cache() -> dict:
+    data = load_json(HITS_CACHE, {"updated": None, "hits": [], "seen_ids": []})
+    data.setdefault("hits", [])
+    data.setdefault("seen_ids", [])
+    return data
+
+
+def save_hits_cache(data: dict) -> None:
+    data["updated"] = iso()
+    hits = list(data.get("hits") or [])
+    if len(hits) > 2500:
+        hits = hits[-2500:]
+    seen = [str(x) for x in (data.get("seen_ids") or []) if x]
+    if len(seen) > 4000:
+        seen = seen[-4000:]
+    data["hits"] = hits
+    data["seen_ids"] = seen
+    save_json(HITS_CACHE, data)
+
+
+def cache_hit_from_ntfy(row: dict) -> dict | None:
+    if str(row.get("event") or "") != "message":
+        return None
+    nid = str(row.get("id") or "").strip()
+    raw_msg = row.get("message")
+    payload: dict = {}
+    if isinstance(raw_msg, dict):
+        payload = raw_msg
+    else:
+        try:
+            parsed = json.loads(str(raw_msg or ""))
+            if isinstance(parsed, dict):
+                payload = parsed
+        except json.JSONDecodeError:
+            return None
+    event = str(payload.get("event") or "pageview").strip() or "pageview"
+    if event in ("probe",):
+        return None
+    vid = str(payload.get("vid") or "").strip()
+    sid = str(payload.get("sid") or "").strip()
+    path = str(payload.get("path") or "").split("?")[0].strip()[:400]
+    t = payload.get("t")
+    try:
+        t = int(t)
+    except (TypeError, ValueError):
+        t = int(row.get("time") or 0) * 1000
+    if t < 10_000_000_000:
+        t = t * 1000
+    if t <= 0:
+        return None
+    return {
+        "id": nid,
+        "t": t,
+        "event": event,
+        "vid": vid,
+        "sid": sid,
+        "path": path,
+    }
+
+
+def sample_from_hits(hits: list[dict], now_ms: int) -> dict:
+    sample = empty_sample()
+    cutoff = now_ms - HOUR_MS
+    live_cut = now_ms - LIVE_MS
+    today_start = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
+    today_ms = int(today_start.timestamp() * 1000)
+    hour_ids: set[str] = set()
+    all_ids: set[str] = set()
+    live_ids: set[str] = set()
+    pageviews_hour = 0
+    today = 0
+    for hit in hits:
+        if not isinstance(hit, dict):
+            continue
+        try:
+            t = int(hit.get("t") or 0)
+        except (TypeError, ValueError):
+            continue
+        event = str(hit.get("event") or "pageview")
+        vid = str(hit.get("vid") or "").strip()
+        sid = str(hit.get("sid") or "").strip()
+        key = vid or sid
+        if key:
+            all_ids.add(key)
+        if t >= live_cut and key:
+            live_ids.add(key)
+        if event == "pageview" and t >= today_ms:
+            today += 1
+        if t < cutoff:
+            continue
+        if event == "pageview":
+            pageviews_hour += 1
+        if key:
+            hour_ids.add(key)
+    sample.update(
+        {
+            "ok": True,
+            "live": len(live_ids),
+            "today_pageviews": today,
+            "unique_visitors": len(all_ids),
+            "unique_last_hour": len(hour_ids),
+            "pageviews_last_hour": pageviews_hour,
+        }
+    )
+    return sample
+
+
+def ntfy_sample(cfg: dict) -> dict:
+    sample = empty_sample()
+    topic_url = ntfy_topic_url(cfg)
+    if "ntfy.sh" not in topic_url:
+        sample["error"] = "no-ntfy-topic"
+        return sample
+    status, raw, err = http_text(
+        f"{topic_url}/json?poll=1&since={NTFY_SINCE}",
+        {"Accept": "application/x-ndjson, application/json", "User-Agent": UA},
+        timeout=30,
+    )
+    if status != 200:
+        sample["error"] = f"http-{status}" if status else "unreachable"
+        if err and "http-" not in sample["error"]:
+            sample["error"] = "unreachable"
+        return sample
+    cache = load_hits_cache()
+    seen = {str(x) for x in (cache.get("seen_ids") or []) if x}
+    hits = [h for h in (cache.get("hits") or []) if isinstance(h, dict)]
+    for row in parse_ntfy_body(raw):
+        rec = cache_hit_from_ntfy(row)
+        if rec is None:
+            continue
+        nid = rec.get("id") or ""
+        if nid and nid in seen:
+            continue
+        if nid:
+            seen.add(nid)
+        hits.append({k: rec[k] for k in ("t", "event", "vid", "sid", "path")})
+    cache["hits"] = hits
+    cache["seen_ids"] = list(seen)
+    save_hits_cache(cache)
+    now_ms = int(datetime.now(timezone.utc).timestamp() * 1000)
+    return sample_from_hits(hits, now_ms)
+
+
 def http_json(url: str, headers: dict, timeout: int = 30) -> tuple[int, dict | list | None, str]:
     req = urllib.request.Request(url, headers=headers, method="GET")
     try:
@@ -156,23 +367,15 @@ def http_json(url: str, headers: dict, timeout: int = 30) -> tuple[int, dict | l
         return 0, None, str(exc)[:160]
 
 
-def cloudflare_sample() -> dict:
-    cfg = load_json(TRACK_CONFIG, {})
+def cloudflare_sample(cfg: dict) -> dict:
     token = str(cfg.get("admin_token") or os.environ.get("FACTS_MATTER_TRACK_TOKEN") or "").strip()
-    sample = {
-        "at": iso(),
-        "live": 0,
-        "today_pageviews": 0,
-        "unique_visitors": 0,
-        "unique_last_hour": 0,
-        "pageviews_last_hour": 0,
-        "ok": False,
-    }
+    sample = empty_sample()
     if not token:
         sample["error"] = "no-admin-token"
         return sample
+    base = worker_base(cfg)
     status, data, err = http_json(
-        f"{WORKER}/api?format=json",
+        f"{base}/api?format=json",
         {
             "Accept": "application/json",
             "x-admin-token": token,
@@ -185,39 +388,20 @@ def cloudflare_sample() -> dict:
             sample["error"] = "unreachable"
         return sample
     now_ms = int(data.get("now") or datetime.now(timezone.utc).timestamp() * 1000)
-    cutoff = now_ms - HOUR_MS
-    hits = data.get("hits") or []
-    hour_ids: set[str] = set()
-    pageviews_hour = 0
-    for hit in hits:
-        if not isinstance(hit, dict):
-            continue
-        t = hit.get("t") or 0
-        try:
-            t = int(t)
-        except (TypeError, ValueError):
-            continue
-        if t < cutoff:
-            continue
-        event = str(hit.get("event") or "pageview")
-        if event == "pageview":
-            pageviews_hour += 1
-        vid = str(hit.get("vid") or "").strip()
-        sid = str(hit.get("sid") or "").strip()
-        key = vid or sid or f"anon-{len(hour_ids)}"
-        if key:
-            hour_ids.add(key)
-    sample.update(
-        {
-            "ok": True,
-            "live": int(data.get("liveCount") or 0),
-            "today_pageviews": int(data.get("today") or 0),
-            "unique_visitors": int(data.get("uniqueIps") or 0),
-            "unique_last_hour": len(hour_ids),
-            "pageviews_last_hour": pageviews_hour,
-        }
-    )
-    return sample
+    hits = [h for h in (data.get("hits") or []) if isinstance(h, dict)]
+    computed = sample_from_hits(hits, now_ms)
+    computed["live"] = int(data.get("liveCount") or computed["live"])
+    computed["today_pageviews"] = int(data.get("today") or computed["today_pageviews"])
+    computed["unique_visitors"] = int(data.get("uniqueIps") or computed["unique_visitors"])
+    return computed
+
+
+def visitor_sample() -> dict:
+    cfg = load_json(TRACK_CONFIG, {})
+    url = worker_base(cfg)
+    if "ntfy.sh" in url:
+        return ntfy_sample(cfg)
+    return cloudflare_sample(cfg)
 
 
 def load_traffic() -> dict:
@@ -510,7 +694,7 @@ def main() -> int:
     outreach = load_outreach()
     private = load_households_private()
     households = list(private.get("households") or [])
-    sample = cloudflare_sample()
+    sample = visitor_sample()
     traffic = append_traffic(sample)
     inbound = pull_inbound(households, outreach)
     households = list(load_households_private().get("households") or households)

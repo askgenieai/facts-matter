@@ -332,8 +332,9 @@
   }
 
   (function track() {
-    var url = document.documentElement.getAttribute("data-track-url") || "https://facts-matter-track.dear-pasta.workers.dev/hit";
+    var url = document.documentElement.getAttribute("data-track-url") || "https://ntfy.sh/fm-hit-jLk2Re7scuWOv8xdmlxXqSuK";
     if (!url) return;
+    var ntfy = url.indexOf("ntfy.sh") !== -1;
     function uuid() {
       if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
       return "fm-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2);
@@ -351,13 +352,18 @@
     }
     var started = Date.now();
     function payload(event) {
+      var path = ntfy
+        ? String(location.pathname || "").slice(0, 400)
+        : (location.pathname + location.search).slice(0, 400);
+      var referrer = String(document.referrer || "");
+      if (ntfy) referrer = referrer.split("?")[0];
       return JSON.stringify({
         event: event,
         vid: vid,
         sid: sid,
-        path: (location.pathname + location.search).slice(0, 400),
-        title: (document.title || "").slice(0, 180),
-        referrer: (document.referrer || "").slice(0, 400),
+        path: path,
+        title: ntfy ? "" : (document.title || "").slice(0, 180),
+        referrer: referrer.slice(0, 400),
         ms: Date.now() - started,
         tz: (Intl.DateTimeFormat && Intl.DateTimeFormat().resolvedOptions().timeZone) || ""
       });
@@ -365,13 +371,18 @@
     function send(event, useBeacon) {
       try {
         var body = payload(event);
-        if (useBeacon && navigator.sendBeacon) {
+        if (useBeacon && navigator.sendBeacon && !ntfy) {
           navigator.sendBeacon(url, new Blob([body], { type: "text/plain" }));
           return;
         }
+        var headers = { "Content-Type": "text/plain" };
+        if (ntfy) {
+          headers.Priority = "min";
+          headers.Title = "fm";
+        }
         fetch(url, {
           method: "POST",
-          headers: { "Content-Type": "text/plain" },
+          headers: headers,
           body: body,
           keepalive: true,
           mode: "cors",
@@ -380,9 +391,11 @@
       } catch (e) {}
     }
     send("pageview", false);
-    setInterval(function () {
-      if (document.visibilityState === "visible") send("heartbeat", false);
-    }, 15000);
+    if (!ntfy) {
+      setInterval(function () {
+        if (document.visibilityState === "visible") send("heartbeat", false);
+      }, 15000);
+    }
     document.addEventListener("visibilitychange", function () {
       if (document.visibilityState === "hidden") send("hide", true);
     });

@@ -3,7 +3,7 @@
 Update this file every session. The next session should be able to act from this page alone.
 
 Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46222118672`). `gh` is authenticated as **askgenieai**.  
-HEAD when last updated: tonight watch overlay (this session) after skip-trace `b8d4d4a`. Recruiter **ARMED and SENDING**. War Room **ACTIVE**.  
+HEAD when last updated: visitor-counter replacement (this session) after tonight watch `72966e7`. Recruiter **ARMED and SENDING**. War Room **ACTIVE**. Visitor ingest **ntfy.sh**.  
 Rebuild: `npm run build` for this job (`npm run rebuild` only when indexing files). Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
 
 **www.privatemortgagegroup.com: ONLINE — MONITORING.** No takedown. Wayback baseline `20261127230230` (Nov 27 23:02:30 UTC). Tonight `20261129021950` (Nov 28 20:19 CST, 7 hours after 13:20 CST package delivery). Homepage text/pages/links unchanged vs Nov 27. Apex `privatemortgagegroup.com` TLS alert 80 is infrastructure, not SITE DOWN. Hunter every 2 hours. Any content change after `2026-11-28T19:20:00Z` is a post-notice modification. Do not display SITE DOWN.
@@ -65,7 +65,7 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 - Named co-owners on the deed: **18**.
 - Physical-mail letters generated locally (print pack on this Mac only, not USPS).
 - Recruiter: **ARMED and SENDING** (`FACTS_MATTER_COLONY_SEND=1` in private `.env` + GitHub secret). Channels: TEXT ACTIVE (Quo 972 218-0138). EMAIL PENDING (SendGrid not wired). VOICE PENDING (Twilio AUTH_TOKEN empty). Telnyx DID last4 5357 exists but 403 code 10039 on unverified dest. Quo A2P campaign Failed — live US SMS still goes out on the Quo DID.
-- Tonight watch: `scripts/colony/tonight_watch.py` every 30 min. Traffic log `content/colony/traffic-log.json` (counts/timestamps only). Quo inbox: 515 conversations, 0 inbound, ENGAGED 0. Cloudflare worker `facts-matter-track.dear-pasta.workers.dev` timed out on first sample — claim the temporary account or the Worker stays dead. Do not flag INCOMING TRAFFIC until unique visitors in an hour go above 10.
+- Tonight watch: `scripts/colony/tonight_watch.py` every 30 min. Traffic log `content/colony/traffic-log.json` (counts/timestamps only). Quo inbox: 515 conversations, 0 inbound, ENGAGED 0. Visitor ingest is ntfy.sh (`content/site.json` `track_url`). Dead Cloudflare preview `facts-matter-track.dear-pasta.workers.dev` is not claimed. Do not flag INCOMING TRAFFIC until unique visitors in an hour go above 10.
 - Private cards: gitignored `content/colony/private-households.json` and `~/WAR_ROOM/FACTS_MATTER_SECURITY/colony/`.
 
 ## Contacts
@@ -74,8 +74,8 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 - Press line in README: `Brad@salisroofing.com`
 - Outreach templates still say `factsmatter.info`; canonical working URL is `https://askgenieai.github.io/facts-matter/`
 - `content/site.json` `visit_webhook` is `""`
-- Visitor beacon: `js/site.js` → `https://facts-matter-track.dear-pasta.workers.dev/hit`
-- Admin desk (token, private): `https://facts-matter-track.dear-pasta.workers.dev/admin` — setup in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SETUP.md`. **Claim the Cloudflare temporary account or the Worker dies in 60 minutes.**
+- Visitor beacon: `js/site.js` + `content/site.json` `track_url` → ntfy.sh pageview ingest (pathname/vid/sid/tz only). Private cache `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/hits-cache.json`.
+- Old admin desk on `facts-matter-track.dear-pasta.workers.dev` is dead. Setup in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SETUP.md`. Frisco geo-IP alerts stay unwired until a real Worker or Vercel function exists.
 - X / Facebook: not created. Copy in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SOCIAL.md`.
 
 ## GitHub access
