@@ -29,7 +29,8 @@ Live: https://askgenieai.github.io/facts-matter/
 - Source: `content/home-chains.json`. Chain sits under `door-main` so name links do not nest inside the door link.
 
 ### Pages
-- Feature commit this session. Live Playwright after Pages.
+- Feature HEAD `db3526b`. Deploy run `46217535766` **green**. Live `https://askgenieai.github.io/facts-matter/`.
+- Live Playwright PASS: 22 CarolCorp names, 12 UWM names, Ussery → entity wall, OCC → `/uwm/regulatory-actions/`, UWM door still opens `/uwm/`.
 
 ### Do not
 - Call Garden Homes an officer. Cite Shastain as the legal name. Swap GSR for ICM on a citation. Print 81.16% or 29,492 UWM pages. Fake SENT.
