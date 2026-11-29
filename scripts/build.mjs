@@ -191,6 +191,12 @@ try {
 } catch {
   headlinesSpec = { lines: [], interval_ms: 6500 };
 }
+let homeChains = { carolcorp: [], uwm: [] };
+try {
+  homeChains = readJson("content/home-chains.json");
+} catch {
+  homeChains = { carolcorp: [], uwm: [] };
+}
 
 function esc(s) {
   return String(s ?? "")
@@ -744,6 +750,39 @@ function fightBackHtml(root) {
   </section>`;
 }
 
+function doorChainRows(key, root) {
+  const byId = Object.fromEntries((entitiesSpec.entities || []).map((e) => [e.id, e]));
+  return (homeChains[key] || []).map((row) => {
+    const ent = row.id ? byId[row.id] : null;
+    let href = "";
+    if (row.href) {
+      href =
+        row.href.startsWith("http") || row.href.startsWith("mailto:") || row.href.startsWith("#")
+          ? row.href
+          : `${root}${row.href}`;
+    } else if (ent) {
+      href = entityHref(ent, root);
+    } else {
+      href = `${root}entities/`;
+    }
+    return { name: row.name, role: row.role, href };
+  });
+}
+
+function doorChainHtml(rows, title) {
+  if (!rows.length) return "";
+  const items = rows
+    .map((row) => {
+      const inner = `<span class="door-chain-name">${esc(row.name)}</span><span class="door-chain-dash"> — </span><span class="door-chain-role">${esc(row.role)}</span>`;
+      return `<li>${row.href ? `<a href="${esc(row.href)}">${inner}</a>` : inner}</li>`;
+    })
+    .join("");
+  return `<div class="door-chain-wrap">
+      <p class="door-chain-kicker">NAMED CHAIN — ${rows.length} NAMES</p>
+      <ul class="door-chain" aria-label="${esc(title)} named chain">${items}</ul>
+    </div>`;
+}
+
 function doorGrid(doors, root) {
   return `<section class="doors" aria-label="Sections">${doors
     .map((d, i) => {
@@ -771,13 +810,15 @@ function doorGrid(doors, root) {
         : "";
       const featured = d.featured ? " featured" : "";
       const target = d.target ? " is-target" : "";
+      const chain = doorChainHtml(d.chain || [], d.title);
+      const chainBlock = chain ? `\n      ${chain}` : "";
       const head = `<span class="door-num">${num}</span>${badge}
       <div><h2>${esc(d.title)}</h2><p>${esc(d.summary)}</p></div>`;
       if (d.locked) {
         return `<article class="door locked${featured}${target}" aria-disabled="true">
       ${head}
       ${stats}
-      ${status}
+      ${status}${chainBlock}
       <span class="soon">${esc(d.soon || "Content loading")}</span>
     </article>`;
       }
@@ -786,7 +827,7 @@ function doorGrid(doors, root) {
       ${head}
       ${stats}
       ${status}
-      </a>
+      </a>${chainBlock}
       ${links}
     </article>`;
     })
@@ -3194,6 +3235,14 @@ function writeHeadlinesData() {
   fs.writeFileSync(path.join(dir, "headlines.json"), JSON.stringify(spec));
 }
 
+function writeHomeChainsData() {
+  const spec = JSON.parse(JSON.stringify(homeChains));
+  spec.packed_at = new Date().toISOString();
+  const dir = path.join(ROOT, "data");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "home-chains.json"), JSON.stringify(spec));
+}
+
 function wallItemCount(w) {
   return (w.groups || []).reduce((n, g) => n + ((g.items || []).length), 0);
 }
@@ -3324,7 +3373,8 @@ function targetDoorsHtml(root) {
             `${s.homeowners} families`,
             `${s.instruments.toLocaleString("en-US")} instruments`,
             `${s.clerks} county clerks`
-          ]
+          ],
+          chain: doorChainRows("carolcorp", root)
         },
         {
           href: "uwm/",
@@ -3338,7 +3388,8 @@ function targetDoorsHtml(root) {
             `${uwmShelves} shelves`,
             `${uwmListings.toLocaleString("en-US")} listings`,
             uwmStock
-          ].filter(Boolean)
+          ].filter(Boolean),
+          chain: doorChainRows("uwm", root)
         },
         {
           href: "rocket/",
@@ -4313,6 +4364,7 @@ writeEscalationData();
 writeSurvivalData();
 writeIncentiveData();
 writeHeadlinesData();
+writeHomeChainsData();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");
 fs.writeFileSync(

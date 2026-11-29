@@ -20,6 +20,22 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 20:48 CST
+
+### Completed
+- Homepage **named chains** under the CarolCorp and UWM doors. Every name spelled out, role labeled, stacked, clickable.
+- CarolCorp: 22 names (user list + ICM as the recorded Church Road face). Garden Homes = subdivision legal description, not an officer. Michael Shasteen is the NMLS name (Shastain as alias). Family Benefit Life Insurance Company. GSR on the map; ICM on the recorded face.
+- UWM: 12 names. MERS spelled out. OCC EA-2021-043 labeled federal probation 2021–2026 **terminated** (AA-ENF-2026-20 on the packed shelf).
+- Source: `content/home-chains.json`. Chain sits under `door-main` so name links do not nest inside the door link.
+
+### Pages
+- Feature commit this session. Live Playwright after Pages.
+
+### Do not
+- Call Garden Homes an officer. Cite Shastain as the legal name. Swap GSR for ICM on a citation. Print 81.16% or 29,492 UWM pages. Fake SENT.
+
+---
+
 ## Session: 2026-11-28 20:35 CST
 
 ### Completed
