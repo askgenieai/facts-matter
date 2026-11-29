@@ -20,6 +20,27 @@ Live: https://askgenieai.github.io/facts-matter/ (HTTP 404 as of 2026-11-28 16:5
 
 ---
 
+## Session: 2026-11-28 19:26 CST
+
+### Completed
+- Fixed MUTE / UNMUTE on the Exhibit Reel narrator (`/carolcorp/` `.theater > .reel-mute`). Click MUTE mutes audio and shows UNMUTE. Click UNMUTE plays audio and shows MUTE. Both directions stick on a second pass.
+- Cause in `js/intro.js`: in-flight `play()` always forced unmute in `ok()`, UNMUTE skipped `play()` when the element was not paused (Chrome muted-autoplay never got a user-gesture play), and a muted-play reject used to `finish()` the intro and hide the button.
+- `js/reel.js` narrated mute now follows `aria-pressed` (UWM shared button). CarolCorp reel is silent loop; narrator mute is intro.js only.
+- Same intro.js also drives UWM / BMG / McCarthy narrator mute.
+- Playwright Chromium on `http://127.0.0.1:8765/carolcorp/`: PASS autoplay allowed and autoplay blocked.
+
+### Pages
+- Intended live: https://askgenieai.github.io/facts-matter/ — **still HTTP 404**. Local only. Do not push until GitHub access is back.
+
+### Do not
+- Rebuild `wall.json` / run `load-wall.py`.
+- Commit `.github/workflows/mirrors.yml`.
+- Arm Recruiter / live-send.
+- Re-auth `gh` from this session without Brad in the browser.
+- Treat GitHub Pages as live.
+
+---
+
 ## Session: 2026-11-28 16:58 CST
 
 ### Completed

@@ -30,6 +30,10 @@
       if (lab) lab.textContent = muted ? "Unmute" : "Mute";
     }
 
+    function uiMuted() {
+      return !btn || btn.getAttribute("aria-pressed") === "true";
+    }
+
     function lineAt(t) {
       var line = cues[0] && cues[0].line ? cues[0].line : "";
       for (var i = 0; i < cues.length; i++) {
@@ -58,6 +62,7 @@
         reel.classList.remove("is-held");
         reel.setAttribute("data-sound", "off");
       }
+      if (btn && (!reel || reel.getAttribute("data-reel") !== "narrated")) btn.hidden = true;
       setMutedUI(true);
       document.dispatchEvent(
         new CustomEvent("factsmatter:intro-ended", { detail: { id: intro.getAttribute("data-intro"), soundOn: false } })
@@ -66,38 +71,49 @@
 
     function onMute() {
       if (finished || !audio) return;
-      if (soundOn) {
+      if (uiMuted()) {
+        soundOn = true;
+        audio.muted = false;
+        setMutedUI(false);
+        playNow(true);
+      } else {
         soundOn = false;
         audio.muted = true;
         setMutedUI(true);
-      } else {
-        soundOn = true;
-        audio.muted = false;
-        if (audio.paused) playNow();
-        else setMutedUI(false);
       }
     }
 
-    function playNow() {
+    function playNow(fromUser) {
       if (!audio || finished || document.hidden) return;
       seeking = true;
       function ok() {
         seeking = false;
-        audio.muted = false;
-        setMutedUI(false);
+        audio.muted = !soundOn;
+        setMutedUI(!soundOn);
       }
       function fallbackMuted() {
         audio.muted = true;
         soundOn = false;
         setMutedUI(true);
         var p2 = audio.play();
-        if (p2 && p2.then) p2.then(function () { seeking = false; }).catch(finish);
-        else seeking = false;
+        if (p2 && p2.then) {
+          p2.then(function () { seeking = false; }).catch(function () {
+            seeking = false;
+            soundOn = false;
+            setMutedUI(true);
+          });
+        } else seeking = false;
       }
       function fail() {
         seeking = false;
-        if (!audio.muted) fallbackMuted();
-        else finish();
+        if (fromUser) {
+          soundOn = false;
+          audio.muted = true;
+          setMutedUI(true);
+          return;
+        }
+        if (soundOn) fallbackMuted();
+        else setMutedUI(true);
       }
       audio.muted = !soundOn;
       var p = audio.play();
@@ -123,7 +139,7 @@
     document.addEventListener("visibilitychange", function () {
       if (finished || !audio) return;
       if (document.hidden) audio.pause();
-      else if (soundOn) playNow();
+      else if (soundOn) playNow(false);
     });
 
     showLine(0);
@@ -137,6 +153,6 @@
       finish();
       return;
     }
-    playNow();
+    playNow(false);
   }
 })();

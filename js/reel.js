@@ -163,6 +163,7 @@
       }
       seeking = true;
       soundOn = true;
+      audio.muted = false;
       show(idx);
       stopSilent();
 
@@ -213,15 +214,18 @@
 
     if (btn) {
       btn.addEventListener("click", function () {
-        if (soundOn && !audio.paused) {
+        var muted = btn.getAttribute("aria-pressed") === "true";
+        if (muted) {
+          soundOn = true;
+          audio.muted = false;
+          stopSilent();
+          playFrom(audio.currentTime || 0, true);
+        } else {
           soundOn = false;
+          audio.muted = true;
           audio.pause();
           setMutedUI(true);
           startSilent();
-        } else {
-          soundOn = true;
-          stopSilent();
-          playFrom(0, true);
         }
       });
     }
