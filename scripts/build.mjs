@@ -1598,7 +1598,7 @@ function tickerHtml() {
     <p class="detonator-current">
       <span data-ticker-label>UP NEXT</span>
       <strong data-ticker-name>${esc(current.name)}</strong>
-      <span data-ticker-meta">${esc(meta)}</span>
+      <span data-ticker-meta>${esc(meta)}</span>
     </p>
     <p class="detonator-next" data-ticker-next>${esc(nextLine)}</p>
     <div class="detonator-board-wrap">

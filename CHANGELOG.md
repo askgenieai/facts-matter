@@ -20,6 +20,27 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 20:35 CST
+
+### Completed
+- **HOMEPAGE WAR-ROOM FRONT DOOR** at `/` (root `index.html`). Dark terminal, eleven sections: header + HOME nav, rotating headlines, detonator ticker, packed stats bar, AI Colony capabilities, escalation ladder, five target doors, combined agent feed, Find Your Name, front-page badge, footer.
+- Site-wide nav: HOME | CAROLCORP | UWM | ROCKET | BMG | McCARTHY HOLTHUS | OPS | INVESTIGATOR | FIGHT BACK | SEARCH. Disclaimer banner on every page. Wordmark **FACTS MATTER**.
+- Ticker: **STANDBY — MAILBOX NOT ARMED**. UP NEXT with name / city-county / EMAIL|TEXT|VOICE. Next-5 board. Clock still runs. Unarmed detonation is HOLD, not SENT/DELIVERED.
+- Packed stats: DOCUMENTS 2,127 · HOMEOWNERS 35 · ENTITIES 47+ · COUNTIES 5 (clerks watching) · INSTRUMENTS 1,727 · CORRECTIONS 40 · AGENCY PACKAGES 9 · AGENTS 6.
+- Capabilities: six agents with packed heartbeats. Recruiter **HOLD** / COMPOSING (EMAIL / TEXT / VOICE) capability. Intelligence MONITORING 47 SOURCES.
+- Five doors clickable. UWM stock **UWMC $1.18 ▼ 91.8%**. Rocket LOADING EVIDENCE (1 closing PDF, CFPB 10,100, RKT $15.06 ▼ 38.2%). BMG 3,838 packed files. McCarthy 88 packed filings.
+- Find Your Name box on `/` posts to `carolcorp/?q=#find-your-name`. Footer: operator, JobGenie AI, public records, not legal advice, `factsmatter.tips@gmail.com`, Donate. No social accounts.
+
+### Pages
+- Feature HEAD `299715a`. Deploy run `46216501586` **green** (~1m8s). Live `https://askgenieai.github.io/facts-matter/`.
+- Follow-up: fix broken `data-ticker-meta"` attribute so UP NEXT city/channel binds. Live Playwright after Pages ships this SHA.
+
+### Do not
+- Fake SENT/DELIVERED while unarmed. Recruiter composing-as-send. Print 81.16% or 29,492 UWM pages.
+- Claim 35 households across five counties (Dallas 33 / Denton 2). Invent social accounts. `load-wall.py`. `mirrors.yml`.
+
+---
+
 ## Session: 2026-11-28 20:19 CST
 
 ### Completed
