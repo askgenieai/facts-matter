@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T15:50:53Z",
-  "last_scan": "2026-11-29T15:50:53Z",
+  "updated": "2026-11-29T20:46:36Z",
+  "last_scan": "2026-11-29T20:46:36Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,53 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 4,
+  "new_findings": 8,
   "items": [
+    {
+      "id": "8801e91ab4bb5d2b",
+      "at": "2026-11-29T20:46:36Z",
+      "title": "How Rocket Mortgage is reimagining the journey home with AI. - Sierra AI Agents",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFTXc1UUNMdV9tbmFlR2xyRm9yd2xrZFk1SHRiVjVnYzhfa1Z2NmFrWjNTVFZzTjlucGRIWG9USndJQXlwbGZFYndDUVdORG5SZW5QTUhn?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Fri, 30 Jan 2026 22:57:01 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "a2fbd5f60d519180",
+      "at": "2026-11-29T20:46:36Z",
+      "title": "Rocket Mortgage and Redfin Become First Homeownership Partners of FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2026 - Formula 1 Las Vegas Grand Prix",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82T2xhZnFoSUR0T3ZjVkg3YWk0RElxQlFvZWpsanVGQWFnbEx5eDRuRzd4ZDdlbXZ4R3V6cG1weXV1SV84OFZWb1F0UkZzb1ZlZkFidHRkNnlHcHFwVVp4b01HaEhSdDVmM1c5cDBKUEZTQQ?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "be7f368893563f02",
+      "at": "2026-11-29T20:46:36Z",
+      "title": "What\u2019s Pennymac\u2019s strategy behind the Cenlar acquisition? - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11aklDR1ByTUphcGFNNEUtSkJ1U3FMSlpneWtCanJGVml4VWVnUmJhY2tiMUZORVF6UHhZbHo1aUVEU1F0WWdVTXBTcmQ0dGRMNUtxVGI1NnlnbTcxQ2F6OWF1eWd3U0FVTWc?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Thu, 12 Feb 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "7890f43ecb63e052",
+      "at": "2026-11-29T20:46:36Z",
+      "title": "PennyMac Acquires Cenlar\u2019s Subservicing Business - themortgagepoint.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcW9SRi1CZjFRNDlBMk4tOVdqZlpncFVFdkdMQXNETmxvWmt6YnAzSlZObl9vU0JiT1VVVVdEUENWaFF5SUZSelFyX1g1c1RnaW13RzBsTkJGNlNTS3B5NmdZWmtaZ1pfMEtfQkEzQnpWSHRVRnZ3VEtvamQxd0N0Q2o2R1lGX1dFT0VGbDN5OHJTdw?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
     {
       "id": "d4f7dfed29d88860",
       "at": "2026-11-29T15:50:53Z",
@@ -425,6 +470,30 @@
       "title": "Wayback snapshot of www.privatemortgagegroup.com at 20250929004344",
       "url": "https://web.archive.org/web/20250929004344/https://privatemortgagegroup.com/",
       "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "7890f43ecb63e052",
+      "title": "PennyMac Acquires Cenlar\u2019s Subservicing Business - themortgagepoint.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcW9SRi1CZjFRNDlBMk4tOVdqZlpncFVFdkdMQXNETmxvWmt6YnAzSlZObl9vU0JiT1VVVVdEUENWaFF5SUZSelFyX1g1c1RnaW13RzBsTkJGNlNTS3B5NmdZWmtaZ1pfMEtfQkEzQnpWSHRVRnZ3VEtvamQxd0N0Q2o2R1lGX1dFT0VGbDN5OHJTdw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "be7f368893563f02",
+      "title": "What\u2019s Pennymac\u2019s strategy behind the Cenlar acquisition? - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11aklDR1ByTUphcGFNNEUtSkJ1U3FMSlpneWtCanJGVml4VWVnUmJhY2tiMUZORVF6UHhZbHo1aUVEU1F0WWdVTXBTcmQ0dGRMNUtxVGI1NnlnbTcxQ2F6OWF1eWd3U0FVTWc?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "a2fbd5f60d519180",
+      "title": "Rocket Mortgage and Redfin Become First Homeownership Partners of FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2026 - Formula 1 Las Vegas Grand Prix",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82T2xhZnFoSUR0T3ZjVkg3YWk0RElxQlFvZWpsanVGQWFnbEx5eDRuRzd4ZDdlbXZ4R3V6cG1weXV1SV84OFZWb1F0UkZzb1ZlZkFidHRkNnlHcHFwVVp4b01HaEhSdDVmM1c5cDBKUEZTQQ?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "8801e91ab4bb5d2b",
+      "title": "How Rocket Mortgage is reimagining the journey home with AI. - Sierra AI Agents",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFTXc1UUNMdV9tbmFlR2xyRm9yd2xrZFk1SHRiVjVnYzhfa1Z2NmFrWjNTVFZzTjlucGRIWG9USndJQXlwbGZFYndDUVdORG5SZW5QTUhn?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
   "note": "Google News hits are kept only when the headline names the entity. Clerk PDFs are staged here and go on the wall by hand.",

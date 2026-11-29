@@ -20,6 +20,19 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-29 ~14:50 CST
+
+### Overnight check
+- Quo: **526 conversations** on the Facts Matter DID. **0 inbound replies. 0 STOP. ENGAGED 0.** Incoming API 2026-03-30 returned 0. 515 household threads match the send log. 10 extra outbound-only threads (not in the 515 log, 0 inbound). Unread 0.
+- Traffic: **6 unique** browsers since ntfy came up (1 operator probe + 5 other sessions). **20 pageviews.** Peak last-hour unique was 2. INCOMING TRAFFIC still off (threshold 10). Frisco/Collin geo-IP is unwired on ntfy (pathname only).
+- Live Pages HTTP 200: `/` `/carolcorp/` `/uwm/` `/uwm/bmg/` `/rocket/` `/ops/` `/investigators/` `/entities/`. `html.command-center` + `command.css` on all eight. Homepage/ops bake **515 / 31 of 35 / ARMED and SENDING / War Room ACTIVE**.
+- Hunter PMG: **www ONLINE**, S3 Last-Modified still **17 Nov 2026 06:39:48 GMT**, **no content change**, apex TLS alert 80 unchanged. Wayback `20261129153000`. NMLS Consumer Access is CAPTCHA-walled. Texas Comptroller/SOS landing is a search form (no new filing text on the landing page). Google News: no CarolCorp / PMG / Carol Louise Ussery story overnight. Hunter news hits were Rocket/Cenlar industry RSS, not Carol.
+
+### Do not
+- Fake ENGAGED or STOP. Invent Frisco geo from ntfy. Display SITE DOWN for privatemortgagegroup.com. Auto-pay Quo A2P $19.50.
+
+---
+
 ## Session: 2026-11-29 ~02:15 CST
 
 ### Completed

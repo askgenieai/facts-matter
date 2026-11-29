@@ -1,15 +1,17 @@
 {
-  "updated": "2026-11-29T19:30:57Z",
+  "updated": "2026-11-29T20:46:51Z",
   "hunter": {
-    "last_scan": "2026-11-28T20:49:13Z",
-    "scans_logged": 3,
-    "leads_found_week": 45,
-    "research_leads": 45,
-    "contactable_leads": 0,
+    "last_scan": "2026-11-29T20:46:51Z",
+    "scans_logged": 4,
+    "leads_found_week": 49,
+    "research_leads": 49,
+    "contactable_leads": 300,
     "sources": {
-      "county_clerks": 0,
-      "pmg_site": 1,
-      "sec_edgar": 0
+      "news": 4,
+      "pmg_site": 0,
+      "pmg_domain": 0,
+      "nmls": 0,
+      "texas_sos": 0
     },
     "engine": "Crawl4AI",
     "backup": "TinyFish",
@@ -77,6 +79,35 @@
     }
   },
   "scans": [
+    {
+      "at": "2026-11-29T20:46:51Z",
+      "hits": 4,
+      "research": 4,
+      "contactable": 0,
+      "engine": "Crawl4AI",
+      "sources": {
+        "news": 4,
+        "pmg_site": 0,
+        "pmg_domain": 0,
+        "nmls": 0,
+        "texas_sos": 0
+      },
+      "notes": {
+        "news": "ok",
+        "pmg_site": "engine urllib; ONLINE www; apex TLS infra (not a takedown); wayback 20261129153000; no content change",
+        "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=0; baseline stored",
+        "nmls": "engine Crawl4AI; no 244917 text",
+        "texas_sos": "engine Crawl4AI; landing page loaded; name search is a form",
+        "tinyfish": "backup idle \u2014 set TINYFISH_API_KEY (free at agent.tinyfish.ai)"
+      },
+      "ran": [
+        "news",
+        "pmg_site",
+        "pmg_domain",
+        "nmls",
+        "texas_sos"
+      ]
+    },
     {
       "at": "2026-11-28T20:49:13Z",
       "hits": 1,
@@ -240,10 +271,10 @@
   },
   "traffic": {
     "incoming": false,
-    "last_check": "2026-11-29T19:30:45Z",
-    "unique_visitors": 5,
-    "unique_last_hour": 0,
-    "live": 0,
-    "today_pageviews": 17
+    "last_check": "2026-11-29T20:46:26Z",
+    "unique_visitors": 6,
+    "unique_last_hour": 1,
+    "live": 1,
+    "today_pageviews": 20
   }
 }

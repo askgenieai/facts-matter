@@ -3,10 +3,10 @@
 Update this file every session. The next session should be able to act from this page alone.
 
 Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46222118672`). `gh` is authenticated as **askgenieai**.  
-HEAD when last updated: visitor-counter replacement (this session) after tonight watch `72966e7`. Recruiter **ARMED and SENDING**. War Room **ACTIVE**. Visitor ingest **ntfy.sh**.  
+HEAD when last updated: overnight outreach/site/Carol check (this session). Recruiter **ARMED and SENDING**. War Room **ACTIVE**. Visitor ingest **ntfy.sh**. Unique browsers **6**. ENGAGED **0**. PMG **ONLINE — MONITORING**.  
 Rebuild: `npm run build` for this job (`npm run rebuild` only when indexing files). Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
 
-**www.privatemortgagegroup.com: ONLINE — MONITORING.** No takedown. Wayback baseline `20261127230230` (Nov 27 23:02:30 UTC). Tonight `20261129021950` (Nov 28 20:19 CST, 7 hours after 13:20 CST package delivery). Homepage text/pages/links unchanged vs Nov 27. Apex `privatemortgagegroup.com` TLS alert 80 is infrastructure, not SITE DOWN. Hunter every 2 hours. Any content change after `2026-11-28T19:20:00Z` is a post-notice modification. Do not display SITE DOWN.
+**www.privatemortgagegroup.com: ONLINE — MONITORING.** No takedown. Wayback baseline `20261127230230`. Post-delivery `20261129021950`. Hunter recapture `20261129153000` (Nov 29 09:30 CST). Homepage text/pages/links unchanged vs Nov 27. S3 Last-Modified still 17 Nov 2026 06:39:48 GMT. Apex TLS alert 80 is infrastructure, not SITE DOWN. Any content change after `2026-11-28T19:20:00Z` is a post-notice modification. Do not display SITE DOWN.
 
 Mute on `/carolcorp/` Exhibit Reel narrator: **LIVE**.  
 Dump view + How the scam works: **LIVE** on `/carolcorp/` (Playwright vs Pages 2026-11-28 19:51 GMT: 36 tiles, 7 walk steps + CTA). DUMP VIEW scrolls the corkboard; first 48 thumbs eager-load.  
@@ -65,7 +65,7 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 - Named co-owners on the deed: **18**.
 - Physical-mail letters generated locally (print pack on this Mac only, not USPS).
 - Recruiter: **ARMED and SENDING** (`FACTS_MATTER_COLONY_SEND=1` in private `.env` + GitHub secret). Channels: TEXT ACTIVE (Quo 972 218-0138). EMAIL PENDING (SendGrid not wired). VOICE PENDING (Twilio AUTH_TOKEN empty). Telnyx DID last4 5357 exists but 403 code 10039 on unverified dest. Quo A2P campaign Failed — live US SMS still goes out on the Quo DID.
-- Tonight watch: `scripts/colony/tonight_watch.py` every 30 min. Traffic log `content/colony/traffic-log.json` (counts/timestamps only). Quo inbox: 515 conversations, 0 inbound, ENGAGED 0. Visitor ingest is ntfy.sh (`content/site.json` `track_url`). Dead Cloudflare preview `facts-matter-track.dear-pasta.workers.dev` is not claimed. Do not flag INCOMING TRAFFIC until unique visitors in an hour go above 10.
+- Tonight watch: `scripts/colony/tonight_watch.py` every 30 min. Traffic log `content/colony/traffic-log.json` (counts/timestamps only). Quo inbox: **526 conversations, 0 inbound, 0 STOP, ENGAGED 0**. Unique browsers **6** / pageviews **20**. Visitor ingest is ntfy.sh (`content/site.json` `track_url`). Dead Cloudflare preview `facts-matter-track.dear-pasta.workers.dev` is not claimed. Do not flag INCOMING TRAFFIC until unique visitors in an hour go above 10. Frisco geo-IP is unwired. PMG www still ONLINE, no post-notice content change (S3 Last-Modified 17 Nov 2026).
 - Private cards: gitignored `content/colony/private-households.json` and `~/WAR_ROOM/FACTS_MATTER_SECURITY/colony/`.
 
 ## Contacts
