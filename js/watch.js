@@ -56,9 +56,32 @@
     var t = (data && data.targets) || {};
     return ["carolcorp", "uwm", "rocket", "bmg", "mccarthy"]
       .map(function (id) {
-        return t[id];
+        var row = t[id];
+        if (!row) return null;
+        if (!row.id) row.id = id;
+        return row;
       })
       .filter(Boolean);
+  }
+
+  function squadTag(target) {
+    var id = (target && target.id) || "";
+    var map = {
+      carolcorp: { squad: "CAROLCORP", agent: "HUNTER" },
+      uwm: { squad: "UWM", agent: "INTELLIGENCE" },
+      rocket: { squad: "ROCKET", agent: "RECRUITER" },
+      bmg: { squad: "BMG", agent: "HUNTER" },
+      mccarthy: { squad: "McCARTHY HOLTHUS", agent: "INTELLIGENCE" }
+    };
+    return map[id] || { squad: (target && target.monitor_name) || "SQUAD", agent: "HUNTER" };
+  }
+
+  function prefixSquad(target, text) {
+    if (targetId !== "all" || !target) return text;
+    var s = squadTag(target);
+    var line = String(text || "");
+    if (line.indexOf(s.squad + " ") === 0) return line;
+    return s.squad + " " + s.agent + " " + line;
   }
 
   function pick(arr, n) {
@@ -269,11 +292,11 @@
       allTargets().forEach(function (t) {
         names.push(t.monitor_name);
         (t.sources || []).forEach(function (s) {
-          sources.push({ target: t.monitor_name, src: s });
+          sources.push({ target: t.monitor_name, id: t.id, row: t, src: s });
         });
         (t.feed || []).forEach(function (f) {
           intel = intel.concat([
-            { title: f.text, kind: f.kind, query: t.monitor_name }
+            { title: f.text, kind: f.kind, query: t.monitor_name, row: t }
           ]);
         });
       });
@@ -289,32 +312,34 @@
       var title = it.title || it.query || "finding";
       var q = it.query ? it.query + " — " : "";
       if (/POST-NOTICE/i.test(title)) {
-        return { kind: "alert", text: title };
+        return { kind: "alert", text: prefixSquad(it.row, title) };
       }
       if (it.kind === "alert" || /CHANGE DETECTED|breach|plunges|sanctions/i.test(title)) {
-        return { kind: "alert", text: "CHANGE DETECTED — " + q + title };
+        return { kind: "alert", text: prefixSquad(it.row, "CHANGE DETECTED — " + q + title) };
       }
       if (it.kind === "watch" || it.kind === "note" || /ONLINE|MONITORING|INFRASTRUCTURE|ARCHIVING|Wayback snapshot/i.test(title)) {
-        return {
-          kind: "watch",
-          text: /^(MONITORING|ARCHIVING|INFRASTRUCTURE|ONLINE)\b/i.test(title) ? title : "MONITORING — " + title
-        };
+        var watchText = /^(MONITORING|ARCHIVING|INFRASTRUCTURE|ONLINE)\b/i.test(title) ? title : "MONITORING — " + title;
+        return { kind: "watch", text: prefixSquad(it.row, watchText) };
       }
-      return { kind: "scan", text: "SCANNING — " + q + title };
+      return { kind: "scan", text: prefixSquad(it.row, "SCANNING — " + q + title) };
     }
 
     if (rng() > 0.4 && homes.length) {
       var h = pick(homes, (rng() * 77) | 0);
       var county = h.county || "Dallas";
+      var homeLine = "scanning " + county + " County clerk, " + (h.street || h.name || "published household");
       return {
         kind: "scan",
-        text: "SCANNING — " + county + " County clerk, " + (h.street || h.name || "published household")
+        text: targetId === "all" ? "CAROLCORP HUNTER " + homeLine : "SCANNING — " + county + " County clerk, " + (h.street || h.name || "published household")
       };
     }
 
     if (rng() > 0.72 && people.length) {
       var p = pick(people, (rng() * 51) | 0);
-      return { kind: "scan", text: "SCANNING — CFPB database, matching " + p };
+      return {
+        kind: "scan",
+        text: targetId === "all" ? "BMG HUNTER scanning CFPB database, matching " + p : "SCANNING — CFPB database, matching " + p
+      };
     }
 
     var row = pick(sources, (rng() * 61) | 0);
@@ -323,12 +348,19 @@
       var tag = targetId === "all" && row.target ? row.target + " · " : "";
       var note = s.note ? " — " + s.note : "";
       if (s.kind === "alert") {
-        return { kind: "alert", text: "CHANGE DETECTED — " + tag + s.label + note };
+        return { kind: "alert", text: prefixSquad(row.row, "CHANGE DETECTED — " + tag + s.label + note) };
       }
-      return { kind: s.kind === "pending" ? "hold" : "scan", text: s.verb + " — " + tag + s.label + note };
+      var verb = (s.verb || "SCANNING").toLowerCase();
+      return {
+        kind: s.kind === "pending" ? "hold" : "scan",
+        text: prefixSquad(row.row, verb + " " + s.label + note)
+      };
     }
 
-    return { kind: "watch", text: "WATCHING — " + (pick(names, feedSeq) || "named target") };
+    return {
+      kind: "watch",
+      text: prefixSquad(allTargets()[feedSeq % 5], "WATCHING — " + (pick(names, feedSeq) || "named target"))
+    };
   }
 
   function tick() {
@@ -344,7 +376,7 @@
     if (targetId === "all") {
       allTargets().forEach(function (t) {
         (t.feed || []).slice(0, 2).forEach(function (f) {
-          seeds.push(f);
+          seeds.push({ kind: f.kind, text: prefixSquad(t, f.text) });
         });
       });
     } else {

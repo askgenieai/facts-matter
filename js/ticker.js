@@ -86,6 +86,15 @@
     return String(kind || "letter").toUpperCase();
   }
 
+  function channelOf(item) {
+    if (item && item.channel) return String(item.channel).toUpperCase();
+    var k = String((item && item.kind) || "").toLowerCase();
+    if (k === "letter") return "EMAIL";
+    if (k === "text" || k === "sms") return "TEXT";
+    if (k === "voice" || k === "call") return "VOICE";
+    return "EMAIL";
+  }
+
   function currentItem() {
     return state.queue[0] || { name: "STANDBY", city: "", kind: "letter" };
   }
@@ -128,7 +137,7 @@
   function setArmedUI() {
     rootEl.setAttribute("data-armed", state.armed ? "true" : "false");
     if (armedEl) {
-      armedEl.textContent = state.armed ? "ARMED: LIVE" : "ARMED: STANDBY";
+      armedEl.textContent = state.armed ? "ARMED — LIVE SEND" : "STANDBY — MAILBOX NOT ARMED";
     }
   }
 
@@ -156,9 +165,19 @@
   function renderCurrent(item, flash) {
     if (nameEl) nameEl.textContent = flash || item.name;
     if (metaEl) {
-      var bits = [addressLine(item), kindLabel(item.kind)].filter(Boolean);
+      var bits = [addressLine(item), channelOf(item)].filter(Boolean);
       metaEl.textContent = bits.join(" · ");
     }
+    renderNext();
+  }
+
+  function renderNext() {
+    if (!nextEl) return;
+    var nxt = nextItem();
+    var addr = addressLine(nxt);
+    nextEl.hidden = false;
+    nextEl.textContent =
+      "UP NEXT: " + nxt.name + (addr ? " — " + addr : "") + " — " + channelOf(nxt);
   }
 
   function renderBoard() {
@@ -176,10 +195,10 @@
           escapeHtml(item.name) +
           "</span>" +
           '<span class="det-col-city">' +
-          escapeHtml(item.city || "") +
+          escapeHtml(item.address || addressLine(item) || item.city || "") +
           "</span>" +
           '<span class="det-col-kind">' +
-          escapeHtml(kindLabel(item.kind)) +
+          escapeHtml(channelOf(item)) +
           "</span>" +
           '<span class="det-col-st">' +
           st +
@@ -206,15 +225,14 @@
 
   function detonate() {
     var item = currentItem();
-    var nxt = nextItem();
     flashMode = state.armed ? "DELIVERED" : "HOLD";
     freezeUntil = Date.now() + 1600;
     rootEl.classList.add("is-detonate");
     setStatus(flashMode);
-    renderCurrent(item, flashMode);
-    if (nextEl) {
-      nextEl.hidden = false;
-      nextEl.textContent = "UP NEXT: " + nxt.name + (addressLine(nxt) ? " — " + addressLine(nxt) : "");
+    if (state.armed) {
+      renderCurrent(item, "SENT — " + item.name);
+    } else {
+      renderCurrent(item, item.name);
     }
     if (!reduced) {
       try {
@@ -240,11 +258,6 @@
       renderCurrent(currentItem());
       renderBoard();
       setStatus("COMPOSING");
-      if (nextEl) {
-        window.setTimeout(function () {
-          if (nextEl) nextEl.hidden = true;
-        }, 2200);
-      }
     }, 1600);
   }
 

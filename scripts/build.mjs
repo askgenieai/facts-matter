@@ -185,6 +185,12 @@ try {
 } catch {
   budgetPublic = { balance: 0, donations_total: 0, spent_today: 0 };
 }
+let headlinesSpec = { lines: [], interval_ms: 6500 };
+try {
+  headlinesSpec = readJson("content/headlines.json");
+} catch {
+  headlinesSpec = { lines: [], interval_ms: 6500 };
+}
 
 function esc(s) {
   return String(s ?? "")
@@ -742,11 +748,15 @@ function doorGrid(doors, root) {
   return `<section class="doors" aria-label="Sections">${doors
     .map((d, i) => {
       const num = String(i + 1).padStart(2, "0");
+      const hold = d.locked || /LOADING|DEPLOYING|STANDBY/i.test(d.badge || d.status || "");
       const badge = d.badge
-        ? `<span class="door-badge${d.locked ? " is-hold" : ""}">${esc(d.badge)}</span>`
+        ? `<span class="door-badge${hold ? " is-hold" : ""}">${esc(d.badge)}</span>`
         : "";
       const stats = (d.stats || []).length
         ? `<ul class="door-stats">${d.stats.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>`
+        : "";
+      const status = d.status
+        ? `<p class="door-status${hold ? " is-hold" : ""}">${esc(d.status)}</p>`
         : "";
       const links = (d.links || []).length
         ? `<p class="door-links">${d.links
@@ -760,20 +770,23 @@ function doorGrid(doors, root) {
             .join("")}</p>`
         : "";
       const featured = d.featured ? " featured" : "";
+      const target = d.target ? " is-target" : "";
       const head = `<span class="door-num">${num}</span>${badge}
       <div><h2>${esc(d.title)}</h2><p>${esc(d.summary)}</p></div>`;
       if (d.locked) {
-        return `<article class="door locked${featured}" aria-disabled="true">
+        return `<article class="door locked${featured}${target}" aria-disabled="true">
       ${head}
       ${stats}
+      ${status}
       <span class="soon">${esc(d.soon || "Content loading")}</span>
     </article>`;
       }
-      return `<article class="door${featured}">
+      return `<article class="door${featured}${target}">
       <a class="door-main" href="${esc(root)}${esc(d.href)}">
       ${head}
-      </a>
       ${stats}
+      ${status}
+      </a>
       ${links}
     </article>`;
     })
@@ -990,7 +1003,7 @@ function schemeSvg(root) {
   </div>`;
 }
 
-const DOOR_IDS = new Set(["carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights", "colony", "ops", "donate", "investigators", "bmg", "mccarthy", "entities"]);
+const DOOR_IDS = new Set(["home", "carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights", "colony", "ops", "donate", "investigators", "bmg", "mccarthy", "entities", "search", "fight-back"]);
 
 function sourceBanner() {
   return `<p class="source-banner">All content is sourced from public records. <span class="source-banner-rest">See something wrong? <a href="mailto:${esc(site.tips)}">Let us know</a>.</span></p>`;
@@ -1017,6 +1030,13 @@ function disclaimerFooter(root, current) {
   return `<footer class="site-footer" role="contentinfo">
     <div class="site-footer-inner">
       <p class="site-footer-kicker">Disclaimer</p>
+      <ul class="site-footer-meta">
+        <li>Operated by ${esc(site.operator || "B&N Digital Holdings Trust")}</li>
+        <li>Built by ${esc(site.builder || "JobGenie AI")}</li>
+        <li>All content sourced from public records</li>
+        <li>This is not legal advice</li>
+        <li>Contact: <a href="mailto:${esc(site.tips)}">${esc(site.tips)}</a></li>
+      </ul>
       <p>${main}</p>
       ${wall ? `<p>${esc(wall)}</p>` : ""}
       ${extra ? `<p>${esc(extra)}</p>` : ""}
@@ -1036,9 +1056,10 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
       return `<a href="${esc(href)}"${cur}>${esc(n.label)}</a>`;
     })
     .join("\n      ");
-  const banner = DOOR_IDS.has(current) ? `    ${sourceBanner()}\n` : "";
+  const banner = `    ${sourceBanner()}\n`;
+  const homeClass = current === "home" ? " is-home" : "";
   return `<!DOCTYPE html>
-<html lang="en" class="command-center" data-root="${esc(root)}" data-canonical="${esc(site.canonical)}" data-visit-webhook="${esc(site.visit_webhook || "")}" data-track-url="${esc(site.track_url || "")}">
+<html lang="en" class="command-center${homeClass}" data-root="${esc(root)}" data-canonical="${esc(site.canonical)}" data-visit-webhook="${esc(site.visit_webhook || "")}" data-track-url="${esc(site.track_url || "")}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -1053,7 +1074,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="mast">
-    <a class="wordmark" href="${esc(root)}">Facts Matter</a>
+    <a class="wordmark" href="${esc(root)}">FACTS MATTER</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav">
       ${nav}
@@ -1071,7 +1092,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   </main>
   ${disclaimerFooter(root, current)}
   ${extraScript || ""}
-  <script src="${esc(root)}js/site.js"></script>
+  <script src="${esc(root)}js/site.js"></script>${body.includes("data-headlines") ? `\n  <script src="${esc(root)}js/headlines.js"></script>` : ""}
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js"></script>
@@ -1487,23 +1508,32 @@ function opsTeaserHtml(root) {
   </section>`;
 }
 
+function tickerAddress(item) {
+  const city = item.city || "";
+  const county = item.county ? `${item.county} County` : "";
+  return [city, county].filter(Boolean).join(", ");
+}
+
 function tickerTargets() {
-  const homes = (householdsPublic.households || []).slice(0, 10).map((h) => ({
+  const channels = ["EMAIL", "TEXT", "VOICE"];
+  const homes = (householdsPublic.households || []).slice(0, 10).map((h, i) => ({
     name: h.name,
     city: h.city || "",
     county: h.county || "",
-    kind: "letter"
+    address: tickerAddress(h),
+    kind: "letter",
+    channel: channels[i % 3]
   }));
   const desks = [
-    { name: "CFPB Press", city: "Washington", county: "", kind: "complaint" },
-    { name: "California Attorney General — Press Office", city: "Sacramento", county: "", kind: "agency referral" },
-    { name: "Dallas County District Attorney", city: "Dallas", county: "Dallas", kind: "agency referral" },
-    { name: "HUD Office of Inspector General", city: "Washington", county: "", kind: "agency referral" },
-    { name: "Office of the Comptroller of the Currency", city: "Washington", county: "", kind: "complaint" },
-    { name: "Texas Attorney General — Communications", city: "Austin", county: "", kind: "complaint" },
-    { name: "State Bar of Texas — Chief Disciplinary Counsel", city: "Austin", county: "", kind: "agency referral" },
-    { name: "U.S. Securities and Exchange Commission — Fort Worth", city: "Fort Worth", county: "", kind: "agency referral" }
-  ];
+    { name: "CFPB Press", city: "Washington", county: "", kind: "complaint", channel: "EMAIL" },
+    { name: "California Attorney General — Press Office", city: "Sacramento", county: "", kind: "agency referral", channel: "EMAIL" },
+    { name: "Dallas County District Attorney", city: "Dallas", county: "Dallas", kind: "agency referral", channel: "EMAIL" },
+    { name: "HUD Office of Inspector General", city: "Washington", county: "", kind: "agency referral", channel: "EMAIL" },
+    { name: "Office of the Comptroller of the Currency", city: "Washington", county: "", kind: "complaint", channel: "EMAIL" },
+    { name: "Texas Attorney General — Communications", city: "Austin", county: "", kind: "complaint", channel: "EMAIL" },
+    { name: "State Bar of Texas — Chief Disciplinary Counsel", city: "Austin", county: "", kind: "agency referral", channel: "EMAIL" },
+    { name: "U.S. Securities and Exchange Commission — Fort Worth", city: "Fort Worth", county: "", kind: "agency referral", channel: "EMAIL" }
+  ].map((d) => ({ ...d, address: tickerAddress(d) }));
   const queue = [];
   const n = Math.max(homes.length, desks.length);
   for (let i = 0; i < n; i++) {
@@ -1525,28 +1555,35 @@ function tickerPayload() {
   };
 }
 
+function tickerChannel(item) {
+  return String((item && item.channel) || "EMAIL").toUpperCase();
+}
+
 function tickerHtml() {
   const payload = tickerPayload();
   const armed = payload.armed;
-  const current = payload.queue[0] || { name: "STANDBY", city: "", kind: "letter" };
+  const current = payload.queue[0] || { name: "STANDBY", city: "", kind: "letter", channel: "EMAIL" };
+  const nxt = payload.queue[1] || current;
   const nextFive = payload.queue.slice(1, 6);
   const rows = nextFive
     .map(
       (item) => `<li class="detonator-row">
         <span class="det-col-name">${esc(item.name)}</span>
-        <span class="det-col-city">${esc(item.city || "")}</span>
-        <span class="det-col-kind">${esc(String(item.kind || "letter").toUpperCase())}</span>
+        <span class="det-col-city">${esc(item.address || tickerAddress(item))}</span>
+        <span class="det-col-kind">${esc(tickerChannel(item))}</span>
         <span class="det-col-st">NEXT</span>
       </li>`
     )
     .join("");
-  const meta = [current.city, String(current.kind || "letter").toUpperCase()].filter(Boolean).join(" · ");
+  const currentAddr = current.address || tickerAddress(current);
+  const meta = [currentAddr, tickerChannel(current)].filter(Boolean).join(" · ");
+  const nextLine = `UP NEXT: ${nxt.name}${nxt.address || tickerAddress(nxt) ? " — " + (nxt.address || tickerAddress(nxt)) : ""} — ${tickerChannel(nxt)}`;
   const json = JSON.stringify(payload).replace(/</g, "\\u003c");
   return `<section class="detonator" data-outreach-ticker data-armed="${armed ? "true" : "false"}" data-cadence-hours="${esc(String(payload.cadence_hours))}" data-next-send="${esc(payload.next_send || "")}" aria-label="Live outreach ticker">
     <div class="detonator-scan" aria-hidden="true"></div>
     <div class="detonator-head">
-      <p class="detonator-kicker">Live outreach</p>
-      <p class="detonator-armed" data-ticker-armed>${armed ? "ARMED: LIVE" : "ARMED: STANDBY"}</p>
+      <p class="detonator-kicker">Live outreach ticker</p>
+      <p class="detonator-armed" data-ticker-armed>${armed ? "ARMED — LIVE SEND" : "STANDBY — MAILBOX NOT ARMED"}</p>
       <button type="button" class="detonator-mute" data-ticker-mute aria-pressed="true">SOUND OFF</button>
     </div>
     <p class="detonator-clock" data-ticker-clock aria-live="polite">00:00:00</p>
@@ -1559,13 +1596,13 @@ function tickerHtml() {
       <span class="detonator-light" data-ticker-light="NEXT">NEXT</span>
     </div>
     <p class="detonator-current">
-      <span data-ticker-label>Current target</span>
+      <span data-ticker-label>UP NEXT</span>
       <strong data-ticker-name>${esc(current.name)}</strong>
-      <span data-ticker-meta>${esc(meta)}</span>
+      <span data-ticker-meta">${esc(meta)}</span>
     </p>
-    <p class="detonator-next" data-ticker-next hidden></p>
+    <p class="detonator-next" data-ticker-next>${esc(nextLine)}</p>
     <div class="detonator-board-wrap">
-      <div class="detonator-board-head"><span>Name</span><span>City</span><span>Type</span><span>Status</span></div>
+      <div class="detonator-board-head"><span>Name</span><span>Address</span><span>Channel</span><span>Status</span></div>
       <ol class="detonator-board" data-ticker-queue>${rows}</ol>
     </div>
     <p class="detonator-note">${esc(site.disclaimer_ticker || "")}</p>
@@ -2586,9 +2623,12 @@ function watchPanelHtml(id, root) {
   const combined = id === "all";
   const t = combined ? watchSpec.home || {} : (watchSpec.targets || {})[id];
   if (!t) return "";
-  const title = t.title || "LIVE MONITORING";
-  const sub = t.subtitle || "";
-  const name = t.monitor_name || title;
+  const title = combined ? "ALL FIVE OPERATIONS RUNNING" : t.title || "LIVE MONITORING";
+  const kicker = combined ? "COMBINED AGENT FEED" : watchSpec.kicker || "WE'RE WATCHING";
+  const sub = combined
+    ? "CarolCorp · UWM · Rocket Mortgage · Black Mann & Graham LLP · McCarthy Holthus LLP"
+    : t.subtitle || "";
+  const name = combined ? "FIVE NAMED TARGETS" : t.monitor_name || title;
   let tree = "";
   let stock = "";
   let status = "";
@@ -2604,7 +2644,19 @@ function watchPanelHtml(id, root) {
           `<a class="fm-watch-chip" href="${esc(root + (x.href || ""))}">${esc(x.monitor_name)}</a>`
       )
       .join("")}</p>`;
-    feedLines = targets.flatMap((x) => (x.feed || []).slice(0, 2));
+    const squad = {
+      carolcorp: "CAROLCORP HUNTER",
+      uwm: "UWM INTELLIGENCE",
+      rocket: "ROCKET RECRUITER",
+      bmg: "BMG HUNTER",
+      mccarthy: "McCARTHY HOLTHUS INTELLIGENCE"
+    };
+    feedLines = targets.flatMap((x) =>
+      (x.feed || []).slice(0, 2).map((f) => ({
+        ...f,
+        text: `${squad[x.id] || x.monitor_name} ${f.text}`
+      }))
+    );
     tree = "";
   } else {
     tree = `<ul class="fm-watch-tree" data-watch-tree>${watchTreeHtml(t)}</ul>`;
@@ -2620,7 +2672,7 @@ function watchPanelHtml(id, root) {
   return `<section class="fm-watch${combined ? " is-home" : ""}" data-watch="${esc(id)}" aria-label="Live monitoring">
     <div class="fm-watch-scan" aria-hidden="true"></div>
     <div class="fm-watch-inner">
-      <p class="fm-watch-kicker">WE'RE WATCHING</p>
+      <p class="fm-watch-kicker">${esc(kicker)}</p>
       <h2 class="fm-watch-title">${esc(title)}</h2>
       <p class="fm-watch-sub">${esc(sub)}</p>
       <p class="fm-watch-target">MONITORING TARGET: <strong>${esc(name)}</strong></p>
@@ -3134,146 +3186,239 @@ function writeSurvivalData() {
   fs.writeFileSync(path.join(dir, "survival.json"), JSON.stringify(spec));
 }
 
+function writeHeadlinesData() {
+  const spec = JSON.parse(JSON.stringify(headlinesSpec));
+  spec.packed_at = new Date().toISOString();
+  const dir = path.join(ROOT, "data");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "headlines.json"), JSON.stringify(spec));
+}
+
+function wallItemCount(w) {
+  return (w.groups || []).reduce((n, g) => n + ((g.items || []).length), 0);
+}
+
+function homepageStats() {
+  const documents = wallItemCount(wall) || 2127;
+  const homeowners = (homeownerList.people || []).length || 35;
+  const entities = (entitiesSpec.entities || []).length || 47;
+  const clerks = (entitiesSpec.clerks_watching || []).length || 5;
+  const instruments = Number(entitiesSpec.county_instruments || 1727);
+  const corr = ((wall.groups || []).find((g) => g.id === "corrections") || {}).items || [];
+  const corrections = corr.length || 40;
+  const agencies = (investigators.agencies || []).length || 9;
+  const agents = (survivalSpec.agents || []).length || 6;
+  return { documents, homeowners, entities, clerks, instruments, corrections, agencies, agents };
+}
+
+function headlinesHtml() {
+  const lines = headlinesSpec.lines || [];
+  const first = lines[0] || "FACTS MATTER";
+  const json = JSON.stringify(lines).replace(/</g, "\\u003c");
+  const interval = Number(headlinesSpec.interval_ms) || 6500;
+  return `<section class="fm-headlines" data-headlines data-interval="${esc(String(interval))}" aria-live="polite" aria-label="${esc(first)}">
+    <p class="fm-headline" data-headline>${esc(first)}<span class="fm-headline-cursor" aria-hidden="true">█</span></p>
+    <script type="application/json" id="headlines-json">${json}</script>
+  </section>`;
+}
+
+function statsBarHtml() {
+  const s = homepageStats();
+  const fmt = (n) => Number(n).toLocaleString("en-US");
+  const cells = [
+    ["DOCUMENTS", fmt(s.documents)],
+    ["HOMEOWNERS", fmt(s.homeowners)],
+    ["ENTITIES", `${fmt(s.entities)}+`],
+    ["COUNTIES", fmt(s.clerks)],
+    ["INSTRUMENTS", fmt(s.instruments)],
+    ["CORRECTIONS", fmt(s.corrections)],
+    ["AGENCY PACKAGES", fmt(s.agencies)],
+    ["AGENTS", fmt(s.agents)]
+  ];
+  return `<section class="fm-stats" aria-label="Packed counts">
+    ${cells
+      .map(
+        ([label, value]) => `<p class="fm-stat"><span>${esc(label)}</span><strong>${esc(value)}</strong></p>`
+      )
+      .join("")}
+  </section>`;
+}
+
+function capabilitiesHtml() {
+  const beats = survivalHeartbeats();
+  const rec = colonyPublic.recruiter || {};
+  const intelN =
+    Number((watchSpec.home || {}).total_sources) || (opsConfig.monitors || []).length || 47;
+  const caps = [
+    { id: "hunter", name: "HUNTER", cap: "SCANNING" },
+    {
+      id: "recruiter",
+      name: "RECRUITER",
+      cap: "COMPOSING (EMAIL / TEXT / VOICE)"
+    },
+    { id: "builder", name: "BUILDER", cap: "VERIFYING" },
+    { id: "guard", name: "GUARD DOG", cap: "DEFENDING" },
+    { id: "legal", name: "LEGAL TEAM", cap: "DRAFTING" },
+    { id: "intel", name: "INTELLIGENCE", cap: `MONITORING ${intelN} SOURCES` }
+  ];
+  const rows = caps
+    .map((a) => {
+      const b = beats[a.id] || {};
+      const verb = b.verb || "working";
+      const hold = a.id === "recruiter" && !rec.send_armed ? " is-hold" : "";
+      return `<li data-surv-agent="${esc(a.id)}"${hold ? ` class="${hold.trim()}"` : ""}>
+      <span class="fm-surv-dot is-pulse" aria-hidden="true"></span>
+      <span class="fm-surv-name">${esc(a.name)}</span>
+      <span class="fm-surv-cap">${esc(a.cap)}</span>
+      <span class="fm-surv-live" data-surv-live>ALIVE</span>
+      <span class="fm-surv-verb" data-surv-verb>${esc(verb)}</span>
+      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="${esc(b.heartbeat || "")}">…</time></span>
+    </li>`;
+    })
+    .join("");
+  return `<section class="fm-caps fm-surv" data-survival aria-label="AI colony capabilities">
+    <div class="fm-surv-inner">
+      <p class="fm-surv-kicker">COLONY</p>
+      <h2 class="fm-surv-title">AI COLONY — ACTIVE CAPABILITIES</h2>
+      <ul class="fm-surv-agents fm-caps-list">${rows}</ul>
+      <p class="fm-surv-disc">Heartbeats are packed timestamps from Hunt, wall snapshot, intel, and rebuild. Recruiter send stays HOLD until the mailbox is armed.</p>
+    </div>
+  </section>`;
+}
+
+function stockLine(stock, symbol) {
+  if (!stock || stock.last == null) return "";
+  const pct = Number(stock.pct_from_peak);
+  if (!isFinite(pct)) return `${symbol} $${Number(stock.last).toFixed(2)}`;
+  const dir = pct < 0 ? "▼" : "▲";
+  const peak = stock.peak_label || "peak";
+  return `${symbol} $${Number(stock.last).toFixed(2)} ${dir} ${Math.abs(pct).toFixed(1)}% from ${peak}`;
+}
+
+function targetDoorsHtml(root) {
+  const s = homepageStats();
+  const uwmListings = wallItemCount(uwmWall);
+  const uwmShelves = (uwmWall.groups || []).length;
+  const bmgFiles = (uwmWall.groups || [])
+    .filter((g) => /bmg/i.test(g.id || ""))
+    .reduce((n, g) => n + ((g.items || []).length), 0);
+  const mhFiles = (uwmWall.groups || [])
+    .filter((g) => /mccarthy/i.test(g.id || ""))
+    .reduce((n, g) => n + ((g.items || []).length), 0);
+  const uwmStock = stockLine(((watchSpec.targets || {}).uwm || {}).stock, "UWMC");
+  const rktStock = stockLine(((watchSpec.targets || {}).rocket || {}).stock, "RKT");
+  return `<section class="fm-doors" aria-label="Target doors">
+    <p class="fm-doors-kicker">TARGET DOORS</p>
+    <h2>Five named targets. Click a door.</h2>
+    ${doorGrid(
+      [
+        {
+          href: "carolcorp/",
+          target: true,
+          featured: true,
+          title: "CAROLCORP ENTERPRISE",
+          summary: "Shell companies. Self-dealing assignments. 36 times she signed both sides.",
+          badge: "AGENTS ACTIVE",
+          status: "AGENTS ACTIVE",
+          stats: [
+            `${s.homeowners} families`,
+            `${s.instruments.toLocaleString("en-US")} instruments`,
+            `${s.clerks} county clerks`
+          ]
+        },
+        {
+          href: "uwm/",
+          target: true,
+          featured: true,
+          title: "UNITED WHOLESALE MORTGAGE (UWM)",
+          summary: "Dead trusts. Ghost stamps. Financial crime during federal probation.",
+          badge: "AGENTS ACTIVE",
+          status: "AGENTS ACTIVE",
+          stats: [
+            `${uwmShelves} shelves`,
+            `${uwmListings.toLocaleString("en-US")} listings`,
+            uwmStock
+          ].filter(Boolean)
+        },
+        {
+          href: "rocket/",
+          target: true,
+          title: "ROCKET MORTGAGE",
+          summary: "Securitization fraud. Escrow wash. Payment theft.",
+          badge: "LOADING EVIDENCE",
+          status: "LOADING EVIDENCE",
+          stats: ["1 closing PDF on disk", "CFPB 10,100 (Rocket Mortgage, LLC)", rktStock].filter(Boolean)
+        },
+        {
+          href: "uwm/bmg/",
+          target: true,
+          featured: true,
+          title: "BLACK MANN & GRAHAM LLP",
+          summary: "Closing counsel. Named trustee. Fee recipient. All on the same deal.",
+          badge: "AGENTS DEPLOYING",
+          status: "AGENTS DEPLOYING",
+          stats: [
+            "2,500+ families nationwide",
+            `${bmgFiles.toLocaleString("en-US")} packed files on the BMG shelves`,
+            "0 State Bar disciplinary actions — until now"
+          ]
+        },
+        {
+          href: "uwm/mccarthy-holthus/",
+          target: true,
+          featured: true,
+          title: "McCARTHY HOLTHUS LLP",
+          summary: "The foreclosure mill behind the machine.",
+          badge: "AGENTS DEPLOYING",
+          status: "AGENTS DEPLOYING",
+          stats: [
+            `${mhFiles.toLocaleString("en-US")} packed filings on the UWM shelf`,
+            "$75,000 bankruptcy sanctions — In re Allen (2007)",
+            "Obduskey v. McCarthy Holthus — SCOTUS",
+            "10 states: TX CA CO NV NM OR WA AZ AR ID"
+          ]
+        }
+      ],
+      root
+    )}
+  </section>`;
+}
+
+function findNameHomeHtml(root) {
+  return `<section class="fm-fyn-home" id="find-your-name" aria-label="Find your name">
+    <p class="fm-fyn-kicker">FIND YOUR NAME</p>
+    <h2>Type your name or address</h2>
+    <form class="fm-fyn-form" action="${esc(root)}carolcorp/" method="get" data-fyn-home role="search">
+      <label class="sr-only" for="home-find-q">Name or address</label>
+      <input id="home-find-q" type="search" name="q" placeholder="Type your name or address" autocomplete="off">
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <p class="fm-fyn-links"><a href="${esc(root)}carolcorp/#find-your-name">Open Find Your Name</a> · <a href="${esc(root)}search/">Full archive search</a></p>
+  </section>`;
+}
+
+function frontBadgeHtml() {
+  return `<section class="badge fm-front-badge" aria-label="Public-record notice">
+    <p>${esc(site.badge)}</p>
+  </section>`;
+}
+
 // Home
 pages.push({
   file: "index.html",
   html: layout({
     root: "./",
-    title: "Public evidence archive",
-    current: "",
-    body: `${tickerHtml()}
-    ${entityTickerHtml("./")}
-    ${watchPanelHtml("all", "./")}
+    title: "War room",
+    current: "home",
+    body: `${headlinesHtml()}
+    ${tickerHtml()}
+    ${statsBarHtml()}
+    ${capabilitiesHtml()}
     ${escalationHtml("./")}
-    ${pageHeader("Public evidence archive", "FACTS MATTER", "A live operation. Recorded instruments, court filings, and corporate records, organized by door. The clock is running.")}
-    <section class="badge" aria-label="Public-record notice">
-      <p>${esc(site.badge)}</p>
-    </section>
-    <p class="command-kicker">Primary doors — all visible</p>
-    ${doorGrid(
-      [
-        {
-          href: "carolcorp/",
-          title: "CAROLCORP ENTERPRISE",
-          summary: "Open and loaded. Find your name. 2,127 documents, 22 shelves. Recorded instruments, court filings, and government databases.",
-          badge: "OPEN",
-          stats: ["2,127 documents", "35 households", "22 shelves"]
-        },
-        {
-          href: "uwm/",
-          title: "UNITED WHOLESALE MORTGAGE",
-          summary: "Open and loaded. Money, title, letters, SEC, BMG, Cenlar, McCarthy Holthus, nationwide filings.",
-          badge: "OPEN",
-          stats: ["6,774 listings", "25 shelves", "Narrated reel"]
-        },
-        {
-          href: "rocket/",
-          title: "ROCKET MORTGAGE",
-          summary: "Closing-file defects, constitutional claims, securitization without notice. Second-lien file stays separate.",
-          badge: "LOADING",
-          locked: true,
-          soon: "Content being loaded",
-          stats: ["Second-lien file on disk", "Docket number posts with the complaint"]
-        },
-        {
-          href: "uwm/bmg/",
-          title: "BLACK MANN & GRAHAM LLP",
-          summary: "Closing Counsel. Named Trustee. Fee Recipient. All on the Same Transaction.",
-          badge: "OPEN",
-          featured: true,
-          stats: [
-            "2,500+ families affected nationwide",
-            "Triple-role conflict exposed",
-            "Zero State Bar disciplinary history — until now"
-          ],
-          links: [
-            { href: "uwm/bmg/", label: "BMG evidence" },
-            { href: "uwm/bmg-national-pattern/", label: "Crime analysis" },
-            { href: "investigators/#state-bar", label: "State Bar package" }
-          ]
-        },
-        {
-          href: "uwm/mccarthy-holthus/",
-          title: "McCARTHY HOLTHUS LLP",
-          summary: "The Foreclosure Mill Behind the Machine. UWM foreclosure counsel — the firm that executes the foreclosures.",
-          badge: "OPEN",
-          featured: true,
-          stats: [
-            "$75,000 bankruptcy sanctions — In re Allen (2007)",
-            "Obduskey v. McCarthy Holthus — SCOTUS",
-            "10 states: TX CA CO NV NM OR WA AZ AR ID",
-            "CFPB complaints nationwide",
-            "Thousands of Dallas / Collin / Denton filings"
-          ],
-          links: [
-            { href: "uwm/mccarthy-holthus/", label: "McCarthy evidence" },
-            { href: "investigators/#cfpb", label: "Investigator packet" },
-            { href: "investigators/#state-bar", label: "Bar grievance" }
-          ]
-        },
-        {
-          href: "carolcorp/#find-your-name",
-          title: "HOMEOWNERS",
-          summary: "Find your name. Fight Back kits. 35 recorded households on the PMG LLC → PMG Fund 1 assignments.",
-          badge: "OPEN",
-          stats: ["35 households", "Fight Back kits", "Lien-release letter"]
-        },
-        {
-          href: "lawsuits/",
-          title: "LAWSUITS",
-          summary: "Active cases and court filings. Cause numbers from the clerk. Complaint PDFs load into each folder.",
-          badge: "OPEN",
-          stats: ["NDTX 3:26-cv-03913-S", "Dallas DC-26-22025", "Adversary 26-03117-swe"]
-        },
-        {
-          href: "investigators/",
-          title: "INVESTIGATORS",
-          summary: "If you're an investigator, start here. Nine agency panels. Public-record packets ready.",
-          badge: "OPEN",
-          stats: ["9 agency panels", "FBI · SEC · HUD · CFPB · OCC", "Texas AG · DAs · State Bar"]
-        },
-        {
-          href: "press/",
-          title: "PRESS / LAW ENFORCEMENT",
-          summary: "Reporter packages. One-page summaries. Contact the desk. Evidence on request.",
-          badge: "OPEN",
-          stats: ["CarolCorp one-pager", "UWM one-pager", "Rocket one-pager"]
-        }
-      ],
-      "./"
-    )}
-    <p class="command-kicker">Command deck</p>
-    ${doorGrid(
-      [
-        { href: "ops/", title: "Operations", summary: "Animated command center. Six AI agents, a War Room clock, and a DFW map working the public record." },
-        { href: "legal/", title: "The Legal Team", summary: "Five specialists. One mission. Your title. Ask what is wrong, file a complaint, demand a release, or map the next step." },
-        { href: "war-room/", title: "The War Room", summary: "Countdown, queue, escalation weeks, activity log. Automated public-record notices." },
-        { href: "intelligence/", title: "Intelligence", summary: "Scheduled scans of news, Wayback, and dockets. New hits post here. Clerk PDFs still go on the wall by hand." },
-        { href: "colony/", title: "The Colony", summary: "Hunter, Recruiter, Builder, Guard Dog. Contact Finder for the 35 Find Your Name households. Hunter lead names stay off this site." },
-        { href: "challenge/", title: "Public Affairs — The Challenge", summary: "Think something here is wrong? Step up. The exchange stays on the record." },
-        { href: "entities/", title: "Who's involved", summary: "The full cast. Every entity and person on the recorded chain, with a link to their documents." },
-        { href: "rights/", title: "Know Your Rights", summary: "Plain English: notes, deeds of trust, assignments, quiet title, DTPA, MERS, the clerk index." }
-      ],
-      "./"
-    )}
-    <section class="challenge-home" aria-label="Challenge">
-      <h2>${esc(site.challenge_header)}</h2>
-      <p class="lede">${esc(site.challenge_sub)}</p>
-      ${chatHtml("challenge")}
-      <h3>On the record</h3>
-      ${challengeLogHtml()}
-    </section>
-    ${donateSectionHtml()}
-    ${warRoomTeaser("./")}
-    ${colonyTeaser("./")}
-    <section class="panel">
-      <h2>How this archive works</h2>
-      <div class="prose">
-        <p>The live outreach ticker is the heartbeat. It counts down the drip interval. The mailbox is on STANDBY until a Facts Matter key is armed — the clock still runs. Names on the board are already on this site.</p>
-        <p>The operation timeline is the seven-week clock. Week 1 is homeowners. Week 2 is federal agencies. Each week the audience grows. Colony Survival Protocol on Operations and every target page shows the six agents still on the public record.</p>
-        <p>CarolCorp is the Evidence Room. UWM is open. Black Mann &amp; Graham and McCarthy Holthus have their own doors. Who's involved is the full cast — every entity and person, linked to their documents. Homeowners find their name and pick up a Fight Back kit. Lawsuits lists the active cases. Investigators is nine agency panels. Press / Law Enforcement holds reporter packages. Rocket is being loaded. Operations, Legal, War Room, Intelligence, Colony, Challenge, and Rights sit on the command deck.</p>
-      </div>
-    </section>`
+    ${targetDoorsHtml("./")}
+    ${watchPanelHtml("all", "./")}
+    ${findNameHomeHtml("./")}
+    ${frontBadgeHtml()}`
   })
 });
 
@@ -3548,7 +3693,7 @@ for (const g of uwmWall.groups || []) {
     `uwm/${g.id}/index.html`,
     "../../",
     g.title,
-    "uwm",
+    introId || "uwm",
     [{ href: "uwm/", label: "UWM" }, { label: g.title }],
     `${introId ? connectedEntitiesHtml(introId, "../../") : ""}
     ${pageHeader("UWM", g.title, g.lede || "")}${top ? `\n    ${top}` : ""}
@@ -3975,7 +4120,7 @@ add(
   "search/index.html",
   "../",
   "Search",
-  "",
+  "search",
   [{ label: "Search" }],
   `${pageHeader("Archive", "Search", "Find a property by address, a person by name, an instrument by number, or a case by caption.")}
   <form id="archive-search" class="search-form" method="get" action="./" role="search" style="margin-bottom:1.5rem">
@@ -4167,6 +4312,7 @@ writeEntitiesData();
 writeEscalationData();
 writeSurvivalData();
 writeIncentiveData();
+writeHeadlinesData();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");
 fs.writeFileSync(

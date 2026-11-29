@@ -9,109 +9,145 @@
       "name": "Jose Luis Vallejo-Canar",
       "city": "Garland",
       "county": "Dallas",
-      "kind": "letter"
+      "address": "Garland, Dallas County",
+      "kind": "letter",
+      "channel": "EMAIL"
     },
     {
       "name": "CFPB Press",
       "city": "Washington",
       "county": "",
-      "kind": "complaint"
+      "kind": "complaint",
+      "channel": "EMAIL",
+      "address": "Washington"
     },
     {
       "name": "Faustino Canales Aguilera",
       "city": "Farmers Branch",
       "county": "Dallas",
-      "kind": "letter"
+      "address": "Farmers Branch, Dallas County",
+      "kind": "letter",
+      "channel": "TEXT"
     },
     {
       "name": "California Attorney General — Press Office",
       "city": "Sacramento",
       "county": "",
-      "kind": "agency referral"
+      "kind": "agency referral",
+      "channel": "EMAIL",
+      "address": "Sacramento"
     },
     {
       "name": "Kelvin Oneal Carcamo Canales",
       "city": "Mesquite",
       "county": "Dallas",
-      "kind": "letter"
+      "address": "Mesquite, Dallas County",
+      "kind": "letter",
+      "channel": "VOICE"
     },
     {
       "name": "Dallas County District Attorney",
       "city": "Dallas",
       "county": "Dallas",
-      "kind": "agency referral"
+      "kind": "agency referral",
+      "channel": "EMAIL",
+      "address": "Dallas, Dallas County"
     },
     {
       "name": "Miguel Flores Zamora",
       "city": "Sanger",
       "county": "Denton",
-      "kind": "letter"
+      "address": "Sanger, Denton County",
+      "kind": "letter",
+      "channel": "EMAIL"
     },
     {
       "name": "HUD Office of Inspector General",
       "city": "Washington",
       "county": "",
-      "kind": "agency referral"
+      "kind": "agency referral",
+      "channel": "EMAIL",
+      "address": "Washington"
     },
     {
       "name": "Yovana Y Carrillo Fuentes",
       "city": "Lancaster",
       "county": "Dallas",
-      "kind": "letter"
+      "address": "Lancaster, Dallas County",
+      "kind": "letter",
+      "channel": "TEXT"
     },
     {
       "name": "Office of the Comptroller of the Currency",
       "city": "Washington",
       "county": "",
-      "kind": "complaint"
+      "kind": "complaint",
+      "channel": "EMAIL",
+      "address": "Washington"
     },
     {
       "name": "Antonio Pena Angon",
       "city": "Garland",
       "county": "Dallas",
-      "kind": "letter"
+      "address": "Garland, Dallas County",
+      "kind": "letter",
+      "channel": "VOICE"
     },
     {
       "name": "Texas Attorney General — Communications",
       "city": "Austin",
       "county": "",
-      "kind": "complaint"
+      "kind": "complaint",
+      "channel": "EMAIL",
+      "address": "Austin"
     },
     {
       "name": "Miguel Carbajal",
       "city": "Balch Springs",
       "county": "Dallas",
-      "kind": "letter"
+      "address": "Balch Springs, Dallas County",
+      "kind": "letter",
+      "channel": "EMAIL"
     },
     {
       "name": "State Bar of Texas — Chief Disciplinary Counsel",
       "city": "Austin",
       "county": "",
-      "kind": "agency referral"
+      "kind": "agency referral",
+      "channel": "EMAIL",
+      "address": "Austin"
     },
     {
       "name": "Jesus Manuel Frayre Caldera",
       "city": "Seagoville",
       "county": "Dallas",
-      "kind": "letter"
+      "address": "Seagoville, Dallas County",
+      "kind": "letter",
+      "channel": "TEXT"
     },
     {
       "name": "U.S. Securities and Exchange Commission — Fort Worth",
       "city": "Fort Worth",
       "county": "",
-      "kind": "agency referral"
+      "kind": "agency referral",
+      "channel": "EMAIL",
+      "address": "Fort Worth"
     },
     {
       "name": "Nereyda Guadalupe Gaona Juarez",
       "city": "Justin",
       "county": "Denton",
-      "kind": "letter"
+      "address": "Justin, Denton County",
+      "kind": "letter",
+      "channel": "VOICE"
     },
     {
       "name": "Genoveva Mandujano De Martinez",
       "city": "Dallas",
       "county": "Dallas",
-      "kind": "letter"
+      "address": "Dallas, Dallas County",
+      "kind": "letter",
+      "channel": "EMAIL"
     }
   ]
 }

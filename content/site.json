@@ -23,18 +23,15 @@
   "challenge_sub": "Every document on this site is a public record. If you believe something is inaccurate, submit your challenge below. Our AI Legal Team will review it, pull the supporting instruments, and respond publicly. If you're right, we'll correct it. If you're wrong, the exchange stays on the record.",
   "banner": "All content is sourced from public records. See something wrong? Let us know.",
   "nav": [
+    { "id": "home", "href": "", "label": "Home" },
     { "id": "carolcorp", "href": "carolcorp/", "label": "CarolCorp" },
-    { "id": "entities", "href": "entities/", "label": "Entities" },
-    { "id": "ops", "href": "ops/", "label": "Ops" },
     { "id": "uwm", "href": "uwm/", "label": "UWM" },
-    { "id": "legal", "href": "legal/", "label": "Legal Team" },
-    { "id": "war-room", "href": "war-room/", "label": "War Room" },
-    { "id": "intelligence", "href": "intelligence/", "label": "Intel" },
-    { "id": "colony", "href": "colony/", "label": "Colony" },
-    { "id": "challenge", "href": "challenge/", "label": "Challenge" },
-    { "id": "rights", "href": "rights/", "label": "Rights" },
-    { "id": "investigators", "href": "investigators/", "label": "Investigators" },
-    { "id": "lawsuits", "href": "lawsuits/", "label": "Lawsuits" },
-    { "id": "press", "href": "press/", "label": "Press" }
+    { "id": "rocket", "href": "rocket/", "label": "Rocket" },
+    { "id": "bmg", "href": "uwm/bmg/", "label": "BMG" },
+    { "id": "mccarthy", "href": "uwm/mccarthy-holthus/", "label": "McCarthy Holthus" },
+    { "id": "ops", "href": "ops/", "label": "Ops" },
+    { "id": "investigators", "href": "investigators/", "label": "Investigator" },
+    { "id": "fight-back", "href": "carolcorp/#fight-back", "label": "Fight Back" },
+    { "id": "search", "href": "search/", "label": "Search" }
   ]
 }

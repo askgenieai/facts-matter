@@ -233,6 +233,17 @@
     history.replaceState(null, "", url);
   }
 
+  var fynHome = document.querySelector("[data-fyn-home]");
+  if (fynHome) {
+    fynHome.addEventListener("submit", function (e) {
+      var box = fynHome.querySelector("[name=q]");
+      var q = ((box && box.value) || "").trim();
+      e.preventDefault();
+      var root = document.documentElement.getAttribute("data-root") || "./";
+      window.location.href = root + "carolcorp/?q=" + encodeURIComponent(q) + "#find-your-name";
+    });
+  }
+
   if (find && cards.length) {
     var pinId = personIdFromUrl();
     if (pinId) {
@@ -242,6 +253,10 @@
         if (heading) find.value = heading.textContent || "";
       }
     }
+    try {
+      var qParam = (params.get("q") || "").trim();
+      if (qParam && !pinId) find.value = qParam;
+    } catch (e) {}
 
     function applyFind(opts) {
       opts = opts || {};
