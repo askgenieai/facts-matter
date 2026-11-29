@@ -3,8 +3,8 @@
   "donations_total": 0,
   "spent_today": 0,
   "currency": "USD",
-  "as_of": "2026-11-28T20:00:00Z",
+  "as_of": "2026-11-29T07:02:18Z",
   "source": "operator desk",
   "paypal_business": false,
-  "note": "PayPal Business not created. Public PayPal balance $0. Colony lifetime remaining $56 of $100 (spent $44: Telnyx $2, Quo $38, Apify skip-trace $4). Transaction logs stay off GitHub Pages."
+  "note": "PayPal Business not created. Public PayPal balance $0. Colony lifetime remaining $45.14 of $100 (spent $54.86: Telnyx $2, Quo $38, Apify skip-trace caps $9, SMS $5.86). Transaction logs stay off GitHub Pages."
 }

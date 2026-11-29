@@ -212,7 +212,7 @@ def normalize_phone(raw: str) -> str:
     return "+1" + digits
 
 
-def add_phone(person: dict, raw: str, source: str) -> bool:
+def add_phone(person: dict, raw: str, source: str, extra: dict | None = None) -> bool:
     phone = normalize_phone(raw)
     if not phone:
         return False
@@ -221,7 +221,13 @@ def add_phone(person: dict, raw: str, source: str) -> bool:
         prev = row.get("phone") if isinstance(row, dict) else str(row)
         if normalize_phone(prev) == phone:
             return False
-    person.setdefault("phones", []).append({"phone": phone, "source": source, "found_at": iso()})
+    rec = {"phone": phone, "source": source, "found_at": iso()}
+    extra = extra or {}
+    for key in ("type", "carrier", "lastReported", "isPrimary"):
+        val = extra.get(key)
+        if val not in (None, ""):
+            rec[key] = val
+    person.setdefault("phones", []).append(rec)
     return True
 
 

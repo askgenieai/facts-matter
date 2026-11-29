@@ -11,6 +11,7 @@ import json
 import os
 import smtplib
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -274,21 +275,34 @@ def quo_sms(to_phone: str, body: str) -> None:
         "content": body,
     }
     base = (os.environ.get("QUO_API_BASE") or "https://api.quo.com/v1").rstrip("/")
-    req = urllib.request.Request(
-        f"{base}/messages",
-        data=json.dumps(payload).encode(),
-        headers=quo_headers(key),
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        resp.read()
+    last_exc: Exception | None = None
+    for attempt in range(6):
+        req = urllib.request.Request(
+            f"{base}/messages",
+            data=json.dumps(payload).encode(),
+            headers=quo_headers(key),
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                resp.read()
+            return
+        except urllib.error.HTTPError as exc:
+            last_exc = exc
+            if exc.code == 429 and attempt < 5:
+                time.sleep(15 * (attempt + 1))
+                continue
+            raise
+    if last_exc:
+        raise last_exc
 
 
 _quo_sms_disabled = False
+_telnyx_sms_disabled = False
 
 
 def send_sms(to_phone: str, body: str) -> str:
-    global _quo_sms_disabled
+    global _quo_sms_disabled, _telnyx_sms_disabled
     errors = []
     if quo_ready() and not _quo_sms_disabled:
         try:
@@ -296,17 +310,25 @@ def send_sms(to_phone: str, body: str) -> str:
             return "quo"
         except budget.BudgetBlocked:
             raise
-        except (urllib.error.HTTPError, urllib.error.URLError, OSError, RuntimeError) as exc:
-            errors.append(f"quo:{type(exc).__name__}")
-            if isinstance(exc, urllib.error.HTTPError) and exc.code in {400, 401, 403, 422}:
+        except urllib.error.HTTPError as exc:
+            errors.append(f"quo:{exc.code}")
+            if exc.code in {401, 403}:
                 _quo_sms_disabled = True
-    if os.environ.get("TELNYX_API_KEY") and os.environ.get("TELNYX_FROM"):
+            if exc.code == 429:
+                raise RuntimeError("sms failed (quo:429)") from exc
+        except (urllib.error.URLError, OSError, RuntimeError) as exc:
+            errors.append(f"quo:{type(exc).__name__}")
+    if (not _telnyx_sms_disabled) and os.environ.get("TELNYX_API_KEY") and os.environ.get("TELNYX_FROM"):
         try:
             telnyx_sms(to_phone, body)
             return "telnyx"
         except budget.BudgetBlocked:
             raise
-        except (urllib.error.HTTPError, urllib.error.URLError, OSError, RuntimeError) as exc:
+        except urllib.error.HTTPError as exc:
+            errors.append(f"telnyx:{exc.code}")
+            if exc.code in {401, 403}:
+                _telnyx_sms_disabled = True
+        except (urllib.error.URLError, OSError, RuntimeError) as exc:
             errors.append(f"telnyx:{type(exc).__name__}")
     token = (os.environ.get("TWILIO_AUTH_TOKEN") or "").strip()
     if os.environ.get("TWILIO_ACCOUNT_SID") and token and os.environ.get("TWILIO_FROM"):
@@ -315,7 +337,9 @@ def send_sms(to_phone: str, body: str) -> str:
             return "twilio"
         except budget.BudgetBlocked:
             raise
-        except (urllib.error.HTTPError, urllib.error.URLError, OSError, RuntimeError) as exc:
+        except urllib.error.HTTPError as exc:
+            errors.append(f"twilio:{exc.code}")
+        except (urllib.error.URLError, OSError, RuntimeError) as exc:
             errors.append(f"twilio:{type(exc).__name__}")
     raise RuntimeError("sms failed (" + ",".join(errors or ["no transport"]) + ")")
 

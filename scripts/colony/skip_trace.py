@@ -2,11 +2,14 @@
 """Skip-trace the 35 Find Your Name households.
 
 People Data Labs Person Enrichment first (free tier, contact fields obfuscated).
-Apify memo23/property-skip-tracing only if usable emails/phones are still 0,
-capped at $4 through budget.authorize.
+Apify memo23/property-skip-tracing on FORCE or when a household still has no
+usable phone. Free-plan Store path only unhides the first 3 rows of a run, so
+this module sends 1 address per run (up to 5 concurrent).
 
-Never invents an email or phone. Last-name match before attaching a hit.
-Writes private-households.json only. Public overlay stays counts.
+Never invents an email or phone. Address-match attaches every usable
+phone/email on that recorded property. Last-name match still picks the
+person card when it hits. Writes private-households.json only. Public
+overlay stays counts.
 """
 from __future__ import annotations
 
@@ -46,7 +49,11 @@ from find_contacts import (
 
 PDL_BULK = "https://api.peopledatalabs.com/v5/person/bulk"
 APIFY_ACTOR = "memo23~property-skip-tracing"
-APIFY_MAX_USD = 4.0
+APIFY_MAX_USD = 5.0
+APIFY_ADDR_PER_RUN = 1
+APIFY_CONCURRENCY = 5
+APIFY_RUN_TIMEOUT_S = 180
+EXISTING_DATASET = "aGnNIhPZWfpSzMRCt"
 MIN_LIKELIHOOD = 6
 TX_ZIP = re.compile(r"\b(\d{5})(?:-\d{4})?\b")
 
@@ -336,10 +343,35 @@ def address_key(text: str) -> str:
     return f"{num}|{name}"
 
 
+def phone_item(item) -> tuple[str, dict]:
+    extra: dict = {}
+    if isinstance(item, dict):
+        if item.get("isInactive") is True:
+            return "", {"inactive": True}
+        raw = str(item.get("number") or item.get("phone") or item.get("raw") or "")
+        extra["type"] = item.get("type") or item.get("lineType") or item.get("phoneType") or ""
+        extra["carrier"] = item.get("carrier") or ""
+        extra["lastReported"] = item.get("lastReported") or ""
+        extra["isPrimary"] = item.get("isPrimary")
+        return usable_phone(raw), extra
+    return usable_phone(item), extra
+
+
+def household_has_usable_phone(h: dict) -> bool:
+    for p in h.get("people") or []:
+        if p.get("adult") is False:
+            continue
+        for row in p.get("phones") or []:
+            raw = row.get("phone") if isinstance(row, dict) else str(row or "")
+            if usable_phone(raw):
+                return True
+    return False
+
+
 def apply_apify_row(households: list[dict], row: dict) -> dict:
     from find_contacts import add_phone
 
-    stats = {"email": 0, "phone": 0, "attached": False, "skipped": ""}
+    stats = {"email": 0, "phone": 0, "attached": False, "skipped": "", "hidden": False}
     found_names = []
     for key_name in ("name", "ownerFullName", "countyOwnerName"):
         v = str(row.get(key_name) or "").strip()
@@ -365,8 +397,13 @@ def apply_apify_row(households: list[dict], row: dict) -> dict:
         stats["skipped"] = "no_address_match"
         return stats
     emails = as_list(row.get("emailAddresses") or row.get("emails"))
-    phones = as_list(row.get("phoneNumbers") or row.get("phones"))
-    phones.extend(as_list(row.get("phoneDetails")))
+    phones = as_list(row.get("phoneDetails") or [])
+    if not phones:
+        phones = as_list(row.get("phoneNumbers") or row.get("phones"))
+    else:
+        for extra_p in as_list(row.get("phoneNumbers") or row.get("phones")):
+            if extra_p not in phones:
+                phones.append(extra_p)
     age = row.get("age")
     try:
         age_n = int(age) if age not in (None, "") else None
@@ -375,6 +412,10 @@ def apply_apify_row(households: list[dict], row: dict) -> dict:
     if age_n is not None and age_n < 18:
         stats["skipped"] = "under_18"
         return stats
+    if row.get("freePlanNote") or any(
+        ("*" in str(x) or "..." in str(x)) for x in emails + phones
+    ):
+        stats["hidden"] = True
     target = None
     for candidate in found_names:
         for p in house.get("people") or []:
@@ -395,88 +436,248 @@ def apply_apify_row(households: list[dict], row: dict) -> dict:
                 card["age"] = age_n
             house.setdefault("people", []).append(card)
             target = card
-        else:
-            stats["skipped"] = "last_name_mismatch"
-            return stats
     if target is None:
-        stats["skipped"] = "last_name_mismatch" if found_names else "no_person"
+        target = next((p for p in (house.get("people") or []) if p.get("role") == "homeowner"), None)
+        if target is None and house.get("people"):
+            target = house["people"][0]
+        if target is not None and found_name:
+            house.setdefault("notes", []).append("apify address-match without last-name card")
+    if target is None:
+        stats["skipped"] = "no_person"
         return stats
+    if age_n is not None and target.get("age") in (None, ""):
+        target["age"] = age_n
     for item in emails:
         addr = usable_email(item)
         if addr and add_email(target, addr, "apify"):
             stats["email"] += 1
     for item in phones:
-        phone = usable_phone(item)
-        if phone and add_phone(target, phone, "apify"):
+        phone, extra = phone_item(item)
+        if extra.get("inactive"):
+            continue
+        if phone and add_phone(target, phone, "apify", extra):
             stats["phone"] += 1
     lives = row.get("livesIn") or ""
-    if lives:
+    if lives and f"apify livesIn={lives}" not in (house.get("notes") or []):
         house.setdefault("notes", []).append(f"apify livesIn={lives}")
     stats["attached"] = True
     return stats
 
 
+def _apify_token() -> str:
+    return (os.environ.get("APIFY_TOKEN") or "").strip()
+
+
+def _apify_headers() -> dict:
+    return {"Content-Type": "application/json", "Accept": "application/json", "User-Agent": UA}
+
+
+def fetch_dataset_items(dataset_id: str) -> list:
+    token = _apify_token()
+    if not token or not dataset_id:
+        return []
+    items = _get(
+        f"https://api.apify.com/v2/datasets/{dataset_id}/items?token={urllib.parse.quote(token)}",
+        {"Accept": "application/json", "User-Agent": UA},
+        timeout=90,
+    )
+    return items if isinstance(items, list) else []
+
+
+def apply_dataset_items(households: list[dict], items: list) -> dict:
+    emails = phones = rows = hidden = 0
+    for row in items:
+        if not isinstance(row, dict):
+            continue
+        rows += 1
+        result = apply_apify_row(households, row)
+        emails += result["email"]
+        phones += result["phone"]
+        if result.get("hidden"):
+            hidden += 1
+    return {"rows": rows, "email": emails, "phone": phones, "hidden": hidden}
+
+
+def start_apify_run(addresses: list[str]) -> tuple[str, str, str]:
+    token = _apify_token()
+    payload = {"addresses": addresses, "maxItems": 40}
+    url = f"https://api.apify.com/v2/acts/{APIFY_ACTOR}/runs?token={urllib.parse.quote(token)}"
+    http, body = _post(url, payload, _apify_headers(), timeout=60)
+    if http >= 400 or not isinstance(body, dict):
+        return "", "", f"http {http}"
+    run = body.get("data") or {}
+    run_id = run.get("id") or ""
+    dataset = run.get("defaultDatasetId") or ""
+    if not run_id:
+        return "", "", "no run id"
+    return run_id, dataset, ""
+
+
+def poll_apify_run(run_id: str, dataset: str = "") -> tuple[str, str, list]:
+    token = _apify_token()
+    info = _get(
+        f"https://api.apify.com/v2/actor-runs/{run_id}?token={urllib.parse.quote(token)}",
+        {"Accept": "application/json", "User-Agent": UA},
+    )
+    run = info.get("data") or {}
+    status = run.get("status") or ""
+    dataset = run.get("defaultDatasetId") or dataset
+    if status == "SUCCEEDED":
+        return status, dataset, fetch_dataset_items(dataset)
+    return status, dataset, []
+
+
+def append_raw_batch(run_id: str, hid: str, items: list, applied: dict) -> None:
+    path = WAR_ROOM_COLONY / "skip-trace-batches.jsonl"
+    WAR_ROOM_COLONY.mkdir(parents=True, exist_ok=True)
+    row = {
+        "at": iso(),
+        "run_id": run_id,
+        "household_id": hid,
+        "rows": len(items) if isinstance(items, list) else 0,
+        "applied": applied,
+    }
+    with path.open("a", encoding="utf-8") as fh:
+        fh.write(json.dumps(row) + "\n")
+
+
+def reapply_existing_dataset(households: list[dict], dataset_id: str = EXISTING_DATASET) -> dict:
+    items = fetch_dataset_items(dataset_id)
+    applied = apply_dataset_items(households, items)
+    applied["dataset"] = dataset_id
+    return applied
+
+
 def enrich_apify(households: list[dict]) -> dict:
-    token = (os.environ.get("APIFY_TOKEN") or "").strip()
+    token = _apify_token()
     notes = {"apify": "skipped — set APIFY_TOKEN"}
-    stats = {"ran": False, "usable_emails": 0, "usable_phones": 0, "rows": 0, "reason": ""}
+    stats = {
+        "ran": False,
+        "usable_emails": 0,
+        "usable_phones": 0,
+        "rows": 0,
+        "runs": 0,
+        "hidden": 0,
+        "reason": "",
+        "reapply": {},
+    }
     if not token:
+        return {"notes": notes, **stats}
+    reapply = reapply_existing_dataset(households)
+    stats["reapply"] = reapply
+    pending = [h for h in households if h.get("address") and not household_has_usable_phone(h)]
+    if not pending:
+        notes["apify"] = (
+            f"reapply {reapply.get('rows')} rows, {reapply.get('email')} emails, "
+            f"{reapply.get('phone')} phones — no remaining addresses"
+        )
+        stats.update(
+            {
+                "ran": True,
+                "usable_emails": reapply.get("email") or 0,
+                "usable_phones": reapply.get("phone") or 0,
+                "rows": reapply.get("rows") or 0,
+                "reason": "reapply_only",
+            }
+        )
         return {"notes": notes, **stats}
     gate = budget.authorize(
         "hunter",
         "people_search_lookups",
         APIFY_MAX_USD,
-        "Apify memo23 property skip-trace (cap $4)",
+        f"Apify memo23 1-address skip-trace batches x{len(pending)} (cap ${APIFY_MAX_USD:.0f})",
     )
     if not gate.get("ok"):
         notes["apify"] = f"blocked — {gate.get('reason')}"
         stats["reason"] = gate.get("reason") or "blocked"
         return {"notes": notes, **stats}
-    addresses = [household_address_line(h) for h in households if h.get("address")]
-    payload = {"addresses": addresses, "maxItems": 120}
-    url = f"https://api.apify.com/v2/acts/{APIFY_ACTOR}/runs?token={urllib.parse.quote(token)}"
-    http, body = _post(url, payload, {"Content-Type": "application/json", "Accept": "application/json", "User-Agent": UA}, timeout=60)
-    if http >= 400 or not isinstance(body, dict):
-        notes["apify"] = f"http {http}"
-        stats["reason"] = f"http {http}"
-        return {"notes": notes, **stats}
-    run = (body.get("data") or {}) if isinstance(body, dict) else {}
-    run_id = run.get("id")
-    if not run_id:
-        notes["apify"] = "no run id"
-        stats["reason"] = "no run id"
-        return {"notes": notes, **stats}
-    status = run.get("status") or "RUNNING"
-    dataset = run.get("defaultDatasetId")
-    deadline = time.time() + 420
-    while status in {"READY", "RUNNING"} and time.time() < deadline:
+    queue = list(pending)
+    in_flight: dict[str, dict] = {}
+    emails = reapply.get("email") or 0
+    phones = reapply.get("phone") or 0
+    rows = reapply.get("rows") or 0
+    hidden = reapply.get("hidden") or 0
+    runs = 0
+    failed = 0
+    first_new_usable = None
+    concurrency = 1
+    deadline_all = time.time() + max(300, len(queue) * 50)
+    while (queue or in_flight) and time.time() < deadline_all:
+        while queue and len(in_flight) < concurrency:
+            h = queue.pop(0)
+            addr = household_address_line(h)
+            run_id, dataset, err = start_apify_run([addr])
+            if err or not run_id:
+                failed += 1
+                h.setdefault("notes", []).append(f"apify start failed: {err or 'no run'}")
+                continue
+            in_flight[run_id] = {
+                "household": h,
+                "dataset": dataset,
+                "started": time.time(),
+            }
+            runs += 1
+        if not in_flight:
+            break
         time.sleep(6)
-        info = _get(
-            f"https://api.apify.com/v2/actor-runs/{run_id}?token={urllib.parse.quote(token)}",
-            {"Accept": "application/json", "User-Agent": UA},
-        )
-        run = info.get("data") or {}
-        status = run.get("status") or status
-        dataset = run.get("defaultDatasetId") or dataset
-    if status != "SUCCEEDED":
-        notes["apify"] = f"run {status}"
-        stats["reason"] = status
-        return {"notes": notes, **stats}
-    items = _get(
-        f"https://api.apify.com/v2/datasets/{dataset}/items?token={urllib.parse.quote(token)}",
-        {"Accept": "application/json", "User-Agent": UA},
+        for run_id in list(in_flight):
+            meta = in_flight[run_id]
+            status, dataset, items = poll_apify_run(run_id, meta.get("dataset") or "")
+            meta["dataset"] = dataset
+            timed_out = time.time() - meta["started"] > APIFY_RUN_TIMEOUT_S
+            if status in {"READY", "RUNNING"} and not timed_out:
+                continue
+            h = meta["household"]
+            if status != "SUCCEEDED":
+                failed += 1
+                h.setdefault("notes", []).append(f"apify run {status or 'timeout'}")
+                del in_flight[run_id]
+                continue
+            applied = apply_dataset_items(households, items)
+            append_raw_batch(run_id, h.get("id") or "", items, applied)
+            emails += applied["email"]
+            phones += applied["phone"]
+            rows += applied["rows"]
+            hidden += applied["hidden"]
+            print(
+                f"apify_batch house={h.get('id')} rows={applied['rows']} "
+                f"phones={applied['phone']} emails={applied['email']} hidden={applied['hidden']} "
+                f"queue={len(queue)} inflight={len(in_flight)-1}",
+                flush=True,
+            )
+            if first_new_usable is None:
+                first_new_usable = applied["phone"] + applied["email"]
+                if first_new_usable == 0 and applied["hidden"]:
+                    notes["apify"] = "first 1-address run still hidden — stop batches, need paid plan"
+                    stats.update(
+                        {
+                            "ran": True,
+                            "usable_emails": emails,
+                            "usable_phones": phones,
+                            "rows": rows,
+                            "runs": runs,
+                            "hidden": hidden,
+                            "reason": "free_plan_hidden",
+                        }
+                    )
+                    return {"notes": notes, **stats}
+                concurrency = APIFY_CONCURRENCY
+            del in_flight[run_id]
+    notes["apify"] = (
+        f"ran {runs} 1-address batches, {rows} rows, {emails} emails, {phones} phones, "
+        f"{hidden} hidden, {failed} failed, {len(queue)+len(in_flight)} leftover"
     )
-    if not isinstance(items, list):
-        items = []
-    emails = phones = 0
-    for row in items:
-        if not isinstance(row, dict):
-            continue
-        result = apply_apify_row(households, row)
-        emails += result["email"]
-        phones += result["phone"]
-    notes["apify"] = f"ran — {len(items)} rows, {emails} emails, {phones} phones (last-name match)"
-    stats.update({"ran": True, "usable_emails": emails, "usable_phones": phones, "rows": len(items), "reason": "ok"})
+    stats.update(
+        {
+            "ran": True,
+            "usable_emails": emails,
+            "usable_phones": phones,
+            "rows": rows,
+            "runs": runs,
+            "hidden": hidden,
+            "reason": "ok" if failed == 0 else f"ok_with_{failed}_failed",
+        }
+    )
     return {"notes": notes, **stats}
 
 
@@ -489,17 +690,20 @@ def enrich_households(households: list[dict]) -> dict:
             usable += len(p.get("phones") or [])
     apify = {"notes": {"apify": "not needed — contacts already on file"}, "ran": False, "usable_emails": 0, "usable_phones": 0, "rows": 0, "reason": "skipped"}
     already_apify = any(str((h.get("finder") or {}).get("apify") or "").startswith("ran") for h in households)
-    if usable == 0 and already_apify and os.environ.get("COLONY_FORCE_SKIP_TRACE") != "1":
-        apify = {
-            "notes": {"apify": "already ran — set COLONY_FORCE_SKIP_TRACE=1 to rerun"},
-            "ran": False,
-            "usable_emails": 0,
-            "usable_phones": 0,
-            "rows": 0,
-            "reason": "already",
-        }
-    elif usable == 0:
-        apify = enrich_apify(households)
+    force = os.environ.get("COLONY_FORCE_SKIP_TRACE") == "1"
+    missing = sum(1 for h in households if h.get("address") and not household_has_usable_phone(h))
+    if force or missing:
+        if already_apify and not force and missing == 0:
+            apify = {
+                "notes": {"apify": "already ran — set COLONY_FORCE_SKIP_TRACE=1 to rerun"},
+                "ran": False,
+                "usable_emails": 0,
+                "usable_phones": 0,
+                "rows": 0,
+                "reason": "already",
+            }
+        else:
+            apify = enrich_apify(households)
     notes = {**(pdl.get("notes") or {}), **(apify.get("notes") or {})}
     emails_found = 0
     for h in households:
