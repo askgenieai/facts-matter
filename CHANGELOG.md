@@ -52,7 +52,7 @@ Live: https://askgenieai.github.io/facts-matter/
 - Watch dashboards, dump view (36 self-deal tiles), and How the scam works are unchanged.
 
 ### Pages
-- Push this commit to `main`. Confirm https://askgenieai.github.io/facts-matter/entities/ returns 200 before calling it live.
+- Live: https://askgenieai.github.io/facts-matter/ — **HTTP 200**. Deploy run `46213978702` green. HEAD `c599c3a`. `/entities/`, `/js/entities.js`, `/data/entities.json` 200. Playwright local PASS (47 cards, PMG chip 134, BMG chip, dump 36, watch first).
 
 ### Do not
 - Invent chip counts (no PMG 87 / Fund 1 42 / BMG 15 / Cenlar 28 unless the wall actually has them).

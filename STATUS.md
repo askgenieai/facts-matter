@@ -2,8 +2,8 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46212868855` at last watch ship). `gh` is authenticated as **askgenieai**.  
-HEAD when last updated: entity registry 2026-11-28 20:20 CST (this commit). Prior dump.js polish `ba33a1c`; WE'RE WATCHING `6a41005`; dump/walk `b04ed52` / `b95306f`.  
+Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46213978702`). `gh` is authenticated as **askgenieai**.  
+HEAD when last updated: entity registry `c599c3a` 2026-11-28. Prior dump.js polish `ba33a1c`; WE'RE WATCHING `6a41005`; dump/walk `b04ed52` / `b95306f`.  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
 
 Mute on `/carolcorp/` Exhibit Reel narrator: **LIVE**.  
