@@ -31,7 +31,7 @@ Live: https://askgenieai.github.io/facts-matter/
 - Engine: `content/escalation.json` → `data/escalation.json`; `content/survival.json` → `data/survival.json`; `js/escalation.js`; `js/survival.js`.
 
 ### Pages
-- Local Playwright PASS (7 weeks, week 1 current, countdown, week 2 expand, 5 target pages watch→timeline→survival, Recruiter HOLD, dump+walk, ops ALIVE×6, mobile column). Deploy next.
+- Live: https://askgenieai.github.io/facts-matter/ — **HTTP 200**. Deploy run `46214798220` green. HEAD `637c5e1`. `/js/escalation.js`, `/js/survival.js`, `/data/escalation.json`, `/data/survival.json` 200. Playwright live PASS (7 weeks, week 1 current, countdown, week 2 expand, 5 target pages Recruiter HOLD, dump+walk, ops ALIVE×6).
 
 ### Do not
 - Fake SENT / composing-as-send. Recruiter stays unarmed.
