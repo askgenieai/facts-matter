@@ -2,9 +2,11 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 404 as of 2026-11-28 16:58 CST**. `github.com/askgenieai/facts-matter` and `api.github.com/users/askgenieai` also 404. Local tree has the homepage ticker + command-center theme. Do not treat the Pages URL as live until it returns HTTP 200.  
-HEAD when last updated: `4c1682f` (homepage ticker + command-center overhaul) 2026-11-28 16:58 CST.  
+Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 404 as of 2026-11-28 19:26 CST**. `github.com/askgenieai/facts-matter` and `api.github.com/users/askgenieai` also 404. Local tree has the homepage ticker + command-center theme. Do not treat the Pages URL as live until it returns HTTP 200.  
+HEAD when last updated: `248efa2` (CarolCorp narrator MUTE/UNMUTE toggle) 2026-11-28 19:26 CST.  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves).
+
+Mute on `/carolcorp/` Exhibit Reel narrator: **FIXED locally** (MUTE mutes + shows UNMUTE; UNMUTE plays + shows MUTE). Shared `js/intro.js` also covers UWM / BMG / McCarthy intros. GitHub Pages still 404 so the live door does not have this yet.
 
 ## Front page
 
