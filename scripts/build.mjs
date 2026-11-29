@@ -1098,24 +1098,18 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
     })
     .join("\n      ");
   const banner = `    ${sourceBanner()}\n`;
-  const isOps = current === "ops";
-  const htmlClass = [isOps ? "command-center" : "", current === "home" ? "is-home" : ""]
-    .filter(Boolean)
-    .join(" ");
-  const htmlClassAttr = htmlClass ? ` class="${htmlClass}"` : "";
-  const commandCss = isOps
-    ? `\n  <link rel="stylesheet" href="${esc(root)}css/command.css">`
-    : "";
+  const homeClass = current === "home" ? " is-home" : "";
   return `<!DOCTYPE html>
-<html lang="en"${htmlClassAttr} data-root="${esc(root)}" data-canonical="${esc(site.canonical)}" data-visit-webhook="${esc(site.visit_webhook || "")}" data-track-url="${esc(site.track_url || "")}">
+<html lang="en" class="command-center${homeClass}" data-root="${esc(root)}" data-canonical="${esc(site.canonical)}" data-visit-webhook="${esc(site.visit_webhook || "")}" data-track-url="${esc(site.track_url || "")}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(title)} — FACTS MATTER</title>
   <meta name="description" content="${esc(description || site.description)}">
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="${isOps ? "#07090b" : "#ffffff"}">
-  <link rel="stylesheet" href="${esc(root)}css/site.css">${commandCss}
+  <meta name="theme-color" content="#07090b">
+  <link rel="stylesheet" href="${esc(root)}css/site.css">
+  <link rel="stylesheet" href="${esc(root)}css/command.css">
   ${extraHead || ""}
 </head>
 <body>
@@ -1692,9 +1686,27 @@ function writeTickerData() {
   fs.writeFileSync(path.join(dir, "ticker.json"), JSON.stringify(payload, null, 2));
 }
 
+function recruiterStatusLabel(rec) {
+  if (rec.send_armed) return "ARMED";
+  const ch = rec.channels || {};
+  if (ch.email && ch.text && ch.voice) return "CHANNELS ARMED — SEND HOLD";
+  return "NOT ARMED";
+}
+
+function recruiterChannelsHtml(rec) {
+  const ch = rec.channels || {};
+  const row = (key, label) => {
+    const ready = !!ch[key];
+    return `<li data-ch="${esc(key)}" data-ready="${ready ? "1" : "0"}">${esc(label)} <span>${ready ? "ARMED" : "STANDBY"}</span></li>`;
+  };
+  const sent = Number(rec.sent || rec.household_sent || 0);
+  return `<ul class="ops-channels" data-ops-channels aria-label="Recruiter channels">${row("email", "EMAIL")}${row("text", "TEXT")}${row("voice", "VOICE")}</ul>
+  <p class="ops-send-hold">Mailbox STANDBY. Operator arms send. Sent ${esc(String(sent))}. No voice drop without TCPA consent.</p>`;
+}
+
 function opsCard(id, name, status, stage, metrics, extra) {
-  const hold = id === "recruiter" ? " is-hold" : "";
-  const statusAttr = id === "recruiter" ? " data-ops-armed" : "";
+  const hold = id === "recruiter" && !(colonyPublic.recruiter || {}).send_armed ? " is-hold" : "";
+  const statusAttr = id === "recruiter" ? " data-ops-rec-status" : "";
   return `<article class="ops-card" data-panel="${id}">
     <div class="ops-live-top">
       <span class="ops-live-name"><span class="ops-live-dot${hold}" aria-hidden="true"></span>${name}</span>
@@ -1915,9 +1927,10 @@ function opsFloorHtml(root) {
       ${opsCard(
         "recruiter",
         "The Recruiter",
-        rec.send_armed ? "ARMED" : "NOT ARMED",
+        recruiterStatusLabel(rec),
         recruiterStage,
-        `Contacted: <strong data-ops-contacted>${esc(String(rec.household_sent || 0))} of ${esc(String(rec.household_queued || homes))}</strong> · Delivered: <strong data-ops-delivered>0</strong> · Response: <strong data-ops-response>—</strong>`
+        `Contacted: <strong data-ops-contacted>${esc(String(rec.household_sent || 0))} of ${esc(String(rec.household_queued || homes))}</strong> · Delivered: <strong data-ops-delivered>0</strong> · Response: <strong data-ops-response>—</strong>`,
+        recruiterChannelsHtml(rec)
       )}
       <article class="ops-card" data-panel="map">
         <div class="ops-live-top">

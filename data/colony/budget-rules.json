@@ -2,9 +2,10 @@
   "operator": "B&N Digital Holdings Trust",
   "dba": "Facts Matter",
   "max_per_transaction": 20,
+  "lifetime_ceiling_usd": 100,
   "daily_spending_cap_percent": 50,
   "low_balance_alert": 50,
-  "require_admin_approval_above": 50,
+  "require_admin_approval_above": 20,
   "approved_categories": [
     "domain_registration",
     "email_api_credits",

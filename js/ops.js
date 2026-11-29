@@ -177,7 +177,22 @@
   }
 
   function sendArmed() {
-    return !!(recTel().send_armed || tel.war.smtp_ready || tel.war.sendgrid_ready);
+    return !!recTel().send_armed;
+  }
+
+  function recChannels() {
+    return recTel().channels || {};
+  }
+
+  function channelsArmed() {
+    var ch = recChannels();
+    return !!(ch.email && ch.text && ch.voice);
+  }
+
+  function recruiterStatusLabel() {
+    if (sendArmed()) return "ARMED";
+    if (channelsArmed()) return "CHANNELS ARMED — SEND HOLD";
+    return "NOT ARMED";
   }
 
   function liveFor(agent) {
@@ -762,11 +777,23 @@
     var armedLabel = sendArmed() ? "MAILBOX ARMED" : "MAILBOX NOT ARMED";
     var armedEls = floor.querySelectorAll("[data-ops-armed]");
     for (var ai = 0; ai < armedEls.length; ai++) {
-      armedEls[ai].textContent = armedEls[ai].classList.contains("ops-live-status")
-        ? sendArmed()
-          ? "ARMED"
-          : "NOT ARMED"
-        : armedLabel;
+      armedEls[ai].textContent = armedLabel;
+    }
+    var recStatusEls = floor.querySelectorAll("[data-ops-rec-status]");
+    for (var ri = 0; ri < recStatusEls.length; ri++) {
+      recStatusEls[ri].textContent = recruiterStatusLabel();
+    }
+    var ch = recChannels();
+    var chRoot = floor.querySelector("[data-ops-channels]");
+    if (chRoot) {
+      var items = chRoot.querySelectorAll("[data-ch]");
+      for (var ci = 0; ci < items.length; ci++) {
+        var key = items[ci].getAttribute("data-ch");
+        var ready = !!ch[key];
+        items[ci].setAttribute("data-ready", ready ? "1" : "0");
+        var span = items[ci].querySelector("span");
+        if (span) span.textContent = ready ? "ARMED" : "STANDBY";
+      }
     }
 
     setText("[data-ops-wall]", Number(docs).toLocaleString());

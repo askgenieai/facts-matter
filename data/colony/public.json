@@ -26,7 +26,13 @@
     "cold": 0,
     "smtp_ready": false,
     "twilio_ready": false,
+    "telnyx_ready": false,
     "send_armed": false,
+    "channels": {
+      "email": false,
+      "text": false,
+      "voice": false
+    },
     "household_queued": 35,
     "household_sent": 0
   },

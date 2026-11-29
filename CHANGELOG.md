@@ -20,6 +20,23 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 21:49 CST
+
+### Completed
+- **RESTORE site-wide terminal theme** from last commit before revert `f45c999`. Source: `b46363f` / `db3526b`.
+- `css/site.css` `:root` is dark terminal again (`#07090b` / `#c8f0c8` / mono). Mast `rgba(7, 9, 11, 0.96)`.
+- `css/command.css` CSS variables are on `:root` again. `html.command-center` + `command.css` load on **every** page, including CarolCorp, evidence wall, Find Your Name, homepage, UWM.
+- `scripts/build.mjs` `layout()` always emits `class="command-center"`, theme-color `#07090b`, and both stylesheets. Rebuilt 101 pages. Content kept.
+- Uncommitted colony Python / `mirrors.yml` left in the working tree.
+
+### Pages
+- Local restore. Feature tree matches pre-revert heads. Live GitHub Pages still at revert run until this ships.
+
+### Do not
+- Strip `command.css` / `command-center` off content pages again. Do not run the 20:55 CST revert a second time.
+
+---
+
 ## Session: 2026-11-28 20:55 CST
 
 ### Completed
