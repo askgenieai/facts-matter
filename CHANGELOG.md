@@ -28,7 +28,7 @@ Live: https://askgenieai.github.io/facts-matter/
 - Ops floor stays dark terminal (`command-center` + existing `html:has([data-ops-floor="full"])` rules). Dump corkboard stays the dump visualization.
 
 ### Pages
-- Feature commit this session. Live Playwright after Pages.
+- Feature HEAD `f45c999`. Deploy run `46217924587` **green**. Live Playwright PASS: CarolCorp/wall/Find Your Name white + Georgia; `/ops/` dark terminal.
 
 ### Do not
 - Put `command.css` back on content pages. Recolor CarolCorp / wall / Find Your Name.

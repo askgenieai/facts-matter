@@ -2,8 +2,8 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46217535766`). `gh` is authenticated as **askgenieai**.  
-HEAD when last updated: design revert — terminal look **ops-only** (this session). Prior homepage named chains `db3526b`. Feature war-room `299715a`. Prior ticker-meta `d8ab141`; PMG archive/monitor `a2bb4ff`.  
+Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46217924587`). `gh` is authenticated as **askgenieai**.  
+HEAD when last updated: design revert `f45c999` 2026-11-28 — terminal look **ops-only**. Prior homepage named chains `db3526b`. Feature war-room `299715a`.  
 Rebuild: `npm run build` for this job (`npm run rebuild` only when indexing files). Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
 
 **www.privatemortgagegroup.com: ONLINE — MONITORING.** No takedown. Wayback baseline `20261127230230` (Nov 27 23:02:30 UTC). Tonight `20261129021950` (Nov 28 20:19 CST, 7 hours after 13:20 CST package delivery). Homepage text/pages/links unchanged vs Nov 27. Apex `privatemortgagegroup.com` TLS alert 80 is infrastructure, not SITE DOWN. Hunter every 2 hours. Any content change after `2026-11-28T19:20:00Z` is a post-notice modification. Do not display SITE DOWN.
@@ -80,7 +80,7 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 
 - `gh auth status`: **askgenieai** (user id 297029921), protocol ssh, scopes `gist,read:org,repo,user`. Refreshed 2026-11-28 (device flow).
 - SSH deploy key `~/.ssh/github_askgenieai_ed25519` still greets `Hi askgenieai/facts-matter!`.
-- Pages deploy `46217535766` succeeded (HEAD `db3526b`, homepage named chains). Prior ticker-meta `46217028965` (`d8ab141`); homepage war-room `46216501586` (`299715a`); PMG `46216290480` (`a2bb4ff`). Live Playwright 2026-11-28 20:50 CST: 22 CarolCorp names + 12 UWM names on `/`. Live `/intelligence/` PMG card **ONLINE — MONITORING**. `/carolcorp/` PMG row green ONLINE, last snapshot Nov 27. Homepage combined feed MONITORING www.privatemortgagegroup.com. No SITE DOWN / handshake-failed. `/js/watch.js` overlay keeps the row green unless POST-NOTICE.
+- Pages deploy `46217924587` succeeded (HEAD `f45c999`, terminal theme ops-only). Live Playwright: `/carolcorp/` white body, Georgia headlines, light wall-bar and Find Your Name. `/ops/` dark. Prior named-chain deploy `46217535766` (`db3526b`). Live `/intelligence/` PMG card **ONLINE — MONITORING**. `/carolcorp/` PMG row green ONLINE, last snapshot Nov 27. No SITE DOWN / handshake-failed. `/js/watch.js` overlay keeps the row green unless POST-NOTICE.
 - Do not dump recovery codes, the TOTP secret, or the GitHub password in chat.
 
 ## Keys still needed (not this session)
