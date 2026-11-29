@@ -203,87 +203,61 @@
     function propertyAnswer(people, asked) {
       if (!people.length) {
         return (
-          "<p>Give me the street (for example 4021 Cedar Creek Dr) or a homeowner name from " +
-          filterLink("find-your-name", "Find Your Name") +
-          ". I will pull the recorded instruments and say what each one is in plain English.</p>" +
+          "<p>Tell me your address and I'll look it up. Street and city is enough — I will search the recorded instruments on this wall and tell you what they show.</p>" +
           disclaimer("homeowner")
         );
       }
       var html = "";
       people.forEach(function (p) {
         html +=
-          "<p><strong>" +
+          "<p>This is <strong>" +
           esc((p.names || []).join(" and ")) +
-          "</strong> — " +
+          "</strong> at " +
           esc(p.address || "") +
-          " (" +
+          " in " +
           esc(p.county || "") +
-          " County).</p>";
-        if (p.legal) html += "<p>Legal description: " + esc(p.legal) + "</p>";
-        html += "<p>Recorded instruments on this house, in plain English:</p>";
-        html += explainDocs(p);
+          " County.</p>";
         var nums = (p.instruments || []).join(" ");
         if (/202400223442|202500047911|202600106645|202600109521/.test(nums)) {
           html +=
-            "<p>This is the published triple-stacking example. PMG LLC assigned the Hubbard Hill deed of trust into PMG Fund 1 twice (Dallas 202400223442 and 202500047911), then recorded a cancellation of the first assignment (Dallas 202600106645) and a correction of the first assignment (Dallas 202600109521). Carol L. Ussery signs both sides of the Fund 1 assignments.</p>";
-          html += "<p>" + filterLink("triple-stacking", "Open the triple-stacking shelf") + ".</p>";
-        }
-        if (/2025-27075|2026-11460|2026-11461|202500093123|202500152479|202500227485|202500227453/.test(nums)) {
+            "<p>The Dallas clerk shows PMG LLC assigning the Hubbard Hill deed of trust into PMG Fund 1 twice (202400223442 and 202500047911), then a cancellation (202600106645) and a correction (202600109521). That is the published triple-stacking pattern. Carol L. Ussery signs both sides of those Fund 1 assignments. A later correction is not a cure.</p>";
+        } else if (/2025-27075|2026-11460|2026-11461|202500093123|202500152479|202500227485|202500227453/.test(nums)) {
           html +=
-            "<p>This file is on the double-selling shelf: the same recorded obligation assigned to more than one vehicle.</p>";
-          html += "<p>" + filterLink("double-selling", "Open the double-selling shelf") + ".</p>";
-        }
-        if (/202500043336|202600136330/.test(nums)) {
+            "<p>The same recorded obligation was assigned to more than one vehicle. That is the double-selling pattern on this wall. Carol L. Ussery signs both sides of the PMG LLC → PMG Fund 1 assignment.</p>";
+        } else if (/202500043336|202600136330/.test(nums)) {
           html +=
-            "<p>This file is on the name-swapping shelf: Carcamo name on Aguilera Town North Lot 14 Blk 3 — Dallas 202500043336 and 202600136330.</p>";
-          html += "<p>" + filterLink("name-swapping", "Open the name-swapping shelf") + ".</p>";
+            "<p>A recorded assignment puts the Carcamo name on the Aguilera legal (Town North Lot 14 Blk 3) — Dallas 202500043336 and 202600136330. That is the name-swapping pattern on this wall.</p>";
+        } else {
+          html +=
+            "<p>The clerk shows these recorded instruments: " +
+            esc((p.instruments || []).join(", ")) +
+            ". Carol L. Ussery, NMLS 244917, signs both sides of the PMG LLC → PMG Fund 1 assignment on this chain — officer of the company giving it and the company taking it.</p>";
         }
-        html +=
-          "<p>Self-dealing on this wall: Carol L. Ussery, NMLS 244917, signs both sides of PMG LLC → PMG Fund 1 assignments. Open the PDFs. The signature blocks are on the last pages.</p>";
-        html +=
-          "<p>" +
-          filterLink("find-your-name", "Find Your Name folder") +
-          " · " +
-          filterLink("fight-back", "How to Fight Back") +
-          ".</p>";
       });
       html += disclaimer("homeowner");
       return html;
     }
 
     function entityAnswer(hits, q) {
-      var html = "";
       var ent = kb.enterprise || {};
-      if (/(carol\s*ussery|carol l\.? ussery|nmls\s*244917)/.test(q) || !hits.length) {
-        if (/(carol|ussery|carolcorp|enterprise|who is carol)/.test(q)) {
-          html += "<p>" + esc(ent.hub || "") + "</p>";
-          (ent.pipelines || []).forEach(function (line) {
-            html += "<p>" + esc(line) + "</p>";
-          });
-          html += "<p>" + esc(ent.payment_routing || "") + "</p>";
-          html += "<p>" + esc(ent.form_d || "") + "</p>";
-          html +=
-            "<p>The 36 self-dealing faces: " +
-            filterLink("self-dealing", "36 assignments") +
-            ". Scheme map: " +
-            filterLink("scheme", "enterprise map") +
-            ". Players: " +
-            filterLink("players", "every named person and entity") +
-            ".</p>";
-        }
-      }
-      hits.forEach(function (e) {
+      var html = "";
+      if (/(carolcorp|ussery|who is carol|nmls\s*244917)/.test(q)) {
         html +=
-          "<p><strong>" +
-          esc(e.name) +
-          "</strong> — " +
-          esc(e.role || "") +
-          (e.href ? " " + link(e.href, "Open the door", false) : "") +
-          "</p>";
-      });
-      if (!html) {
+          "<p>CarolCorp is Carol L. Ussery's shop in Frisco (NMLS 244917). She originates the paper, then signs both sides of the PMG LLC → PMG Fund 1 assignments — officer of the company giving the deed of trust and the company taking it.</p>";
+        html +=
+          "<p>Thirty-five Dallas–Fort Worth households on this wall sit on that recorded chain. Homeowners were told to pay August REI; the paper routes money to SN Servicing / Family Benefit Life Insurance Company.</p>";
+        html += disclaimer("homeowner");
+        return html;
+      }
+      if (hits.length) {
+        hits.slice(0, 2).forEach(function (e) {
+          html += "<p><strong>" + esc(e.name) + "</strong> — " + esc(e.role || "") + "</p>";
+        });
+      } else {
         html =
-          "<p>Name an entity on this wall: CarolCorp, PMG LLC, PMG Fund 1, SN Servicing, FBLIC (Family Benefit Life Insurance Company), HOInvest400, ICM, August REI, Jennington Group, Gold Coast Equity.</p>";
+          "<p>" +
+          esc(ent.hub || "Carol L. Ussery, NMLS 244917, signs both sides of the PMG LLC → PMG Fund 1 assignments.") +
+          "</p>";
       }
       html += disclaimer("homeowner");
       return html;
@@ -296,7 +270,6 @@
           "<p>A self-dealing assignment is when the same person signs on both sides of a recorded transfer — as officer of the company giving the deed of trust and as officer of the company taking it. Recording it does not make it arm's length.</p>";
         html +=
           "<p>CarolCorp example: Carol L. Ussery, NMLS 244917, signs both sides of 36 PMG LLC → PMG Fund 1 assignments (Dallas 33, Denton 3). One face: Dallas 202400223442 on Hubbard Hill (Vallejo, 4021 Cedar Creek Dr).</p>";
-        html += shelfDump("self-dealing", 6);
       } else if (id === "double-selling" || /double[- ]sell/.test(q)) {
         html +=
           "<p>Double-selling on this wall means the same recorded obligation assigned to more than one vehicle. The double-selling shelf has 7 faces. Published groups:</p>";
@@ -306,7 +279,6 @@
           "<p>Angon — Dallas 202500093123 (PMG LLC → Fund 1) then 202500152479 (PMG LLC → Advanta IRA Services).</p>";
         html +=
           "<p>Fuentes — same stamp date, Dallas 202500227485 (PMG LLC → Fund 1) and 202500227453 (PMG LLC → First National Bank of America).</p>";
-        html += shelfDump("double-selling", 7);
       } else if (id === "triple-stacking" || /triple[- ]stack/.test(q)) {
         html +=
           "<p>Triple-stacking on this wall is three recorded layers on one file, plus a later attempt to paper over the first layer. The triple-stacking shelf has 4 faces, all Vallejo — Dallas Hubbard Hill, 4021 Cedar Creek Dr, Garland 75043-1912.</p>";
@@ -318,11 +290,10 @@
           "<p>Dallas 202600106645 — cancellation of the first assignment.</p>";
         html +=
           "<p>Dallas 202600109521 — correction of the first assignment.</p>";
-        html += shelfDump("triple-stacking", 4);
+        html += "<p>" + filterLink("triple-stacking", "Open the triple-stacking shelf") + ".</p>";
       } else if (id === "name-swapping" || /name[- ]swap/.test(q)) {
         html +=
-          "<p>Name-swapping on this wall is identity movement on the recorded chain. The name-swapping shelf has 16 faces. Featured: Carcamo name on Aguilera Town North Lot 14 Blk 3 — Dallas 202500043336 (PMG → Fund 1 of Faustino’s deed of trust) and Dallas 202600136330 (same legal, Kelvin Oneal Carcamo and 1010 Irene Dr in the body).</p>";
-        html += shelfDump("name-swapping", 8);
+          "<p>Name-swapping on this wall is identity movement on the recorded chain. Featured: Carcamo name on Aguilera Town North Lot 14 Blk 3 — Dallas 202500043336 and Dallas 202600136330.</p>";
       } else if (id === "corrections" || /correction|forgery|void instrument/.test(q)) {
         var corrPlain = kindPlain(kb, "Correction") || "They came back later to paper over an earlier instrument.";
         html +=
@@ -341,7 +312,6 @@
           ". If your property is on this wall, " +
           filterLink("fight-back", "How to Fight Back") +
           " walks the next public-records steps.</p>";
-        html += shelfDump("corrections", 6);
       } else {
         html +=
           "<p>Crime patterns on this wall, with published counts:</p><ul>";
@@ -376,30 +346,25 @@
 
     function fightBackAnswer(people) {
       var html =
-        "<p>Walk it in this order. Title search first. Then complaints. Then a QWR. Then a licensed attorney. This is not legal advice.</p><ol>";
-      (kb.fight_back || []).forEach(function (step) {
-        html +=
-          "<li><strong>" +
-          esc(step.title) +
-          "</strong> — " +
-          esc(step.plain) +
-          (step.href ? " " + link(step.href, "Open this step", false) : "") +
-          "</li>";
-      });
+        "<p>Here is a clear order. This is not legal advice.</p><ol>";
+      html +=
+        "<li>Pull your title. Get every deed, deed of trust, assignment, correction, and release from the county clerk.</li>";
+      html +=
+        "<li>Sit those papers next to this wall. If a number is here and missing from their report, that is the point.</li>";
+      html +=
+        "<li>Write the servicer a Qualified Written Request asking who holds the obligation and for every assignment.</li>";
+      html +=
+        "<li>Sit with a Texas lawyer. Ask whether the same person signing both sides of an assignment is a quiet-title case.</li>";
       html += "</ol>";
-      html += "<p>Agency portals:</p>";
-      (kb.portals || []).forEach(function (p) {
-        html +=
-          "<p><a href='" +
-          esc(p.url) +
-          "'>" +
-          esc(p.name) +
-          "</a>" +
-          (p.note ? " — " + esc(p.note) : "") +
-          "</p>";
-      });
       if (people[0]) {
-        html += "<p>Your folder on this wall:</p><p>" + linksFor(people[0].docs) + "</p>";
+        html +=
+          "<p>I already have a folder for " +
+          esc((people[0].names || []).join(" and ")) +
+          " at " +
+          esc(people[0].address || "") +
+          ". I can walk those instruments with you.</p>";
+      } else {
+        html += "<p>If you give me your address, I will look up what is on this wall first.</p>";
       }
       html += disclaimer("homeowner");
       return html;
@@ -426,18 +391,9 @@
         esc(county) +
         " County, Texas.\n\nThe clerk index shows these instrument numbers: " +
         esc(nums) +
-        ".\n\nThe face of those PDFs shows PMG LLC assigning a deed of trust into PMG Fund 1 with Carol L. Ussery signing both sides, and related double-sale / correction / name-swap patterns documented on Facts Matter.\n\nFacts Matter archive (public records):\nhttps://askgenieai.github.io/facts-matter/carolcorp/\n\nI request a review of the recorded chain, the NMLS record for Carol Ussery (NMLS 244917), and the PMG Fund I Form D (CIK 0001974172) claiming $0 sold against assigned volume.\n\nThis is a public-records complaint. It is not a settlement communication. It is not legal advice.</pre>";
-      (kb.portals || []).forEach(function (portal) {
-        html +=
-          "<p><a href='" +
-          esc(portal.url) +
-          "'>" +
-          esc(portal.name) +
-          "</a>" +
-          (portal.note ? " — " + esc(portal.note) : "") +
-          "</p>";
-      });
-      if (p) html += "<p>Attach:</p><p>" + linksFor(p.docs) + "</p>";
+        ".\n\nThe face of those PDFs shows PMG LLC assigning a deed of trust into PMG Fund 1 with Carol L. Ussery signing both sides, and related double-sale / correction / name-swap patterns documented on Facts Matter.\n\nFacts Matter archive (public records):\nhttps://askgenieai.github.io/facts-matter/carolcorp/\n\nI request a review of the recorded chain, the NMLS record for Carol Ussery (NMLS 244917), the CFPB file, and an FBI IC3 referral, plus the PMG Fund I Form D (CIK 0001974172) claiming $0 sold against assigned volume.\n\nThis is a public-records complaint. It is not a settlement communication. It is not legal advice.</pre>";
+      html +=
+        "<p>File that packet at NMLS, CFPB, and FBI IC3. Attach the clerk PDFs. Keep a copy.</p>";
       html += "<p>" + filterLink("fight-back", "How to Fight Back") + " · " + filterLink("investigators", "Investigators") + ".</p>";
       html += disclaimer("homeowner");
       return html;
@@ -667,9 +623,7 @@
       else if (id === "property" || people.length) html = propertyAnswer(people, q);
       else {
         html =
-          "<p>Name a street, a homeowner, an instrument number, an entity, or a pattern. I sit on the 35 Find Your Name folders, the enterprise map, and the wall shelves (36 self-dealing, 7 double-selling, 4 triple-stacking, 16 name-swapping, 40 corrections).</p>";
-        html +=
-          "<p>Try: “What happened to 4021 Cedar Creek Dr?” · “Who is Carol Ussery?” · “How do I file a complaint?” · “What is a correction instrument?” · “What is triple-stacking?”</p>";
+          "<p>Tell me your address, a name on the deed of trust, or what you want to know — who CarolCorp is, what a correction is, or what to do next. I will look it up on the recorded file and explain it in plain English.</p>";
         html += disclaimer("homeowner");
       }
       return { id: id, html: html, people: people };
@@ -682,7 +636,7 @@
       welcome: function () {
         var w =
           kb.welcome ||
-          "I'm the Facts Matter AI. I know every document on this site. Ask me anything about your property, the evidence, or how to fight back.";
+          "I'm the Facts Matter AI. Tell me your address and I'll look up what's on the public record.";
         return "<p>" + esc(w) + "</p><p class='fm-disc'>" + esc(kb.disclaimer_short || "") + "</p>";
       }
     };

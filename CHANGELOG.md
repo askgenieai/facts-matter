@@ -20,6 +20,19 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-29 ~18:00 CST
+
+### Facts Matter AI talks instead of dumping links
+- Big Pickle is the answer. The widget shows “Looking that up…” then paints Pickle. Keyword engine is fallback only if the Mac/tunnel is down.
+- “What happened to my property?” asks for the address, then looks up the household and explains the recorded paper.
+- “Who is CarolCorp?” is 2–3 sentences. “What should I do?” is four steps. No shelf catalogs or agency-URL dumps.
+- Proxy prompt uses a compact evidence brief from `assistant-kb.json`, not the whole JSON dump.
+
+### Do not
+- Put API keys in public JS. Hijack `homegenie-voice`. Fake ENGAGED. Auto-pay Quo A2P $19.50. Commit `mirrors.yml`. Legal advice.
+
+---
+
 ## Session: 2026-11-29 ~16:30 CST
 
 ### Facts Matter AI is a real chat window

@@ -62,7 +62,52 @@ for (const q of tests) {
   }
 }
 
+const talkEngine = createEngine(kb, { root: "./" });
+const talk = [
+  ["What happened to my property?", (html, text) => {
+    const links = (html.match(/<a /g) || []).length;
+    return [
+      ["ask address", /tell me your address/i.test(text)],
+      ["few links", links <= 1]
+    ];
+  }],
+  ["Who is CarolCorp?", (html, text) => {
+    const links = (html.match(/<a /g) || []).length;
+    return [
+      ["Ussery", /ussery/i.test(text)],
+      ["both sides", /both sides/i.test(text)],
+      ["Frisco or NMLS", /frisco|244917/i.test(text)],
+      ["few links", links <= 2]
+    ];
+  }],
+  ["What should I do?", (html, text) => {
+    const links = (html.match(/<a /g) || []).length;
+    return [
+      ["title", /title|clerk/i.test(text)],
+      ["steps", /<ol>/i.test(html) || /1\./.test(text)],
+      ["lawyer", /lawyer/i.test(text)],
+      ["not legal advice", /not legal advice/i.test(text)],
+      ["no agency dump", !/consumerfinance\.gov/.test(html) && !/ic3\.gov/.test(html)],
+      ["few links", links <= 2]
+    ];
+  }]
+];
+
+for (const [q, fn] of talk) {
+  const out = talkEngine.answer(q);
+  const text = String(out.html || "").replace(/<[^>]+>/g, " ");
+  const checks = fn(out.html || "", text);
+  const miss = checks.filter((c) => !c[1]).map((c) => c[0]);
+  if (miss.length) {
+    failed += 1;
+    console.error("FAIL", q, "missing:", miss.join(", "));
+    console.error(text.slice(0, 500));
+  } else {
+    console.log("PASS", q, "→", out.id, "conversational");
+  }
+}
+
 if (failed) {
   process.exit(1);
 }
-console.log("All five required questions passed.");
+console.log("All required questions passed.");

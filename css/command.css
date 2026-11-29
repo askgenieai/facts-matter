@@ -919,6 +919,16 @@ html.pdfv-lock.command-center::after {
 }
 .fm-assist-cursor { color: var(--green); margin: 0; }
 .fm-assist-blink { animation: fm-cursor 1.1s steps(1) infinite; }
+.fm-assist-msg.is-typing .fm-assist-body {
+  color: var(--green);
+  font-family: var(--mono);
+  font-size: 0.92rem;
+}
+.fm-assist-msg.is-typing .fm-assist-body p:after {
+  content: "▍";
+  margin-left: 0.2rem;
+  animation: fm-cursor 1.1s steps(1) infinite;
+}
 .fm-assist-prompts {
   display: none;
   flex-wrap: wrap;

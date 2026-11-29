@@ -1,8 +1,8 @@
 {
   "identity": "Facts Matter AI",
-  "welcome": "I'm the Facts Matter AI. I know every document on this site. Ask me anything about your property, the evidence, or how to fight back.",
+  "welcome": "I'm the Facts Matter AI. Tell me your address and I'll look up what's on the public record. You can also ask who these companies are or what to do next.",
   "live_label": "LIVE",
-  "placeholder": "Street, name, instrument, or question",
+  "placeholder": "Ask an address or a question",
   "disclaimer_short": "This is not legal advice. Consult a licensed attorney. All content is public records.",
   "api_note": "legal-team.json api.chat is the public Big Pickle /chat proxy. Never put OPENCODE_API_KEY, XAI_API_KEY, GROQ_API_KEY, or any secret in public JS. Keyword engine is the fallback when the Mac proxy is down.",
   "prompts": [

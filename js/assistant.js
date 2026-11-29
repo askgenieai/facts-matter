@@ -42,7 +42,7 @@
     '<div class="fm-assist-prompts"></div>' +
     '<form class="fm-assist-form">' +
     '<label class="skip" for="fm-assist-q">Your question</label>' +
-    '<input class="fm-assist-input" id="fm-assist-q" name="q" type="text" required autocomplete="off" enterkeyhint="send" placeholder="Type a question about your property">' +
+    '<input class="fm-assist-input" id="fm-assist-q" name="q" type="text" required autocomplete="off" enterkeyhint="send" placeholder="Ask an address or a question">' +
     '<button class="btn fm-assist-send" type="submit">Ask</button>' +
     "</form>" +
     '<p class="fm-assist-foot">Not legal advice. Public records only.</p>' +
@@ -112,20 +112,35 @@
     return art;
   }
 
+  function needsAddress(text, local) {
+    if (!local || local.id !== "property") return false;
+    if (local.people && local.people.length) return false;
+    return !/\d{2,}/.test(String(text || ""));
+  }
+
   function askPickle(text, local, art) {
-    if (!api) return;
+    function fallback() {
+      paintBot(art, local && local.html ? local.html : "<p>Ask me again in a moment.</p>", local);
+    }
+    if (!api) {
+      fallback();
+      return;
+    }
     var ctrl = typeof AbortController === "function" ? new AbortController() : null;
     var timer = setTimeout(function () {
       if (ctrl) ctrl.abort();
-    }, 25000);
+    }, 35000);
+    var prior = history.filter(function (h) {
+      return h && h.role && h.content;
+    }).slice(-8);
     var req = {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         mode: "assistant",
-        specialist: local.id,
+        specialist: (local && local.id) || "assistant",
         message: text,
-        history: history.slice(-8)
+        history: prior
       })
     };
     if (ctrl) req.signal = ctrl.signal;
@@ -134,12 +149,15 @@
         return r.json();
       })
       .then(function (data) {
-        if (data && data.html) {
-          history.pop();
+        if (data && data.html && !data.fallback) {
           paintBot(art, data.html, local);
+          return;
         }
+        fallback();
       })
-      .catch(function () {})
+      .catch(function () {
+        fallback();
+      })
       .then(function () {
         clearTimeout(timer);
       });
@@ -153,11 +171,15 @@
     history.push({ role: "user", content: text });
     if (!engine) {
       queued.push(text);
-      addMsg("bot", "<p>Loading the evidence file…</p>");
+      addMsg("bot", "<p>Loading the evidence file…</p>", true);
       return;
     }
     var local = localAnswer(text);
-    var art = paintBot(null, local.html, local);
+    if (needsAddress(text, local)) {
+      paintBot(null, local.html, local);
+      return;
+    }
+    var art = addMsg("bot", "<p>Looking that up…</p>", true);
     askPickle(text, local, art);
   }
 
@@ -211,7 +233,11 @@
     queued = [];
     leftover.forEach(function (q) {
       var local = localAnswer(q);
-      var art = paintBot(null, local.html, local);
+      if (needsAddress(q, local)) {
+        paintBot(null, local.html, local);
+        return;
+      }
+      var art = addMsg("bot", "<p>Looking that up…</p>", true);
       askPickle(q, local, art);
     });
   }

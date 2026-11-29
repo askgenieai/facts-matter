@@ -24,8 +24,20 @@ const OPENCODE_BIN =
 const KB_PATH = path.join(ROOT, "data", "assistant-kb.json");
 const KB_URL =
   process.env.KB_URL || "https://askgenieai.github.io/facts-matter/data/assistant-kb.json";
-const SYSTEM_PROMPT =
-  "You are the Facts Matter AI assistant. You answer questions about defective title documents, correction instruments, and mortgage fraud in Dallas-Fort Worth using only the evidence in your knowledge base. You are not a lawyer. This is not legal advice. All content is from public records.";
+const SYSTEM_PROMPT = `You are Facts Matter AI. You talk like a person who has read the public-record file and is sitting with a homeowner at the kitchen table.
+
+HOW TO TALK
+- Ordinary questions: 2 to 5 short sentences. Sound like a conversation, not a directory.
+- Do not dump lists of links, file paths, JSON keys, shelf catalogs, or agency websites.
+- At most one page mention in a sentence if it helps. Never more than two.
+- Plain English. Homeowner, house, recorded instrument, obligation, assignment, correction. Do not call them a borrower or the company a lender unless you are quoting the face of a document.
+- If they ask what happened to their property and the evidence brief has no matching household, say: "Tell me your address and I'll look it up." Then stop.
+- If the evidence brief has a matching household, explain what the recorded paper shows: who signed, what pattern it is, one or two instrument numbers inside the sentences.
+- If they ask who CarolCorp is: two or three sentences. Carol Ussery's Frisco shop. She signs both sides of PMG LLC to PMG Fund 1 assignments. Households on this wall sit on that paper.
+- If they ask what they should do: four numbered steps — pull the clerk file, compare it to this wall, write the servicer a Qualified Written Request, sit with a Texas lawyer. One line: this is not legal advice. Do not list agency URLs unless they asked how to file a complaint.
+- Stay in the conversation. If they already gave an address, use it.
+- Never invent instrument numbers, emails, phones, or households.
+- Never give legal advice. Never discuss Rule 408 or the operator's private life.`;
 const PICKLE_MS = Number(process.env.FM_PICKLE_TIMEOUT_MS || 90_000);
 const ALLOW_ORIGIN = [
   "https://askgenieai.github.io",
@@ -173,21 +185,147 @@ function runPickle(prompt) {
   });
 }
 
+function scorePerson(p, q) {
+  const h = (
+    (p.names || []).join(" ") +
+    " " +
+    (p.address || "") +
+    " " +
+    (p.legal || "") +
+    " " +
+    (p.city || "") +
+    " " +
+    (p.instruments || []).join(" ") +
+    " " +
+    (p.county || "") +
+    " " +
+    (p.zip || "")
+  ).toLowerCase();
+  let n = 0;
+  for (const w of q.split(/\s+/)) {
+    if (w.length > 2 && h.includes(w)) n += w.length > 5 ? 3 : 1;
+  }
+  for (const num of p.instruments || []) {
+    if (q.includes(String(num).toLowerCase())) n += 10;
+  }
+  const street = String(p.address || "").toLowerCase();
+  if (street && q.includes(street.split(",")[0])) n += 12;
+  const bits = street.split(/[,\s]+/);
+  if (bits[0] && /^\d+$/.test(bits[0]) && q.includes(bits[0])) {
+    const streetName = ((bits[1] || "") + " " + (bits[2] || "")).trim();
+    if (streetName.length > 3 && q.includes(streetName)) n += 14;
+  }
+  return n;
+}
+
+function compactPerson(p) {
+  return {
+    names: p.names,
+    address: p.address,
+    county: p.county,
+    legal: p.legal,
+    instruments: p.instruments,
+    docs: (p.docs || []).map((d) => ({
+      number: d.number,
+      kind: d.kind,
+      label: d.label
+    }))
+  };
+}
+
+function retrieveBrief(kbObj, message, history) {
+  const prior = Array.isArray(history)
+    ? history.map((h) => String((h && h.content) || "")).join(" ")
+    : "";
+  const q = (String(message || "") + " " + prior).toLowerCase();
+  const people = (kbObj.people || [])
+    .map((p) => ({ p, s: scorePerson(p, q) }))
+    .filter((x) => x.s >= 4)
+    .sort((a, b) => b.s - a.s)
+    .slice(0, 2)
+    .map((x) => compactPerson(x.p));
+  const entities = [];
+  for (const e of [].concat(kbObj.entities || [], kbObj.people_named || [])) {
+    const name = String(e.name || "").toLowerCase();
+    if (!name) continue;
+    const tokens = name.replace(/[()]/g, " ").split(/\s+/).filter((t) => t.length > 3);
+    const hit = (name.length > 4 && q.includes(name)) || tokens.filter((t) => q.includes(t)).length >= Math.min(2, tokens.length);
+    if (hit) entities.push({ name: e.name, role: e.role });
+    if (entities.length >= 4) break;
+  }
+  const brief = {
+    voice: "homeowner, house, recorded instrument, obligation. Public records. Not legal advice.",
+    hub: (kbObj.enterprise || {}).hub,
+    office: (kbObj.enterprise || {}).office,
+    counts: kbObj.counts,
+    kind_plain: kbObj.kind_plain,
+    patterns: (kbObj.knowledge || {}).patterns
+  };
+  if (people.length) brief.households = people;
+  else if (/(property|address|house|my (title|deed|home)|look up)/.test(q)) {
+    brief.ask = "No household matched. Ask for the street address. Do not guess a name.";
+  }
+  if (/(carolcorp|ussery|pmg|enterprise|who is carol)/.test(q)) {
+    brief.enterprise = kbObj.enterprise;
+    brief.ussery = (kbObj.knowledge || {}).ussery;
+  }
+  if (entities.length) brief.entities = entities;
+  if (/(should i do|fight back|next step|options|what do i do)/.test(q)) {
+    brief.steps = (kbObj.fight_back || []).map((s) => s.title + " — " + s.plain);
+    brief.lawyer_questions = kbObj.lawyer_questions;
+    brief.do_not = "Do not dump agency URLs unless they asked how to file a complaint.";
+  }
+  if (/(complaint|nmls|cfpb|ic3|attorney general)/.test(q)) {
+    brief.portals = (kbObj.portals || []).slice(0, 7).map((p) => p.name + (p.note ? " — " + p.note : ""));
+  }
+  if (/qwr|qualified written|respa/.test(q)) brief.qwr = kbObj.qwr;
+  if (/correction/.test(q)) brief.corrections = (kbObj.knowledge || {}).corrections;
+  if (/triple/.test(q) || /double[- ]sell/.test(q) || /name[- ]swap/.test(q) || /self[- ]deal/.test(q)) {
+    const id = /triple/.test(q)
+      ? "triple-stacking"
+      : /double/.test(q)
+        ? "double-selling"
+        : /name[- ]swap/.test(q)
+          ? "name-swapping"
+          : "self-dealing";
+    const shelf = (kbObj.shelves || []).find((s) => s.id === id);
+    if (shelf) {
+      brief.shelf = {
+        id: shelf.id,
+        title: shelf.title,
+        count: shelf.count,
+        examples: (shelf.items || []).slice(0, 4).map((it) => it.number + " — " + it.label)
+      };
+    }
+  }
+  return brief;
+}
+
 async function pickleAnswer(message, history) {
-  const kb = await loadKb();
-  const system =
-    SYSTEM_PROMPT +
-    "\n\nAnswer from this knowledge base JSON only. Cite instrument numbers and page paths that appear in it. If a fact is not in the JSON, say it is not on this wall. Do not invent emails, phone numbers, or instrument numbers. Do not give legal advice.\n\nKnowledge base JSON:\n" +
-    kb;
+  const raw = await loadKb();
+  let kbObj = {};
+  try {
+    kbObj = JSON.parse(raw);
+  } catch {
+    kbObj = {};
+  }
+  const brief = retrieveBrief(kbObj, message, history);
   const hist = Array.isArray(history) ? history.slice(-8) : [];
   const prior = hist
     .map((h) => {
       const role = h && h.role === "assistant" ? "Assistant" : "User";
-      return role + ": " + String((h && h.content) || "").slice(0, 4000);
+      return role + ": " + String((h && h.content) || "").replace(/<[^>]+>/g, " ").slice(0, 1500);
     })
     .join("\n");
-  const userText = (prior ? "Earlier in this chat:\n" + prior + "\n\n" : "") + String(message || "").slice(0, 4000);
-  return runPickle(system + "\n\nUser question:\n" + userText);
+  const userText =
+    (prior ? "Earlier in this chat:\n" + prior + "\n\n" : "") + String(message || "").slice(0, 4000);
+  const prompt =
+    SYSTEM_PROMPT +
+    "\n\nEvidence brief (use only these facts; if a household is missing, ask for the address):\n" +
+    JSON.stringify(brief) +
+    "\n\nUser question:\n" +
+    userText;
+  return runPickle(prompt);
 }
 
 const server = http.createServer(async (req, res) => {
