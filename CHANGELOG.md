@@ -38,6 +38,32 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 20:20 CST
+
+### Completed
+- **Entity registry** at `/entities/` — WHO'S INVOLVED. 47 cards in dark terminal style: legal name, role, address, people, packed-document count, status (ACTIVE / UNDER INVESTIGATION / MONITORING), link to the filtered wall.
+- Counts packed at rebuild from `wall.json` / `uwm-wall.json` (label, filename, grantor, grantee, legal, number, subdir, plus dedicated shelves). Examples: SN Servicing 977, FBLIC 547, PMG LLC 134, PMG Fund 1 83, HOInvest400 21, BMG 3,840, Cenlar 64, McCarthy Holthus 88. Zero means the name is on the map or Hunt list and no packed PDF face uses it yet.
+- Honest names: ICM Capital Markets, Inc. (not ICN); Family Benefit Life Insurance Company; Michael Shasteen (Shastain as alias); CarolCorp LLC and CarolCorp, Inc. as separate cards; August REI LLC and August MFG LLC both listed; Garden Homes marked as a subdivision legal description.
+- Homepage scrolling ticker: **47 ENTITIES CONNECTED — 1,727 INSTRUMENTS — 5 COUNTY CLERKS — EXPOSED** (between the detonator and the combined watch feed). Packed county index is Dallas / Collin / Denton; five clerks are on the watch list.
+- Connected-entity panel on `/carolcorp/`, `/uwm/`, `/rocket/`, `/uwm/bmg/`, `/uwm/mccarthy-holthus/` (below WE'RE WATCHING, which stays first).
+- Evidence wall entity chips (second row) on CarolCorp and UWM. `?entity=pmg-llc#evidence-wall` filters to that name. Crime-pattern chips stay.
+- Enterprise map (`/carolcorp/scheme/`): 47 clickable nodes. Click opens that entity's documents.
+- Nav **Entities**. Command-deck door **Who's involved**. Names auto-link from headings/ledes. Players table names link out.
+- Watch dashboards, dump view (36 self-deal tiles), and How the scam works are unchanged.
+
+### Pages
+- Push this commit to `main`. Confirm https://askgenieai.github.io/facts-matter/entities/ returns 200 before calling it live.
+
+### Do not
+- Invent chip counts (no PMG 87 / Fund 1 42 / BMG 15 / Cenlar 28 unless the wall actually has them).
+- Cite ICN as the recorded legal name. Cite ICM Capital Markets, Inc.
+- Call Garden Homes a CarolCorp officer.
+- Conflate Scholer & Tornquist P.A. with Judge Karen Gren Scholer.
+- Claim 5 counties of packed PDFs. Ticker is 5 clerks watching; wall is 3 counties.
+- Fake SENT. Recruiter stays unarmed. `load-wall.py`. `mirrors.yml`.
+
+---
+
 ## Session: 2026-11-28 19:46 CST
 
 ### Completed

@@ -130,6 +130,7 @@
   }
 
   var chips = document.querySelectorAll("[data-wall]");
+  var entityChips = document.querySelectorAll("[data-entity]");
   var groups = document.querySelectorAll(".wall-group");
   var wallQ = document.getElementById("wall-q");
   function applyWall() {
@@ -137,17 +138,37 @@
     var on = document.querySelector(".chip.is-on[data-wall]");
     var gid = on ? on.getAttribute("data-wall") : "all";
     var q = ((wallQ && wallQ.value) || "").trim().toLowerCase();
+    var entBtn = document.querySelector(".chip.is-on[data-entity]");
+    var entId = entBtn ? entBtn.getAttribute("data-entity") : "all";
+    var needles = [];
+    var entGroups = [];
+    if (entBtn && entId && entId !== "all") {
+      needles = (entBtn.getAttribute("data-needles") || "").split("|").map(function (s) {
+        return s.trim().toLowerCase();
+      }).filter(Boolean);
+      entGroups = (entBtn.getAttribute("data-groups") || "").split("|").filter(Boolean);
+    }
     groups.forEach(function (g) {
       var matchGroup = gid === "all" || g.getAttribute("data-group") === gid;
       var rows = g.querySelectorAll("li[data-hay]");
       var any = false;
+      var groupId = g.getAttribute("data-group") || "";
       rows.forEach(function (li) {
         var hay = li.getAttribute("data-hay") || "";
         var show = matchGroup && (!q || hay.indexOf(q) !== -1);
+        if (needles.length || entGroups.length) {
+          var hit = entGroups.indexOf(groupId) !== -1;
+          if (!hit) {
+            for (var i = 0; i < needles.length; i++) {
+              if (needles[i] && hay.indexOf(needles[i]) !== -1) { hit = true; break; }
+            }
+          }
+          show = show && hit;
+        }
         li.hidden = !show;
         if (show) any = true;
       });
-      g.hidden = !matchGroup || (q && !any);
+      g.hidden = !matchGroup || ((q || needles.length || entGroups.length) && !any);
     });
   }
   chips.forEach(function (btn) {
@@ -157,7 +178,38 @@
       applyWall();
     });
   });
+  entityChips.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      entityChips.forEach(function (c) { c.classList.remove("is-on"); });
+      btn.classList.add("is-on");
+      var id = btn.getAttribute("data-entity");
+      if (id && id !== "all") {
+        var allCrime = document.querySelector('.chip[data-wall="all"]');
+        if (allCrime) {
+          chips.forEach(function (c) { c.classList.remove("is-on"); });
+          allCrime.classList.add("is-on");
+        }
+        var listBtn = document.querySelector('[data-wall-view="list"]');
+        if (listBtn && listBtn.getAttribute("aria-pressed") !== "true") listBtn.click();
+      }
+      try {
+        var url = new URL(window.location.href);
+        if (id && id !== "all") url.searchParams.set("entity", id);
+        else url.searchParams.delete("entity");
+        if (document.getElementById("evidence-wall")) url.hash = "evidence-wall";
+        history.replaceState(null, "", url);
+      } catch (e) {}
+      applyWall();
+    });
+  });
   if (wallQ) wallQ.addEventListener("input", applyWall);
+  try {
+    var wantEnt = new URL(window.location.href).searchParams.get("entity");
+    if (wantEnt) {
+      var matchChip = document.querySelector('.chip[data-entity="' + wantEnt + '"]');
+      if (matchChip) matchChip.click();
+    }
+  } catch (e) {}
 
   var find = document.getElementById("find-name");
   var cards = document.querySelectorAll(".homeowner-card");

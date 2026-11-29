@@ -155,6 +155,12 @@ try {
 } catch {
   investigators = { agencies: [] };
 }
+let entitiesSpec = { entities: [], groups: [] };
+try {
+  entitiesSpec = readJson("content/entities.json");
+} catch {
+  entitiesSpec = { entities: [], groups: [] };
+}
 
 function esc(s) {
   return String(s ?? "")
@@ -163,6 +169,53 @@ function esc(s) {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 }
+
+function entityItemHay(it) {
+  return [it.label, it.filename, it.grantor, it.grantee, it.legal, it.number, it.subdir]
+    .filter(Boolean)
+    .join(" ")
+    .toLowerCase();
+}
+
+function countEntityOn(groups, ent, groupKey) {
+  const want = new Set(ent[groupKey] || []);
+  const aliases = (ent.aliases || []).map((a) => String(a).toLowerCase()).filter(Boolean);
+  let n = 0;
+  for (const g of groups || []) {
+    const inGroup = want.has(g.id);
+    for (const it of g.items || []) {
+      if (inGroup) {
+        n += 1;
+        continue;
+      }
+      const hay = entityItemHay(it);
+      if (aliases.some((a) => hay.includes(a))) n += 1;
+    }
+  }
+  return n;
+}
+
+function computeEntityCounts() {
+  for (const e of entitiesSpec.entities || []) {
+    const cc = countEntityOn(wall.groups || [], e, "groups_wall");
+    const uw = countEntityOn(uwmWall.groups || [], e, "groups_uwm");
+    e.counts = { carolcorp: cc, uwm: uw, total: cc + uw };
+  }
+  entitiesSpec.entity_count = (entitiesSpec.entities || []).length;
+}
+
+function entityHref(ent, root) {
+  const href = ent.href || "";
+  if (href.startsWith("rocket/")) return `${root}${href}`;
+  const cc = (ent.counts && ent.counts.carolcorp) || 0;
+  const uw = (ent.counts && ent.counts.uwm) || 0;
+  if (uw > cc && uw > 0) return `${root}uwm/?entity=${encodeURIComponent(ent.id)}#evidence-wall`;
+  if (cc > 0) return `${root}carolcorp/?entity=${encodeURIComponent(ent.id)}#evidence-wall`;
+  if (href) return `${root}${href}`;
+  return `${root}entities/#${encodeURIComponent(ent.id)}`;
+}
+
+computeEntityCounts();
 
 const wallByKey = {};
 for (const g of wall.groups || []) {
@@ -238,7 +291,7 @@ function wallList(items, root) {
   if (!items.length) return `<p class="empty">No files in this shelf.</p>`;
   return `<ul class="docs wall-docs">${items
     .map((d) => {
-      const hay = [d.label, d.number, d.filename, d.grantor, d.grantee, d.legal, d.county]
+      const hay = [d.label, d.number, d.filename, d.grantor, d.grantee, d.legal, d.county, d.subdir]
         .filter(Boolean)
         .join(" ")
         .toLowerCase();
@@ -285,6 +338,25 @@ const WALL_CHIPS = {
   "county-denton": "Denton index"
 };
 
+function entityChipsHtml(wallKey) {
+  const chips = (entitiesSpec.entities || [])
+    .filter((e) => e.chip && e.counts && e.counts[wallKey] > 0)
+    .sort((a, b) => b.counts[wallKey] - a.counts[wallKey]);
+  if (!chips.length) return "";
+  const groupKey = wallKey === "uwm" ? "groups_uwm" : "groups_wall";
+  const buttons = chips
+    .map((e) => {
+      const needles = (e.aliases || []).map((a) => String(a).toLowerCase()).join("|");
+      const groups = (e[groupKey] || []).join("|");
+      return `<button type="button" class="chip" data-entity="${esc(e.id)}" data-needles="${esc(needles)}" data-groups="${esc(groups)}">${esc(e.chip)} <span class="n">${e.counts[wallKey]}</span></button>`;
+    })
+    .join("");
+  return `<div class="wall-filters entity-filters" role="toolbar" aria-label="Filter by entity">
+      <button type="button" class="chip is-on" data-entity="all">All entities</button>
+      ${buttons}
+    </div>`;
+}
+
 function dumpStageHtml() {
   if (!fs.existsSync(path.join(ROOT, "js/dump.js"))) return "";
   return `<div class="dump-stage" data-dump-stage hidden>
@@ -316,6 +388,7 @@ function wallHtml(root) {
         )
         .join("")}
     </div>
+    ${entityChipsHtml("carolcorp")}
     <form class="wall-search" role="search" onsubmit="return false">
       <input type="search" id="wall-q" placeholder="Filter by instrument, name, or legal" aria-label="Filter this wall">
     </form>
@@ -411,6 +484,7 @@ function uwmWallHtml(root) {
         )
         .join("")}
     </div>
+    ${entityChipsHtml("uwm")}
     <form class="wall-search" role="search" onsubmit="return false">
       <input type="search" id="wall-q" placeholder="Filter by filename or folder" aria-label="Filter this wall">
     </form>
@@ -858,22 +932,41 @@ function thanksHtml(root) {
   </section>`;
 }
 
-function schemeSvg() {
-  return `<div class="scheme" role="img" aria-label="CarolCorp assignment pipeline">
-  <div class="flow">
-    <div class="box"><strong>CarolCorp / PMG LLC</strong><span>Originating entity. Carol L. Ussery signs.</span></div>
-    <div class="arrow" aria-hidden="true">→</div>
-    <div class="box"><strong>Self-dealing assignment</strong><span>Same hand on both sides of the recorded transfer.</span></div>
-    <div class="arrow" aria-hidden="true">→</div>
-    <div class="box"><strong>PMG Fund I, LLC</strong><span>Assignee. SEC Form D: $0 sold, 0 investors.</span></div>
-    <div class="arrow" aria-hidden="true">→</div>
-    <div class="box"><strong>SN Servicing / trustees</strong><span>Collection, substitute trustee, foreclosure mill.</span></div>
-  </div>
-  <p class="empty" style="margin:1rem 0 0">Recorded Dallas and Denton assignments sit in the Assignments door. SOS filings and the Form D discrepancy have their own doors.</p>
-</div>`;
+function schemeSvg(root) {
+  root = root || "../";
+  const cols = (entitiesSpec.groups || [])
+    .map((g) => {
+      const nodes = (entitiesSpec.entities || []).filter((e) => e.group === g.id);
+      const boxes = nodes
+        .map((e) => {
+          const n = (e.counts && e.counts.total) || 0;
+          const count = n
+            ? `<span class="scheme-n">${n}</span>`
+            : `<span class="scheme-n is-zero">0</span>`;
+          const sub = n ? `${e.status || ""} · ${n} on the wall` : `${e.status || ""} · map / hunt`;
+          return `<a class="box scheme-node" href="${esc(entityHref(e, root))}" data-entity-id="${esc(e.id)}"><strong>${esc(e.name)}</strong><span>${esc(sub)}</span>${count}</a>`;
+        })
+        .join("");
+      return `<div class="scheme-col"><h3>${esc(g.title)}</h3><div class="scheme-nodes">${boxes}</div></div>`;
+    })
+    .join("");
+  return `<div class="scheme scheme-map" id="enterprise-map" role="navigation" aria-label="Enterprise map">
+    <p class="scheme-kicker">ENTERPRISE MAP — EVERY NODE OPENS THAT ENTITY'S DOCUMENTS</p>
+    <div class="flow">
+      <a class="box scheme-node" href="${esc(root)}carolcorp/?entity=pmg-llc#evidence-wall"><strong>CarolCorp / PMG LLC</strong><span>Originating entity. Carol L. Ussery signs.</span></a>
+      <div class="arrow" aria-hidden="true">→</div>
+      <a class="box scheme-node" href="${esc(root)}carolcorp/?entity=ussery#evidence-wall"><strong>Self-dealing assignment</strong><span>Same hand on both sides of the recorded transfer.</span></a>
+      <div class="arrow" aria-hidden="true">→</div>
+      <a class="box scheme-node" href="${esc(root)}carolcorp/?entity=pmg-fund-1#evidence-wall"><strong>PMG Fund I, LLC</strong><span>Assignee. SEC Form D: $0 sold, 0 investors.</span></a>
+      <div class="arrow" aria-hidden="true">→</div>
+      <a class="box scheme-node" href="${esc(root)}carolcorp/?entity=sn-servicing#evidence-wall"><strong>SN Servicing / trustees</strong><span>Collection, substitute trustee, foreclosure mill.</span></a>
+    </div>
+    <div class="scheme-grid">${cols}</div>
+    <p class="empty" style="margin:1rem 0 0">Click a name. The evidence wall filters to that entity's packed documents. Zero means the name is on this map or the Hunt list and the PDF face is not packed yet. Recorded Dallas and Denton assignments sit in the Assignments door.</p>
+  </div>`;
 }
 
-const DOOR_IDS = new Set(["carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights", "colony", "ops", "donate", "investigators", "bmg", "mccarthy"]);
+const DOOR_IDS = new Set(["carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights", "colony", "ops", "donate", "investigators", "bmg", "mccarthy", "entities"]);
 
 function sourceBanner() {
   return `<p class="source-banner">All content is sourced from public records. <span class="source-banner-rest">See something wrong? <a href="mailto:${esc(site.tips)}">Let us know</a>.</span></p>`;
@@ -955,6 +1048,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   ${disclaimerFooter(root, current)}
   ${extraScript || ""}
   <script src="${esc(root)}js/site.js"></script>
+  <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js"></script>
   <script src="${esc(root)}js/assistant.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/dump.js"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
@@ -2210,6 +2304,14 @@ function writeAssistantKb() {
         county: i.county || ""
       }))
     }));
+  const registryEntities = (entitiesSpec.entities || []).map((e) => ({
+    name: e.name,
+    role: e.role,
+    on_wall: !!(e.counts && e.counts.total),
+    href: e.href || "entities/",
+    status: e.status || "",
+    id: e.id
+  }));
   const playerEntities = (players.people || []).map((p) => ({
     name: p.name,
     role: p.role,
@@ -2218,7 +2320,7 @@ function writeAssistantKb() {
   }));
   const seenEnt = new Set();
   const entities = [];
-  for (const e of [...(assistantSpec.entities || []), ...playerEntities]) {
+  for (const e of [...registryEntities, ...(assistantSpec.entities || []), ...playerEntities]) {
     const key = String(e.name || "").toLowerCase();
     if (!key || seenEnt.has(key)) continue;
     seenEnt.add(key);
@@ -2486,6 +2588,88 @@ function watchPanelHtml(id, root) {
   </section>`;
 }
 
+function connectedEntitiesHtml(targetId, root) {
+  const list = (entitiesSpec.entities || []).filter((e) => (e.targets || []).includes(targetId));
+  if (!list.length) return "";
+  const rows = list
+    .map((e) => {
+      const n = (e.counts && e.counts.total) || 0;
+      const st = String(e.status || "")
+        .toLowerCase()
+        .replace(/\s+/g, "-");
+      return `<li>
+      <a href="${esc(entityHref(e, root))}">${esc(e.name)}</a>
+      <span class="fm-cast-role">${esc(e.role)}</span>
+      <span class="fm-cast-n">${n ? n + " on the wall" : "map / hunt"}</span>
+      <span class="fm-cast-st is-${esc(st)}">${esc(e.status || "")}</span>
+    </li>`;
+    })
+    .join("");
+  return `<section class="fm-cast-panel" data-cast-panel="${esc(targetId)}" aria-label="Connected entities">
+    <p class="fm-cast-kicker">CONNECTED ENTITIES</p>
+    <h2>THE WEB AROUND THIS TARGET</h2>
+    <ul class="fm-cast-list">${rows}</ul>
+    <p class="fm-cast-more"><a href="${esc(root)}entities/">Full cast — ${(entitiesSpec.entities || []).length} entities</a></p>
+  </section>`;
+}
+
+function entityTickerHtml(root) {
+  const ents = entitiesSpec.entities || [];
+  const n = ents.length;
+  const inst = Number(entitiesSpec.county_instruments || 1727).toLocaleString("en-US");
+  const clerks = (entitiesSpec.clerks_watching || []).length || 5;
+  const stats = `${n} ENTITIES CONNECTED — ${inst} INSTRUMENTS — ${clerks} COUNTY CLERKS — EXPOSED`;
+  const names = ents
+    .map((e) => `<a href="${esc(entityHref(e, root))}">${esc(e.chip || e.name)}</a>`)
+    .join("<span class=\"fm-cast-dot\"> · </span>");
+  return `<section class="fm-cast-ticker" data-cast-ticker aria-label="Entity ticker">
+    <p class="fm-cast-stats">${esc(stats)}</p>
+    <div class="fm-cast-marquee"><div class="fm-cast-track">${names}<span class="fm-cast-dot"> · </span>${names}</div></div>
+  </section>`;
+}
+
+function entitiesPageHtml(root) {
+  const groups = entitiesSpec.groups || [];
+  const blocks = groups
+    .map((g) => {
+      const cards = (entitiesSpec.entities || [])
+        .filter((e) => e.group === g.id)
+        .map((e) => {
+          const n = (e.counts && e.counts.total) || 0;
+          const people = (e.people || []).map((p) => esc(p)).join(" · ");
+          return `<article class="fm-ent-card" id="${esc(e.id)}" data-status="${esc(e.status || "")}">
+      <p class="fm-ent-st">${esc(e.status || "")}</p>
+      <h2><a href="${esc(entityHref(e, root))}">${esc(e.name)}</a></h2>
+      <p class="fm-ent-role">${esc(e.role)}</p>
+      ${e.address ? `<p class="fm-ent-addr">${esc(e.address)}</p>` : ""}
+      ${people ? `<p class="fm-ent-people">${people}</p>` : ""}
+      <p class="fm-ent-n">${n ? n + " packed documents on the wall" : "0 packed faces — named on the map / Hunt list"}</p>
+      <p class="fm-ent-links"><a href="${esc(entityHref(e, root))}">Open filtered evidence</a>${e.href ? ` · <a href="${esc(root + e.href)}">Door</a>` : ""}</p>
+      ${e.note ? `<p class="fm-ent-note">${esc(e.note)}</p>` : ""}
+    </article>`;
+        })
+        .join("");
+      return `<h2 class="fm-ent-group-title">${esc(g.title)}</h2>
+    <div class="fm-ent-grid">${cards}</div>`;
+    })
+    .join("");
+  const n = (entitiesSpec.entities || []).length;
+  const inst = Number(entitiesSpec.county_instruments || 1727).toLocaleString("en-US");
+  const clerks = (entitiesSpec.clerks_watching || []).length || 5;
+  return `${pageHeader("WHO'S INVOLVED", "The cast", entitiesSpec.lede || "")}
+  <p class="fm-cast-stats" style="text-align:left;padding:0 0 1rem">${esc(`${n} ENTITIES CONNECTED — ${inst} INSTRUMENTS — ${clerks} COUNTY CLERKS — EXPOSED`)}</p>
+  ${blocks}
+  <p class="empty">${esc(entitiesSpec.note || "")}</p>`;
+}
+
+function writeEntitiesData() {
+  const spec = JSON.parse(JSON.stringify(entitiesSpec));
+  spec.packed_at = new Date().toISOString();
+  const dir = path.join(ROOT, "data");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "entities.json"), JSON.stringify(spec));
+}
+
 function writeWatchData() {
   const spec = JSON.parse(JSON.stringify(watchSpec));
   let hunt = {};
@@ -2534,6 +2718,7 @@ pages.push({
     title: "Public evidence archive",
     current: "",
     body: `${tickerHtml()}
+    ${entityTickerHtml("./")}
     ${watchPanelHtml("all", "./")}
     ${pageHeader("Public evidence archive", "FACTS MATTER", "A live operation. Recorded instruments, court filings, and corporate records, organized by door. The clock is running.")}
     <section class="badge" aria-label="Public-record notice">
@@ -2641,6 +2826,7 @@ pages.push({
         { href: "intelligence/", title: "Intelligence", summary: "Scheduled scans of news, Wayback, and dockets. New hits post here. Clerk PDFs still go on the wall by hand." },
         { href: "colony/", title: "The Colony", summary: "Hunter, Recruiter, Builder, Guard Dog. Contact Finder for the 35 Find Your Name households. Hunter lead names stay off this site." },
         { href: "challenge/", title: "Public Affairs — The Challenge", summary: "Think something here is wrong? Step up. The exchange stays on the record." },
+        { href: "entities/", title: "Who's involved", summary: "The full cast. Every entity and person on the recorded chain, with a link to their documents." },
         { href: "rights/", title: "Know Your Rights", summary: "Plain English: notes, deeds of trust, assignments, quiet title, DTPA, MERS, the clerk index." }
       ],
       "./"
@@ -2659,11 +2845,21 @@ pages.push({
       <h2>How this archive works</h2>
       <div class="prose">
         <p>The live outreach ticker is the heartbeat. It counts down the drip interval. The mailbox is on STANDBY until a Facts Matter key is armed — the clock still runs. Names on the board are already on this site.</p>
-        <p>CarolCorp is the Evidence Room. UWM is open. Black Mann &amp; Graham and McCarthy Holthus have their own doors. Homeowners find their name and pick up a Fight Back kit. Lawsuits lists the active cases. Investigators is nine agency panels. Press / Law Enforcement holds reporter packages. Rocket is being loaded. Operations, Legal, War Room, Intelligence, Colony, Challenge, and Rights sit on the command deck.</p>
+        <p>CarolCorp is the Evidence Room. UWM is open. Black Mann &amp; Graham and McCarthy Holthus have their own doors. Who's involved is the full cast — every entity and person, linked to their documents. Homeowners find their name and pick up a Fight Back kit. Lawsuits lists the active cases. Investigators is nine agency panels. Press / Law Enforcement holds reporter packages. Rocket is being loaded. Operations, Legal, War Room, Intelligence, Colony, Challenge, and Rights sit on the command deck.</p>
       </div>
     </section>`
   })
 });
+
+add(
+  "entities/index.html",
+  "../",
+  "Who's involved",
+  "entities",
+  [{ label: "Who's involved" }],
+  entitiesPageHtml("../"),
+  "Every entity and person connected to the recorded chain."
+);
 
 add(
   "carolcorp/index.html",
@@ -2671,8 +2867,9 @@ add(
   "CarolCorp Enterprise",
   "carolcorp",
   [{ label: "CarolCorp Enterprise" }],
-  `${pageHeader("01", "CarolCorp Enterprise", "Open the door. Find your name inside the recorded paper. Your folder is the instruments on your property. The wall below is the whole operation. Then fight back.")}
-  <p class="section-jump">${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="#find-your-name">Find your name</a> · <a href="#evidence-wall">Evidence wall</a> · <a href="#fight-back">How to fight back</a></p>
+  `${connectedEntitiesHtml("carolcorp", "../")}
+  ${pageHeader("01", "CarolCorp Enterprise", "Open the door. Find your name inside the recorded paper. Your folder is the instruments on your property. The wall below is the whole operation. Then fight back.")}
+  <p class="section-jump">${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="#find-your-name">Find your name</a> · <a href="#evidence-wall">Evidence wall</a> · <a href="../entities/">Who's involved</a> · <a href="scheme/">Enterprise map</a> · <a href="#fight-back">How to fight back</a></p>
   ${theaterHtml("carolcorp", "carolcorp", "../")}
   ${scamWalkHtml("../")}
   <section class="find-block" id="find-your-name">
@@ -2698,7 +2895,7 @@ add(
   "carolcorp",
   [{ href: "carolcorp/", label: "CarolCorp" }, { label: "Scheme map" }],
   `${pageHeader("CarolCorp", "Scheme map", "Visual pipeline of the recorded assignment mill.")}
-  ${schemeSvg()}
+  ${schemeSvg("../../")}
   ${placeholderFolder("../../", "carolcorp/scheme/", "Scheme documents")}`,
   "CarolCorp scheme map."
 );
@@ -2713,7 +2910,18 @@ add(
   <div class="table-wrap"><table>
     <thead><tr><th>Name</th><th>Role</th></tr></thead>
     <tbody>${players.people
-      .map((p) => `<tr><td>${esc(p.name)}</td><td>${esc(p.role)}</td></tr>`)
+      .map((p) => {
+        const needle = String(p.name || "").toLowerCase();
+        const ent = (entitiesSpec.entities || []).find(
+          (e) =>
+            String(e.name || "").toLowerCase() === needle ||
+            (e.aliases || []).some((a) => needle.includes(String(a).toLowerCase()))
+        );
+        const name = ent
+          ? `<a class="fm-ent-link" href="${esc(entityHref(ent, "../../"))}">${esc(p.name)}</a>`
+          : esc(p.name);
+        return `<tr><td>${name}</td><td>${esc(p.role)}</td></tr>`;
+      })
       .join("")}</tbody>
   </table></div>
   ${placeholderFolder("../../", "carolcorp/players/", "Player documents")}`,
@@ -2892,7 +3100,8 @@ add(
   "United Wholesale Mortgage",
   "uwm",
   [{ label: "United Wholesale Mortgage" }],
-  `${pageHeader("02", "United Wholesale Mortgage", "Public-record exhibits on the first-lien file at 10018 Church Road, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
+  `${connectedEntitiesHtml("uwm", "../")}
+  ${pageHeader("02", "United Wholesale Mortgage", "Public-record exhibits on the first-lien file at 10018 Church Road, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
   ${theaterHtml("uwm", "uwm", "../")}
   ${uwmJump(uwmWall.groups || [])}
   ${doorGrid(UWM_EVIDENCE_DOORS, "")}
@@ -2915,7 +3124,8 @@ for (const g of uwmWall.groups || []) {
     g.title,
     "uwm",
     [{ href: "uwm/", label: "UWM" }, { label: g.title }],
-    `${pageHeader("UWM", g.title, g.lede || "")}${top ? `\n    ${top}` : ""}
+    `${introId ? connectedEntitiesHtml(introId, "../../") : ""}
+    ${pageHeader("UWM", g.title, g.lede || "")}${top ? `\n    ${top}` : ""}
     <div class="wall-bar">
       <form class="wall-search" role="search" onsubmit="return false">
         <input type="search" id="wall-q" placeholder="Filter this shelf" aria-label="Filter this shelf">
@@ -2950,7 +3160,8 @@ add(
   "Rocket Mortgage",
   "rocket",
   [{ label: "Rocket Mortgage" }],
-  `${pageHeader("03", "Rocket Mortgage", "Second-lien file. Structure is up. Do not mix this instrument with the CarolCorp chain or the UWM first-lien file.")}
+  `${connectedEntitiesHtml("rocket", "../")}
+  ${pageHeader("03", "Rocket Mortgage", "Second-lien file. Structure is up. Do not mix this instrument with the CarolCorp chain or the UWM first-lien file.")}
   ${doorGrid(ROCKET_DOORS, "")}
   ${placeholderFolder("../", "rocket/", "Files in this door")}`,
   "Rocket Mortgage evidence hub.",
@@ -3518,6 +3729,7 @@ writeAssistantKb();
 writeOpsSeed();
 writeTickerData();
 writeWatchData();
+writeEntitiesData();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");
 fs.writeFileSync(

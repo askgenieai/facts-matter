@@ -24,6 +24,7 @@
   "banner": "All content is sourced from public records. See something wrong? Let us know.",
   "nav": [
     { "id": "carolcorp", "href": "carolcorp/", "label": "CarolCorp" },
+    { "id": "entities", "href": "entities/", "label": "Entities" },
     { "id": "ops", "href": "ops/", "label": "Ops" },
     { "id": "uwm", "href": "uwm/", "label": "UWM" },
     { "id": "legal", "href": "legal/", "label": "Legal Team" },

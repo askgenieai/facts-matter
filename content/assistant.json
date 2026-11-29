@@ -32,6 +32,7 @@
     "sn-self-dealing": "carolcorp/sn-self-dealing/",
     "scheme": "carolcorp/scheme/",
     "players": "carolcorp/players/",
+    "entities": "entities/",
     "fight-back": "carolcorp/#fight-back",
     "find-your-name": "carolcorp/#find-your-name",
     "rights": "rights/",
