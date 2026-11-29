@@ -1098,18 +1098,24 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
     })
     .join("\n      ");
   const banner = `    ${sourceBanner()}\n`;
-  const homeClass = current === "home" ? " is-home" : "";
+  const isOps = current === "ops";
+  const htmlClass = [isOps ? "command-center" : "", current === "home" ? "is-home" : ""]
+    .filter(Boolean)
+    .join(" ");
+  const htmlClassAttr = htmlClass ? ` class="${htmlClass}"` : "";
+  const commandCss = isOps
+    ? `\n  <link rel="stylesheet" href="${esc(root)}css/command.css">`
+    : "";
   return `<!DOCTYPE html>
-<html lang="en" class="command-center${homeClass}" data-root="${esc(root)}" data-canonical="${esc(site.canonical)}" data-visit-webhook="${esc(site.visit_webhook || "")}" data-track-url="${esc(site.track_url || "")}">
+<html lang="en"${htmlClassAttr} data-root="${esc(root)}" data-canonical="${esc(site.canonical)}" data-visit-webhook="${esc(site.visit_webhook || "")}" data-track-url="${esc(site.track_url || "")}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(title)} — FACTS MATTER</title>
   <meta name="description" content="${esc(description || site.description)}">
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#07090b">
-  <link rel="stylesheet" href="${esc(root)}css/site.css">
-  <link rel="stylesheet" href="${esc(root)}css/command.css">
+  <meta name="theme-color" content="${isOps ? "#07090b" : "#ffffff"}">
+  <link rel="stylesheet" href="${esc(root)}css/site.css">${commandCss}
   ${extraHead || ""}
 </head>
 <body>

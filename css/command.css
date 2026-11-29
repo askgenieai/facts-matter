@@ -1,6 +1,6 @@
 /* Command-center overlay: dark terminal, CRT, detonator ticker, war-room doors. */
 
-:root {
+html.command-center {
   --bg: #07090b;
   --ink: #c8f0c8;
   --muted: #8fbf8f;
@@ -14,9 +14,6 @@
   --serif: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
   --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
-}
-
-html.command-center {
   background: var(--bg);
   color: var(--ink);
   color-scheme: dark;

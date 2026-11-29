@@ -20,6 +20,21 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 20:55 CST
+
+### Completed
+- **REVERT site-wide terminal theme.** Original light palette restored in `css/site.css`: white `#ffffff`, ink `#121212`, Georgia serif, white mast.
+- `command.css` and `html.command-center` load **only** on `/ops/`. CarolCorp, evidence wall, Find Your Name, homepage, UWM, and every other content page use `site.css` only.
+- Ops floor stays dark terminal (`command-center` + existing `html:has([data-ops-floor="full"])` rules). Dump corkboard stays the dump visualization.
+
+### Pages
+- Feature commit this session. Live Playwright after Pages.
+
+### Do not
+- Put `command.css` back on content pages. Recolor CarolCorp / wall / Find Your Name.
+
+---
+
 ## Session: 2026-11-28 20:48 CST
 
 ### Completed
