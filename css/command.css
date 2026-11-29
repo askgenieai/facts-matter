@@ -3063,3 +3063,257 @@ html.command-center a.scheme-node {
   background: #f4f1ea;
   border-color: #2a2a2a;
 }
+
+/* Target tabs — Evidence (default, white/black) · We're Watching (existing chrome) */
+.fm-target-tabs {
+  margin: 0 0 1.2rem;
+}
+
+.fm-tab-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.55rem 0.7rem;
+  margin: 0 0 1.15rem;
+  padding: 0.15rem 0 0.85rem;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--mono);
+}
+
+.fm-tab-btn {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  margin: 0;
+  padding: 0.4rem 0.1rem 0.55rem;
+  font: inherit;
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.fm-tab-btn.is-on {
+  color: #fff;
+  box-shadow: inset 0 -2px 0 #fff;
+}
+
+.fm-tab-btn:hover,
+.fm-tab-btn:focus-visible {
+  color: #fff;
+}
+
+.fm-tab-sep {
+  color: var(--faint);
+  font-size: 1.05rem;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.fm-tab-panel[hidden] {
+  display: none !important;
+}
+
+html.command-center .fm-tab-panel.is-evidence {
+  position: relative;
+  z-index: 27;
+  background: #fff;
+  color: #111;
+  color-scheme: light;
+  padding: 1.2rem 0 2.4rem;
+}
+
+html.command-center .fm-tab-panel.is-evidence .section-jump,
+html.command-center .fm-tab-panel.is-evidence .section-jump a,
+html.command-center .fm-tab-panel.is-evidence .lede-inline,
+html.command-center .fm-tab-panel.is-evidence .empty,
+html.command-center .fm-tab-panel.is-evidence #find-status,
+html.command-center .fm-tab-panel.is-evidence .fm-find-empty,
+html.command-center .fm-tab-panel.is-evidence .fm-find-kicker,
+html.command-center .fm-tab-panel.is-evidence .find-form label,
+html.command-center .fm-tab-panel.is-evidence .fm-find-jump,
+html.command-center .fm-tab-panel.is-evidence .fm-find-jump a,
+html.command-center .fm-tab-panel.is-evidence .fm-can-do-kicker,
+html.command-center .fm-tab-panel.is-evidence .fm-can-do h2,
+html.command-center .fm-tab-panel.is-evidence .wall-heading,
+html.command-center .fm-tab-panel.is-evidence .wall-group > h2,
+html.command-center .fm-tab-panel.is-evidence .wall-group > h2 .count,
+html.command-center .fm-tab-panel.is-evidence .folder-label,
+html.command-center .fm-tab-panel.is-evidence .folder-group h3,
+html.command-center .fm-tab-panel.is-evidence .disclaimer p {
+  color: #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .find-block > h2,
+html.command-center .fm-tab-panel.is-evidence .homeowner-card h2,
+html.command-center .fm-tab-panel.is-evidence .fm-can-do h2,
+html.command-center .fm-tab-panel.is-evidence .fight-back > h2,
+html.command-center .fm-tab-panel.is-evidence .fight-step h3,
+html.command-center .fm-tab-panel.is-evidence .wall-heading,
+html.command-center .fm-tab-panel.is-evidence .wall-group > h2 {
+  font-family: var(--sans);
+  text-transform: none;
+  letter-spacing: 0.01em;
+  color: #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .find-block {
+  border-bottom: 2px solid #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .find-form input,
+html.command-center .fm-tab-panel.is-evidence .wall-search input {
+  background: #fff;
+  color: #111;
+  border: 2px solid #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .find-form input::placeholder,
+html.command-center .fm-tab-panel.is-evidence .wall-search input::placeholder {
+  color: #555;
+  opacity: 1;
+}
+
+html.command-center .fm-tab-panel.is-evidence .fm-name-chip {
+  background: #fff;
+  color: #111;
+  border: 2px solid #111;
+  font-size: 1.12rem;
+  padding: 0.8rem 1.15rem;
+}
+
+html.command-center .fm-tab-panel.is-evidence .fm-name-chip:hover,
+html.command-center .fm-tab-panel.is-evidence .fm-name-chip:focus {
+  background: #111;
+  color: #fff;
+}
+
+html.command-center .fm-tab-panel.is-evidence .homeowner-card {
+  background: #fff;
+  color: #111;
+  border: 2px solid #111;
+  box-shadow: none;
+  margin: 0 0 2rem;
+}
+
+html.command-center .fm-tab-panel.is-evidence .homeowner-card h2,
+html.command-center .fm-tab-panel.is-evidence .homeowner-card .addr,
+html.command-center .fm-tab-panel.is-evidence .homeowner-card .fm-count,
+html.command-center .fm-tab-panel.is-evidence .homeowner-card .fm-plain,
+html.command-center .fm-tab-panel.is-evidence .homeowner-card p,
+html.command-center .fm-tab-panel.is-evidence .homeowner-card a:not(.btn) {
+  color: #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .homeowner-card .meta,
+html.command-center .fm-tab-panel.is-evidence .docs .meta,
+html.command-center .fm-tab-panel.is-evidence .wall-docs .meta {
+  color: #333;
+}
+
+html.command-center .fm-tab-panel.is-evidence .copy-link,
+html.command-center .fm-tab-panel.is-evidence .btn.ghost,
+html.command-center .fm-tab-panel.is-evidence .homeowner-card .btn.ghost {
+  background: #fff;
+  color: #111;
+  border: 2px solid #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .copy-link:hover,
+html.command-center .fm-tab-panel.is-evidence .copy-link.is-copied,
+html.command-center .fm-tab-panel.is-evidence .btn.ghost:hover,
+html.command-center .fm-tab-panel.is-evidence .homeowner-card .btn.ghost:hover {
+  background: #111;
+  color: #fff;
+}
+
+html.command-center .fm-tab-panel.is-evidence .docs,
+html.command-center .fm-tab-panel.is-evidence .wall-docs,
+html.command-center .fm-tab-panel.is-evidence .homeowner-card .docs,
+html.command-center .fm-tab-panel.is-evidence .homeowner-folder .docs {
+  background: #fff;
+  color: #111;
+  border: 1px solid #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .docs li,
+html.command-center .fm-tab-panel.is-evidence .wall-docs li,
+html.command-center .fm-tab-panel.is-evidence .homeowner-card .docs li,
+html.command-center .fm-tab-panel.is-evidence .docs a,
+html.command-center .fm-tab-panel.is-evidence .docs .doc-title,
+html.command-center .fm-tab-panel.is-evidence .docs .doc-title strong,
+html.command-center .fm-tab-panel.is-evidence .docs strong,
+html.command-center .fm-tab-panel.is-evidence .wall-docs a,
+html.command-center .fm-tab-panel.is-evidence .wall-docs .doc-title,
+html.command-center .fm-tab-panel.is-evidence .wall-docs strong {
+  background: #fff;
+  color: #111;
+  border-bottom-color: #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .docs li:nth-child(odd),
+html.command-center .fm-tab-panel.is-evidence .wall-docs li:nth-child(odd) {
+  background: #f6f6f6;
+}
+
+html.command-center .fm-tab-panel.is-evidence .wall-bar {
+  background: #fff;
+  color: #111;
+  border-bottom: 2px solid #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .chip,
+html.command-center .fm-tab-panel.is-evidence a.chip {
+  background: #fff;
+  color: #111;
+  border: 2px solid #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .chip .n {
+  color: #333;
+}
+
+html.command-center .fm-tab-panel.is-evidence .chip.is-on,
+html.command-center .fm-tab-panel.is-evidence .view-chip.is-on {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .chip.is-on .n,
+html.command-center .fm-tab-panel.is-evidence .view-chip.is-on .n {
+  color: #fff;
+}
+
+html.command-center .fm-tab-panel.is-evidence .fight-back {
+  border-top: 2px solid #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .fight-step,
+html.command-center .fm-tab-panel.is-evidence .fight-step.teaser,
+html.command-center .fm-tab-panel.is-evidence .donate-prompt,
+html.command-center .fm-tab-panel.is-evidence .note,
+html.command-center .fm-tab-panel.is-evidence .panel {
+  background: #fff;
+  color: #111;
+  border: 2px solid #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .fight-step p,
+html.command-center .fm-tab-panel.is-evidence .fight-step h3,
+html.command-center .fm-tab-panel.is-evidence .agency-list a,
+html.command-center .fm-tab-panel.is-evidence .donate-prompt,
+html.command-center .fm-tab-panel.is-evidence .donate-prompt-copy {
+  color: #111;
+}
+
+html.command-center .fm-tab-panel.is-evidence .step-kicker,
+html.command-center .fm-tab-panel.is-evidence .agency-list p {
+  color: #333;
+}
+
+html.command-center .fm-tab-panel.is-evidence .agency-list li {
+  border-top-color: #111;
+}

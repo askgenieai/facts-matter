@@ -20,6 +20,19 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-29 ~17:15 CST
+
+### Evidence / We're Watching tabs on five target pages
+- `/carolcorp/`, `/uwm/`, `/rocket/`, `/uwm/bmg/`, `/uwm/mccarthy-holthus/`: two tabs under the target name. **Evidence** is the default. **We're Watching** is one click. Switch is show/hide, no reload.
+- Evidence tab: white `#fff` / black `#111`. Find Your Property search, big name chips, household cards (name + address, instrument count, one-sentence defect, OPEN). Dump, scam-walk, theater, wall, fight-back stay on this tab.
+- We're Watching tab: existing dark watch tree, live feed, connected entities, agent panels. No restyle.
+- Hash `#watch` / `#were-watching` opens Watching. `?h=` / `?q=` / `#find-your-name` stay on Evidence. UWM / Rocket / BMG / McCarthy still do not dump the 35 CarolCorp households.
+
+### Do not
+- Invent homeowner–target links. Dump 35 PMG names onto UWM/Rocket/BMG/McCarthy. Fake ENGAGED. Auto-pay Quo A2P $19.50. Commit `mirrors.yml`. Restyle the watch panel.
+
+---
+
 ## Session: 2026-11-29 ~16:45 CST
 
 ### Target page order + no green on light

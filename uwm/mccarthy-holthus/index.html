@@ -43,7 +43,14 @@
     <p class="fm-target-addr">The Foreclosure Mill</p>
     <p class="lede">McCarthy Holthus receipts and filings.</p>
   </section>
-    <section class="find-block" id="find-your-name" data-page-find="wall">
+    <div class="fm-target-tabs" data-target-tabs data-active="evidence">
+    <div class="fm-tab-bar" role="tablist" aria-label="Evidence or watching">
+    <button type="button" class="fm-tab-btn is-on" role="tab" id="tab-evidence" aria-controls="panel-evidence" aria-selected="true" data-tab="evidence">Evidence</button>
+    <span class="fm-tab-sep" aria-hidden="true">·</span>
+    <button type="button" class="fm-tab-btn" role="tab" id="tab-watch" aria-controls="panel-watch" aria-selected="false" data-tab="watch">We're Watching</button>
+  </div>
+    <div class="fm-tab-panel is-evidence" id="panel-evidence" role="tabpanel" aria-labelledby="tab-evidence" data-tab-panel="evidence">
+      <section class="find-block" id="find-your-name" data-page-find="wall">
     <p class="fm-find-kicker">Find your property</p>
     <h2>Find Your Property</h2>
     <p class="lede-inline">Search this page by name or address. Matching files show in the evidence below.</p>
@@ -84,69 +91,6 @@
       <a class="btn ghost" href="../../investigators/">Investigators</a>
       <a class="btn ghost" href="mailto:factsmatter.tips@gmail.com">factsmatter.tips@gmail.com</a>
     </p>
-  </section>
-    <section class="fm-watch" data-watch="mccarthy" aria-label="Live monitoring">
-    <div class="fm-watch-scan" aria-hidden="true"></div>
-    <div class="fm-watch-inner">
-      <p class="fm-watch-kicker">What we're watching</p>
-      <h2 class="fm-watch-title">McCarthy Holthus LLP</h2>
-      <p class="fm-watch-sub">The Foreclosure Mill</p>
-      <p class="fm-watch-target">Watching: <strong>McCARTHY HOLTHUS LLP</strong></p>
-      
-      <ul class="fm-watch-tree" data-watch-tree><li class="fm-watch-row is-watch" data-watch-src="mh-site" data-watch-label="mccarthyholthus.com">
-        <span class="fm-watch-branch">├──</span>
-        <span class="fm-watch-dot is-green is-pulse" aria-hidden="true"></span>
-        <span class="fm-watch-label">mccarthyholthus.com</span>
-        <span class="fm-watch-verb" data-watch-verb>WATCHING</span>
-      </li><li class="fm-watch-row is-scan" data-watch-src="mh-pacer" data-watch-label="PACER: MH cases">
-        <span class="fm-watch-branch">├──</span>
-        <span class="fm-watch-dot is-green" aria-hidden="true"></span>
-        <span class="fm-watch-label">PACER: MH cases</span>
-        <span class="fm-watch-verb" data-watch-verb>SCANNING — nationwide</span>
-      </li><li class="fm-watch-row is-scan" data-watch-src="mh-cfpb" data-watch-label="CFPB Complaints">
-        <span class="fm-watch-branch">├──</span>
-        <span class="fm-watch-dot is-green" aria-hidden="true"></span>
-        <span class="fm-watch-label">CFPB Complaints</span>
-        <span class="fm-watch-verb" data-watch-verb>SCANNING</span>
-      </li><li class="fm-watch-row is-watch" data-watch-src="mh-bar" data-watch-label="State bar records: all states">
-        <span class="fm-watch-branch">├──</span>
-        <span class="fm-watch-dot is-green is-pulse" aria-hidden="true"></span>
-        <span class="fm-watch-label">State bar records: all states</span>
-        <span class="fm-watch-verb" data-watch-verb>WATCHING</span>
-      </li><li class="fm-watch-row is-alert" data-watch-src="mh-sanctions" data-watch-label="Sanctions history">
-        <span class="fm-watch-branch">├──</span>
-        <span class="fm-watch-dot is-red is-pulse" aria-hidden="true"></span>
-        <span class="fm-watch-label">Sanctions history</span>
-        <span class="fm-watch-verb" data-watch-verb>DOCUMENTED — In re Allen $75k</span>
-      </li><li class="fm-watch-row is-scan" data-watch-src="news-mh" data-watch-label="Google News">
-        <span class="fm-watch-branch">├──</span>
-        <span class="fm-watch-dot is-green" aria-hidden="true"></span>
-        <span class="fm-watch-label">Google News</span>
-        <span class="fm-watch-verb" data-watch-verb>SCANNING</span>
-      </li><li class="fm-watch-row is-watch" data-watch-src="mh-filings" data-watch-label="Active foreclosure filings">
-        <span class="fm-watch-branch">└──</span>
-        <span class="fm-watch-dot is-green" aria-hidden="true"></span>
-        <span class="fm-watch-label">Active foreclosure filings</span>
-        <span class="fm-watch-verb" data-watch-verb>MONITORING</span>
-      </li></ul>
-      
-      
-      <p class="fm-watch-totals">Total sources: <span data-watch-total>14</span> | Last full scan: <span data-watch-last>Hunt pass</span> | Changes this week: <span data-watch-changes>1</span></p>
-      <p class="fm-watch-feed-label">Latest updates</p>
-      <ol class="fm-watch-feed" data-watch-feed aria-live="polite"><li class="fm-watch-line is-alert"><span class="fm-watch-ts">LIVE</span><span class="fm-watch-msg">DOCUMENTED — In re Allen $75,000 sanctions on the published McCarthy Holthus shelf</span></li><li class="fm-watch-line is-scan"><span class="fm-watch-ts">LIVE</span><span class="fm-watch-msg">SCANNING — PACER, McCarthy Holthus cases nationwide</span></li><li class="fm-watch-line is-watch"><span class="fm-watch-ts">LIVE</span><span class="fm-watch-msg">WATCHING — mccarthyholthus.com</span></li><li class="fm-watch-line is-scan"><span class="fm-watch-ts">LIVE</span><span class="fm-watch-msg">MONITORING — active foreclosure filings on the published receipts index</span></li></ol>
-      <p class="fm-watch-note">Hunter watch of public-record sources. Last Crawl4AI pass packed at rebuild. Scan lines overlay published households, players, and intelligence items. Not legal advice.</p>
-    </div>
-  </section>
-    <section class="fm-cast-panel" data-cast-panel="mccarthy" aria-label="Connected entities">
-    <p class="fm-cast-kicker">Who's connected</p>
-    <h2>People and companies in this chain</h2>
-    <ul class="fm-cast-list"><li>
-      <a href="../../uwm/?entity=mccarthy#evidence-wall">McCarthy Holthus LLP</a>
-      <span class="fm-cast-role">The foreclosure mill. UWM foreclosure counsel. In re Allen $75k sanctions on the packed shelf.</span>
-      <span class="fm-cast-n">88 on the wall</span>
-      <span class="fm-cast-st is-under-investigation">UNDER INVESTIGATION</span>
-    </li></ul>
-    <p class="fm-cast-more"><a href="../../entities/">Full cast — 47 entities</a></p>
   </section>
     <div class="theater">
     <button class="reel-mute" type="button" aria-label="Mute narration" aria-pressed="false">
@@ -484,6 +428,71 @@
       <a class="btn ghost" href="https://raw.githubusercontent.com/askgenieai/facts-matter/main/files/uwm/mccarthy-holthus/TX_8thCOA_08-25-00202-CV_Pierre_v_MH.pdf" data-viewer="pdf">Open</a>
     </li></ul>
     </section>
+    </div>
+    <div class="fm-tab-panel is-watch" id="panel-watch" role="tabpanel" aria-labelledby="tab-watch" data-tab-panel="watch" hidden>
+      <section class="fm-watch" data-watch="mccarthy" aria-label="Live monitoring">
+    <div class="fm-watch-scan" aria-hidden="true"></div>
+    <div class="fm-watch-inner">
+      <p class="fm-watch-kicker">What we're watching</p>
+      <h2 class="fm-watch-title">McCarthy Holthus LLP</h2>
+      <p class="fm-watch-sub">The Foreclosure Mill</p>
+      <p class="fm-watch-target">Watching: <strong>McCARTHY HOLTHUS LLP</strong></p>
+      
+      <ul class="fm-watch-tree" data-watch-tree><li class="fm-watch-row is-watch" data-watch-src="mh-site" data-watch-label="mccarthyholthus.com">
+        <span class="fm-watch-branch">├──</span>
+        <span class="fm-watch-dot is-green is-pulse" aria-hidden="true"></span>
+        <span class="fm-watch-label">mccarthyholthus.com</span>
+        <span class="fm-watch-verb" data-watch-verb>WATCHING</span>
+      </li><li class="fm-watch-row is-scan" data-watch-src="mh-pacer" data-watch-label="PACER: MH cases">
+        <span class="fm-watch-branch">├──</span>
+        <span class="fm-watch-dot is-green" aria-hidden="true"></span>
+        <span class="fm-watch-label">PACER: MH cases</span>
+        <span class="fm-watch-verb" data-watch-verb>SCANNING — nationwide</span>
+      </li><li class="fm-watch-row is-scan" data-watch-src="mh-cfpb" data-watch-label="CFPB Complaints">
+        <span class="fm-watch-branch">├──</span>
+        <span class="fm-watch-dot is-green" aria-hidden="true"></span>
+        <span class="fm-watch-label">CFPB Complaints</span>
+        <span class="fm-watch-verb" data-watch-verb>SCANNING</span>
+      </li><li class="fm-watch-row is-watch" data-watch-src="mh-bar" data-watch-label="State bar records: all states">
+        <span class="fm-watch-branch">├──</span>
+        <span class="fm-watch-dot is-green is-pulse" aria-hidden="true"></span>
+        <span class="fm-watch-label">State bar records: all states</span>
+        <span class="fm-watch-verb" data-watch-verb>WATCHING</span>
+      </li><li class="fm-watch-row is-alert" data-watch-src="mh-sanctions" data-watch-label="Sanctions history">
+        <span class="fm-watch-branch">├──</span>
+        <span class="fm-watch-dot is-red is-pulse" aria-hidden="true"></span>
+        <span class="fm-watch-label">Sanctions history</span>
+        <span class="fm-watch-verb" data-watch-verb>DOCUMENTED — In re Allen $75k</span>
+      </li><li class="fm-watch-row is-scan" data-watch-src="news-mh" data-watch-label="Google News">
+        <span class="fm-watch-branch">├──</span>
+        <span class="fm-watch-dot is-green" aria-hidden="true"></span>
+        <span class="fm-watch-label">Google News</span>
+        <span class="fm-watch-verb" data-watch-verb>SCANNING</span>
+      </li><li class="fm-watch-row is-watch" data-watch-src="mh-filings" data-watch-label="Active foreclosure filings">
+        <span class="fm-watch-branch">└──</span>
+        <span class="fm-watch-dot is-green" aria-hidden="true"></span>
+        <span class="fm-watch-label">Active foreclosure filings</span>
+        <span class="fm-watch-verb" data-watch-verb>MONITORING</span>
+      </li></ul>
+      
+      
+      <p class="fm-watch-totals">Total sources: <span data-watch-total>14</span> | Last full scan: <span data-watch-last>Hunt pass</span> | Changes this week: <span data-watch-changes>1</span></p>
+      <p class="fm-watch-feed-label">Latest updates</p>
+      <ol class="fm-watch-feed" data-watch-feed aria-live="polite"><li class="fm-watch-line is-alert"><span class="fm-watch-ts">LIVE</span><span class="fm-watch-msg">DOCUMENTED — In re Allen $75,000 sanctions on the published McCarthy Holthus shelf</span></li><li class="fm-watch-line is-scan"><span class="fm-watch-ts">LIVE</span><span class="fm-watch-msg">SCANNING — PACER, McCarthy Holthus cases nationwide</span></li><li class="fm-watch-line is-watch"><span class="fm-watch-ts">LIVE</span><span class="fm-watch-msg">WATCHING — mccarthyholthus.com</span></li><li class="fm-watch-line is-scan"><span class="fm-watch-ts">LIVE</span><span class="fm-watch-msg">MONITORING — active foreclosure filings on the published receipts index</span></li></ol>
+      <p class="fm-watch-note">Hunter watch of public-record sources. Last Crawl4AI pass packed at rebuild. Scan lines overlay published households, players, and intelligence items. Not legal advice.</p>
+    </div>
+  </section>
+    <section class="fm-cast-panel" data-cast-panel="mccarthy" aria-label="Connected entities">
+    <p class="fm-cast-kicker">Who's connected</p>
+    <h2>People and companies in this chain</h2>
+    <ul class="fm-cast-list"><li>
+      <a href="../../uwm/?entity=mccarthy#evidence-wall">McCarthy Holthus LLP</a>
+      <span class="fm-cast-role">The foreclosure mill. UWM foreclosure counsel. In re Allen $75k sanctions on the packed shelf.</span>
+      <span class="fm-cast-n">88 on the wall</span>
+      <span class="fm-cast-st is-under-investigation">UNDER INVESTIGATION</span>
+    </li></ul>
+    <p class="fm-cast-more"><a href="../../entities/">Full cast — 47 entities</a></p>
+  </section>
     <section class="fm-esc" data-escalation aria-label="Operation timeline">
     <div class="fm-esc-inner">
       <p class="fm-esc-kicker">Timeline</p>
@@ -674,7 +683,7 @@
       <span class="fm-surv-name">LEGAL TEAM</span>
       <span class="fm-surv-live" data-surv-live>ALIVE</span>
       <span class="fm-surv-verb" data-surv-verb>drafting</span>
-      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-11-29T22:05:57.804Z">…</time></span>
+      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-11-29T22:14:30.433Z">…</time></span>
       <p class="fm-surv-note" data-surv-note>on-site engine · 35 Fight Back maps</p>
       <p class="fm-surv-log" data-surv-log></p>
     </li><li data-surv-agent="intel">
@@ -756,6 +765,8 @@
       <p class="fm-inc-note">Published funding ladder. No settlement is on the record. Donations are gifts to B&amp;N Digital Holdings Trust operating Facts Matter. PayPal Business is not created. Last recorded balance $0. Paid APIs refuse. Not legal advice.</p>
     </div>
   </section>
+    </div>
+  </div>
     </div>
   </main>
   <footer class="site-footer" role="contentinfo">

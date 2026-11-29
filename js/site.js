@@ -219,6 +219,87 @@
   var canonical = document.documentElement.getAttribute("data-canonical") || "";
   var findBlock = document.getElementById("find-your-name");
   var wallSearch = findBlock && findBlock.getAttribute("data-page-find") === "wall";
+
+  var showTargetTab = null;
+  (function bindTargetTabs() {
+    var root = document.querySelector("[data-target-tabs]");
+    if (!root) return;
+    var buttons = Array.prototype.slice.call(root.querySelectorAll(".fm-tab-btn[data-tab]"));
+    var panels = Array.prototype.slice.call(root.querySelectorAll("[data-tab-panel]"));
+
+    function isWatchHash(h) {
+      h = String(h || "").replace(/^#/, "").toLowerCase();
+      return h === "watch" || h === "were-watching" || h === "werewatching" || h === "panel-watch";
+    }
+
+    function show(which) {
+      which = which === "watch" ? "watch" : "evidence";
+      root.setAttribute("data-active", which);
+      document.documentElement.classList.toggle("fm-tab-watch", which === "watch");
+      document.documentElement.classList.toggle("fm-tab-evidence", which === "evidence");
+      buttons.forEach(function (btn) {
+        var on = btn.getAttribute("data-tab") === which;
+        btn.classList.toggle("is-on", on);
+        btn.setAttribute("aria-selected", on ? "true" : "false");
+        btn.tabIndex = on ? 0 : -1;
+      });
+      panels.forEach(function (panel) {
+        var match = panel.getAttribute("data-tab-panel") === which;
+        if (match) panel.removeAttribute("hidden");
+        else panel.setAttribute("hidden", "");
+      });
+    }
+    showTargetTab = show;
+
+    function land() {
+      var qh = "";
+      try {
+        var u = new URL(window.location.href);
+        qh = (u.searchParams.get("h") || u.searchParams.get("q") || "").trim();
+      } catch (e) {}
+      if (qh) {
+        show("evidence");
+        return;
+      }
+      show(isWatchHash(location.hash) ? "watch" : "evidence");
+    }
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var which = btn.getAttribute("data-tab") === "watch" ? "watch" : "evidence";
+        show(which);
+        try {
+          var url = new URL(window.location.href);
+          if (which === "watch") {
+            if (!isWatchHash(url.hash)) url.hash = "watch";
+          } else if (isWatchHash(url.hash)) {
+            url.hash = "";
+          }
+          history.replaceState(null, "", url);
+        } catch (e) {}
+      });
+    });
+
+    var tablist = root.querySelector('[role="tablist"]');
+    if (tablist) {
+      tablist.addEventListener("keydown", function (e) {
+        var keys = { ArrowLeft: -1, ArrowRight: 1, Home: "start", End: "end" };
+        if (!(e.key in keys)) return;
+        e.preventDefault();
+        var i = buttons.indexOf(document.activeElement);
+        if (i < 0) i = buttons.findIndex(function (b) { return b.classList.contains("is-on"); });
+        var next = 0;
+        if (keys[e.key] === "start") next = 0;
+        else if (keys[e.key] === "end") next = buttons.length - 1;
+        else next = (i + keys[e.key] + buttons.length) % buttons.length;
+        buttons[next].focus();
+        buttons[next].click();
+      });
+    }
+
+    land();
+    window.addEventListener("hashchange", land);
+  })();
   var wallHits = wallSearch
     ? document.querySelectorAll("#evidence-wall [data-hay], .wall-group [data-hay], main .docs li[data-hay]")
     : [];
@@ -359,6 +440,7 @@
 
     document.querySelectorAll(".fm-name-chip").forEach(function (a) {
       a.addEventListener("click", function () {
+        if (typeof showTargetTab === "function") showTargetTab("evidence");
         pinId = "";
         find.value = "";
         applyFind({ fromInput: true, updateUrl: true });
