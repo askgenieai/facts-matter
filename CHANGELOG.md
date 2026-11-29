@@ -20,6 +20,25 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 20:20 CST
+
+### Completed
+- **COLONY INCENTIVE PROTOCOL** on `/ops/` and the five target pages (not the homepage). Ladder under Colony Survival Protocol: SURVIVAL MODE current and pulsing; GROWTH / EXPANSION / SELF-SUSTAINING visible and locked.
+- Honest budget: Colony Budget **$0.00**. PayPal Business not created. Planned burn **$0.12**/day. Actual spend **$0.00**. Runway **0 days** at planned burn. Donation reserve bar **0%** of $50. GROWTH stays locked until a CarolCorp settlement is packed on the record.
+- Agent composing logs (ops feeds + survival log lines) now speak the incentive in honest state: Hunter CFPB 27 research / 45 week / 0 contactable; Recruiter queue 35 sent 0 HOLD; Guard Dog 2,127 / 0 challenges; Intelligence 5 changes this week. No “notice #14 of 35.”
+- Heartbeat CSS `--fm-beat` speeds up when donation reserve fills. At $0 it stays 1.4s. Unlock flash is wired to packed settlement flags (all false).
+- Engine: `content/incentive.json` + `content/colony/budget-public.json` → `data/incentive.json`; `js/incentive.js`. Colony `agents.json` survival copy updated.
+
+### Pages
+- Local Playwright PASS. Deploy next.
+
+### Do not
+- Invent a PayPal balance. Put donor emails or transaction logs on Pages.
+- Unlock GROWTH/EXPANSION without a packed settlement flag.
+- Recruiter composing-as-send. Fake SENT. `load-wall.py`. `mirrors.yml`.
+
+---
+
 ## Session: 2026-11-28 20:12 CST
 
 ### Completed

@@ -1,0 +1,10 @@
+{
+  "balance": 0,
+  "donations_total": 0,
+  "spent_today": 0,
+  "currency": "USD",
+  "as_of": "2026-11-28T20:00:00Z",
+  "source": "operator desk",
+  "paypal_business": false,
+  "note": "PayPal Business not created. Last recorded balance $0. Paid APIs refuse. Transaction logs stay off GitHub Pages."
+}

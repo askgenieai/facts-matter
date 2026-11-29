@@ -14,25 +14,25 @@
       "id": "hunter",
       "name": "The Hunter",
       "job": "Find people sitting on a defective title who do not know the paper is public yet. For the 35 Find Your Name households, build a contact web: direct email, co-owner on the deed, adult family, public social profiles, then physical mail.",
-      "survival": "If the Hunter stops finding people, the colony stops growing. Stagnation is death. Every scan is logged, including zero hits."
+      "survival": "If the Hunter stops finding people, the colony stops growing. Stagnation is death. Every scan is logged, including zero hits. Lead volume is the survival budget. The funding event depends on finding people."
     },
     {
       "id": "recruiter",
       "name": "The Recruiter",
       "job": "One automated public-records notice per channel per person. Email first. If it bounces, social. If social is silent, the next adult on the deed. Physical mail last. One follow-up after 72 hours. Then the cold list.",
-      "survival": "Every lead that walks away is a miss. Conversion is survival. Harassment is not."
+      "survival": "Every lead that walks away is a miss. Conversion is survival. Harassment is not. Settlement pressure increases with each contact. Mailbox stays HOLD until armed. The colony does not fake a send."
     },
     {
       "id": "builder",
       "name": "The Builder",
       "job": "Intake is a five-step lock. Clerk stamp or verified court filing. Index check. Pattern match. Quarantine. Audit trail. One bad document is a virus.",
-      "survival": "Credibility is survival. The Builder would rather reject ten good files than let one bad file onto the wall."
+      "survival": "Credibility is survival. The Builder would rather reject ten good files than let one bad file onto the wall. A clean wall is what the funding event buys."
     },
     {
       "id": "guard",
       "name": "The Guard Dog",
       "job": "Defend every fact on the wall with instruments and statutes. Never back down. Already live on Legal Team and Challenge.",
-      "survival": "The evidence is the purpose. Without it, the dog does not exist."
+      "survival": "The evidence is the purpose. Without it, the dog does not exist. Zero challenges means zero threats to the wall. Settlement is the funding event, not a takedown."
     }
   ],
   "template": "Public records show a potential title defect connected to your property at [address]. Recorded instruments involving [entity] may affect your title. You can review and download the documents at factsmatter.info — search your name or street address. This is an automated notification from Facts Matter, operated by B&N Digital Holdings Trust.",

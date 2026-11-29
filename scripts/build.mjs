@@ -173,6 +173,18 @@ try {
 } catch {
   survivalSpec = { agents: [] };
 }
+let incentiveSpec = { levels: [] };
+try {
+  incentiveSpec = readJson("content/incentive.json");
+} catch {
+  incentiveSpec = { levels: [] };
+}
+let budgetPublic = { balance: 0, donations_total: 0, spent_today: 0 };
+try {
+  budgetPublic = readJson("content/colony/budget-public.json");
+} catch {
+  budgetPublic = { balance: 0, donations_total: 0, spent_today: 0 };
+}
 
 function esc(s) {
   return String(s ?? "")
@@ -1063,7 +1075,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js"></script>
-  <script src="${esc(root)}js/assistant.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/dump.js"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/dump.js"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -1764,6 +1776,7 @@ function opsFloorHtml(root) {
     </div>
     ${escalationHtml(root)}
     ${survivalHtml(root)}
+    ${incentiveHtml(root)}
     <div class="ops-mission">
       ${opsCard(
         "hunter",
@@ -2923,6 +2936,7 @@ function survivalHtml(_root) {
       <span class="fm-surv-verb" data-surv-verb>${esc(verb)}</span>
       <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="${esc(b.heartbeat || "")}">…</time></span>
       <p class="fm-surv-note" data-surv-note>${esc(b.note || "")}</p>
+      <p class="fm-surv-log" data-surv-log></p>
     </li>`;
     })
     .join("");
@@ -2938,10 +2952,127 @@ function survivalHtml(_root) {
   </section>`;
 }
 
+function moneyUsd(n) {
+  const x = Number(n);
+  return (isFinite(x) ? x : 0).toLocaleString("en-US", { style: "currency", currency: "USD" });
+}
+
+function incentiveOverlay() {
+  const spec = incentiveSpec;
+  const unlocks = spec.unlocks || { carolcorp_settled: false, uwm_settled: false, all_settled: false };
+  const balance = Number(budgetPublic.balance) || 0;
+  const gifts = Number(budgetPublic.donations_total) || 0;
+  const spent = Number(budgetPublic.spent_today) || 0;
+  const planned = Number(spec.planned_burn_usd) || 0.12;
+  const target = Number(spec.runway_target_usd) || 50;
+  const runway = planned > 0 ? Math.floor(balance / planned) : null;
+  let current = "survival";
+  if (unlocks.all_settled) current = "sustain";
+  else if (unlocks.uwm_settled) current = "expansion";
+  else if (unlocks.carolcorp_settled) current = "growth";
+  const pct = unlocks.carolcorp_settled
+    ? 100
+    : Math.min(100, Math.round((gifts / Math.max(1, target)) * 100));
+  return {
+    balance,
+    donations_total: gifts,
+    spent_today: spent,
+    planned_burn_usd: planned,
+    runway_target_usd: target,
+    runway_days: runway,
+    paypal_business: !!budgetPublic.paypal_business,
+    as_of: budgetPublic.as_of || "",
+    source: budgetPublic.source || "operator desk",
+    unlocks,
+    current,
+    pct,
+    packed_at: new Date().toISOString()
+  };
+}
+
+function incentiveHtml(root) {
+  const spec = incentiveSpec;
+  const levels = spec.levels || [];
+  if (!levels.length) return "";
+  const ov = incentiveOverlay();
+  const cards = levels
+    .map((lv) => {
+      const current = lv.id === ov.current;
+      const unlocked =
+        lv.id === "survival" ||
+        (lv.id === "growth" && ov.unlocks.carolcorp_settled) ||
+        (lv.id === "expansion" && ov.unlocks.uwm_settled) ||
+        (lv.id === "sustain" && ov.unlocks.all_settled);
+      const mode = current ? "current" : unlocked ? "open" : "locked";
+      const lock = current ? "CURRENT" : unlocked ? "UNLOCKED" : "LOCKED";
+      const expanded = current ? "true" : "false";
+      const items = (lv.items || []).map((it) => `<li>${esc(it)}</li>`).join("");
+      return `<article class="fm-inc-level is-${esc(mode)}" data-inc-level="${esc(lv.id)}" aria-expanded="${expanded}">
+      <button type="button" class="fm-inc-head" data-inc-toggle aria-expanded="${expanded}">
+        <span>
+          ${lv.if_label ? `<span class="fm-inc-if">${esc(lv.if_label)}</span>` : ""}
+          <span class="fm-inc-mode-name">${esc(lv.mode)}</span>
+        </span>
+        <span class="fm-inc-lock">${esc(lock)}</span>
+      </button>
+      <p class="fm-inc-blurb">${esc(lv.blurb || "")}</p>
+      <div class="fm-inc-detail"><ul>${items}</ul></div>
+    </article>`;
+    })
+    .join("");
+  const nextName =
+    ov.current === "survival"
+      ? "GROWTH MODE"
+      : ov.current === "growth"
+        ? "EXPANSION MODE"
+        : ov.current === "expansion"
+          ? "SELF-SUSTAINING"
+          : "SELF-SUSTAINING";
+  const cap = ov.unlocks.carolcorp_settled
+    ? `${ov.pct}% — next unlock on the published ladder`
+    : `${ov.pct}% of $${Number(ov.runway_target_usd).toFixed(0)} donation reserve. GROWTH MODE stays locked until a CarolCorp settlement is on the record.`;
+  return `<section class="fm-inc" data-incentive aria-label="Colony incentive protocol">
+    <div class="fm-inc-inner">
+      <p class="fm-inc-kicker">${esc(spec.kicker || "INCENTIVE")}</p>
+      <h2 class="fm-inc-title">${esc(spec.title || "COLONY INCENTIVE PROTOCOL")}</h2>
+      <p class="fm-inc-lede">${esc(spec.lede || "")}</p>
+      <div class="fm-inc-now">
+        <p>CURRENT STATE: <strong class="fm-inc-mode" data-inc-mode>SURVIVAL MODE</strong></p>
+        <p>Colony Budget: <strong data-inc-balance>${esc(moneyUsd(ov.balance))}</strong></p>
+        <p>Daily Burn Rate: <strong data-inc-burn>${esc(moneyUsd(ov.planned_burn_usd))} planned · ${esc(moneyUsd(ov.spent_today))} spent</strong></p>
+        <p>Runway: <strong data-inc-runway>${esc(String(ov.runway_days))} days at planned burn</strong></p>
+      </div>
+      <p class="fm-inc-note">${esc(spec.burn_note || "")}</p>
+      <div class="fm-inc-progress">
+        <p class="fm-inc-next">NEXT LEVEL: <span data-inc-next>${esc(nextName)}</span></p>
+        <div class="fm-inc-bar" data-inc-bar role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${esc(String(ov.pct))}"><i data-inc-bar-i style="width:${esc(String(ov.pct))}%"></i></div>
+        <p class="fm-inc-caption" data-inc-caption>${esc(cap)}</p>
+      </div>
+      <div class="fm-inc-ladder">${cards}</div>
+      <p class="fm-inc-understand">${esc(spec.understand || "")}</p>
+      <p class="fm-inc-feed-label">AGENT LOG — INCENTIVE</p>
+      <ol class="fm-inc-feed" data-inc-feed aria-live="polite"></ol>
+      <p class="fm-inc-foot">${esc(spec.footer || "")}</p>
+      <p class="fm-inc-donate"><a href="${esc(root)}donate/">Keep the colony alive — donate</a></p>
+      <p class="fm-inc-note">${esc(spec.disclaimer || "")}</p>
+    </div>
+  </section>`;
+}
+
+function writeIncentiveData() {
+  const spec = JSON.parse(JSON.stringify(incentiveSpec));
+  spec.overlay = incentiveOverlay();
+  spec.packed_at = spec.overlay.packed_at;
+  const dir = path.join(ROOT, "data");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "incentive.json"), JSON.stringify(spec));
+}
+
 function targetLeadHtml(id, root) {
   return `${watchPanelHtml(id, root)}
   ${escalationHtml(root)}
-  ${survivalHtml(root)}`;
+  ${survivalHtml(root)}
+  ${incentiveHtml(root)}`;
 }
 
 function writeEscalationData() {
@@ -3997,7 +4128,7 @@ copyData("outreach", ["state.json", "log.json"]);
 copyData("war-room", ["state.json", "log.json"]);
 copyData("intelligence", ["feed.json"]);
 copyData("challenges", ["log.json"]);
-copyData("colony", ["public.json", "agents.json", "households-public.json", "budget-rules.json", "hunt-targets.json", "hunt-state.json"]);
+copyData("colony", ["public.json", "agents.json", "households-public.json", "budget-rules.json", "budget-public.json", "hunt-targets.json", "hunt-state.json"]);
 writeLegalContext();
 writeAssistantKb();
 writeOpsSeed();
@@ -4006,6 +4137,7 @@ writeWatchData();
 writeEntitiesData();
 writeEscalationData();
 writeSurvivalData();
+writeIncentiveData();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");
 fs.writeFileSync(

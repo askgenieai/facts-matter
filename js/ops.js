@@ -970,9 +970,18 @@
       "Scanning Denton County clerk index... " + ((h && h.street) || "") + ", " + ((h && h.city) || "")
     ];
     var research = hunterTel().research_leads || hunterTel().leads_found_week || 0;
+    var contactable = hunterTel().contactable_leads || 0;
     if (research) {
-      lines.push("CFPB last pass: " + research + " research matches this week — " + (hunterTel().contactable_leads || 0) + " contactable");
+      lines.push("CFPB last pass: " + research + " research matches this week — " + contactable + " contactable");
     }
+    lines.push(
+      "Scanning CFPB... 27 research matches on the CFPB pass... " +
+        research +
+        " this week... " +
+        contactable +
+        " contactable... colony survival depends on lead volume... pushing to 50..."
+    );
+    lines.push("Scanning public records... colony survival depends on lead volume... the funding event depends on finding people...");
     return pick(lines, rng);
   }
 
@@ -984,13 +993,15 @@
     if (armed) {
       return "Notice composing — " + loc + " — next in queue";
     }
+    var queued = (tel.colony && tel.colony.recruiter && tel.colony.recruiter.household_queued) || hh().length || 35;
+    var sent = (tel.colony && tel.colony.recruiter && tel.colony.recruiter.household_sent) || 0;
     var lines = [
       "Contacting homeowner — " + loc + " — queued (send not armed)",
-      "Composing notice — " + loc + " — mailbox not armed",
+      "Composing notice — queue " + queued + ", sent " + sent + " — mailbox STANDBY — settlement pressure increases with each contact — HOLD",
       "Follow-up held — " + loc + " — mailbox not armed",
-      "Physical-mail letter on desk — " + h.name + " — " + loc + " — not mailed",
+      "Physical-mail letter on desk — " + h.name + " — " + loc + " — not mailed — colony funding event depends on contact — HOLD",
       "Household folder open — " + h.name + " — " + (h.instrument || "") + " — send waiting on key",
-      "Next channel: physical mail — " + loc + " — print pack on operator desk"
+      "Next channel: physical mail — " + loc + " — print pack on operator desk — accelerating the queue, not the send"
     ];
     return pick(lines, rng);
   }
@@ -1003,7 +1014,9 @@
     if (rng() > 0.86) {
       return "Rejected screenshot — no clerk stamp — bin";
     }
-    return "Verifying instrument " + num + "... cross-referencing " + county + " County clerk index";
+    return rng() > 0.55
+      ? "Verifying instrument " + num + "... cross-referencing " + county + " County clerk index"
+      : "Verifying 2,127 documents... credibility is survival... one bad file is a virus...";
   }
 
   function simulateWar(rng) {
@@ -1027,7 +1040,8 @@
       "Monitoring NMLS 244917 status — active — no enforcement actions on consumer-access",
       "Monitoring Dallas County clerk — 0 new filings on watched properties this pass",
       "Monitoring PACER NDTX 3:26-cv-03913-S — 0 new docket entries this pass",
-      "Monitoring privatemortgagegroup.com — last check: " + ago + " min ago — no live change this pass"
+      "Monitoring privatemortgagegroup.com — last check: " + ago + " min ago — no live change this pass",
+      "5 changes detected this week... monitoring intensity: HIGH... colony funding event depends on pressure..."
     ];
     var items = (tel.intel && tel.intel.items) || [];
     if (items.length && rng() > 0.55) {
@@ -1044,9 +1058,10 @@
     var docs = sizeTel().documents || 2127;
     var lines = [
       "Defending " + Number(docs).toLocaleString() + " documents — 0 active challenges",
+      "Defending " + Number(docs).toLocaleString() + " documents... zero challenges defeated means zero threats to the wall... colony secure...",
       "Watching wall group \"" + ((g && g.title) || "evidence wall") + "\"",
       "Instrument " + ((ins && ins.number) || "") + " — " + ((st && st.cite) || "Tex. Fin. Code §343.108"),
-      "Challenge inbox empty — last rebuttal: none on the record"
+      "Challenge inbox empty — last rebuttal: none on the record — settlement is the funding event, not a takedown"
     ];
     return pick(lines, rng);
   }
@@ -1058,11 +1073,12 @@
     var n = 1 + Math.floor(rng() * (hh().length || 35));
     var lines = [
       "Drafting NMLS complaint for Homeowner #" + n + "... " + ((h && h.name) || ""),
-      "Composing NMLS complaint narrative — " + ((h && h.name) || "household") + " — " + ((h && h.county) || "") + " County instrument " + ((h && h.instrument) || (ins && ins.number) || ""),
+      "Composing NMLS complaint narrative — " + ((h && h.name) || "household") + " — " + ((h && h.county) || "") + " County instrument " + ((h && h.instrument || (ins && ins.number) || "")),
       "Drafting lien-release letter — Tex. Fin. Code §343.108 — " + ((h && h.street) || "") + ", " + ((h && h.city) || ""),
       "Mapping quiet-title facts — " + ((h && h.legal) || (ins && ins.label) || ""),
       "Reading wall — instrument " + ((ins && ins.number) || "") + " — " + ((ins && ins.county) || "") + " County",
-      "Statute on desk — " + ((st && st.cite) || "Texas Finance Code §343.108")
+      "Statute on desk — " + ((st && st.cite) || "Texas Finance Code §343.108"),
+      "Drafting Fight Back maps for 35 households... settlement is the funding event, not the end of the mission..."
     ];
     return pick(lines, rng);
   }
