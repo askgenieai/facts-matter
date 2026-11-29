@@ -161,6 +161,18 @@ try {
 } catch {
   entitiesSpec = { entities: [], groups: [] };
 }
+let escalationSpec = { weeks: [] };
+try {
+  escalationSpec = readJson("content/escalation.json");
+} catch {
+  escalationSpec = { weeks: [] };
+}
+let survivalSpec = { agents: [] };
+try {
+  survivalSpec = readJson("content/survival.json");
+} catch {
+  survivalSpec = { agents: [] };
+}
 
 function esc(s) {
   return String(s ?? "")
@@ -1051,7 +1063,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js"></script>
-  <script src="${esc(root)}js/assistant.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/dump.js"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/dump.js"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -1750,6 +1762,8 @@ function opsFloorHtml(root) {
       ${opsStat("Downloads", "not counted", "data-ops-downloads")}
       ${opsStat("Uptime", "—", "data-ops-uptime")}
     </div>
+    ${escalationHtml(root)}
+    ${survivalHtml(root)}
     <div class="ops-mission">
       ${opsCard(
         "hunter",
@@ -2710,6 +2724,264 @@ function writeWatchData() {
   fs.writeFileSync(path.join(dir, "watch.json"), JSON.stringify(spec));
 }
 
+function barBlocks(pct) {
+  const n = Math.max(0, Math.min(10, Math.round(Number(pct) / 10)));
+  return `${"█".repeat(n)}${"░".repeat(10 - n)}`;
+}
+
+function householdCounties() {
+  const counts = {};
+  for (const p of homeownerList.people || []) {
+    const raw = String(p.county || "unknown");
+    const c = /^Dallas/i.test(raw) ? "Dallas" : /Denton/i.test(raw) ? "Denton" : raw;
+    counts[c] = (counts[c] || 0) + 1;
+  }
+  return counts;
+}
+
+function week1Progress() {
+  const rec = colonyPublic.recruiter || {};
+  const hh = colonyPublic.households || {};
+  const queued = Number(rec.household_queued || hh.total || (homeownerList.people || []).length || 35);
+  const sent = Number(rec.household_sent || 0);
+  const identified = Number(hh.total || queued || 35);
+  const letters = (hh.mail_ids || []).length || Number(hh.needs_mail || 0);
+  const pct = Math.round(
+    (identified >= queued ? 40 : (identified / Math.max(1, queued)) * 40) +
+      20 +
+      (letters >= queued ? 20 : (letters / Math.max(1, queued)) * 20) +
+      (queued ? (sent / queued) * 20 : 0)
+  );
+  return { pct, sent, queued, identified, letters, armed: !!rec.send_armed };
+}
+
+function calendarWeek(startIso, weekMs) {
+  const start = Date.parse(startIso || "") || 0;
+  const ms = weekMs || 7 * 24 * 3600 * 1000;
+  if (!start) return 1;
+  return Math.min(7, Math.floor(Math.max(0, Date.now() - start) / ms) + 1);
+}
+
+function siteHref(href, root) {
+  if (!href) return "";
+  if (/^https?:/i.test(href)) return href;
+  return `${root}${String(href).replace(/^\//, "")}`;
+}
+
+let _survBeats = null;
+function survivalHeartbeats() {
+  if (_survBeats) return _survBeats;
+  let hunt = {};
+  try {
+    hunt = readJson("content/colony/hunt-state.json");
+  } catch {
+    hunt = {};
+  }
+  const intelAt = ((intelFeed.items || [])[0] || {}).at || hunt.updated || "";
+  const snap =
+    (colonyPublic.colony && colonyPublic.colony.snapshot_week && colonyPublic.colony.snapshot_week.at) || "";
+  const packed = new Date().toISOString();
+  const rec = colonyPublic.recruiter || {};
+  const hunter = colonyPublic.hunter || {};
+  const guard = colonyPublic.guard || {};
+  const size = colonyPublic.colony || {};
+  const homes = (homeownerList.people || []).length || 35;
+  _survBeats = {
+    hunter: {
+      heartbeat: hunt.updated || hunter.last_scan || colonyPublic.updated || packed,
+      verb: "scanning",
+      note: `engine ${hunter.engine || "Crawl4AI"} · contactable ${hunter.contactable_leads || 0}`
+    },
+    recruiter: {
+      heartbeat: colonyPublic.updated || packed,
+      verb: rec.send_armed ? "composing" : "HOLD",
+      note: rec.send_armed
+        ? "mailbox armed"
+        : `mailbox STANDBY · sent ${rec.household_sent || 0} of ${rec.household_queued || homes}`
+    },
+    builder: {
+      heartbeat: snap || colonyPublic.updated || packed,
+      verb: "verifying",
+      note: `${Number(size.documents || 2127).toLocaleString("en-US")} on the wall`
+    },
+    guard: {
+      heartbeat: colonyPublic.updated || packed,
+      verb: "defending",
+      note: `defending ${Number(size.documents || 2127).toLocaleString("en-US")} · challenges ${guard.challenges || 0}`
+    },
+    legal: {
+      heartbeat: packed,
+      verb: "drafting",
+      note: `on-site engine · ${homes} Fight Back maps`
+    },
+    intel: {
+      heartbeat: intelAt || hunt.updated || packed,
+      verb: "monitoring",
+      note: `${(opsConfig.monitors || []).length} sources on the watch list`
+    }
+  };
+  return _survBeats;
+}
+
+function escalationHtml(root) {
+  const spec = escalationSpec;
+  const weeks = spec.weeks || [];
+  if (!weeks.length) return "";
+  const prog = week1Progress();
+  const current = calendarWeek(spec.week_start, spec.week_ms);
+  const cards = weeks
+    .map((w) => {
+      const n = Number(w.week) || 0;
+      let mode = "queued";
+      if (n === current) mode = "current";
+      else if (n < current) mode = n === 1 && prog.sent === 0 ? "open" : "queued";
+      else if (n >= 7) mode = "pending";
+      const pct = n === 1 ? prog.pct : 0;
+      const state =
+        mode === "current"
+          ? "IN PROGRESS"
+          : mode === "done"
+            ? "COMPLETE"
+            : mode === "open"
+              ? "STILL OPEN"
+              : n >= 7
+                ? "PENDING"
+                : "QUEUED";
+      const fill = `${barBlocks(pct)} ${state}`;
+      const expanded = mode === "current" ? "true" : "false";
+      const mark = mode === "done" ? "✓" : mode === "current" ? "▶" : "·";
+      const targets = (w.targets || [])
+        .map((t) => {
+          const href = siteHref(t.href, root);
+          const ext = t.external || /^https?:/i.test(t.href || "");
+          if (!href) return `<li>${esc(t.name)}</li>`;
+          const extra = ext ? ` target="_blank" rel="noopener"` : "";
+          return `<li><a href="${esc(href)}"${extra}>${esc(t.name)}</a></li>`;
+        })
+        .join("");
+      const channels = (w.channels || [])
+        .map((c) => `<li>${esc(c.name)} <span class="fm-esc-ch">— ${esc(c.state || "")}</span></li>`)
+        .join("");
+      const caption =
+        n === 1
+          ? `${prog.queued} identified · ${prog.sent} of ${prog.queued} reached · ${prog.armed ? "MAILBOX ARMED" : "mailbox STANDBY"}`
+          : n >= 7
+            ? "PENDING"
+            : "QUEUED";
+      return `<article class="fm-esc-week is-${esc(mode)}" data-week="${esc(String(n))}" aria-expanded="${expanded}">
+      <button type="button" class="fm-esc-head" data-esc-toggle aria-expanded="${expanded}">
+        <span class="fm-esc-mark" data-esc-mark>${mark}</span>
+        <span class="fm-esc-label">${esc(w.label)}</span>
+        <span class="fm-esc-state" data-esc-state>${esc(state)}</span>
+      </button>
+      <p class="fm-esc-blurb">${esc(w.blurb || "")}</p>
+      <div class="fm-esc-progress">
+        <div class="fm-esc-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${esc(String(pct))}"><i data-esc-bar-i style="width:${esc(String(pct))}%"></i></div>
+        <p class="fm-esc-fill" data-esc-fill>${esc(fill)}</p>
+        <p class="fm-esc-caption" data-esc-caption>${esc(caption)}</p>
+      </div>
+      <div class="fm-esc-detail">
+        ${w.current ? `<p class="fm-esc-current">${esc(w.current)}</p>` : ""}
+        <p class="fm-esc-k">TARGETS</p>
+        <ul>${targets}</ul>
+        <p class="fm-esc-k">CHANNELS</p>
+        <ul>${channels}</ul>
+      </div>
+    </article>`;
+    })
+    .join("");
+  return `<section class="fm-esc" data-escalation aria-label="Operation timeline">
+    <div class="fm-esc-inner">
+      <p class="fm-esc-kicker">${esc(spec.kicker || "ESCALATION")}</p>
+      <h2 class="fm-esc-title">${esc(spec.title || "OPERATION TIMELINE")}</h2>
+      <p class="fm-esc-sub">${esc(spec.subtitle || "")}</p>
+      <div class="fm-esc-countbox">
+        <p class="fm-esc-next" data-esc-next>Next week begins in</p>
+        <p class="fm-esc-clock" data-esc-clock>— — —</p>
+        <p class="fm-esc-now" data-esc-now></p>
+      </div>
+      <div class="fm-esc-track">${cards}</div>
+      <p class="fm-esc-foot">${esc(spec.footer || "")}</p>
+      <p class="fm-esc-note">${esc(spec.disclaimer || "")}</p>
+    </div>
+  </section>`;
+}
+
+function survivalHtml(_root) {
+  const spec = survivalSpec;
+  if (!(spec.agents || []).length) return "";
+  const beats = survivalHeartbeats();
+  const rows = (spec.agents || [])
+    .map((a) => {
+      const b = beats[a.id] || {};
+      const verb = b.verb || a.verb || "working";
+      const hold = a.id === "recruiter" && verb === "HOLD" ? " is-hold" : "";
+      return `<li data-surv-agent="${esc(a.id)}"${hold ? ` class="${hold.trim()}"` : ""}>
+      <span class="fm-surv-dot is-pulse" aria-hidden="true"></span>
+      <span class="fm-surv-name">${esc(a.name)}</span>
+      <span class="fm-surv-live" data-surv-live>${esc(a.status || "ALIVE")}</span>
+      <span class="fm-surv-verb" data-surv-verb>${esc(verb)}</span>
+      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="${esc(b.heartbeat || "")}">…</time></span>
+      <p class="fm-surv-note" data-surv-note>${esc(b.note || "")}</p>
+    </li>`;
+    })
+    .join("");
+  return `<section class="fm-surv" data-survival aria-label="Colony survival protocol">
+    <div class="fm-surv-inner">
+      <p class="fm-surv-kicker">${esc(spec.kicker || "COLONY")}</p>
+      <h2 class="fm-surv-title">${esc(spec.title || "COLONY SURVIVAL PROTOCOL")}</h2>
+      <p class="fm-surv-lede">${esc(spec.lede || "")}</p>
+      <ul class="fm-surv-agents">${rows}</ul>
+      <p class="fm-surv-foot">${esc(spec.footer || "")}</p>
+      <p class="fm-surv-disc">${esc(spec.disclaimer || "")}</p>
+    </div>
+  </section>`;
+}
+
+function targetLeadHtml(id, root) {
+  return `${watchPanelHtml(id, root)}
+  ${escalationHtml(root)}
+  ${survivalHtml(root)}`;
+}
+
+function writeEscalationData() {
+  const spec = JSON.parse(JSON.stringify(escalationSpec));
+  const prog = week1Progress();
+  spec.overlay = {
+    sent: prog.sent,
+    queued: prog.queued,
+    identified: prog.identified,
+    letters: prog.letters,
+    armed: prog.armed,
+    pct: prog.pct,
+    counties: householdCounties(),
+    packed_at: new Date().toISOString()
+  };
+  spec.packed_at = spec.overlay.packed_at;
+  const dir = path.join(ROOT, "data");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "escalation.json"), JSON.stringify(spec));
+}
+
+function writeSurvivalData() {
+  const spec = JSON.parse(JSON.stringify(survivalSpec));
+  const beats = survivalHeartbeats();
+  spec.agents = (spec.agents || []).map((a) => {
+    const b = beats[a.id] || {};
+    return {
+      ...a,
+      heartbeat: b.heartbeat || "",
+      verb: b.verb || a.verb,
+      note: b.note || "",
+      status: a.status || "ALIVE"
+    };
+  });
+  spec.packed_at = new Date().toISOString();
+  const dir = path.join(ROOT, "data");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "survival.json"), JSON.stringify(spec));
+}
+
 // Home
 pages.push({
   file: "index.html",
@@ -2720,6 +2992,7 @@ pages.push({
     body: `${tickerHtml()}
     ${entityTickerHtml("./")}
     ${watchPanelHtml("all", "./")}
+    ${escalationHtml("./")}
     ${pageHeader("Public evidence archive", "FACTS MATTER", "A live operation. Recorded instruments, court filings, and corporate records, organized by door. The clock is running.")}
     <section class="badge" aria-label="Public-record notice">
       <p>${esc(site.badge)}</p>
@@ -2845,6 +3118,7 @@ pages.push({
       <h2>How this archive works</h2>
       <div class="prose">
         <p>The live outreach ticker is the heartbeat. It counts down the drip interval. The mailbox is on STANDBY until a Facts Matter key is armed — the clock still runs. Names on the board are already on this site.</p>
+        <p>The operation timeline is the seven-week clock. Week 1 is homeowners. Week 2 is federal agencies. Each week the audience grows. Colony Survival Protocol on Operations and every target page shows the six agents still on the public record.</p>
         <p>CarolCorp is the Evidence Room. UWM is open. Black Mann &amp; Graham and McCarthy Holthus have their own doors. Who's involved is the full cast — every entity and person, linked to their documents. Homeowners find their name and pick up a Fight Back kit. Lawsuits lists the active cases. Investigators is nine agency panels. Press / Law Enforcement holds reporter packages. Rocket is being loaded. Operations, Legal, War Room, Intelligence, Colony, Challenge, and Rights sit on the command deck.</p>
       </div>
     </section>`
@@ -2885,7 +3159,7 @@ add(
   </section>
   ${fightBackHtml("../")}`,
   "CarolCorp evidence wall, Find Your Name, and How to Fight Back.",
-  watchPanelHtml("carolcorp", "../")
+  targetLeadHtml("carolcorp", "../")
 );
 
 add(
@@ -3111,7 +3385,7 @@ add(
     ${uwmWallHtml("../")}
   </section>`,
   "United Wholesale Mortgage evidence hub.",
-  watchPanelHtml("uwm", "../")
+  targetLeadHtml("uwm", "../")
 );
 
 for (const g of uwmWall.groups || []) {
@@ -3136,7 +3410,7 @@ for (const g of uwmWall.groups || []) {
       ${uwmShelfBody(g, "../../")}
     </section>`,
     g.title,
-    introId ? watchPanelHtml(introId, "../../") : ""
+    introId ? targetLeadHtml(introId, "../../") : ""
   );
 }
 
@@ -3165,7 +3439,7 @@ add(
   ${doorGrid(ROCKET_DOORS, "")}
   ${placeholderFolder("../", "rocket/", "Files in this door")}`,
   "Rocket Mortgage evidence hub.",
-  watchPanelHtml("rocket", "../")
+  targetLeadHtml("rocket", "../")
 );
 
 for (const d of ROCKET_DOORS) {
@@ -3730,6 +4004,8 @@ writeOpsSeed();
 writeTickerData();
 writeWatchData();
 writeEntitiesData();
+writeEscalationData();
+writeSurvivalData();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");
 fs.writeFileSync(

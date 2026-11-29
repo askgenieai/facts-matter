@@ -20,6 +20,27 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 20:12 CST
+
+### Completed
+- **OPERATION TIMELINE — ESCALATION SCHEDULE** on homepage, `/ops/`, and the five target pages (`/carolcorp/`, `/uwm/`, `/rocket/`, `/uwm/bmg/`, `/uwm/mccarthy-holthus/`). Dark terminal ladder, seven weeks, current week pulsing red, countdown to the next week, click-to-expand targets and channels.
+- Week 1 **IN PROGRESS** (started `2026-11-28T06:00:00Z`). Honest packing: 35 identified, Fight Back kits live, 35 letters generated, Recruiter HOLD, mailbox STANDBY, **0 of 35 reached**. Households **Dallas 33 / Denton 2**. Five county clerks on watch. Collin / Tarrant / Rockwall are not packed household counties.
+- Week 2 **FEDERAL AGENCIES** queued (FBI IC3, SEC TCR, IRS CI Dallas, OCC, CFPB, FinCEN). Packets on `/investigators/`. Agency 1–9 prepared, not filed. Weeks 3–6 queued (state / media / industry / investors). Week 7+ pending. Footer: “The operation does not stop.”
+- **COLONY SURVIVAL PROTOCOL** on `/ops/` and every target page (not the homepage). Six agents with packed heartbeats: Hunter scanning, Recruiter **HOLD**, Builder verifying, Guard Dog defending, Legal Team drafting, Intelligence monitoring. Relative-ago ticks in the browser from Hunt `2026-11-28T20:49:13Z`, wall snapshot, intel feed, and rebuild time. No fake “2 min ago.”
+- Watch dashboards stay first on target pages. Dump view + How the scam works unchanged on `/carolcorp/`.
+- Engine: `content/escalation.json` → `data/escalation.json`; `content/survival.json` → `data/survival.json`; `js/escalation.js`; `js/survival.js`.
+
+### Pages
+- Local Playwright PASS (7 weeks, week 1 current, countdown, week 2 expand, 5 target pages watch→timeline→survival, Recruiter HOLD, dump+walk, ops ALIVE×6, mobile column). Deploy next.
+
+### Do not
+- Fake SENT / composing-as-send. Recruiter stays unarmed.
+- Claim 35 households across five counties. Packed households are Dallas 33 / Denton 2.
+- File Agency 1–9 from this page. Mark week 1 COMPLETE while sent = 0.
+- Fake heartbeats. `load-wall.py`. `mirrors.yml`.
+
+---
+
 ## Session: 2026-11-28 19:55 CST
 
 ### Completed
