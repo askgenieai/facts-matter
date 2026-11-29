@@ -3,11 +3,11 @@
 Update this file every session. The next session should be able to act from this page alone.
 
 Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46212868855`). `gh` is authenticated as **askgenieai**.  
-HEAD when last updated: `6a41005` WE'RE WATCHING dashboards 2026-11-28 19:46 CST. Prior dump/walk `b04ed52` / `b95306f`.  
-Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
+HEAD when last updated: dump.js polish after live verify 2026-11-28 19:55 CST. Prior `6a41005` WE'RE WATCHING; dump/walk `b04ed52` / `b95306f`.  
+Rebuild: `npm run build` (dump/walk). Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
 
 Mute on `/carolcorp/` Exhibit Reel narrator: **LIVE**.  
-Dump view + How the scam works: **LIVE** on `/carolcorp/` (dump.js / walk.js).  
+Dump view + How the scam works: **LIVE** on `/carolcorp/` (Playwright vs Pages 2026-11-28 19:51 GMT: 36 tiles, 7 walk steps + CTA). DUMP VIEW scrolls the corkboard; first 48 thumbs eager-load.  
 WE'RE WATCHING: **LIVE** on five target pages + homepage combined feed.
 
 ## Front page
@@ -69,7 +69,7 @@ WE'RE WATCHING: **LIVE** on five target pages + homepage combined feed.
 
 - `gh auth status`: **askgenieai** (user id 297029921), protocol ssh, scopes `gist,read:org,repo,user`. Refreshed 2026-11-28 (device flow).
 - SSH deploy key `~/.ssh/github_askgenieai_ed25519` still greets `Hi askgenieai/facts-matter!`.
-- Pages deploy `46212868855` succeeded. Live `/`, `/carolcorp/`, `/uwm/`, `/js/watch.js`, `/data/watch.json`, `/js/assistant.js` return HTTP 200.
+- Pages deploy `46212868855` succeeded. Live `/`, `/carolcorp/`, `/uwm/`, `/js/watch.js`, `/data/watch.json`, `/js/assistant.js`, `/js/dump.js`, `/js/walk.js`, `/data/dump-wall.json` return HTTP 200. CarolCorp HTML includes `#scam-walk` and dump stage.
 - Do not dump recovery codes, the TOTP secret, or the GitHub password in chat.
 
 ## Keys still needed (not this session)

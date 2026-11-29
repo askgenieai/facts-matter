@@ -20,6 +20,24 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 19:55 CST
+
+### Completed
+- Confirmed dump view + How the scam works **LIVE** on https://askgenieai.github.io/facts-matter/carolcorp/ after CDN caught up (carolcorp HTML 1,946,247 bytes matches git; jump nav includes `#scam-walk`).
+- Playwright against live Pages: 36 dump tiles, counter “YOU ARE LOOKING AT 36 DOCUMENTS WHERE ONE PERSON SIGNS BOTH SIDES,” red strings, hover callout “Carol Ussery both sides,” PDF overlay (`pdfv-lock`), county skip, double-selling 7, list restore, walk steps 1–7 + CTA. Honest copy holds (Form D $0 / 0 investors; three counties; no $655,473 scheme total).
+- `js/dump.js`: eager-load first 48 thumbs so the 36 self-deals paint together; DUMP VIEW scrolls the corkboard into view.
+
+### Pages
+- Prior deploy `46212868855` (HEAD `6a41005`) already serving dump/walk HTML. This commit is dump.js polish — push and confirm `/js/dump.js` 200.
+
+### Do not
+- Rebuild `wall.json` / run `load-wall.py`.
+- Commit `.github/workflows/mirrors.yml`.
+- Fake a Texas SOS screenshot. Five counties. $655,473.09 as a scheme total.
+- Publish HOMEOWNER_TARGET_LIST.
+
+---
+
 ## Session: 2026-11-28 19:46 CST
 
 ### Completed
@@ -56,7 +74,7 @@ Live: https://askgenieai.github.io/facts-matter/
 - Playwright @ `http://127.0.0.1:8765/carolcorp/`: 36 dump tiles, hover callout, PDF overlay, county message, double-selling 7 + pair strings, list restore (22 groups), walk steps 1–7 + final, mobile dump board shows Carol Ussery on the signature page.
 
 ### Pages
-- Push this commit to `main`. Confirm https://askgenieai.github.io/facts-matter/carolcorp/ returns 200 and dump thumbs + walk stills load before calling it live.
+- Live: https://askgenieai.github.io/facts-matter/carolcorp/ — **HTTP 200**. Dump/walk markup confirmed in the `6a41005` Pages body (run `46212868855`). First CDN fetch in the 19:45 session was a stale 1.93 MB HTML without dump/walk; current body is 1,946,247 bytes with `data-dump-stage`, `#scam-walk`, `js/dump.js`, `js/walk.js`.
 
 ### Do not
 - Rebuild `wall.json` / run `load-wall.py`.

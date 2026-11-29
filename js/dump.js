@@ -106,7 +106,9 @@
         '<img src="' +
         root +
         it.thumb +
-        '" alt="" loading="lazy" width="210" height="272">' +
+        '" alt="" loading="' +
+        (i < 48 ? "eager" : "lazy") +
+        '" width="210" height="272">' +
         '<span class="dump-pin" aria-hidden="true"></span>' +
         '<span class="dump-callout"><strong>' +
         (it.number || it.label || "").replace(/</g, "") +
@@ -186,6 +188,11 @@
     }
     history.replaceState(null, "", url);
     render();
+    if (view === "dump" && stage && !stage.hidden) {
+      requestAnimationFrame(function () {
+        (countEl || stage).scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      });
+    }
   }
 
   wallEl.querySelectorAll("[data-wall-view]").forEach(function (btn) {
@@ -213,7 +220,6 @@
     var btn = gid && wallEl.querySelector('.chip[data-wall="' + gid + '"]');
     if (btn) btn.click();
     setView("dump");
-    wallEl.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
   };
 
   fetch(root + "data/dump-wall.json")
