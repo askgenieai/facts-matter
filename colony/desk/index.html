@@ -88,7 +88,7 @@
     <h2>Scan log</h2>
     <div class="table-wrap"><table>
       <thead><tr><th>When</th><th>Hits</th><th>Research</th><th>Sources</th><th>Notes</th></tr></thead>
-      <tbody><tr><td>2026-11-28 20:49 UTC</td><td>1</td><td>1</td><td>county_clerks 0 · pmg_site 1 · sec_edgar 0</td><td>Dallas: index loaded, no target names on landing page; Collin: index loaded, no target names on landing page; Denton: index loaded, no target names on landing page; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page; engine Crawl4AI; engine Crawl4AI; TLS/SSL handshake failed; pinged; wayback 20240224235721; baseline hash stored; CIK JSON HTTP Error 403: Forbidden; HTTP 403; HTTP 403; HTTP 403; backup idle — set TINYFISH_API_KEY (free at agent.tinyfish.ai)</td></tr><tr><td>2026-11-28 20:47 UTC</td><td>17</td><td>17</td><td>cfpb 3 · county_clerks 0 · news 14 · pmg_site 0 · pmg_domain 0 · sec_edgar 0 · nmls 0</td><td>ok; Dallas: Unexpected error in _crawl_web at line 799 in _crawl_web (.venv-py312/lib/python3.12/site-packages/crawl4ai/async_crawler_strategy.py):
+      <tbody><tr><td>2026-11-28 20:49 UTC</td><td>1</td><td>1</td><td>county_clerks 0 · pmg_site 1 · sec_edgar 0</td><td>Dallas: index loaded, no target names on landing page; Collin: index loaded, no target names on landing page; Denton: index loaded, no target names on landing page; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page; engine Crawl4AI; engine urllib; ONLINE www; apex TLS infra (not a takedown); wayback 20261129021950; no content change vs 20261127230230; CIK JSON HTTP Error 403: Forbidden; HTTP 403; HTTP 403; HTTP 403; backup idle — set TINYFISH_API_KEY (free at agent.tinyfish.ai)</td></tr><tr><td>2026-11-28 20:47 UTC</td><td>17</td><td>17</td><td>cfpb 3 · county_clerks 0 · news 14 · pmg_site 0 · pmg_domain 0 · sec_edgar 0 · nmls 0</td><td>ok; Dallas: Unexpected error in _crawl_web at line 799 in _crawl_web (.venv-py312/lib/python3.12/site-packages/crawl4ai/async_crawler_strategy.py):
 Error: Failed on navigating ACS-GOTO:
 Page.goto: net::ERR_NAME_NOT_RESOLVED at https://rockwall.tx.publicsearch.us/
 Call log:
@@ -106,25 +106,7 @@ Code context:
  801                       # ──────────────────────────────────────────────────────────────
  802                       # Walk the redirect chain.  Playwright returns only the last
  803                       # hop, so we trace the `request.redirected_from` links until the
- 804                       # first response that differs from the final one and surface its; Collin: index loaded, no target names on landing page; Denton: index loaded, no target names on landing page; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page; engine Crawl4AI; ok; engine Crawl4AI; Unexpected error in _crawl_web at line 799 in _crawl_web (.venv-py312/lib/python3.12/site-packages/crawl4ai/async_crawler_strategy.py):
-Error: Failed on navigating ACS-GOTO:
-Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://privatemortgagegroup.com/
-Call log:
-  - navigating to &quot;https://privatemortgagegroup.com/&quot;, waiting until &quot;domcontentloaded&quot;
-
-
-Code context:
- 794                                   tag=&quot;GOTO&quot;,
- 795                                   params={&quot;url&quot;: url},
- 796                               )
- 797                               response = None
- 798                           else:
- 799 →                             raise RuntimeError(f&quot;Failed on navigating ACS-GOTO:\n{str(e)}&quot;)
- 800   
- 801                       # ──────────────────────────────────────────────────────────────
- 802                       # Walk the redirect chain.  Playwright returns only the last
- 803                       # hop, so we trace the `request.redirected_from` links until the
- 804                       # first response that differs from the final one and surface its; wayback 20240224235721; baseline hash stored; ssl [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010); ips=2 sans=5; baseline stored; CIK JSON HTTP Error 403: Forbidden; Blocked by anti-bot protection: HTTP 403 with HTML content (4876 bytes); Blocked by anti-bot protection: HTTP 403 with HTML content (4878 bytes); Blocked by anti-bot protection: HTTP 403 with HTML content (4876 bytes); engine Crawl4AI; no 244917 text; backup idle — set TINYFISH_API_KEY (free at agent.tinyfish.ai)</td></tr><tr><td>2026-11-28 06:47 UTC</td><td>27</td><td>27</td><td>reddit 0 · cfpb 27 · courtlistener 0 · google_reviews 0 · facebook 0 · nextdoor 0 · bbb 0 · county_clerks 0</td><td>skipped public JSON (403) — set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET; skipped — CourtListener v4 needs COURTLISTENER_TOKEN; skipped — set GOOGLE_PLACES_API_KEY; skipped — Graph search is closed; needs a page token; skipped — no public API; skipped — no public API; search bbb.org by hand; skipped — Dallas/Collin/Denton/Tarrant/Rockwall clerk portals are login walls</td></tr></tbody>
+ 804                       # first response that differs from the final one and surface its; Collin: index loaded, no target names on landing page; Denton: index loaded, no target names on landing page; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page; engine Crawl4AI; ok; engine Crawl4AI; apex URL TLS infrastructure (not a takedown); www was not fetched this pass; stale wayback 20240224235721 recast — www ONLINE as of 20261129021950; apex TLS infra (not a takedown); ips=2 sans=5; baseline stored; CIK JSON HTTP Error 403: Forbidden; Blocked by anti-bot protection: HTTP 403 with HTML content (4876 bytes); Blocked by anti-bot protection: HTTP 403 with HTML content (4878 bytes); Blocked by anti-bot protection: HTTP 403 with HTML content (4876 bytes); engine Crawl4AI; no 244917 text; backup idle — set TINYFISH_API_KEY (free at agent.tinyfish.ai)</td></tr><tr><td>2026-11-28 06:47 UTC</td><td>27</td><td>27</td><td>reddit 0 · cfpb 27 · courtlistener 0 · google_reviews 0 · facebook 0 · nextdoor 0 · bbb 0 · county_clerks 0</td><td>skipped public JSON (403) — set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET; skipped — CourtListener v4 needs COURTLISTENER_TOKEN; skipped — set GOOGLE_PLACES_API_KEY; skipped — Graph search is closed; needs a page token; skipped — no public API; skipped — no public API; search bbb.org by hand; skipped — Dallas/Collin/Denton/Tarrant/Rockwall clerk portals are login walls</td></tr></tbody>
     </table></div>
     <p><a class="btn" href="../households/">Open the 35-household board</a></p>
   </section>

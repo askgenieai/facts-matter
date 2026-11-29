@@ -5,7 +5,9 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import urllib.error
 import urllib.parse
+import urllib.request
 import xml.etree.ElementTree as ET
 
 from common import (
@@ -76,7 +78,11 @@ SOS_NAMES = (
     "Gold Coast Equity LLC",
 )
 PMG_HOST = "privatemortgagegroup.com"
-PMG_URL = "https://privatemortgagegroup.com/"
+PMG_WWW = "www.privatemortgagegroup.com"
+PMG_URL = "https://www.privatemortgagegroup.com/"
+PMG_APEX_URL = "https://privatemortgagegroup.com/"
+NOTICE_AT = "2026-11-28T19:20:00Z"  # 13:20 CST package delivery
+BASELINE_WAYBACK = "20261127230230"
 NMLS_URL = "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/244917"
 EDGAR_URLS = (
     "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
@@ -394,6 +400,14 @@ def industry_news_scan() -> tuple[list[dict], str]:
     return out, "; ".join(notes) or "ok"
 
 
+def _normalize_pmg_html(raw: str) -> str:
+    """Cloudflare email-protection hashes rotate per request. Strip them before hashing."""
+    s = raw or ""
+    s = re.sub(r"email-protection#[0-9a-fA-F]+", "email-protection#HASH", s)
+    s = re.sub(r'data-cfemail="[0-9a-fA-F]+"', 'data-cfemail="HASH"', s)
+    return s
+
+
 def _wayback_latest(host: str) -> dict | None:
     url = "https://web.archive.org/cdx/search/cdx?" + urllib.parse.urlencode(
         {
@@ -422,53 +436,99 @@ def _wayback_latest(host: str) -> dict | None:
     }
 
 
+def _wayback_save(url: str) -> dict | None:
+    save = "https://web.archive.org/save/" + url
+    req = urllib.request.Request(save, headers={"User-Agent": UA, "Accept": "text/html"})
+    loc = ""
+    try:
+        with urllib.request.urlopen(req, timeout=90) as resp:
+            loc = resp.headers.get("Content-Location") or resp.headers.get("Location") or resp.geturl() or ""
+    except urllib.error.HTTPError as exc:
+        loc = (exc.headers.get("Location") if exc.headers else None) or (exc.headers.get("Content-Location") if exc.headers else None) or ""
+        if exc.code not in (301, 302, 303, 307, 308):
+            loc = loc or ""
+    except OSError:
+        return None
+    m = re.search(r"/web/(\d{14})/", loc or "")
+    if not m:
+        return None
+    ts = m.group(1)
+    return {"timestamp": ts, "url": f"https://web.archive.org/web/{ts}/{url}"}
+
+
 def pmg_site_scan() -> tuple[list[dict], str]:
+    """Watch www (the live site). Apex TLS is infrastructure, never a takedown."""
     state = load_state()
     hashes = state.get("hashes") or {}
     page = crawl_one_pmg()
-    md = page.get("markdown") or ""
-    digest = hashlib.sha256(md.encode("utf-8", "replace")).hexdigest()[:24] if md else ""
+    html = page.get("markdown") or ""
+    digest = hashlib.sha256(_normalize_pmg_html(html).encode("utf-8", "replace")).hexdigest()[:24] if html else ""
     prev = hashes.get("pmg_site") or ""
-    wayback = _wayback_latest(PMG_HOST)
     notes = [f"engine {page.get('engine')}"]
     out = []
-    changed = bool(digest and prev and digest != prev)
-    if not page.get("success"):
-        notes.append(page.get("error") or "fetch failed")
-        err = page.get("error") or ""
-        if "SSL" in err or "TLS" in err:
-            if hashes.get("pmg_https") != "down":
-                title = "privatemortgagegroup.com HTTPS handshake failed"
-                row = _lead(source="pmg_site", url=PMG_URL, said=title, handoff_to="intel")
-                out.append(row)
-                handoff.to_intel(
-                    {
-                        "id": key_for("pmg_ssl", title),
-                        "title": title,
-                        "url": PMG_URL,
-                        "source": "PMG site watch",
-                        "query": PMG_HOST,
-                        "kind": "alert",
-                    }
-                )
-                notes.append(handoff.ping_ntfy("Facts Matter · PMG HTTPS failed", title + " " + PMG_URL))
-            hashes["pmg_https"] = "down"
-        else:
-            hashes["pmg_https"] = hashes.get("pmg_https") or "unknown"
-    else:
+
+    if page.get("success"):
         hashes["pmg_https"] = "up"
-    if wayback:
-        notes.append("wayback " + wayback["timestamp"])
-        prev_wb = hashes.get("pmg_wayback") or ""
-        if prev_wb and prev_wb != wayback["timestamp"]:
-            changed = True
-        hashes["pmg_wayback"] = wayback["timestamp"]
+        notes.append("ONLINE www")
+    else:
+        err = page.get("error") or "fetch failed"
+        notes.append("www fetch: " + err)
+        hashes["pmg_https"] = "error"
+        title = "www.privatemortgagegroup.com fetch failed — Hunter log (not a confirmed takedown)"
+        row = _lead(source="pmg_site", url=PMG_URL, said=title, handoff_to="intel")
+        out.append(row)
+        handoff.to_intel(
+            {
+                "id": key_for("pmg_www_fetch", err[:80]),
+                "title": title,
+                "url": PMG_URL,
+                "source": "PMG site watch",
+                "query": PMG_WWW,
+                "kind": "note",
+            }
+        )
+
+    apex = ssl_snapshot(PMG_HOST)
+    apex_err = (apex.get("error") or "").strip()
+    if apex_err:
+        hashes["pmg_apex_tls"] = apex_err.split("\n")[0][:180]
+        notes.append("apex TLS infra (not a takedown)")
+        if hashes.get("pmg_apex_logged") != "1":
+            handoff.to_intel(
+                {
+                    "id": key_for("pmg_apex_tls", "infra"),
+                    "title": "INFRASTRUCTURE — apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
+                    "url": PMG_APEX_URL,
+                    "source": "PMG site watch",
+                    "query": PMG_HOST,
+                    "kind": "note",
+                }
+            )
+            hashes["pmg_apex_logged"] = "1"
+    else:
+        hashes["pmg_apex_tls"] = "ok"
+
+    saved = _wayback_save(PMG_URL)
+    latest = saved or _wayback_latest(PMG_WWW)
+    if latest:
+        notes.append("wayback " + latest["timestamp"])
+        hashes["pmg_wayback"] = latest["timestamp"]
+        hashes["pmg_wayback_url"] = latest.get("url") or ""
+
+    content_changed = bool(digest and prev and digest != prev)
     if digest:
         hashes["pmg_site"] = digest
+    hashes["pmg_baseline_wayback"] = hashes.get("pmg_baseline_wayback") or BASELINE_WAYBACK
     state["hashes"] = hashes
     save_state(state)
-    if changed:
-        title = "privatemortgagegroup.com changed"
+
+    if content_changed:
+        post = iso() >= NOTICE_AT
+        title = (
+            "POST-NOTICE MODIFICATION — www.privatemortgagegroup.com changed after 13:20 CST Nov 28 package delivery"
+            if post
+            else "www.privatemortgagegroup.com content changed"
+        )
         row = _lead(source="pmg_site", url=PMG_URL, said=title, handoff_to="intel")
         out.append(row)
         handoff.to_intel(
@@ -477,21 +537,24 @@ def pmg_site_scan() -> tuple[list[dict], str]:
                 "title": title,
                 "url": PMG_URL,
                 "source": "PMG site watch",
-                "query": PMG_HOST,
+                "query": PMG_WWW,
                 "kind": "alert",
-                "markdown": md[:4000],
+                "markdown": html[:4000],
             }
         )
-        ping = handoff.ping_ntfy("Facts Matter · PMG site change", title + " " + PMG_URL)
+        ping = handoff.ping_ntfy("Facts Matter · PMG post-notice change" if post else "Facts Matter · PMG site change", title + " " + PMG_URL)
         notes.append(ping)
     elif not prev:
         notes.append("baseline hash stored")
     else:
-        notes.append("no change")
+        notes.append("no content change")
     return out, "; ".join(notes)
 
 
 def crawl_one_pmg() -> dict:
+    row = urllib_get(PMG_URL)
+    if row.get("success"):
+        return row
     rows = crawl_many([PMG_URL])
     return rows[0] if rows else {"url": PMG_URL, "success": False, "markdown": "", "error": "empty", "engine": ENGINE_NAME}
 
@@ -500,7 +563,8 @@ def pmg_domain_scan() -> tuple[list[dict], str]:
     state = load_state()
     hashes = state.get("hashes") or {}
     dns = dns_snapshot(PMG_HOST)
-    cert = ssl_snapshot(PMG_HOST)
+    cert = ssl_snapshot(PMG_WWW)
+    apex = ssl_snapshot(PMG_HOST)
     names = crtsh_names(PMG_HOST)
     snap = {
         "ips": dns.get("ips") or [],
@@ -508,6 +572,7 @@ def pmg_domain_scan() -> tuple[list[dict], str]:
         "ssl_issuer": cert.get("issuer") or "",
         "ssl_subject": cert.get("subject") or "",
         "subdomains": names[:40],
+        "apex_tls": (apex.get("error") or "ok").split("\n")[0][:180],
     }
     blob = json.dumps(snap, sort_keys=True)
     digest = hashlib.sha256(blob.encode()).hexdigest()[:24]
@@ -516,7 +581,10 @@ def pmg_domain_scan() -> tuple[list[dict], str]:
     if dns.get("error"):
         notes.append("dns " + dns["error"])
     if cert.get("error"):
-        notes.append("ssl " + cert["error"])
+        notes.append("www ssl " + cert["error"])
+    if apex.get("error"):
+        notes.append("apex TLS infra (not a takedown)")
+        hashes["pmg_apex_tls"] = apex["error"].split("\n")[0][:180]
     notes.append(f"ips={len(snap['ips'])} sans={len(snap['subdomains'])}")
     out = []
     if prev and prev != digest:

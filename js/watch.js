@@ -83,16 +83,38 @@
       var iso = huntIso(src.hunt);
       var rel = ago(iso);
       if (src.id === "nmls" && rel) src.note = "last check " + rel;
-      if (src.id === "pmg" && hashes.pmg_https === "down") {
-        src.note = "5 changes detected";
-        src.kind = "alert";
-        src.dot = "red";
+      if (src.id === "pmg") {
+        var snap = hashes.pmg_wayback || hashes.pmg_baseline_wayback || "20261127230230";
+        var post = ((data.intel) || []).some(function (it) {
+          return /POST-NOTICE/i.test((it && it.title) || "");
+        });
+        src.verb = "MONITORING";
+        if (post) {
+          src.kind = "alert";
+          src.dot = "red";
+          src.note = "POST-NOTICE MODIFICATION — snapshot " + snap;
+        } else {
+          src.kind = "watch";
+          src.dot = "green";
+          src.note = "ONLINE — last snapshot Nov 27 — next check 2 hrs";
+        }
       }
       if (src.id === "wayback" && hashes.pmg_wayback) {
-        src.note = "every version saved · " + hashes.pmg_wayback;
+        src.note = "baseline Nov 27 · tonight " + hashes.pmg_wayback;
       }
       var row = rootEl.querySelector('[data-watch-src="' + src.id + '"]');
       if (!row) return;
+      if (src.id === "pmg") {
+        var postRow = src.kind === "alert";
+        row.classList.toggle("is-alert", postRow);
+        row.classList.toggle("is-watch", !postRow);
+        var dot = row.querySelector(".fm-watch-dot");
+        if (dot) {
+          dot.classList.toggle("is-red", postRow);
+          dot.classList.toggle("is-green", !postRow);
+          dot.classList.add("is-pulse");
+        }
+      }
       var verb = row.querySelector("[data-watch-verb]");
       if (!verb) return;
       var note = src.note ? " — " + src.note : "";
@@ -266,8 +288,17 @@
       var it = pick(intel, (rng() * 99) | 0);
       var title = it.title || it.query || "finding";
       var q = it.query ? it.query + " — " : "";
-      if (it.kind === "alert" || /CHANGE DETECTED|handshake failed|breach|plunges|sanctions/i.test(title)) {
+      if (/POST-NOTICE/i.test(title)) {
+        return { kind: "alert", text: title };
+      }
+      if (it.kind === "alert" || /CHANGE DETECTED|breach|plunges|sanctions/i.test(title)) {
         return { kind: "alert", text: "CHANGE DETECTED — " + q + title };
+      }
+      if (it.kind === "watch" || it.kind === "note" || /ONLINE|MONITORING|INFRASTRUCTURE|ARCHIVING|Wayback snapshot/i.test(title)) {
+        return {
+          kind: "watch",
+          text: /^(MONITORING|ARCHIVING|INFRASTRUCTURE|ONLINE)\b/i.test(title) ? title : "MONITORING — " + title
+        };
       }
       return { kind: "scan", text: "SCANNING — " + q + title };
     }

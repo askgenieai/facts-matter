@@ -2,13 +2,15 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46215352341`). `gh` is authenticated as **askgenieai**.  
-HEAD when last updated: incentive protocol `d82dd23` 2026-11-28. Prior escalation + survival `637c5e1`; entity registry `c599c3a`; dump.js polish `ba33a1c`; WE'RE WATCHING `6a41005`.  
-Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
+Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200**. `gh` is authenticated as **askgenieai**.  
+HEAD when last updated: PMG archive/monitor (this session). Prior incentive `d82dd23`; escalation + survival `637c5e1`; entity registry `c599c3a`; dump.js polish `ba33a1c`; WE'RE WATCHING `6a41005`.  
+Rebuild: `npm run build` for this job (`npm run rebuild` only when indexing files). Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
+
+**www.privatemortgagegroup.com: ONLINE — MONITORING.** No takedown. Wayback baseline `20261127230230` (Nov 27 23:02:30 UTC). Tonight `20261129021950` (Nov 28 20:19 CST, 7 hours after 13:20 CST package delivery). Homepage text/pages/links unchanged vs Nov 27. Apex `privatemortgagegroup.com` TLS alert 80 is infrastructure, not SITE DOWN. Hunter every 2 hours. Any content change after `2026-11-28T19:20:00Z` is a post-notice modification. Do not display SITE DOWN.
 
 Mute on `/carolcorp/` Exhibit Reel narrator: **LIVE**.  
 Dump view + How the scam works: **LIVE** on `/carolcorp/` (Playwright vs Pages 2026-11-28 19:51 GMT: 36 tiles, 7 walk steps + CTA). DUMP VIEW scrolls the corkboard; first 48 thumbs eager-load.  
-WE'RE WATCHING: **LIVE** on five target pages + homepage combined feed.  
+WE'RE WATCHING: **LIVE** on five target pages + homepage combined feed. PMG row **ONLINE — MONITORING — last snapshot Nov 27 — next check 2 hrs** (green).  
 Entity registry: **BUILT** at `/entities/` (47 cards). Homepage cast ticker + connected-entity panels on the five target pages. Wall entity chips. Clickable enterprise map.  
 Operation timeline: **LIVE** on homepage, `/ops/`, five target pages. Week 1 IN PROGRESS, mailbox STANDBY, 0 of 35 reached.  
 Colony Survival Protocol: **LIVE** on `/ops/` and five target pages. Six agents ALIVE. Recruiter HOLD. Heartbeats from packed Hunt / snapshot / intel / rebuild.  
@@ -35,7 +37,7 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 | 7 Lawsuits | **OPEN** | `/lawsuits/` (NDTX 3:26-cv-03913-S, DC-26-22025, adversary UWM, adversary CarolCorp, chapter 13, Rocket) | Invent cause numbers |
 | 8 Investigators | **OPEN** (new) | `/investigators/` — 9 agency panels (FBI IC3, SEC TCR, HUD OIG, CFPB, OCC, Texas AG, Collin DA, Dallas DA, State Bar) | Invent agencies. File Agency 1–9 from this page |
 | 9 Press / LE | **OPEN** | `/press/` reporter packages + contact | |
-| Legal / War Room / Intel / Colony / Challenge / Rights | Command deck on home | Same inner URLs as before | Soften the Guard Dog. Live-send. Auto-publish clerk PDFs |
+| Legal / War Room / Intel / Colony / Challenge / Rights | Command deck on home | Same inner URLs as before. `/intelligence/` opens with PMG **ONLINE — MONITORING** card (Wayback Nov 27 + tonight `20261129021950`; apex TLS infra note). | Soften the Guard Dog. Live-send. Auto-publish clerk PDFs. Display SITE DOWN for privatemortgagegroup.com |
 | **Facts Matter AI** | **LIVE** (every page) | Floating widget. KB `data/assistant-kb.json` (35 households, Dallas 33 / Denton 2, wall shelves 36/7/4/16/40, statutes, Fight Back, QWR). Engine is on-site keyword match. Optional LLM = Worker URL in `legal-team.json` `api.chat` (blank). | Put API keys in public JS. Legal advice. Rule 408. Brad PII. Unbacked instrument numbers. |
 
 ## Evidence on disk
@@ -99,6 +101,7 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 ## Hard stops
 
 - Do not commit `.github/workflows/mirrors.yml`.
+- Do not display SITE DOWN / HTTPS down for www.privatemortgagegroup.com. www is up. Apex TLS is infrastructure.
 - Do not live-send drip or Colony mail.
 - Do not publish Rule 408 names on the wall (master letter, demand letter, settlement terms, what happens next, what this costs you).
 - Do not name Sykes personal-harm files on the public site.

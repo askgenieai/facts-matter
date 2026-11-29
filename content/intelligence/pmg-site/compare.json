@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-11-29T02:19:50Z",
+  "checked_at_cst": "2026-11-28 20:19 CST",
+  "package_delivered_at": "2026-11-28T19:20:00Z",
+  "package_delivered_cst": "2026-11-28 13:20 CST",
+  "hours_after_delivery": 7,
+  "www": {
+    "url": "https://www.privatemortgagegroup.com/",
+    "http": 200,
+    "status": "ONLINE",
+    "s3_last_modified": "Tue, 17 Nov 2026 06:39:48 GMT",
+    "tls": "TLS 1.3 Cloudflare, CN=www.privatemortgagegroup.com"
+  },
+  "apex": {
+    "url": "https://privatemortgagegroup.com/",
+    "status": "TLS_ALERT",
+    "error": "tlsv1 alert internal error (SSL alert number 80)",
+    "note": "Infrastructure. Apex HTTPS does not complete a handshake. www is up. Not a takedown."
+  },
+  "wayback": {
+    "baseline": {
+      "timestamp": "20261127230230",
+      "url": "https://web.archive.org/web/20261127230230/https://www.privatemortgagegroup.com/",
+      "captured": "2026-11-27T23:02:30Z"
+    },
+    "tonight": {
+      "timestamp": "20261129021950",
+      "url": "https://web.archive.org/web/20261129021950/https://www.privatemortgagegroup.com/",
+      "captured": "2026-11-29T02:19:50Z",
+      "saved_by": "Facts Matter archive 2026-11-28 20:19 CST"
+    }
+  },
+  "diff": {
+    "content_change": false,
+    "visible_text": "identical",
+    "routes": "identical",
+    "hrefs": "identical",
+    "title": "ITIN Mortgage Lender Texas | Private Mortgage Group | NMLS #2524161",
+    "byte_variance": "Cloudflare email-protection / data-cfemail hashes rotate per request. After stripping those, HTML SHA-256 matches across Nov 27, tonight Wayback, and live www.",
+    "normalized_sha256": "0156357e4ceecea1dc77d03e3a990af6685456c2856c349550a1d8435b02c4ca",
+    "post_notice_modifications": [],
+    "normalized_equal": true
+  },
+  "policy": "Any content change after 2026-11-28 13:20 CST (package delivery) is a post-notice modification."
+}

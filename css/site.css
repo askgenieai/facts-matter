@@ -1492,6 +1492,37 @@ textarea { min-height: 150px; resize: vertical; }
 }
 .war-log time { display: block; color: var(--faint); font-size: 0.78rem; }
 
+.intel-pmg {
+  border: 1px solid var(--line, #2a2a2a);
+  background: #0c1014;
+  color: #d8f0d8;
+  padding: 1.1rem 1.2rem 1.2rem;
+  margin: 0 0 1.4rem;
+}
+.intel-pmg .kicker {
+  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  color: #7a8a7a;
+  margin: 0 0 0.35rem;
+}
+.intel-pmg-line {
+  font-family: var(--mono, ui-monospace, monospace);
+  letter-spacing: 0.12em;
+  color: #7dffa3;
+  margin: 0 0 0.45rem;
+}
+.intel-pmg h2 {
+  font-size: clamp(1.15rem, 2.4vw, 1.7rem);
+  margin: 0 0 0.7rem;
+}
+.intel-pmg ul {
+  margin: 0;
+  padding: 0 0 0 1.1rem;
+  color: #cbb;
+  font-size: 0.92rem;
+}
+.intel-pmg li { margin: 0.28rem 0; }
+.intel-pmg a { color: #9ecbff; }
 .intel-stat {
   display: flex;
   gap: 2rem;

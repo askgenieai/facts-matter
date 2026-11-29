@@ -170,7 +170,7 @@ def main() -> int:
     fresh = []
     for q in QUERIES:
         fresh.extend(news_rss(q))
-    fresh.extend(wayback("privatemortgagegroup.com"))
+    fresh.extend(wayback("www.privatemortgagegroup.com"))
     fresh.extend(courtlistener("CarolCorp"))
     fresh.extend(courtlistener("PMG Fund I"))
     added = 0

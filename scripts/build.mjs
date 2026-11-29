@@ -1320,6 +1320,26 @@ function warRoomTeaser(root) {
   </section>`;
 }
 
+function pmgSiteHtml() {
+  const p = intelFeed.pmg_site;
+  if (!p) return "";
+  const apex = p.apex_tls || {};
+  return `<aside class="intel-pmg" data-pmg-status>
+    <p class="kicker">${esc(p.host || "privatemortgagegroup.com")}</p>
+    <p class="intel-pmg-line">${esc(p.status || "ONLINE")} — ${esc(p.verb || "MONITORING")}</p>
+    <h2>${esc(p.headline || "privatemortgagegroup.com — ONLINE — MONITORING")}</h2>
+    <ul>
+      <li>Last snapshot: <a href="${esc(p.last_snapshot_url || p.www || "#")}">${esc(p.last_snapshot_label || p.last_snapshot || "")}</a></li>
+      <li>Baseline: <a href="${esc(p.baseline_url || "#")}">${esc(p.baseline_label || "")}</a></li>
+      <li>Next check: ${esc(p.next_check || "2 hrs")}</li>
+      <li>Package delivered: ${esc(p.package_delivered || "2026-11-28 13:20 CST")}</li>
+      <li>Content vs Nov 27: ${esc(p.content_change_since_baseline ? "CHANGE" : "no change")}. ${esc(p.diff || "")}</li>
+      <li>Apex TLS: ${esc(apex.status || "TLS_ALERT")} — ${esc(apex.note || "www is up. Not a takedown.")}</li>
+      <li>${esc(p.post_notice_policy || "")}</li>
+    </ul>
+  </aside>`;
+}
+
 function intelHtml() {
   const items = intelFeed.items || [];
   const list = items.length
@@ -1333,6 +1353,7 @@ function intelHtml() {
         .join("")
     : "<li><p>No public hits yet. The scanner runs every six hours across Google News, the Wayback Machine, and CourtListener. New clerk PDFs are staged for the wall — they are not auto-published.</p></li>";
   return `<section data-intel>
+    ${pmgSiteHtml()}
     <div class="intel-stat">
       <p>Last scan: <strong data-last-scan>${esc(intelFeed.last_scan || "waiting on first scan")}</strong></p>
       <p>New findings: <strong data-new-count>${esc(String(intelFeed.new_findings || 0))}</strong></p>
@@ -4127,6 +4148,14 @@ function copyData(relDir, names) {
 copyData("outreach", ["state.json", "log.json"]);
 copyData("war-room", ["state.json", "log.json"]);
 copyData("intelligence", ["feed.json"]);
+{
+  const src = path.join(ROOT, "content/intelligence/pmg-site/compare.json");
+  if (fs.existsSync(src)) {
+    const destDir = path.join(ROOT, "data/intelligence/pmg-site");
+    fs.mkdirSync(destDir, { recursive: true });
+    fs.copyFileSync(src, path.join(destDir, "compare.json"));
+  }
+}
 copyData("challenges", ["log.json"]);
 copyData("colony", ["public.json", "agents.json", "households-public.json", "budget-rules.json", "budget-public.json", "hunt-targets.json", "hunt-state.json"]);
 writeLegalContext();

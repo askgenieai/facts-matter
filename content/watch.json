@@ -21,11 +21,11 @@
         {
           "id": "pmg",
           "label": "privatemortgagegroup.com",
-          "verb": "WATCHING",
-          "note": "5 changes detected",
-          "dot": "red",
+          "verb": "MONITORING",
+          "note": "ONLINE — last snapshot Nov 27 — next check 2 hrs",
+          "dot": "green",
           "pulse": true,
-          "kind": "alert",
+          "kind": "watch",
           "hunt": "pmg_site"
         },
         {
@@ -158,7 +158,7 @@
           "id": "wayback",
           "label": "Wayback Machine",
           "verb": "ARCHIVING",
-          "note": "every version saved",
+          "note": "baseline Nov 27 23:02:30 UTC · tonight 20261129021950",
           "dot": "green",
           "kind": "watch",
           "hunt": "pmg_site"
@@ -175,8 +175,8 @@
       ],
       "feed": [
         {
-          "kind": "alert",
-          "text": "CHANGE DETECTED — privatemortgagegroup.com modified — HTTPS handshake failed"
+          "kind": "watch",
+          "text": "MONITORING — www.privatemortgagegroup.com ONLINE — last snapshot Nov 27 23:02:30 UTC — next check 2 hrs"
         },
         {
           "kind": "scan",
@@ -192,7 +192,11 @@
         },
         {
           "kind": "watch",
-          "text": "ARCHIVING — Wayback snapshot 20240224235721 of privatemortgagegroup.com"
+          "text": "ARCHIVING — Wayback 20261129021950 of www.privatemortgagegroup.com (7 hours after package delivery). Homepage text matches Nov 27 23:02:30 UTC."
+        },
+        {
+          "kind": "scan",
+          "text": "INFRASTRUCTURE — apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown."
         }
       ]
     },

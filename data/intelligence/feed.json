@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T20:49:09Z",
-  "last_scan": "2026-11-28T20:49:09Z",
+  "updated": "2026-11-29T02:19:50Z",
+  "last_scan": "2026-11-29T02:19:50Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -15,14 +15,58 @@
   "new_findings": 20,
   "items": [
     {
+      "id": "pmg-online-20261129021950",
+      "at": "2026-11-29T02:19:50Z",
+      "title": "privatemortgagegroup.com \u2014 ONLINE \u2014 MONITORING \u2014 last snapshot Nov 27, next check in 2 hrs",
+      "url": "https://www.privatemortgagegroup.com/",
+      "source": "PMG site watch",
+      "query": "www.privatemortgagegroup.com",
+      "published": "2026-11-29T02:19:50Z",
+      "kind": "watch",
+      "engine": "urllib"
+    },
+    {
+      "id": "pmg-wayback-20261129021950",
+      "at": "2026-11-29T02:19:50Z",
+      "title": "Wayback snapshot of www.privatemortgagegroup.com at 20261129021950 (7 hours after 13:20 CST package delivery)",
+      "url": "https://web.archive.org/web/20261129021950/https://www.privatemortgagegroup.com/",
+      "source": "Wayback Machine",
+      "query": "www.privatemortgagegroup.com",
+      "published": "20261129021950",
+      "kind": "watch",
+      "engine": "savepagenow"
+    },
+    {
+      "id": "pmg-compare-20261127-20261129",
+      "at": "2026-11-29T02:19:50Z",
+      "title": "Compare vs Nov 27 23:02:30 UTC \u2014 no content change. Homepage text, pages, and links match. Cloudflare email hashes rotate.",
+      "url": "https://web.archive.org/web/20261127230230/https://www.privatemortgagegroup.com/",
+      "source": "PMG site watch",
+      "query": "www.privatemortgagegroup.com",
+      "published": "20261127230230",
+      "kind": "watch",
+      "engine": "diff"
+    },
+    {
+      "id": "pmg-apex-tls-infra",
+      "at": "2026-11-29T02:19:50Z",
+      "title": "INFRASTRUCTURE \u2014 apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
+      "url": "https://www.privatemortgagegroup.com/",
+      "source": "PMG site watch",
+      "query": "privatemortgagegroup.com",
+      "published": "2026-11-29T02:19:50Z",
+      "kind": "note",
+      "engine": "openssl"
+    },
+    {
       "id": "760358bd6b56b0f7",
       "at": "2026-11-28T20:49:09Z",
-      "title": "privatemortgagegroup.com HTTPS handshake failed",
-      "url": "https://privatemortgagegroup.com/",
+      "title": "INFRASTRUCTURE \u2014 apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
+      "url": "https://www.privatemortgagegroup.com/",
       "source": "PMG site watch",
       "query": "privatemortgagegroup.com",
       "published": "",
-      "kind": "alert",
+      "kind": "note",
       "engine": "Crawl4AI"
     },
     {
@@ -314,10 +358,35 @@
     },
     {
       "id": "760358bd6b56b0f7",
-      "title": "privatemortgagegroup.com HTTPS handshake failed",
-      "url": "https://privatemortgagegroup.com/",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+      "title": "INFRASTRUCTURE — apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
+      "url": "https://www.privatemortgagegroup.com/",
+      "note": "Apex TLS is infrastructure. www is the live site."
     }
   ],
-  "note": "Google News hits are kept only when the headline names the entity. Clerk PDFs are staged here and go on the wall by hand."
+  "note": "Google News hits are kept only when the headline names the entity. Clerk PDFs are staged here and go on the wall by hand.",
+  "pmg_site": {
+    "host": "privatemortgagegroup.com",
+    "www": "https://www.privatemortgagegroup.com/",
+    "status": "ONLINE",
+    "verb": "MONITORING",
+    "headline": "privatemortgagegroup.com \u2014 ONLINE \u2014 MONITORING \u2014 last snapshot Nov 27, next check in 2 hrs",
+    "last_snapshot": "20261129021950",
+    "last_snapshot_label": "Nov 28 20:19 CST (Wayback 20261129021950) \u2014 7 hours after package delivery",
+    "last_snapshot_url": "https://web.archive.org/web/20261129021950/https://www.privatemortgagegroup.com/",
+    "baseline_snapshot": "20261127230230",
+    "baseline_label": "Nov 27 23:02:30 UTC",
+    "baseline_url": "https://web.archive.org/web/20261127230230/https://www.privatemortgagegroup.com/",
+    "next_check": "2 hrs",
+    "package_delivered": "2026-11-28 13:20 CST",
+    "content_change_since_baseline": false,
+    "diff": "Homepage visible text, routes, and links match the Nov 27 23:02:30 UTC snapshot. Byte variance is Cloudflare email-protection hashes only. S3 Last-Modified remains 17 Nov 2026 06:39:48 GMT.",
+    "apex_tls": {
+      "host": "privatemortgagegroup.com",
+      "status": "TLS_ALERT",
+      "error": "tlsv1 alert internal error (SSL alert number 80)",
+      "note": "Apex HTTPS does not complete a handshake. www is up. Infrastructure, not a takedown."
+    },
+    "post_notice_policy": "Any content change after 2026-11-28 13:20 CST is a post-notice modification.",
+    "checked_at": "2026-11-29T02:19:50Z"
+  }
 }

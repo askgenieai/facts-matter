@@ -60,8 +60,11 @@
       "id": "pmg_site",
       "every": "2h",
       "handoff": "intel",
-      "url": "https://privatemortgagegroup.com/",
-      "wayback": true
+      "url": "https://www.privatemortgagegroup.com/",
+      "apex": "https://privatemortgagegroup.com/",
+      "wayback": true,
+      "post_notice_after": "2026-11-28T19:20:00Z",
+      "note": "www is the live site. Apex TLS alert is infrastructure, not a takedown. Content changes after 13:20 CST Nov 28 are post-notice modifications."
     },
     {
       "id": "pmg_domain",

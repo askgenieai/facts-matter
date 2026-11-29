@@ -20,6 +20,27 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 20:19 CST
+
+### Completed
+- Archived **www.privatemortgagegroup.com** ~7 hours after the 13:20 CST Nov 28 package delivery. Site confirmed **ONLINE**. No takedown.
+- Fresh Wayback snapshot: `https://web.archive.org/web/20261129021950/https://www.privatemortgagegroup.com/` (Nov 28 20:19 CST).
+- Compared against Nov 27 23:02:30 UTC (`20261127230230`). Homepage visible text, routes, and links match. Byte variance is Cloudflare `email-protection` / `data-cfemail` hashes only. S3 Last-Modified remains 17 Nov 2026 06:39:48 GMT. **No content change.**
+- Hunter now crawls **www** (not apex) every 2 hours (`hunt-targets.json` `every: "2h"`; `hunt.py` INTERVALS; Actions cron `18 */2 * * *`). Normalized HTML hash is the content fingerprint. A new Wayback timestamp is not a content change. Any normalized change after `2026-11-28T19:20:00Z` (13:20 CST) is logged as **POST-NOTICE MODIFICATION**.
+- Intelligence panel: **privatemortgagegroup.com — ONLINE — MONITORING — last snapshot Nov 27, next check in 2 hrs**. Watch row green. Apex `privatemortgagegroup.com` TLS alert 80 is an **infrastructure note**, not a takedown. Recast prior handshake-failed / SITE DOWN copy in watch, intel feed, colony desk notes, and incentive log.
+- Snapshots + compare: `content/intelligence/pmg-site/` (Nov 27 Wayback, tonight Wayback, live www, apex TLS dump, `compare.json`).
+
+### Pages
+- Live `/intelligence/` and `/carolcorp/` watch row after this deploy. Do not show SITE DOWN.
+
+### Do not
+- Display SITE DOWN / HTTPS down / handshake-failed-as-takedown for this host. www is up.
+- Treat apex TLS alert 80 as a takedown.
+- Claim 5 homepage content changes. Tonight vs Nov 27 is no content change.
+- ntfy a takedown. `load-wall.py`. `mirrors.yml`. Publish HOMEOWNER_TARGET_LIST.
+
+---
+
 ## Session: 2026-11-28 20:20 CST
 
 ### Completed

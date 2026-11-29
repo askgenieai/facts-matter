@@ -1,0 +1,12 @@
+* Host privatemortgagegroup.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 3.33.251.168, 15.197.225.128
+*   Trying 3.33.251.168:443...
+* Connected to privatemortgagegroup.com (3.33.251.168) port 443
+* ALPN: curl offers h2,http/1.1
+* (304) (OUT), TLS handshake, Client hello (1):
+} [329 bytes data]
+*  CAfile: /etc/ssl/cert.pem
+*  CApath: none
+* LibreSSL/3.3.6: error:1404B438:SSL routines:ST_CONNECT:tlsv1 alert internal error
+* Closing connection
