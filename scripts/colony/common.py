@@ -126,6 +126,59 @@ def iso(dt: datetime | None = None) -> str:
     return (dt or datetime.now(timezone.utc)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def load_colony_env() -> None:
+    """Load WAR_ROOM colony .env into os.environ.
+
+    Loads FACTS_MATTER_COLONY_SEND when the private .env has it.
+    Does not overwrite keys already in the process environment.
+    """
+    paths = (
+        WAR_ROOM_COLONY / ".env",
+        Path.home() / "WAR_ROOM" / "FACTS_MATTER_SECURITY" / ".env",
+    )
+    for path in paths:
+        if not path.is_file():
+            continue
+        try:
+            raw = path.read_text()
+        except OSError:
+            continue
+        for line in raw.splitlines():
+            s = line.strip()
+            if not s or s.startswith("#") or "=" not in s:
+                continue
+            key, _, val = s.partition("=")
+            key = key.strip()
+            val = val.strip().strip("'").strip('"')
+            if not key:
+                continue
+            if key not in os.environ:
+                os.environ[key] = val
+
+
+def set_colony_env(key: str, value: str) -> None:
+    """Write one key into the private colony .env."""
+    path = WAR_ROOM_COLONY / ".env"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    lines = path.read_text().splitlines() if path.exists() else []
+    found = False
+    out = []
+    prefix = f"{key}="
+    for line in lines:
+        if line.startswith(prefix) or line.startswith(f"{key} ="):
+            out.append(f"{key}={value}")
+            found = True
+        else:
+            out.append(line)
+    if not found:
+        if out and out[-1].strip():
+            out.append("")
+        out.append(f"{key}={value}")
+    path.write_text("\n".join(out) + "\n")
+    os.chmod(path, 0o600)
+    os.environ[key] = value
+
+
 def ensure_hunter_python() -> None:
     """Re-exec under .venv-py312 so Crawl4AI (Python 3.10–3.13) can load."""
     if os.environ.get("FACTS_MATTER_HUNTER_BOOTSTRAPPED") == "1":

@@ -12,8 +12,8 @@ Mute on `/carolcorp/` Exhibit Reel narrator: **LIVE**.
 Dump view + How the scam works: **LIVE** on `/carolcorp/` (Playwright vs Pages 2026-11-28 19:51 GMT: 36 tiles, 7 walk steps + CTA). DUMP VIEW scrolls the corkboard; first 48 thumbs eager-load.  
 WE'RE WATCHING: **LIVE** on five target pages + homepage combined feed. PMG row **ONLINE — MONITORING — last snapshot Nov 27 — next check 2 hrs** (green).  
 Entity registry: **BUILT** at `/entities/` (47 cards). Homepage entity ticker **dropped**. Connected-entity panels stay on the five target pages. Wall entity chips. Clickable enterprise map.  
-Operation timeline: **LIVE** on homepage, `/ops/`, five target pages. Week 1 IN PROGRESS, mailbox STANDBY, 0 of 35 reached.  
-Colony Survival Protocol: **LIVE** on `/ops/` and five target pages. Six agents ALIVE. Recruiter HOLD. Heartbeats from packed Hunt / snapshot / intel / rebuild.  
+Operation timeline: **LIVE** on homepage, `/ops/`, five target pages. Week 1 IN PROGRESS, mailbox **ARMED**, 0 of 35 reached, sent=0.  
+Colony Survival Protocol: **LIVE** on `/ops/` and five target pages. Six agents ALIVE. Recruiter **ARMED** (send_armed true, sent=0). Heartbeats from packed Hunt / snapshot / intel / rebuild.  
 Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL MODE current. Budget **$0.00**. Planned burn $0.12. Runway 0 days. GROWTH/EXPANSION/SELF-SUSTAINING locked.
 
 ## Front page
@@ -21,14 +21,14 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 | Door | Front page | Behind the URL | Do not |
 |---|---|---|---|
 | **Homepage `/`** | **LIVE** (dark terminal) | Same eleven sections and named chains. `command.css` + `html.command-center` on every page (restored from `b46363f`). | Strip `command.css` off content pages. Print 81.16% or 29,492 UWM pages. Fake SENT. |
-| **Live outreach ticker** | **LIVE** (section 3 of `/`) | Detonator clock + UP NEXT + next-5 board. Cadence 7h from War Room. Unarmed = **STANDBY — MAILBOX NOT ARMED**. COMPOSING→HOLD→NEXT. Queue = public household names/cities + published agency desks. Sound muted by default. | Fake SENT/DELIVERED while unarmed. Invent emails. Arm Recruiter. |
+| **Live outreach ticker** | **LIVE** (section 3 of `/`) | Detonator clock + UP NEXT + next-5 board. Cadence 7h from War Room. **MAILBOX ARMED.** Sent=0. COMPOSING→HOLD→NEXT until a transport actually delivers. Queue = public household names/cities + published agency desks. Sound muted by default. | Fake SENT/DELIVERED. Invent emails. Publish skip-traced emails. |
 | **WE'RE WATCHING** | **LIVE** | Full-width named dashboards first on `/carolcorp/`, `/uwm/`, `/rocket/`, `/uwm/bmg/`, `/uwm/mccarthy-holthus/`. Homepage **COMBINED AGENT FEED** (section 8, after doors) prefixes CAROLCORP HUNTER / UWM INTELLIGENCE / ROCKET RECRUITER / BMG HUNTER / McCARTHY HOLTHUS INTELLIGENCE. Hunt overlay + intel CHANGE DETECTED + household SCANNING. UWMC last close $1.18 ▼ 91.8% from ATH. | Fake live scans. Invent CFPB 803+. Publish 2889 Cantura. Claim TinyFish. Fake SENT. |
 | **Who's involved** | **OPEN** | `/entities/` 47 cards. Homepage entity ticker **removed**. Homepage **named chains** on the CarolCorp and UWM doors (`content/home-chains.json`). Connected-entity panels on the five target pages (below watch). Entity chips on CarolCorp + UWM walls. `/carolcorp/scheme/` 47 clickable nodes. Packed counts (not draft chips): SN 977, FBLIC 547, PMG LLC 134, Fund 1 83, HOInvest400 21, BMG 3,838, Cenlar 64, McCarthy 88. Stats bar prints **ENTITIES: 47+**. | Invent counts. Cite ICN. Call Garden Homes an officer. Mix Judge Scholer with Scholer & Tornquist. Claim 5 packed counties. Swap GSR for ICM on a citation. |
-| **Operation timeline** | **LIVE** | Full-width seven-week ladder on `/`, `/ops/`, `/carolcorp/`, `/uwm/`, `/rocket/`, `/uwm/bmg/`, `/uwm/mccarthy-holthus/`. Week start `2026-11-28T06:00:00Z`. Week 1 homeowners IN PROGRESS (35 identified, 0 reached, mailbox STANDBY). Week 2 federal agencies ~7 days. Current week pulses red. Click expands targets/channels. | Fake SENT. Mark Week 1 COMPLETE while sent=0. File Agency 1–9. Claim 35 households across five counties (Dallas 33 / Denton 2). |
-| **Colony Survival Protocol** | **LIVE** (compact on `/`) | Full protocol on `/ops/` + five target pages. Homepage **AI COLONY — ACTIVE CAPABILITIES** is the compact six-agent panel (`data-survival`). Recruiter HOLD. Heartbeats = packed Hunt `2026-11-28T20:49:13Z` / wall snapshot / intel / rebuild. Intelligence copy: MONITORING 47 SOURCES. | Fake “2 min ago.” Recruiter composing-as-send. Claim the colony is emailing. |
+| **Operation timeline** | **LIVE** | Full-width seven-week ladder on `/`, `/ops/`, `/carolcorp/`, `/uwm/`, `/rocket/`, `/uwm/bmg/`, `/uwm/mccarthy-holthus/`. Week start `2026-11-28T06:00:00Z`. Week 1 homeowners IN PROGRESS (35 identified, 0 reached, mailbox **ARMED**, sent=0). Week 2 federal agencies ~7 days. Current week pulses red. Click expands targets/channels. | Fake SENT. Mark Week 1 COMPLETE while sent=0. File Agency 1–9. Claim 35 households across five counties (Dallas 33 / Denton 2). |
+| **Colony Survival Protocol** | **LIVE** (compact on `/`) | Full protocol on `/ops/` + five target pages. Homepage **AI COLONY — ACTIVE CAPABILITIES** is the compact six-agent panel (`data-survival`). Recruiter **ARMED**, sent=0. Heartbeats = packed Hunt `2026-11-28T20:49:13Z` / wall snapshot / intel / rebuild. Intelligence copy: MONITORING 47 SOURCES. | Fake “2 min ago.” Claim the colony emailed or texted the 35. |
 | **Colony Incentive Protocol** | **LIVE** (off `/`) | `/ops/` + five target pages under Survival. **Not on the homepage.** SURVIVAL MODE pulsing. GROWTH / EXPANSION / SELF-SUSTAINING grayed until packed settlement flags. Budget from `content/colony/budget-public.json` (**$0.00**, PayPal Business not created). Planned burn $0.12, actual spend $0, runway 0 days. Donation bar 0% of $50 reserve. | Invent PayPal balance. Unlock GROWTH without a settlement on the record. Put donor emails or tx logs on Pages. Fake notice #14 of 35. |
 | Donate | **LIVE** (footer) | `/donate/` + footer Donate + FYN/fight-back prompts. Homepage `#keep-running` **removed**. PayPal forms to `factsmatter.tips@gmail.com`. Thank-you `/donate/thanks/?tier=`. | Invent hosted_button_id. Put donor emails on Pages. Claim 501(c)(3) or that PayPal KYC is done. |
-| Operations | **OPEN** (dark terminal) | `/ops/` command floor. Same site-wide terminal as every other page. Hunter panel **ENGINE: Crawl4AI**. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. Recruiter envelopes HOLD until armed. Timeline + Survival Protocol on this floor. | Fake sent counts. LinkedIn scrape. Voice drops. SENT ✓ while unarmed. Arm Recruiter. |
+| Operations | **OPEN** (dark terminal) | `/ops/` command floor. Same site-wide terminal as every other page. Hunter panel **ENGINE: Crawl4AI**. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. Recruiter **ARMED**, email STANDBY, text ARMED, voice STANDBY, sent=0. Timeline + Survival Protocol on this floor. | Fake sent counts. LinkedIn scrape. Voice drops. SENT ✓ with sent=0. |
 | 1 CarolCorp Enterprise | **OPEN** | 2,127 wall listings, 22 shelves, **dump view** (654 thumbs, 36 self-deals closet), **How the scam works** (`#scam-walk`, 7 steps + CTA), Find Your Name (35), How to Fight Back | Re-upload county / rewrite `wall.json`. Fake SOS screenshot. Five counties. $655,473.09 as scheme total. |
 | 2 UWM | **OPEN** | `/uwm/` 25 shelves, narrated reel, PDF viewer. **6,788 files / 7.68 GB** in `files/uwm/`. Wall 6,774 listings. | Re-upload. Treat as Coming Soon. |
 | 3 Rocket Mortgage | **LOADING EVIDENCE** (clickable) | `/rocket/` stubs + `files/rocket/closing/UWM-second-lien.pdf`. Door stats: 1 closing PDF, CFPB 10,100, RKT $15.06 ▼ 38.2%. | Mix into CarolCorp or UWM. Lock the door. |
@@ -38,7 +38,7 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 | 7 Lawsuits | **OPEN** | `/lawsuits/` (NDTX 3:26-cv-03913-S, DC-26-22025, adversary UWM, adversary CarolCorp, chapter 13, Rocket) | Invent cause numbers |
 | 8 Investigators | **OPEN** (new) | `/investigators/` — 9 agency panels (FBI IC3, SEC TCR, HUD OIG, CFPB, OCC, Texas AG, Collin DA, Dallas DA, State Bar) | Invent agencies. File Agency 1–9 from this page |
 | 9 Press / LE | **OPEN** | `/press/` reporter packages + contact | |
-| Legal / War Room / Intel / Colony / Challenge / Rights | Inner URLs (not homepage doors) | Same inner URLs as before. Homepage command-deck cards **removed**. `/intelligence/` opens with PMG **ONLINE — MONITORING** card (Wayback Nov 27 + tonight `20261129021950`; apex TLS infra note). | Soften the Guard Dog. Live-send. Auto-publish clerk PDFs. Display SITE DOWN for privatemortgagegroup.com |
+| Legal / War Room / Intel / Colony / Challenge / Rights | Inner URLs (not homepage doors) | Same inner URLs as before. Homepage command-deck cards **removed**. `/intelligence/` opens with PMG **ONLINE — MONITORING** card (Wayback Nov 27 + tonight `20261129021950`; apex TLS infra note). | Soften the Guard Dog. Fake SENT. Auto-publish clerk PDFs. Display SITE DOWN for privatemortgagegroup.com |
 | **Facts Matter AI** | **LIVE** (every page) | Floating widget. KB `data/assistant-kb.json` (35 households, Dallas 33 / Denton 2, wall shelves 36/7/4/16/40, statutes, Fight Back, QWR). Engine is on-site keyword match. Optional LLM = Worker URL in `legal-team.json` `api.chat` (blank). | Put API keys in public JS. Legal advice. Rule 408. Brad PII. Unbacked instrument numbers. |
 
 ## Evidence on disk
@@ -51,19 +51,20 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 
 - PayPal Business: **not created**. Candidate email `factsmatter.tips@gmail.com`. Operator name B&N Digital Holdings Trust / DBA Facts Matter.
 - Public rules: `content/colony/budget-rules.json` (copied to `data/colony/`).
-- Spend gate: `scripts/colony/budget.py`. Last known balance **$0** → paid APIs refuse and log.
+- Spend gate: `scripts/colony/budget.py`. Desk working balance is remaining colony funds (**$56** after Apify $4). PayPal Business still not created.
+- Lifetime log: **$44 / $100** (Telnyx $2 + Quo $38 + Apify $4). Remaining **$56**. Ask before any item above $20. Do not auto-pay Quo A2P $19.50.
 - Private desk + logs: `~/WAR_ROOM/FACTS_MATTER_SECURITY/budget/` (`serve.sh`, localhost:8788). Token in `config.json`. Setup in `SETUP.md`.
 - Donations are gifts. Not tax-deductible unless a 501(c)(3) determination is published.
 
-## Colony / Contact Finder (2026-11-28)
+## Colony / Contact Finder (2026-11-28 night — ARMED)
 
 - Hunter engine: **Crawl4AI** (stealth, async, no credits). TinyFish backup installed, **not keyed**.
 - Venv: `/Users/brad/Projects/facts-matter/.venv-py312` (Python 3.12). `python3 scripts/colony/hunt.py` re-execs into it.
-- 35 households, status **NOT REACHED**.
-- Direct emails found by scrape: **0**.
+- 35 households, status **NOT REACHED**. CONTACTED **0**. Sent **0**.
+- Skip-trace: Apify 68 rows, free-plan fields mostly hidden. Last-name match attached **1 email, 0 phones**. Do not print that email.
 - Named co-owners on the deed: **18**.
-- Physical-mail letters generated for all 35 (print pack on this Mac only, not sent).
-- Recruiter: `FACTS_MATTER_COLONY_SEND` unset. Sent = 0.
+- Physical-mail letters generated locally (print pack on this Mac only, not USPS).
+- Recruiter: **ARMED** (`FACTS_MATTER_COLONY_SEND=1` in private `.env` + GitHub secret). Channels: email STANDBY (no SendGrid/SMTP), text ARMED (Quo 972 218-0138 + Telnyx 214 last4 5357), voice STANDBY. Quo A2P campaign Failed — SMS falls back to Telnyx.
 - Private cards: gitignored `content/colony/private-households.json` and `~/WAR_ROOM/FACTS_MATTER_SECURITY/colony/`.
 
 ## Contacts
@@ -87,7 +88,7 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 
 | Job | Secret |
 |---|---|
-| Colony send | `FACTS_MATTER_COLONY_SEND=1` + SendGrid or SMTP |
+| Colony send | **ARMED.** Still need `SENDGRID_API_KEY` (or SMTP) to deliver the 1 queued email. Twilio `TWILIO_AUTH_TOKEN` still missing. |
 | Hunter emails | `HUNTER_API_KEY` / `PDL_API_KEY` / `SERPAPI_KEY` |
 | TinyFish backup | `TINYFISH_API_KEY` (free at agent.tinyfish.ai) |
 | PMG ntfy on Actions | `COLONY_NTFY_TOPIC` (Mac reads `~/WAR_ROOM/FACTS_MATTER_SECURITY/ntfy-topic.txt`) |
@@ -103,7 +104,7 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 
 - Do not commit `.github/workflows/mirrors.yml`.
 - Do not display SITE DOWN / HTTPS down for www.privatemortgagegroup.com. www is up. Apex TLS is infrastructure.
-- Do not live-send drip or Colony mail.
+- Recruiter is ARMED. Do not fake SENT when transports fail. Do not auto-pay Quo A2P $19.50. Do not publish skip-traced emails/phones.
 - Do not publish Rule 408 names on the wall (master letter, demand letter, settlement terms, what happens next, what this costs you).
 - Do not name Sykes personal-harm files on the public site.
 - Do not buy `factsmatter.info` by hijacking HomeGenie Cloudflare tunnels.

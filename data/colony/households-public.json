@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-28T19:58:47Z",
+  "updated": "2026-11-29T05:50:22Z",
   "summary": {
     "total": 35,
-    "direct_email": 0,
+    "direct_email": 1,
     "secondary_named": 18,
     "secondary_email": 0,
     "social_profile": 0,
-    "needs_mail": 35,
+    "needs_mail": 34,
     "status": {
       "NOT_REACHED": 35,
       "CONTACTED": 0,
@@ -16,7 +16,6 @@
     },
     "mail_ids": [
       "jose-luis-vallejo-canar",
-      "faustino-canales-aguilera",
       "kelvin-oneal-carcamo-canales",
       "miguel-flores-zamora",
       "yovana-y-carrillo-fuentes",
@@ -51,10 +50,11 @@
       "gloria-icela-villa",
       "rosa-elva-soto-delgado"
     ],
-    "direct_ids": [],
+    "direct_ids": [
+      "faustino-canales-aguilera"
+    ],
     "secondary_ids": [
       "jose-luis-vallejo-canar",
-      "faustino-canales-aguilera",
       "nereyda-guadalupe-gaona-juarez",
       "genoveva-mandujano-de-martinez",
       "daniel-rivera-leija",
@@ -88,7 +88,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=jose-luis-vallejo-canar#find-your-name"
     },
     {
@@ -100,12 +100,12 @@
       "city": "Farmers Branch",
       "county": "Dallas",
       "status": "NOT_REACHED",
-      "direct_email": false,
+      "direct_email": true,
       "secondary_named": true,
       "secondary_email": false,
       "social_profile": false,
-      "needs_mail": true,
-      "next_channel": "physical_mail",
+      "needs_mail": false,
+      "next_channel": "homeowner_email",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=faustino-canales-aguilera#find-your-name"
     },
     {
@@ -120,7 +120,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=kelvin-oneal-carcamo-canales#find-your-name"
     },
     {
@@ -135,7 +135,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=miguel-flores-zamora#find-your-name"
     },
     {
@@ -150,7 +150,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=yovana-y-carrillo-fuentes#find-your-name"
     },
     {
@@ -165,7 +165,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=antonio-pena-angon#find-your-name"
     },
     {
@@ -180,7 +180,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=miguel-carbajal#find-your-name"
     },
     {
@@ -195,7 +195,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=jesus-manuel-frayre-caldera#find-your-name"
     },
     {
@@ -212,7 +212,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=nereyda-guadalupe-gaona-juarez#find-your-name"
     },
     {
@@ -229,7 +229,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=genoveva-mandujano-de-martinez#find-your-name"
     },
     {
@@ -244,7 +244,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=clemente-ivan-gonzalez-hernandez#find-your-name"
     },
     {
@@ -259,7 +259,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=fredy-orlando-sontay-de-leon#find-your-name"
     },
     {
@@ -274,7 +274,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=anani-hernandez-ronces#find-your-name"
     },
     {
@@ -291,7 +291,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=daniel-rivera-leija#find-your-name"
     },
     {
@@ -308,7 +308,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=juan-carlos-carreno#find-your-name"
     },
     {
@@ -325,7 +325,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=ana-beatriz-ramirez-rodriguez#find-your-name"
     },
     {
@@ -342,7 +342,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=hugo-leonardo-guevara-sanchez#find-your-name"
     },
     {
@@ -357,7 +357,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=maria-guadalupe-castaneda-hernandez#find-your-name"
     },
     {
@@ -374,7 +374,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=cristian-abel-hernandez#find-your-name"
     },
     {
@@ -391,7 +391,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=alfredo-sanchez-chavez#find-your-name"
     },
     {
@@ -406,7 +406,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=ranulfo-garza-mireles#find-your-name"
     },
     {
@@ -421,7 +421,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=norma-aracely-arteaga-perez#find-your-name"
     },
     {
@@ -438,7 +438,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=elen-jakeline-murcia-valle#find-your-name"
     },
     {
@@ -455,7 +455,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=feliciano-juarez-diaz#find-your-name"
     },
     {
@@ -470,7 +470,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=carlos-de-jesus-aragon-garcia#find-your-name"
     },
     {
@@ -485,7 +485,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=rogelio-ortega-mendoza#find-your-name"
     },
     {
@@ -502,7 +502,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=carlos-alfredo-zelaya#find-your-name"
     },
     {
@@ -519,7 +519,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=rafael-lopez-mendez#find-your-name"
     },
     {
@@ -536,7 +536,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=jorge-olvera-nunez#find-your-name"
     },
     {
@@ -553,7 +553,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=sergio-alvarez-torrijos#find-your-name"
     },
     {
@@ -568,7 +568,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=adelaido-vasquez-jijon#find-your-name"
     },
     {
@@ -585,7 +585,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=armando-denova-cruz#find-your-name"
     },
     {
@@ -602,7 +602,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=jesus-cabello-rodriguez#find-your-name"
     },
     {
@@ -617,7 +617,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=gloria-icela-villa#find-your-name"
     },
     {
@@ -632,7 +632,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "physical_mail",
+      "next_channel": "done",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=rosa-elva-soto-delgado#find-your-name"
     }
   ]

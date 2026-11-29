@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:49:13Z",
+  "updated": "2026-11-29T05:50:22Z",
   "hunter": {
     "last_scan": "2026-11-28T20:49:13Z",
     "scans_logged": 3,
@@ -26,15 +26,16 @@
     "cold": 0,
     "smtp_ready": false,
     "twilio_ready": false,
-    "telnyx_ready": false,
-    "send_armed": false,
+    "telnyx_ready": true,
+    "send_armed": true,
     "channels": {
       "email": false,
-      "text": false,
+      "text": true,
       "voice": false
     },
     "household_queued": 35,
-    "household_sent": 0
+    "household_sent": 0,
+    "quo_ready": true
   },
   "builder": {
     "submitted": 0,
@@ -152,11 +153,11 @@
   ],
   "households": {
     "total": 35,
-    "direct_email": 0,
+    "direct_email": 1,
     "secondary_named": 18,
     "secondary_email": 0,
     "social_profile": 0,
-    "needs_mail": 35,
+    "needs_mail": 34,
     "status": {
       "NOT_REACHED": 35,
       "CONTACTED": 0,
@@ -166,7 +167,6 @@
     },
     "mail_ids": [
       "jose-luis-vallejo-canar",
-      "faustino-canales-aguilera",
       "kelvin-oneal-carcamo-canales",
       "miguel-flores-zamora",
       "yovana-y-carrillo-fuentes",
@@ -201,10 +201,11 @@
       "gloria-icela-villa",
       "rosa-elva-soto-delgado"
     ],
-    "direct_ids": [],
+    "direct_ids": [
+      "faustino-canales-aguilera"
+    ],
     "secondary_ids": [
       "jose-luis-vallejo-canar",
-      "faustino-canales-aguilera",
       "nereyda-guadalupe-gaona-juarez",
       "genoveva-mandujano-de-martinez",
       "daniel-rivera-leija",
@@ -222,5 +223,13 @@
       "armando-denova-cruz",
       "jesus-cabello-rodriguez"
     ]
+  },
+  "skip_trace": {
+    "updated": "2026-11-29T05:50:05Z",
+    "pdl_attempted": 0,
+    "pdl_matched": 0,
+    "pdl_usable_emails": 0,
+    "apify_ran": true,
+    "direct_email": 1
   }
 }

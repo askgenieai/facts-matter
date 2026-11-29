@@ -31,6 +31,7 @@ from common import (
     bump_status,
     folder_url,
     iso,
+    load_colony_env,
     load_households_private,
     load_json,
     load_public,
@@ -61,6 +62,9 @@ CHANNELS = (
     "homeowner_email",
     "co_owner_email",
     "family_email",
+    "homeowner_sms",
+    "co_owner_sms",
+    "family_sms",
     "facebook_dm",
     "linkedin_dm",
     "instagram_dm",
@@ -199,6 +203,28 @@ def add_email(person: dict, addr: str, source: str) -> bool:
     return True
 
 
+def normalize_phone(raw: str) -> str:
+    digits = re.sub(r"\D", "", raw or "")
+    if len(digits) == 11 and digits.startswith("1"):
+        digits = digits[1:]
+    if len(digits) != 10:
+        return ""
+    return "+1" + digits
+
+
+def add_phone(person: dict, raw: str, source: str) -> bool:
+    phone = normalize_phone(raw)
+    if not phone:
+        return False
+    existing = person.get("phones") or []
+    for row in existing:
+        prev = row.get("phone") if isinstance(row, dict) else str(row)
+        if normalize_phone(prev) == phone:
+            return False
+    person.setdefault("phones", []).append({"phone": phone, "source": source, "found_at": iso()})
+    return True
+
+
 def bing_hits(query: str) -> list[dict]:
     url = "https://www.bing.com/search?" + urllib.parse.urlencode({"q": query})
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html", "Accept-Language": "en-US"})
@@ -300,6 +326,7 @@ def next_channel(household: dict) -> str:
         for att in p.get("attempts") or []:
             used.add((p.get("role"), att.get("channel")))
         emails = p.get("emails") or []
+        phones = p.get("phones") or []
         social = p.get("social") or {}
         role = p.get("role")
         if emails and (role, f"{role}_email" if role != "homeowner" else "homeowner_email") not in used:
@@ -308,6 +335,9 @@ def next_channel(household: dict) -> str:
             if role == "co_owner":
                 return "co_owner_email"
             return "family_email"
+        sms_ch = {"homeowner": "homeowner_sms", "co_owner": "co_owner_sms", "family": "family_sms"}.get(role)
+        if phones and sms_ch and (role, sms_ch) not in used:
+            return sms_ch
         for soc, ch in (("facebook", "facebook_dm"), ("linkedin", "linkedin_dm"), ("instagram", "instagram_dm"), ("nextdoor", "nextdoor_dm")):
             if social.get(soc) and (role, ch) not in used:
                 return ch
@@ -447,9 +477,12 @@ def live_search(households: list[dict]) -> dict:
         notes["hunter"] = "keyed"
     else:
         notes["hunter"] = "skipped — set HUNTER_API_KEY"
-    if (os.environ.get("PDL_API_KEY") or "").strip():
-        notes["pdl"] = "keyed (not scraped this pass — paste hits into private-households.json)"
-    else:
+    from skip_trace import enrich_households
+
+    traced = enrich_households(households)
+    notes.update(traced.get("notes") or {})
+    found += int(traced.get("emails_found") or 0)
+    if not (os.environ.get("PDL_API_KEY") or "").strip() and "pdl" not in notes:
         notes["pdl"] = "skipped — set PDL_API_KEY"
     actions = os.environ.get("GITHUB_ACTIONS") == "true"
     force_bing = os.environ.get("COLONY_FORCE_BING") == "1"
@@ -522,11 +555,41 @@ def push_contactable_leads(households: list[dict]) -> None:
         for p in h.get("people") or []:
             if p.get("adult") is False:
                 continue
-            for em in p.get("emails") or []:
-                role = p.get("role") or "homeowner"
+            emails = p.get("emails") or []
+            phones = p.get("phones") or []
+            phone0 = ""
+            if phones:
+                row = phones[0]
+                phone0 = row.get("phone") if isinstance(row, dict) else str(row or "")
+            role = p.get("role") or "homeowner"
+            if emails:
+                for em in emails:
+                    fresh.append(
+                        {
+                            "id": f"hh-{h['id']}-{role}-{em['email']}",
+                            "kind": "contactable",
+                            "outreach": True,
+                            "adult": True,
+                            "source": "contact_finder",
+                            "household_id": h["id"],
+                            "role": role,
+                            "name": p.get("name"),
+                            "location": h.get("city"),
+                            "address": h.get("address"),
+                            "email": em["email"],
+                            "phone": phone0,
+                            "url": h.get("folder"),
+                            "said": "Named on the recorded deed of trust / assignment.",
+                            "entity": "PMG Fund 1",
+                            "pattern": "self-dealing assignment",
+                            "status": "queued",
+                            "found_at": em.get("found_at") or iso(),
+                        }
+                    )
+            elif phone0:
                 fresh.append(
                     {
-                        "id": f"hh-{h['id']}-{role}-{em['email']}",
+                        "id": f"hh-{h['id']}-{role}-sms",
                         "kind": "contactable",
                         "outreach": True,
                         "adult": True,
@@ -536,20 +599,21 @@ def push_contactable_leads(households: list[dict]) -> None:
                         "name": p.get("name"),
                         "location": h.get("city"),
                         "address": h.get("address"),
-                        "email": em["email"],
-                        "phone": (p.get("phones") or [None])[0] if p.get("phones") else "",
+                        "email": "",
+                        "phone": phone0,
                         "url": h.get("folder"),
                         "said": "Named on the recorded deed of trust / assignment.",
                         "entity": "PMG Fund 1",
                         "pattern": "self-dealing assignment",
                         "status": "queued",
-                        "found_at": em.get("found_at") or iso(),
+                        "found_at": iso(),
                     }
                 )
     save_private_leads(merge_leads(existing, fresh))
 
 
 def main() -> int:
+    load_colony_env()
     households = seed_households()
     search = live_search(households)
     apply_visits(households)

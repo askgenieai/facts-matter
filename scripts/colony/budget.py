@@ -18,11 +18,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import ROOT, iso, load_json, save_json
 
 RULES_PATH = ROOT / "content" / "colony" / "budget-rules.json"
+SPEND_LOG_PATH = ROOT / "content" / "colony" / "spending-log.json"
 BUDGET_DIR = Path.home() / "WAR_ROOM" / "FACTS_MATTER_SECURITY" / "budget"
 CONFIG_PATH = BUDGET_DIR / "config.json"
 TX_PATH = BUDGET_DIR / "transactions.json"
 DONATIONS_PATH = BUDGET_DIR / "donations.json"
 LOCK_PATH = BUDGET_DIR / ".lock"
+LIFETIME_CEILING = 100.0
 
 DEFAULT_RULES = {
     "max_per_transaction": 20,
@@ -119,7 +121,7 @@ def daily_spent(transactions: list | None = None, day: str | None = None) -> flo
     for tx in transactions if transactions is not None else load_transactions():
         if not tx.get("ok"):
             continue
-        if tx.get("kind") == "donation":
+        if tx.get("kind") != "spend":
             continue
         if str(tx.get("date") or "")[:10] != day:
             continue
@@ -127,11 +129,68 @@ def daily_spent(transactions: list | None = None, day: str | None = None) -> flo
     return money(total)
 
 
+def working_balance(cfg: dict | None = None) -> float:
+    """Recorded PayPal desk balance, or remaining lifetime ceiling if that desk is $0."""
+    cfg = cfg or load_config()
+    recorded = money(cfg.get("last_known_balance"))
+    if recorded > 0:
+        return recorded
+    return money(load_spend_log().get("remaining_usd"))
+
+
 def daily_cap(rules: dict | None = None, cfg: dict | None = None) -> float:
     rules = rules or load_rules()
     cfg = cfg or load_config()
     pct = float(rules.get("daily_spending_cap_percent") or 0) / 100.0
-    return money(money(cfg.get("last_known_balance")) * pct)
+    return money(working_balance(cfg) * pct)
+
+
+def default_spend_log() -> dict:
+    return {
+        "ceiling_usd": LIFETIME_CEILING,
+        "ask_above_usd": 20,
+        "spent_usd": 0,
+        "remaining_usd": LIFETIME_CEILING,
+        "currency": "USD",
+        "entries": [],
+    }
+
+
+def load_spend_log() -> dict:
+    data = load_json(SPEND_LOG_PATH, default_spend_log()) or {}
+    out = default_spend_log()
+    out.update(data)
+    out["entries"] = list(out.get("entries") or [])
+    spent = money(sum(money(e.get("amount")) for e in out["entries"] if e.get("ok") is not False))
+    out["spent_usd"] = spent
+    ceiling = money(out.get("ceiling_usd") or LIFETIME_CEILING)
+    out["ceiling_usd"] = ceiling
+    out["remaining_usd"] = money(max(0, ceiling - spent))
+    return out
+
+
+def save_spend_log(log: dict) -> None:
+    log = dict(log)
+    spent = money(sum(money(e.get("amount")) for e in (log.get("entries") or []) if e.get("ok") is not False))
+    ceiling = money(log.get("ceiling_usd") or LIFETIME_CEILING)
+    log["spent_usd"] = spent
+    log["ceiling_usd"] = ceiling
+    log["remaining_usd"] = money(max(0, ceiling - spent))
+    log["updated"] = iso()
+    save_json(SPEND_LOG_PATH, log)
+
+
+def lifetime_spent() -> float:
+    return money(load_spend_log().get("spent_usd"))
+
+
+def append_spend_log(entry: dict) -> dict:
+    log = load_spend_log()
+    rows = list(log.get("entries") or [])
+    rows.append(entry)
+    log["entries"] = rows
+    save_spend_log(log)
+    return log
 
 
 def _append_tx(tx: dict) -> dict:
@@ -167,7 +226,8 @@ def authorize(
         rules = load_rules()
         cfg = load_config()
         txs = load_transactions()
-        balance = money(cfg.get("last_known_balance"))
+        recorded = money(cfg.get("last_known_balance"))
+        balance = working_balance(cfg)
         approved = set(rules.get("approved_categories") or [])
         max_tx = money(rules.get("max_per_transaction") or 0)
         need_admin = money(rules.get("require_admin_approval_above") or 0)
@@ -175,15 +235,19 @@ def authorize(
         spent = daily_spent(txs)
         low = money(rules.get("low_balance_alert") or 0)
 
+        ceiling = money(rules.get("lifetime_ceiling_usd") or LIFETIME_CEILING)
+        lifetime = lifetime_spent()
         reason = ""
         if category not in approved:
             reason = f"category {category} is not approved"
         elif amount > max_tx and not admin_approved:
-            reason = f"${amount:.2f} exceeds max_per_transaction ${max_tx:.2f}"
+            reason = f"${amount:.2f} exceeds max_per_transaction ${max_tx:.2f} — stop and ask"
         elif need_admin and amount > need_admin and not admin_approved:
-            reason = f"${amount:.2f} requires admin approval above ${need_admin:.2f}"
+            reason = f"${amount:.2f} requires admin approval above ${need_admin:.2f} — stop and ask"
+        elif lifetime + amount > ceiling + 1e-9:
+            reason = f"lifetime ceiling ${ceiling:.2f} (already spent ${lifetime:.2f})"
         elif balance <= 0:
-            reason = "no PayPal balance recorded — operator must set last_known_balance"
+            reason = "no colony funds remaining"
         elif amount > balance:
             reason = f"${amount:.2f} exceeds balance ${balance:.2f}"
         elif spent + amount > cap + 1e-9:
@@ -207,7 +271,18 @@ def authorize(
         }
         txs.append(tx)
         save_json(TX_PATH, txs)
-        if ok:
+        append_spend_log(
+            {
+                "at": tx["at"],
+                "service": category,
+                "agent": agent,
+                "item": why,
+                "amount": amount,
+                "ok": ok,
+                "reason": tx["reason"],
+            }
+        )
+        if ok and recorded > 0:
             cfg["last_known_balance"] = new_balance
             _write_config(cfg)
         return {

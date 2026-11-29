@@ -20,6 +20,21 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-28 ~23:50 CST
+
+### Completed
+- **LIGHT IT UP.** `FACTS_MATTER_COLONY_SEND=1` is in the private colony `.env` and as repo secret `FACTS_MATTER_COLONY_SEND`. Loader now honors that flag. Recruiter `send_armed` is **true**.
+- Skip-trace ran (Apify `memo23~property-skip-tracing`, cap $4). 68 rows. Free plan hides most fields. Last-name match attached **1 email, 0 phones**. Direct emails on the public overlay: **1**. No homeowner emails or phones printed here.
+- Recruiter live run: **sent=0**. Email channel STANDBY (no SendGrid/SMTP). Text channel ARMED (Quo + Telnyx). Voice STANDBY (no Telnyx TeXML / Twilio token). 34 local print packets composed (not USPS). 1 household queued on email until a mail transport exists. Status still **NOT REACHED** / CONTACTED 0.
+- Quo SMS falls back to Telnyx on 403/A2P failure. Do not auto-pay Quo A2P $19.50.
+- Spend gate: `last_known_balance` set to remaining colony funds; daily cap no longer treats `balance_set` as spend. Lifetime **$44 / $100** remaining **$56**.
+- GitHub Actions secrets set (names only): FACTS_MATTER_COLONY_SEND, QUO_*, TELNYX_*, APIFY_TOKEN, SENDGRID_FROM, TWILIO SID/FROM.
+
+### Do not
+- Fake SENT. Invent emails. Publish skip-traced emails/phones. Auto-pay A2P $19.50. Commit `.env`, private households, or `mirrors.yml`. Create new vendor accounts.
+
+---
+
 ## Session: 2026-11-28 21:49 CST
 
 ### Completed

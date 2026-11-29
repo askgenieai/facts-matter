@@ -1700,8 +1700,11 @@ function recruiterChannelsHtml(rec) {
     return `<li data-ch="${esc(key)}" data-ready="${ready ? "1" : "0"}">${esc(label)} <span>${ready ? "ARMED" : "STANDBY"}</span></li>`;
   };
   const sent = Number(rec.sent || rec.household_sent || 0);
+  const holdLine = rec.send_armed
+    ? `Mailbox ARMED. Sent ${esc(String(sent))}. Voice waits on TCPA consent.`
+    : `Mailbox STANDBY. Operator arms send. Sent ${esc(String(sent))}. No voice drop without TCPA consent.`;
   return `<ul class="ops-channels" data-ops-channels aria-label="Recruiter channels">${row("email", "EMAIL")}${row("text", "TEXT")}${row("voice", "VOICE")}</ul>
-  <p class="ops-send-hold">Mailbox STANDBY. Operator arms send. Sent ${esc(String(sent))}. No voice drop without TCPA consent.</p>`;
+  <p class="ops-send-hold">${holdLine}</p>`;
 }
 
 function opsCard(id, name, status, stage, metrics, extra) {

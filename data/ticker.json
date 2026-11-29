@@ -1,5 +1,5 @@
 {
-  "armed": false,
+  "armed": true,
   "cadence_hours": 7,
   "next_send": "2026-11-28T23:56:21Z",
   "pace_label": "One notice every 6–8 hours",

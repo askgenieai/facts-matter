@@ -3,7 +3,7 @@
 
 Sends only when FACTS_MATTER_COLONY_SEND=1 and a transport is ready.
 Reddit / review / CFPB research rows are never mailed.
-Voice and SMS wait on TCPA consent flags.
+First-touch: email if present, else SMS with STOP. Voice waits on consent_voice.
 """
 from __future__ import annotations
 
@@ -34,6 +34,7 @@ from common import (
     fill_template,
     iso,
     is_suppressed,
+    load_colony_env,
     load_households_private,
     load_json,
     load_private_leads,
@@ -68,8 +69,11 @@ def can_contact(lead: dict, suppression: dict) -> str:
         except (TypeError, ValueError):
             return "not_adult"
     email = str(lead.get("email") or "")
-    if "@" not in email or "REPLACE" in email.upper():
-        return "no_email"
+    phone = str(lead.get("phone") or "").strip()
+    has_email = "@" in email and "REPLACE" not in email.upper()
+    has_phone = len("".join(ch for ch in phone if ch.isdigit())) >= 10
+    if not has_email and not has_phone:
+        return "no_contact"
     if not str(lead.get("address") or "").strip():
         return "no_address"
     if is_suppressed(lead, suppression):
@@ -172,6 +176,158 @@ def twilio_sms(to_phone: str, body: str) -> None:
         resp.read()
 
 
+def telnyx_headers(key: str) -> dict:
+    return {
+        "Authorization": f"Bearer {key}",
+        "Content-Type": "application/json",
+        "Accept": "application/json",
+        "User-Agent": UA,
+    }
+
+
+def telnyx_sms(to_phone: str, body: str) -> None:
+    gate = budget.authorize(
+        "recruiter",
+        "sms_api_credits",
+        0.01,
+        "Telnyx SMS public-records notice",
+    )
+    if not gate.get("ok"):
+        raise budget.BudgetBlocked(gate.get("reason") or "blocked")
+    key = os.environ.get("TELNYX_API_KEY") or ""
+    frm = os.environ.get("TELNYX_FROM") or ""
+    if not (key and frm):
+        raise RuntimeError("Telnyx SMS is not configured")
+    payload = {"from": frm, "to": to_phone, "text": body}
+    profile = (os.environ.get("TELNYX_MESSAGING_PROFILE_ID") or "").strip()
+    if profile:
+        payload["messaging_profile_id"] = profile
+    req = urllib.request.Request(
+        "https://api.telnyx.com/v2/messages",
+        data=json.dumps(payload).encode(),
+        headers=telnyx_headers(key),
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        resp.read()
+
+
+def telnyx_voice(to_phone: str, script: str) -> None:
+    gate = budget.authorize(
+        "recruiter",
+        "sms_api_credits",
+        0.02,
+        "Telnyx voice public-records notice",
+    )
+    if not gate.get("ok"):
+        raise budget.BudgetBlocked(gate.get("reason") or "blocked")
+    key = os.environ.get("TELNYX_API_KEY") or ""
+    frm = os.environ.get("TELNYX_FROM") or ""
+    texml = os.environ.get("TELNYX_TEXML_APP") or os.environ.get("TELNYX_CONNECTION_ID") or ""
+    if not (key and frm and texml):
+        raise RuntimeError("Telnyx voice is not configured")
+    say = script.replace("&", "and").replace("<", " ").replace(">", " ")
+    payload = {"From": frm, "To": to_phone, "Timeout": 25, "Say": say}
+    req = urllib.request.Request(
+        f"https://api.telnyx.com/v2/texml/calls/{texml}",
+        data=json.dumps(payload).encode(),
+        headers=telnyx_headers(key),
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        resp.read()
+
+
+def quo_ready() -> bool:
+    return bool(
+        (os.environ.get("QUO_API_KEY") or "").strip()
+        and (os.environ.get("QUO_FROM_NUMBER_ID") or os.environ.get("QUO_FROM") or "").strip()
+    )
+
+
+def quo_headers(key: str) -> dict:
+    return {
+        "Authorization": f"Bearer {key}",
+        "Content-Type": "application/json",
+        "Accept": "application/json",
+        "User-Agent": UA,
+    }
+
+
+def quo_sms(to_phone: str, body: str) -> None:
+    gate = budget.authorize(
+        "recruiter",
+        "sms_api_credits",
+        0.01,
+        "Quo SMS public-records notice",
+    )
+    if not gate.get("ok"):
+        raise budget.BudgetBlocked(gate.get("reason") or "blocked")
+    key = (os.environ.get("QUO_API_KEY") or "").strip()
+    from_id = (os.environ.get("QUO_FROM_NUMBER_ID") or "").strip()
+    frm = (os.environ.get("QUO_FROM") or "").strip()
+    if not key or not (from_id or frm):
+        raise RuntimeError("Quo SMS is not configured")
+    payload = {
+        "from": from_id or frm,
+        "to": [to_phone],
+        "content": body,
+    }
+    base = (os.environ.get("QUO_API_BASE") or "https://api.quo.com/v1").rstrip("/")
+    req = urllib.request.Request(
+        f"{base}/messages",
+        data=json.dumps(payload).encode(),
+        headers=quo_headers(key),
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        resp.read()
+
+
+_quo_sms_disabled = False
+
+
+def send_sms(to_phone: str, body: str) -> str:
+    global _quo_sms_disabled
+    errors = []
+    if quo_ready() and not _quo_sms_disabled:
+        try:
+            quo_sms(to_phone, body)
+            return "quo"
+        except budget.BudgetBlocked:
+            raise
+        except (urllib.error.HTTPError, urllib.error.URLError, OSError, RuntimeError) as exc:
+            errors.append(f"quo:{type(exc).__name__}")
+            if isinstance(exc, urllib.error.HTTPError) and exc.code in {400, 401, 403, 422}:
+                _quo_sms_disabled = True
+    if os.environ.get("TELNYX_API_KEY") and os.environ.get("TELNYX_FROM"):
+        try:
+            telnyx_sms(to_phone, body)
+            return "telnyx"
+        except budget.BudgetBlocked:
+            raise
+        except (urllib.error.HTTPError, urllib.error.URLError, OSError, RuntimeError) as exc:
+            errors.append(f"telnyx:{type(exc).__name__}")
+    token = (os.environ.get("TWILIO_AUTH_TOKEN") or "").strip()
+    if os.environ.get("TWILIO_ACCOUNT_SID") and token and os.environ.get("TWILIO_FROM"):
+        try:
+            twilio_sms(to_phone, body)
+            return "twilio"
+        except budget.BudgetBlocked:
+            raise
+        except (urllib.error.HTTPError, urllib.error.URLError, OSError, RuntimeError) as exc:
+            errors.append(f"twilio:{type(exc).__name__}")
+    raise RuntimeError("sms failed (" + ",".join(errors or ["no transport"]) + ")")
+
+
+def send_voice(to_phone: str, script: str) -> str:
+    if os.environ.get("TELNYX_API_KEY") and os.environ.get("TELNYX_FROM"):
+        telnyx_voice(to_phone, script)
+        return "telnyx"
+    twilio_voice(to_phone, script)
+    return "twilio"
+
+
 def twilio_voice(to_phone: str, script: str) -> None:
     gate = budget.authorize(
         "recruiter",
@@ -198,11 +354,15 @@ def twilio_voice(to_phone: str, script: str) -> None:
         resp.read()
 
 
-def transport_ready() -> tuple[bool, bool, bool]:
-    sg = bool(os.environ.get("SENDGRID_API_KEY"))
+def transport_ready() -> tuple[bool, bool, bool, bool, bool]:
+    sg = bool((os.environ.get("SENDGRID_API_KEY") or "").strip())
     smtp = bool(os.environ.get("SMTP_HOST") and os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASS"))
-    twilio = bool(os.environ.get("TWILIO_ACCOUNT_SID") and os.environ.get("TWILIO_AUTH_TOKEN"))
-    return sg, smtp, twilio
+    twilio = bool(
+        (os.environ.get("TWILIO_ACCOUNT_SID") or "").strip()
+        and (os.environ.get("TWILIO_AUTH_TOKEN") or "").strip()
+    )
+    telnyx = bool((os.environ.get("TELNYX_API_KEY") or "").strip() and (os.environ.get("TELNYX_FROM") or "").strip())
+    return sg, smtp, twilio, telnyx, quo_ready()
 
 
 def datetime_or_none(value):
@@ -276,6 +436,15 @@ def channel_for_person(household: dict) -> tuple[dict | None, str]:
     if ch == "family_email":
         p = next((x for x in people if x.get("role") == "family" and x.get("emails") and x.get("adult") is not False), None)
         return p, ch
+    if ch == "homeowner_sms":
+        p = next((x for x in people if x.get("role") == "homeowner" and first_phone(x) and x.get("adult") is not False), None)
+        return p, ch
+    if ch == "co_owner_sms":
+        p = next((x for x in people if x.get("role") == "co_owner" and first_phone(x) and x.get("adult") is not False), None)
+        return p, ch
+    if ch == "family_sms":
+        p = next((x for x in people if x.get("role") == "family" and first_phone(x) and x.get("adult") is not False), None)
+        return p, ch
     soc_map = {
         "facebook_dm": "facebook",
         "linkedin_dm": "linkedin",
@@ -294,7 +463,7 @@ def channel_for_person(household: dict) -> tuple[dict | None, str]:
     return None, ch
 
 
-def recruit_households(send_flag: bool, suppression: dict, events: list, sg: bool, smtp: bool) -> dict:
+def recruit_households(send_flag: bool, suppression: dict, events: list, sg: bool, smtp: bool, sms_ready: bool) -> dict:
     from find_contacts import next_channel, public_row, summarize, write_mail
 
     data = load_households_private()
@@ -339,13 +508,33 @@ def recruit_households(send_flag: bool, suppression: dict, events: list, sg: boo
             else:
                 queued += 1
                 attempt["status"] = "queued"
+        elif ch.endswith("_sms"):
+            phone = first_phone(person)
+            if not phone:
+                skipped += 1
+                continue
+            if send_flag and sms_ready:
+                try:
+                    via = send_sms(phone, sms_body({"address": h.get("address")}))
+                    attempt["status"] = "sent"
+                    attempt["via"] = via
+                    h["status"] = bump_status(h.get("status"), "CONTACTED")
+                    sent += 1
+                    consume = True
+                except (urllib.error.URLError, OSError, RuntimeError) as exc:
+                    attempt["status"] = "bounce"
+                    attempt["error"] = type(exc).__name__
+                    consume = True
+                    print("household sms failed", h.get("id"), type(exc).__name__, file=sys.stderr)
+            else:
+                queued += 1
+                attempt["status"] = "queued"
         elif ch == "physical_mail":
             write_mail(h)
             attempt["status"] = "mail_queued"
             attempt["path"] = h.get("mail_path")
             queued += 1
             if send_flag:
-                h["status"] = bump_status(h.get("status"), "CONTACTED")
                 consume = True
         else:
             attempt["status"] = "draft_human"
@@ -373,7 +562,7 @@ def recruit_households(send_flag: bool, suppression: dict, events: list, sg: boo
 
 
 def send_email(to_email: str, subject: str, body: str) -> str:
-    sg, smtp, _ = transport_ready()
+    sg, smtp, _, _, _ = transport_ready()
     if sg:
         try:
             send_sendgrid(to_email, subject, body, os.environ.get("SENDGRID_FROM") or UNSUB)
@@ -388,12 +577,13 @@ def send_email(to_email: str, subject: str, body: str) -> str:
 
 
 def main() -> int:
+    load_colony_env()
     send_flag = os.environ.get("FACTS_MATTER_COLONY_SEND") == "1"
     suppression = load_suppression()
     leads = load_private_leads()
     state = load_state()
     events = state.get("events") or []
-    sg, smtp, twilio = transport_ready()
+    sg, smtp, twilio, telnyx, quo = transport_ready()
     sent = 0
     followups = 0
     suppressed = 0
@@ -426,11 +616,11 @@ def main() -> int:
             if send_flag and (sg or smtp):
                 channel = "email"
                 try:
-                    if lead.get("consent_voice") is True and twilio and lead.get("phone"):
-                        twilio_voice(str(lead["phone"]), fill_template(str(lead.get("address") or ""), str(lead.get("entity") or "")))
+                    if lead.get("consent_voice") is True and (telnyx or twilio) and lead.get("phone"):
+                        send_voice(str(lead["phone"]), fill_template(str(lead.get("address") or ""), str(lead.get("entity") or "")))
                         channel = "voice"
-                    elif lead.get("consent_sms") is True and twilio and lead.get("phone"):
-                        twilio_sms(str(lead["phone"]), sms_body(lead))
+                    elif lead.get("consent_sms") is True and (quo or telnyx or twilio) and lead.get("phone"):
+                        send_sms(str(lead["phone"]), sms_body(lead))
                         channel = "sms"
                     else:
                         send_email(str(lead["email"]), "Public records follow-up — Facts Matter", notice_body(lead, True))
@@ -451,25 +641,40 @@ def main() -> int:
             continue
 
         if due_first:
-            if send_flag and (sg or smtp):
+            email = str(lead.get("email") or "")
+            email_ok = "@" in email and "REPLACE" not in email.upper()
+            phone = str(lead.get("phone") or "").strip()
+            if send_flag:
                 try:
-                    send_email(
-                        str(lead["email"]),
-                        "Public records — Facts Matter",
-                        notice_body(lead, False),
-                    )
-                    lead["emailed_at"] = iso()
-                    lead["status"] = "emailed"
-                    lead["channel"] = "email"
-                    sent += 1
-                    events.append({"at": iso(), "id": lead.get("id"), "channel": "email", "kind": "first"})
+                    if email_ok and (sg or smtp):
+                        send_email(
+                            email,
+                            "Public records — Facts Matter",
+                            notice_body(lead, False),
+                        )
+                        lead["emailed_at"] = iso()
+                        lead["status"] = "emailed"
+                        lead["channel"] = "email"
+                        sent += 1
+                        events.append({"at": iso(), "id": lead.get("id"), "channel": "email", "kind": "first"})
+                    elif phone and (quo or telnyx or twilio):
+                        via = send_sms(phone, sms_body(lead))
+                        lead["texted_at"] = iso()
+                        lead["emailed_at"] = iso()
+                        lead["status"] = "texted"
+                        lead["channel"] = "sms"
+                        lead["sms_via"] = via
+                        sent += 1
+                        events.append({"at": iso(), "id": lead.get("id"), "channel": "sms", "kind": "first"})
+                    else:
+                        lead["status"] = "queued"
                 except (urllib.error.URLError, OSError, RuntimeError) as exc:
-                    print("send failed", lead.get("id"), exc, file=sys.stderr)
+                    print("send failed", lead.get("id"), type(exc).__name__, file=sys.stderr)
             else:
                 lead["status"] = "queued"
 
     save_private_leads(leads)
-    hh = recruit_households(send_flag, suppression, events, sg, smtp)
+    hh = recruit_households(send_flag, suppression, events, sg, smtp, bool(quo or telnyx or twilio))
     state["events"] = events[-400:]
     state["updated"] = iso()
     save_state(state)
@@ -482,7 +687,21 @@ def main() -> int:
     rec["cold"] = sum(1 for L in leads if L.get("status") == "cold")
     rec["smtp_ready"] = bool(sg or smtp)
     rec["twilio_ready"] = twilio
+    rec["telnyx_ready"] = telnyx
+    rec["quo_ready"] = quo
     rec["send_armed"] = send_flag
+    rec["channels"] = {
+        "email": bool(sg or smtp),
+        "text": bool(quo or telnyx or (twilio and (os.environ.get("TWILIO_FROM") or "").strip())),
+        "voice": bool(
+            (
+                (os.environ.get("TELNYX_API_KEY") or "").strip()
+                and (os.environ.get("TELNYX_FROM") or "").strip()
+                and ((os.environ.get("TELNYX_TEXML_APP") or os.environ.get("TELNYX_CONNECTION_ID") or "").strip())
+            )
+            or (twilio and ((os.environ.get("TWILIO_VOICE_FROM") or os.environ.get("TWILIO_FROM") or "").strip()))
+        ),
+    }
     rec["household_queued"] = hh.get("queued") or 0
     rec["household_sent"] = rec.get("household_sent", 0) + (hh.get("sent") or 0)
     public["recruiter"] = rec

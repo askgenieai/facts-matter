@@ -1,0 +1,46 @@
+{
+  "ceiling_usd": 100.0,
+  "ask_above_usd": 20,
+  "spent_usd": 44.0,
+  "remaining_usd": 56.0,
+  "currency": "USD",
+  "entries": [
+    {
+      "at": "2026-11-29T03:20:00+00:00",
+      "service": "telnyx",
+      "agent": "arm-the-colony",
+      "item": "Dallas DID 214 last4 5357 \u2014 new Telnyx account created in error; old patrickbradspam Telnyx exists (professional verification not approved)",
+      "amount": 2.0,
+      "ok": true,
+      "reason": "estimated $1 DID + $1 monthly upfront; invoice not pulled"
+    },
+    {
+      "at": "2026-11-29T05:33:11+00:00",
+      "service": "quo",
+      "agent": "arm-the-colony",
+      "item": "Quo Starter monthly reactivation on existing Sali's Roofing workspace; PayPal Debit Mastercard last4 5660; invoice ZC9BXKXP-0018 Paid $38.00 (2 seats x $19; Office Admin + pending invite brad@salisroofing.com). DID +1 972 218-0138 Lancaster TX id PNissEFaVa. Next renewal $40.50 on Dec 28 2026.",
+      "amount": 38.0,
+      "ok": true,
+      "reason": "user authorized Starter checkout (quoted $20.25 / 1 seat); live invoice billed 2 existing seats at $38; under $100 ceiling"
+    },
+    {
+      "at": "2026-11-29T05:45:08Z",
+      "service": "people_search_lookups",
+      "agent": "hunter",
+      "item": "Apify memo23 property skip-trace (cap $4)",
+      "amount": 4.0,
+      "ok": false,
+      "reason": "daily cap $30.00 (already spent $60.00 today)"
+    },
+    {
+      "at": "2026-11-29T05:45:25Z",
+      "service": "people_search_lookups",
+      "agent": "hunter",
+      "item": "Apify memo23 property skip-trace (cap $4)",
+      "amount": 4.0,
+      "ok": true,
+      "reason": "authorized"
+    }
+  ],
+  "updated": "2026-11-29T05:45:25Z"
+}

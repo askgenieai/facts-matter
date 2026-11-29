@@ -36,6 +36,15 @@ jobs:
       TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
       TWILIO_FROM: ${{ secrets.TWILIO_FROM }}
       TWILIO_VOICE_FROM: ${{ secrets.TWILIO_VOICE_FROM }}
+      TELNYX_API_KEY: ${{ secrets.TELNYX_API_KEY }}
+      TELNYX_FROM: ${{ secrets.TELNYX_FROM }}
+      TELNYX_CONNECTION_ID: ${{ secrets.TELNYX_CONNECTION_ID }}
+      TELNYX_TEXML_APP: ${{ secrets.TELNYX_TEXML_APP }}
+      QUO_API_KEY: ${{ secrets.QUO_API_KEY }}
+      QUO_FROM: ${{ secrets.QUO_FROM }}
+      QUO_FROM_NUMBER_ID: ${{ secrets.QUO_FROM_NUMBER_ID }}
+      QUO_API_BASE: ${{ secrets.QUO_API_BASE }}
+      APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
       FACTS_MATTER_COLONY_SEND: ${{ secrets.FACTS_MATTER_COLONY_SEND }}
       HUNTER_API_KEY: ${{ secrets.HUNTER_API_KEY }}
       PDL_API_KEY: ${{ secrets.PDL_API_KEY }}
