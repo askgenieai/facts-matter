@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T15:44:24+00:00",
-  "active_id": "bmg",
+  "updated": "2026-11-29T22:46:09+00:00",
+  "active_id": "cenlar",
   "smtp_ready": false,
   "cadence_hours": 8,
   "agents": [
@@ -99,7 +99,7 @@
       "name": "BMG Agent",
       "short": "BMG",
       "url": "uwm/bmg-national-pattern/",
-      "status": "composing",
+      "status": "idle",
       "target": {
         "org": "California Attorney General — Press Office"
       },
@@ -129,7 +129,7 @@
       "name": "Cenlar Agent",
       "short": "Cenlar",
       "url": "uwm/cenlar-fsb/",
-      "status": "idle",
+      "status": "composing",
       "target": {
         "org": "Consumer Financial Protection Bureau — Press"
       },
@@ -186,7 +186,7 @@
     }
   ],
   "last_scan": {
-    "at": "2026-11-29T15:44:24+00:00",
+    "at": "2026-11-29T22:46:09+00:00",
     "added": 0,
     "errors": [
       {
