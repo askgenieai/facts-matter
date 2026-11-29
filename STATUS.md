@@ -2,11 +2,11 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 404 as of 2026-11-28 19:26 CST**. `github.com/askgenieai/facts-matter` and `api.github.com/users/askgenieai` also 404. Local tree has the homepage ticker + command-center theme. Do not treat the Pages URL as live until it returns HTTP 200.  
-HEAD when last updated: `248efa2` (CarolCorp narrator MUTE/UNMUTE toggle) 2026-11-28 19:26 CST.  
-Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves).
+Live site: https://askgenieai.github.io/facts-matter/ — confirm HTTP 200 after this session's push. `gh` is authenticated as **askgenieai**.  
+HEAD when last updated: Facts Matter AI widget (2026-11-28 19:31 CST), on top of `248efa2` (CarolCorp narrator MUTE/UNMUTE).  
+Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves). Assistant tests: `node scripts/test-assistant.mjs`.
 
-Mute on `/carolcorp/` Exhibit Reel narrator: **FIXED locally** (MUTE mutes + shows UNMUTE; UNMUTE plays + shows MUTE). Shared `js/intro.js` also covers UWM / BMG / McCarthy intros. GitHub Pages still 404 so the live door does not have this yet.
+Mute on `/carolcorp/` Exhibit Reel narrator: **FIXED locally** (MUTE mutes + shows UNMUTE; UNMUTE plays + shows MUTE). Shared `js/intro.js` also covers UWM / BMG / McCarthy intros. Ship with this session's Pages push.
 
 ## Front page
 
@@ -25,6 +25,7 @@ Mute on `/carolcorp/` Exhibit Reel narrator: **FIXED locally** (MUTE mutes + sho
 | 8 Investigators | **OPEN** (new) | `/investigators/` — 9 agency panels (FBI IC3, SEC TCR, HUD OIG, CFPB, OCC, Texas AG, Collin DA, Dallas DA, State Bar) | Invent agencies. File Agency 1–9 from this page |
 | 9 Press / LE | **OPEN** | `/press/` reporter packages + contact | |
 | Legal / War Room / Intel / Colony / Challenge / Rights | Command deck on home | Same inner URLs as before | Soften the Guard Dog. Live-send. Auto-publish clerk PDFs |
+| **Facts Matter AI** | **BUILT** (every page) | Floating widget. KB `data/assistant-kb.json` (35 households, Dallas 33 / Denton 2, wall shelves 36/7/4/16/40, statutes, Fight Back, QWR). Engine is on-site keyword match. Optional LLM = Worker URL in `legal-team.json` `api.chat` (blank). | Put API keys in public JS. Legal advice. Rule 408. Brad PII. Unbacked instrument numbers. |
 
 ## Evidence on disk
 
@@ -61,14 +62,12 @@ Mute on `/carolcorp/` Exhibit Reel narrator: **FIXED locally** (MUTE mutes + sho
 - Admin desk (token, private): `https://facts-matter-track.dear-pasta.workers.dev/admin` — setup in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SETUP.md`. **Claim the Cloudflare temporary account or the Worker dies in 60 minutes.**
 - X / Facebook: not created. Copy in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SOCIAL.md`.
 
-## GitHub access (blocks Pages)
+## GitHub access
 
-- `gh auth status`: token in keyring is invalid (`askgenieai`, API 401 Bad credentials).
-- SSH deploy key `~/.ssh/github_askgenieai_ed25519` still authenticates (`Hi askgenieai/facts-matter!`).
-- `git ls-remote origin` and `git push origin main`: **Repository not found**.
-- Unauthenticated `https://github.com/askgenieai/facts-matter`, raw `ops/index.html`, and Pages `/` and `/ops/` : HTTP 404.
-- GitHub status page: all systems operational. This is account/repo access, not a GitHub outage.
-- Next: Brad run `gh auth login -h github.com` in a browser, then check whether the account was suspended, deleted, renamed, or the repo made private. After auth works, push local `main` and confirm Pages 200 with `ENGINE: Crawl4AI`.
+- `gh auth status`: **askgenieai** (user id 297029921), protocol ssh, scopes `gist,read:org,repo,user`. Refreshed 2026-11-28 (device flow).
+- SSH deploy key `~/.ssh/github_askgenieai_ed25519` still greets `Hi askgenieai/facts-matter!`.
+- This session pushes `main` for the AI widget. Confirm Pages HTTP 200 before dropping the live URL as done.
+- Do not dump recovery codes, the TOTP secret, or the GitHub password in chat.
 
 ## Keys still needed (not this session)
 
@@ -79,7 +78,7 @@ Mute on `/carolcorp/` Exhibit Reel narrator: **FIXED locally** (MUTE mutes + sho
 | TinyFish backup | `TINYFISH_API_KEY` (free at agent.tinyfish.ai) |
 | PMG ntfy on Actions | `COLONY_NTFY_TOPIC` (Mac reads `~/WAR_ROOM/FACTS_MATTER_SECURITY/ntfy-topic.txt`) |
 | Reddit / CourtListener | `REDDIT_CLIENT_ID`+`SECRET`, `COURTLISTENER_TOKEN` |
-| Legal Team hosted LLM | Worker URL + `GROQ_API_KEY` or `XAI_API_KEY` or `OPENAI_API_KEY` (site.json legal `api.chat`) |
+| Legal Team hosted LLM | Worker URL in `content/legal-team.json` `api.chat` + `GROQ_API_KEY` or `XAI_API_KEY` (SpaceXAI `https://api.x.ai/v1`, model grok-4.7) or `OPENAI_API_KEY`. Never bake the key into `js/assistant.js`. On-site engine already answers. |
 | Visit conversion | private `visit_webhook` (never bake ntfy into public JS). Page-load tracking is the Worker beacon, already live once Pages ships `js/site.js`. |
 | Cloudflare claim | Open the claim URL in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SETUP.md` so the Worker survives |
 | Hosting mirrors | Netlify / Vercel / Wrangler login. Vercel MCP cannot create projects (403). |

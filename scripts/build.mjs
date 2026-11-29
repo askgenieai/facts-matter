@@ -71,6 +71,12 @@ try {
 } catch {
   legalTeam = {};
 }
+let assistantSpec = {};
+try {
+  assistantSpec = readJson("content/assistant.json");
+} catch {
+  assistantSpec = {};
+}
 let education = { articles: [] };
 try {
   education = readJson("content/education.json");
@@ -859,7 +865,9 @@ ${banner}    <div class="wrap">
   ${disclaimerFooter(root, current)}
   ${extraScript || ""}
   <script src="${esc(root)}js/site.js"></script>
-  <script src="${esc(root)}js/pdf-viewer.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/pdf-viewer.js"></script>
+  <script src="${esc(root)}js/assistant-engine.js"></script>
+  <script src="${esc(root)}js/assistant.js"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -2006,8 +2014,8 @@ function writeLegalContext() {
     knowledge: legalTeam.knowledge || {},
     api: legalTeam.api || {},
     specialists: legalTeam.specialists || [],
-    statutes: legalTeam.statutes || [],
-    portals: legalTeam.portals || [],
+    statutes: mergeStatutes(legalTeam.statutes || [], assistantSpec.statutes || []),
+    portals: mergePortals(legalTeam.portals || [], assistantSpec.portals || [], assistantSpec.clerks || []),
     letter: legalTeam.letter || {},
     entities: (players.people || []).map((p) => ({ name: p.name, role: p.role })),
     assignments: assignments.items || [],
@@ -2026,6 +2034,143 @@ function writeLegalContext() {
   const dir = path.join(ROOT, "data");
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, "legal-context.json"), JSON.stringify(ctx));
+}
+
+function countyBucket(raw) {
+  const s = String(raw || "").toLowerCase();
+  if (s.startsWith("dallas")) return "Dallas";
+  if (s.startsWith("denton")) return "Denton";
+  if (s.startsWith("collin")) return "Collin";
+  if (s.startsWith("tarrant")) return "Tarrant";
+  if (s.startsWith("rockwall")) return "Rockwall";
+  return String(raw || "Unknown").split(".")[0].trim() || "Unknown";
+}
+
+function mergeStatutes(a, b) {
+  const out = [];
+  const seen = new Set();
+  for (const row of [...a, ...b]) {
+    const key = String(row.cite || "").toLowerCase();
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    out.push({ cite: row.cite, plain: row.plain, kind: row.kind || "" });
+  }
+  return out;
+}
+
+function mergePortals(a, b, c) {
+  const out = [];
+  const seen = new Set();
+  for (const row of [...a, ...b, ...c]) {
+    const key = String(row.id || row.url || row.name || "").toLowerCase();
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    out.push({
+      id: row.id || "",
+      name: row.name,
+      url: row.url,
+      note: row.note || ""
+    });
+  }
+  return out;
+}
+
+function writeAssistantKb() {
+  const people = (homeownerList.people || []).map((p) => ({
+    id: p.id,
+    names: p.names,
+    address: p.address,
+    county: p.county,
+    legal: p.legal,
+    city: p.city,
+    zip: p.zip,
+    instruments: p.instruments,
+    docs: (p.docs || []).map((d) => ({
+      number: d.number,
+      kind: d.kind,
+      label: d.label,
+      href: d.href
+    }))
+  }));
+  const byCounty = {};
+  for (const p of people) {
+    const k = countyBucket(p.county);
+    byCounty[k] = (byCounty[k] || 0) + 1;
+  }
+  const shelfIds = [
+    "self-dealing",
+    "double-selling",
+    "triple-stacking",
+    "name-swapping",
+    "corrections",
+    "sn-self-dealing",
+    "notary"
+  ];
+  const shelves = (wall.groups || [])
+    .filter((g) => shelfIds.includes(g.id))
+    .map((g) => ({
+      id: g.id,
+      title: g.title,
+      count: (g.items || []).length,
+      href: `carolcorp/${g.id === "self-dealing" ? "assignments" : g.id}/`,
+      items: (g.items || []).map((i) => ({
+        number: i.number || "",
+        label: i.label,
+        href: i.href,
+        county: i.county || ""
+      }))
+    }));
+  const playerEntities = (players.people || []).map((p) => ({
+    name: p.name,
+    role: p.role,
+    on_wall: true,
+    href: "carolcorp/players/"
+  }));
+  const seenEnt = new Set();
+  const entities = [];
+  for (const e of [...(assistantSpec.entities || []), ...playerEntities]) {
+    const key = String(e.name || "").toLowerCase();
+    if (!key || seenEnt.has(key)) continue;
+    seenEnt.add(key);
+    entities.push(e);
+  }
+  const kb = {
+    canonical: site.canonical,
+    identity: assistantSpec.identity || legalTeam.identity || "Facts Matter AI",
+    welcome: assistantSpec.welcome,
+    live_label: assistantSpec.live_label || "LIVE",
+    placeholder: assistantSpec.placeholder,
+    disclaimer_short: assistantSpec.disclaimer_short,
+    prompts: assistantSpec.prompts || [],
+    counts: {
+      ...(assistantSpec.counts || {}),
+      households: people.length,
+      wall: Number((legalTeam.knowledge || {}).wall_count || 2127)
+    },
+    by_county: byCounty,
+    filters: assistantSpec.filters || {},
+    kind_plain: assistantSpec.kind_plain || {},
+    enterprise: assistantSpec.enterprise || legalTeam.knowledge || {},
+    entities,
+    people_named: assistantSpec.people || [],
+    statutes: mergeStatutes(legalTeam.statutes || [], assistantSpec.statutes || []),
+    fight_back: assistantSpec.fight_back || [],
+    qwr: assistantSpec.qwr || {},
+    clerks: assistantSpec.clerks || [],
+    portals: mergePortals(legalTeam.portals || [], assistantSpec.portals || [], assistantSpec.clerks || []),
+    never: assistantSpec.never || {},
+    disclaimers: legalTeam.disclaimers || [],
+    scripts: legalTeam.scripts || {},
+    lawyer_questions: legalTeam.lawyer_questions || [],
+    letter: legalTeam.letter || {},
+    api: legalTeam.api || {},
+    knowledge: legalTeam.knowledge || {},
+    shelves,
+    people
+  };
+  const dir = path.join(ROOT, "data");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "assistant-kb.json"), JSON.stringify(kb));
 }
 
 function pageHeader(kicker, title, lede) {
@@ -3133,6 +3278,7 @@ copyData("intelligence", ["feed.json"]);
 copyData("challenges", ["log.json"]);
 copyData("colony", ["public.json", "agents.json", "households-public.json", "budget-rules.json", "hunt-targets.json"]);
 writeLegalContext();
+writeAssistantKb();
 writeOpsSeed();
 writeTickerData();
 

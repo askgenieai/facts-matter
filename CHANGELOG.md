@@ -5,7 +5,7 @@ Operator handoff for Grok sessions working this repo. **Read this file and `STAT
 These two files are in git so the next session sees them. They are excluded from the GitHub Pages artifact — they are not a public door.
 
 Repo: `/Users/brad/Projects/facts-matter` (`askgenieai/facts-matter`, branch `main`).  
-Live: https://askgenieai.github.io/facts-matter/ (HTTP 404 as of 2026-11-28 16:58 CST — GitHub account/repo not visible)
+Live: https://askgenieai.github.io/facts-matter/
 
 ## Protocol
 
@@ -38,6 +38,28 @@ Live: https://askgenieai.github.io/facts-matter/ (HTTP 404 as of 2026-11-28 16:5
 - Arm Recruiter / live-send.
 - Re-auth `gh` from this session without Brad in the browser.
 - Treat GitHub Pages as live.
+
+---
+
+## Session: 2026-11-28 19:31 CST
+
+### Completed
+- Site-wide **Facts Matter AI** floating widget (bottom-right, every generated page). Dark terminal, pulsing LIVE dot, block-cursor avatar, required welcome: “I'm the Facts Matter AI. I know every document on this site. Ask me anything about your property, the evidence, or how to fight back.”
+- Knowledge pack `data/assistant-kb.json` from `content/assistant.json` + 35 Find Your Name households + Players + wall shelves (36 self-dealing, 7 double-selling, 4 triple-stacking, 16 name-swapping, 40 corrections) + federal/Texas statutes + Fight Back / QWR / portals.
+- On-site keyword engine `js/assistant-engine.js` (no API key in the browser). Optional SpaceXAI/Groq/OpenAI only if `legal-team.json` `api.chat` is a Worker URL. Fallback always works. `XAI_API_KEY` unset; budget $0.
+- Never: legal advice without the disclaimer, Rule 408 names, operator personal information, unbacked instrument numbers.
+- Node tests + Playwright @ `http://127.0.0.1:8765/`: 4021 Cedar Creek Dr (Vallejo / 202400223442), Carol Ussery (NMLS 244917, both sides), file a complaint (NMLS/CFPB/IC3), triple-stacking (Vallejo four faces).
+- Existing Legal Team in-page chat on `/`, `/legal/`, `/challenge/` still loads `legal-team.js`.
+
+### Pages
+- Push `origin main` this session. Confirm https://askgenieai.github.io/facts-matter/ HTTP 200 and the widget launcher before treating it as live.
+
+### Do not
+- Put `XAI_API_KEY` / `GROQ_API_KEY` / any secret in public JS.
+- Fake SENT / DELIVERED on the ticker while Recruiter is unarmed.
+- Arm Recruiter / live-send.
+- Commit `.github/workflows/mirrors.yml`.
+- Give legal advice. Share Rule 408. Name Brad's private information.
 
 ---
 

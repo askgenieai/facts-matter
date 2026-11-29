@@ -110,6 +110,12 @@
   ],
   "portals": [
     {
+      "id": "cfpb",
+      "name": "CFPB complaint",
+      "url": "https://www.consumerfinance.gov/complaint/",
+      "note": "Consumer Financial Protection Bureau. Attach the clerk PDFs."
+    },
+    {
       "id": "nmls",
       "name": "NMLS Consumer Access",
       "url": "https://www.nmlsconsumeraccess.org",
@@ -147,6 +153,16 @@
       "id": "dallas-clerk",
       "name": "Dallas County clerk",
       "url": "https://dallas.tx.publicsearch.us/"
+    },
+    {
+      "id": "tarrant-clerk",
+      "name": "Tarrant County clerk",
+      "url": "https://tarrant.tx.publicsearch.us/"
+    },
+    {
+      "id": "rockwall-clerk",
+      "name": "Rockwall County clerk",
+      "url": "https://www.rockwallcountytexas.com/183/County-Clerk"
     },
     {
       "id": "collin-clerk",

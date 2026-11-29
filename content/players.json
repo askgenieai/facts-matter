@@ -19,6 +19,12 @@
     { "name": "Cendera Bank", "role": "Named on enterprise paper in the Church Road file." },
     { "name": "PMG Fund I, LLC", "role": "Texas LLC. SEC CIK 0001974172. Assignee on the self-dealing assignments. Form D claims $0 sold and 0 investors." },
     { "name": "Private Mortgage Group, LLC", "role": "Assignor on the self-dealing assignments into Fund 1." },
-    { "name": "CarolCorp, Inc.", "role": "Originating entity on the Church Road instrument and related Texas paper." }
+    { "name": "CarolCorp, Inc.", "role": "Originating entity on the Church Road instrument and related Texas paper." },
+    { "name": "Jennington Group", "role": "Named on the CarolCorp enterprise map and intro as a shell vehicle in the assignment web." },
+    { "name": "Gold Coast Equity LLC", "role": "Named on the CarolCorp enterprise map and intro as a shell vehicle." },
+    { "name": "PMG Fund 2", "role": "Named on the enterprise map and the Operations SOS hunt list." },
+    { "name": "August REI LLC", "role": "Named on Pipeline 2. Homeowners told to pay August REI. Amy Sayre / August REI is the Dallas notary listing on this wall." },
+    { "name": "Jean Francois Zaky", "role": "Named on the CarolCorp enterprise map." },
+    { "name": "Nick Zuetel", "role": "Named on the CarolCorp enterprise map." }
   ]
 }
