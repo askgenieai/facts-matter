@@ -2,8 +2,8 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46217924587`, still the 20:55 CST revert until this restore ships). `gh` is authenticated as **askgenieai**.  
-HEAD when last updated: working-tree restore 2026-11-28 21:49 CST — site-wide terminal from `b46363f` (pre-revert `f45c999`). Named chains `db3526b`. Feature war-room `299715a`.  
+Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46222118672`). `gh` is authenticated as **askgenieai**.  
+HEAD when last updated: design restore `c888b6b` 2026-11-28 — site-wide terminal from `b46363f` (undoes revert `f45c999`). Named chains `db3526b`. Feature war-room `299715a`.  
 Rebuild: `npm run build` for this job (`npm run rebuild` only when indexing files). Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
 
 **www.privatemortgagegroup.com: ONLINE — MONITORING.** No takedown. Wayback baseline `20261127230230` (Nov 27 23:02:30 UTC). Tonight `20261129021950` (Nov 28 20:19 CST, 7 hours after 13:20 CST package delivery). Homepage text/pages/links unchanged vs Nov 27. Apex `privatemortgagegroup.com` TLS alert 80 is infrastructure, not SITE DOWN. Hunter every 2 hours. Any content change after `2026-11-28T19:20:00Z` is a post-notice modification. Do not display SITE DOWN.

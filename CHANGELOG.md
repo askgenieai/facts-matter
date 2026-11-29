@@ -30,7 +30,7 @@ Live: https://askgenieai.github.io/facts-matter/
 - Uncommitted colony Python / `mirrors.yml` left in the working tree.
 
 ### Pages
-- Local restore. Feature tree matches pre-revert heads. Live GitHub Pages still at revert run until this ships.
+- Feature HEAD `c888b6b`. Deploy run `46222118672` **green** (first attempt failed on GitHub artifact metadata; rerun succeeded). Live homepage/CarolCorp/Find Your Name/ops HTML: `command-center`, theme `#07090b`, `command.css`.
 
 ### Do not
 - Strip `command.css` / `command-center` off content pages again. Do not run the 20:55 CST revert a second time.
