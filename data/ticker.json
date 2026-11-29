@@ -1,9 +1,23 @@
 {
   "armed": true,
+  "status": "ARMED and SENDING",
   "cadence_hours": 7,
   "next_send": "2026-11-28T23:56:21Z",
-  "pace_label": "One notice every 6–8 hours",
+  "pace_label": "War Room ACTIVE — TEXT (Quo) sending",
   "smtp_ready": false,
+  "sms_sent": 515,
+  "household_sent": 31,
+  "household_queued": 35,
+  "not_reached": 4,
+  "channels_active": [
+    "TEXT (Quo)"
+  ],
+  "channels_pending": [
+    "EMAIL (SendGrid not wired)",
+    "VOICE (Twilio not wired)"
+  ],
+  "war_status": "ACTIVE",
+  "incoming_traffic": false,
   "queue": [
     {
       "name": "Jose Luis Vallejo-Canar",

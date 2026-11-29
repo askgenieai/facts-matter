@@ -14,7 +14,8 @@
     outreach: { sends: [] },
     intel: { items: [] },
     challenges: { exchanges: [] },
-    households: { households: [] }
+    households: { households: [] },
+    trafficLog: { samples: [], incoming_traffic: false }
   };
   var feeds = {
     hunter: [],
@@ -189,7 +190,14 @@
     return !!(ch.email && ch.text && ch.voice);
   }
 
+  function smsSent() {
+    var rec = recTel();
+    var skip = (tel.colony && tel.colony.skip_trace) || {};
+    return Number(rec.sms_sent || skip.sms_sent || 0);
+  }
+
   function recruiterStatusLabel() {
+    if (sendArmed() && smsSent() > 0) return "ARMED and SENDING";
     if (sendArmed()) return "ARMED";
     if (channelsArmed()) return "CHANNELS ARMED — SEND HOLD";
     return "NOT ARMED";
@@ -602,9 +610,17 @@
     if (!el) return;
     var bits = tickerBits.slice();
     if (!bits.length) {
-      bits = [
-        "STANDBY — mailbox not armed — 2,127 documents on the wall — 35 homeowners queued — 0 sent — clock live"
-      ];
+      bits = sendArmed()
+        ? [
+            "ACTIVE — ARMED and SENDING — " +
+              smsSent() +
+              " texts — " +
+              (recTel().household_sent || 0) +
+              " of " +
+              (recTel().household_queued || 35) +
+              " contacted — TEXT (Quo) live"
+          ]
+        : ["STANDBY — mailbox not armed — 2,127 documents on the wall — 35 homeowners queued — 0 sent — clock live"];
     }
     var line = bits.join("     ·     ") + "     ·     ";
     el.innerHTML = "<span>" + escapeHtml(line) + "</span><span>" + escapeHtml(line) + "</span>";
@@ -747,7 +763,8 @@
   function renderStats() {
     var docs = sizeTel().documents != null ? sizeTel().documents : 2127;
     var homes = sizeTel().homeowners != null ? sizeTel().homeowners : 35;
-    var sent = Number(recTel().sent || 0) + Number((tel.outreach.sends || []).length);
+    var sent = smsSent();
+    if (!sent) sent = Number(recTel().sent || 0);
     var filed = cfg && cfg.complaints_counted ? Number(cfg.complaints_filed || 0) : 0;
     var dl = cfg && cfg.downloads_counted ? Number(cfg.downloads || 0) : null;
     var wow = ((sizeTel().wow || {}).documents) || 0;
@@ -770,10 +787,13 @@
     var hhSent = recTel().household_sent || 0;
     setText("[data-ops-contacted]", hhSent + " of " + queued);
     var st = hhTel().status || {};
-    var engaged = Number(st.ENGAGED || 0) + Number(st.DELIVERED || 0);
+    var engaged = Number(st.ENGAGED || 0);
+    var notReached = Number(st.NOT_REACHED || Math.max(0, queued - hhSent));
     var rate = hhSent > 0 ? Math.round((engaged / hhSent) * 100) + "%" : "—";
     setText("[data-ops-response]", rate);
     setText("[data-ops-delivered]", Number(st.DELIVERED || 0));
+    setText("[data-ops-not-reached]", notReached);
+    setText("[data-ops-engaged]", engaged);
     var armedLabel = sendArmed() ? "MAILBOX ARMED" : "MAILBOX NOT ARMED";
     var armedEls = floor.querySelectorAll("[data-ops-armed]");
     for (var ai = 0; ai < armedEls.length; ai++) {
@@ -792,8 +812,38 @@
         var ready = !!ch[key];
         items[ci].setAttribute("data-ready", ready ? "1" : "0");
         var span = items[ci].querySelector("span");
-        if (span) span.textContent = ready ? "ARMED" : "STANDBY";
+        if (span) {
+          if (key === "text") span.textContent = ready ? "ACTIVE (Quo)" : "PENDING";
+          else if (key === "email") span.textContent = ready ? "ARMED" : "PENDING (SendGrid not wired)";
+          else if (key === "voice") span.textContent = ready ? "ARMED" : "PENDING (Twilio not wired)";
+          else span.textContent = ready ? "ARMED" : "STANDBY";
+        }
       }
+    }
+    var holdEl = $("[data-ops-send-hold]");
+    if (holdEl) {
+      holdEl.textContent = sendArmed()
+        ? "Mailbox ARMED and SENDING. Outreach sent " +
+          sent +
+          ". Homeowners contacted " +
+          hhSent +
+          " / " +
+          queued +
+          ". Not reached " +
+          notReached +
+          ". EMAIL (SendGrid not wired). VOICE (Twilio not wired)."
+        : "Mailbox STANDBY. Operator arms send. Sent " + sent + ". No voice drop without TCPA consent.";
+    }
+    var warStatus =
+      (tel.war && tel.war.status) ||
+      ((tel.colony && tel.colony.war_room) || {}).status ||
+      (sendArmed() ? "ACTIVE" : "STANDBY");
+    setText("[data-ops-war-status]", warStatus);
+    var incoming = !!(((tel.colony && tel.colony.traffic) || {}).incoming || (tel.trafficLog && tel.trafficLog.incoming_traffic));
+    var flag = $("[data-ops-traffic]");
+    if (flag) {
+      flag.hidden = !incoming;
+      flag.textContent = incoming ? "INCOMING TRAFFIC" : "";
     }
 
     setText("[data-ops-wall]", Number(docs).toLocaleString());
@@ -811,9 +861,9 @@
     }
     setText("[data-ops-tier]", tier ? String(tier.label || "").toUpperCase() : "WEEK 1: HOMEOWNERS");
     var cadence = tel.war.cadence_hours || 7;
-    var pace = "Current rate: 1 notice every " + cadence + " hours";
-    if (!sendArmed()) pace += " — mailbox not armed";
-    else pace += " — accelerating";
+    var pace = tel.war.pace_label || "Current rate: 1 notice every " + cadence + " hours";
+    if (sendArmed()) pace = "War Room ACTIVE — TEXT (Quo) sending — " + smsSent() + " texts";
+    else pace += " — mailbox not armed";
     setText("[data-ops-pace]", pace);
 
     var sources = mons().length || 0;
@@ -922,6 +972,17 @@
       return a.at < b.at ? 1 : -1;
     });
     if (!rows.length) {
+      if (sendArmed() && smsSent() > 0) {
+        ul.innerHTML =
+          '<li class="ops-live-line is-ok"><time>ACTIVE</time><span>Quo TEXT live. Outreach sent ' +
+          smsSent() +
+          ". " +
+          (recTel().household_sent || 0) +
+          " of " +
+          (recTel().household_queued || 35) +
+          " homeowners contacted.</span></li>";
+        return;
+      }
       ul.innerHTML =
         '<li class="ops-live-line is-hold"><time>STANDBY</time><span>No packages have left the mailbox. Clock is running. Send waits on a Facts Matter key.</span></li>';
       return;
@@ -1018,7 +1079,17 @@
     var loc = h.street + ", " + h.city;
     var armed = sendArmed();
     if (armed) {
-      return "Notice composing — " + loc + " — next in queue";
+      return (
+        "ARMED and SENDING — " +
+        loc +
+        " — outreach sent " +
+        smsSent() +
+        " — " +
+        (recTel().household_sent || 0) +
+        " of " +
+        (recTel().household_queued || 35) +
+        " contacted"
+      );
     }
     var queued = (tel.colony && tel.colony.recruiter && tel.colony.recruiter.household_queued) || hh().length || 35;
     var sent = (tel.colony && tel.colony.recruiter && tel.colony.recruiter.household_sent) || 0;
@@ -1051,6 +1122,17 @@
     var a = pick(ags(), rng);
     var week = Number(tel.war.week || 1);
     if (week <= 1 && h) {
+      if (sendArmed()) {
+        return (
+          "War Room ACTIVE — TEXT (Quo) live — " +
+          h.name +
+          " — " +
+          (recTel().household_sent || 0) +
+          " of " +
+          (recTel().household_queued || 35) +
+          " contacted"
+        );
+      }
       return "Preparing Week 1 notice — " + h.name + " — " + h.street + ", " + h.city + " — held until mailbox armed";
     }
     if (a) return "Preparing agency packet — " + a + " — queued, not sent";
@@ -1175,6 +1257,9 @@
       }),
       fetchJson(root + "data/colony/households-public.json").catch(function () {
         return tel.households;
+      }),
+      fetchJson(root + "data/colony/traffic-log.json").catch(function () {
+        return tel.trafficLog;
       })
     ]).then(function (rows) {
       tel.colony = rows[0] || {};
@@ -1185,6 +1270,7 @@
       tel.challenges = rows[5] || { exchanges: [] };
       live = rows[6] || { events: [] };
       tel.households = rows[7] || { households: [] };
+      tel.trafficLog = rows[8] || { samples: [], incoming_traffic: false };
       applyLiveFlag();
       nextSend = hopTarget(tel.war.next_send, tel.war.cadence_hours);
       if (liveMode) {

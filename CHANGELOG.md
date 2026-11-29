@@ -20,6 +20,20 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-29 ~02:00 CST
+
+### Completed
+- Pulled tonight's outreach-log: **515 unique Quo SMS sent / 1 failed**. **CONTACTED 31 / 35**. **NOT REACHED 4**. Recruiter panel **ARMED and SENDING**. War Room **ACTIVE**.
+- Homepage ticker and Ops now print those numbers: OUTREACH SENT 515, HOMEOWNERS CONTACTED 31 / 35, NOT REACHED 4, CHANNELS ACTIVE TEXT (Quo), CHANNELS PENDING EMAIL (SendGrid not wired) and VOICE (Twilio not wired).
+- Quo inbox checked: **515 conversations**, **0 inbound replies**. ENGAGED stays 0. Replies will log to private `outreach-log.json` and flip ENGAGED.
+- Cloudflare visitor poller wrote `content/colony/traffic-log.json` (counts + timestamps only). Worker `facts-matter-track.dear-pasta.workers.dev` timed out — first sample is `unreachable`. INCOMING TRAFFIC flag stays hidden until unique visitors in an hour go above 10.
+- Watch script `scripts/colony/tonight_watch.py` runs every 30 minutes tonight.
+
+### Do not
+- Fake ENGAGED. Fake visitor counts. Put IPs, phones, or message bodies on Pages. Auto-pay Quo A2P $19.50.
+
+---
+
 ## Session: 2026-11-29 ~01:00 CST
 
 ### Completed

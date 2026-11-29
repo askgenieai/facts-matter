@@ -45,8 +45,15 @@
     <div class="detonator-scan" aria-hidden="true"></div>
     <div class="detonator-head">
       <p class="detonator-kicker">Live outreach ticker</p>
-      <p class="detonator-armed" data-ticker-armed>ARMED — LIVE SEND</p>
+      <p class="detonator-armed" data-ticker-armed>ARMED and SENDING</p>
       <button type="button" class="detonator-mute" data-ticker-mute aria-pressed="true">SOUND OFF</button>
+    </div>
+    <div class="detonator-outreach" data-ticker-outreach>
+      <p><span>OUTREACH SENT</span><strong data-ticker-sent>515</strong></p>
+      <p><span>HOMEOWNERS CONTACTED</span><strong data-ticker-contacted>31 / 35</strong></p>
+      <p><span>NOT REACHED</span><strong data-ticker-not-reached>4</strong></p>
+      <p><span>CHANNELS ACTIVE</span><strong data-ticker-ch-active>TEXT (Quo)</strong></p>
+      <p><span>CHANNELS PENDING</span><strong data-ticker-ch-pending>EMAIL (SendGrid not wired) · VOICE (Twilio not wired)</strong></p>
     </div>
     <p class="detonator-clock" data-ticker-clock aria-live="polite">00:00:00</p>
     <div class="detonator-fuse-track" aria-hidden="true"><span class="detonator-fuse" data-ticker-fuse></span></div>
@@ -92,8 +99,8 @@
         <span class="det-col-st">NEXT</span>
       </li></ol>
     </div>
-    <p class="detonator-note">Live outreach clock. Mailbox is on STANDBY until a Facts Matter key is armed. Names on the board are already published on this site (Find Your Name households and agency desks). No notice leaves this machine until the mailbox is armed. This is not legal advice.</p>
-    <script type="application/json" id="ticker-queue-json">{"armed":true,"cadence_hours":7,"next_send":"2026-11-28T23:56:21Z","pace_label":"One notice every 6–8 hours","smtp_ready":false,"queue":[{"name":"Jose Luis Vallejo-Canar","city":"Garland","county":"Dallas","address":"Garland, Dallas County","kind":"letter","channel":"EMAIL"},{"name":"CFPB Press","city":"Washington","county":"","kind":"complaint","channel":"EMAIL","address":"Washington"},{"name":"Faustino Canales Aguilera","city":"Farmers Branch","county":"Dallas","address":"Farmers Branch, Dallas County","kind":"letter","channel":"TEXT"},{"name":"California Attorney General — Press Office","city":"Sacramento","county":"","kind":"agency referral","channel":"EMAIL","address":"Sacramento"},{"name":"Kelvin Oneal Carcamo Canales","city":"Mesquite","county":"Dallas","address":"Mesquite, Dallas County","kind":"letter","channel":"VOICE"},{"name":"Dallas County District Attorney","city":"Dallas","county":"Dallas","kind":"agency referral","channel":"EMAIL","address":"Dallas, Dallas County"},{"name":"Miguel Flores Zamora","city":"Sanger","county":"Denton","address":"Sanger, Denton County","kind":"letter","channel":"EMAIL"},{"name":"HUD Office of Inspector General","city":"Washington","county":"","kind":"agency referral","channel":"EMAIL","address":"Washington"},{"name":"Yovana Y Carrillo Fuentes","city":"Lancaster","county":"Dallas","address":"Lancaster, Dallas County","kind":"letter","channel":"TEXT"},{"name":"Office of the Comptroller of the Currency","city":"Washington","county":"","kind":"complaint","channel":"EMAIL","address":"Washington"},{"name":"Antonio Pena Angon","city":"Garland","county":"Dallas","address":"Garland, Dallas County","kind":"letter","channel":"VOICE"},{"name":"Texas Attorney General — Communications","city":"Austin","county":"","kind":"complaint","channel":"EMAIL","address":"Austin"},{"name":"Miguel Carbajal","city":"Balch Springs","county":"Dallas","address":"Balch Springs, Dallas County","kind":"letter","channel":"EMAIL"},{"name":"State Bar of Texas — Chief Disciplinary Counsel","city":"Austin","county":"","kind":"agency referral","channel":"EMAIL","address":"Austin"},{"name":"Jesus Manuel Frayre Caldera","city":"Seagoville","county":"Dallas","address":"Seagoville, Dallas County","kind":"letter","channel":"TEXT"},{"name":"U.S. Securities and Exchange Commission — Fort Worth","city":"Fort Worth","county":"","kind":"agency referral","channel":"EMAIL","address":"Fort Worth"},{"name":"Nereyda Guadalupe Gaona Juarez","city":"Justin","county":"Denton","address":"Justin, Denton County","kind":"letter","channel":"VOICE"},{"name":"Genoveva Mandujano De Martinez","city":"Dallas","county":"Dallas","address":"Dallas, Dallas County","kind":"letter","channel":"EMAIL"}]}</script>
+    <p class="detonator-note">Live outreach clock. Recruiter is ARMED and SENDING. 515 Quo texts sent tonight. 31 of 35 homeowners contacted. 4 not reached. TEXT (Quo) is active. EMAIL (SendGrid not wired) and VOICE (Twilio not wired) are pending. Names on the board are already published on this site. This is not legal advice.</p>
+    <script type="application/json" id="ticker-queue-json">{"armed":true,"status":"ARMED and SENDING","cadence_hours":7,"next_send":"2026-11-28T23:56:21Z","pace_label":"War Room ACTIVE — TEXT (Quo) sending","smtp_ready":false,"sms_sent":515,"household_sent":31,"household_queued":35,"not_reached":4,"channels_active":["TEXT (Quo)"],"channels_pending":["EMAIL (SendGrid not wired)","VOICE (Twilio not wired)"],"war_status":"ACTIVE","incoming_traffic":false,"queue":[{"name":"Jose Luis Vallejo-Canar","city":"Garland","county":"Dallas","address":"Garland, Dallas County","kind":"letter","channel":"EMAIL"},{"name":"CFPB Press","city":"Washington","county":"","kind":"complaint","channel":"EMAIL","address":"Washington"},{"name":"Faustino Canales Aguilera","city":"Farmers Branch","county":"Dallas","address":"Farmers Branch, Dallas County","kind":"letter","channel":"TEXT"},{"name":"California Attorney General — Press Office","city":"Sacramento","county":"","kind":"agency referral","channel":"EMAIL","address":"Sacramento"},{"name":"Kelvin Oneal Carcamo Canales","city":"Mesquite","county":"Dallas","address":"Mesquite, Dallas County","kind":"letter","channel":"VOICE"},{"name":"Dallas County District Attorney","city":"Dallas","county":"Dallas","kind":"agency referral","channel":"EMAIL","address":"Dallas, Dallas County"},{"name":"Miguel Flores Zamora","city":"Sanger","county":"Denton","address":"Sanger, Denton County","kind":"letter","channel":"EMAIL"},{"name":"HUD Office of Inspector General","city":"Washington","county":"","kind":"agency referral","channel":"EMAIL","address":"Washington"},{"name":"Yovana Y Carrillo Fuentes","city":"Lancaster","county":"Dallas","address":"Lancaster, Dallas County","kind":"letter","channel":"TEXT"},{"name":"Office of the Comptroller of the Currency","city":"Washington","county":"","kind":"complaint","channel":"EMAIL","address":"Washington"},{"name":"Antonio Pena Angon","city":"Garland","county":"Dallas","address":"Garland, Dallas County","kind":"letter","channel":"VOICE"},{"name":"Texas Attorney General — Communications","city":"Austin","county":"","kind":"complaint","channel":"EMAIL","address":"Austin"},{"name":"Miguel Carbajal","city":"Balch Springs","county":"Dallas","address":"Balch Springs, Dallas County","kind":"letter","channel":"EMAIL"},{"name":"State Bar of Texas — Chief Disciplinary Counsel","city":"Austin","county":"","kind":"agency referral","channel":"EMAIL","address":"Austin"},{"name":"Jesus Manuel Frayre Caldera","city":"Seagoville","county":"Dallas","address":"Seagoville, Dallas County","kind":"letter","channel":"TEXT"},{"name":"U.S. Securities and Exchange Commission — Fort Worth","city":"Fort Worth","county":"","kind":"agency referral","channel":"EMAIL","address":"Fort Worth"},{"name":"Nereyda Guadalupe Gaona Juarez","city":"Justin","county":"Denton","address":"Justin, Denton County","kind":"letter","channel":"VOICE"},{"name":"Genoveva Mandujano De Martinez","city":"Dallas","county":"Dallas","address":"Dallas, Dallas County","kind":"letter","channel":"EMAIL"}]}</script>
   </section>
     <section class="fm-stats" aria-label="Packed counts">
     <p class="fm-stat"><span>DOCUMENTS</span><strong>2,127</strong></p><p class="fm-stat"><span>HOMEOWNERS</span><strong>35</strong></p><p class="fm-stat"><span>ENTITIES</span><strong>47+</strong></p><p class="fm-stat"><span>COUNTIES</span><strong>5</strong></p><p class="fm-stat"><span>INSTRUMENTS</span><strong>1,727</strong></p><p class="fm-stat"><span>CORRECTIONS</span><strong>40</strong></p><p class="fm-stat"><span>AGENCY PACKAGES</span><strong>9</strong></p><p class="fm-stat"><span>AGENTS</span><strong>6</strong></p>
@@ -112,10 +119,10 @@
     </li><li data-surv-agent="recruiter">
       <span class="fm-surv-dot is-pulse" aria-hidden="true"></span>
       <span class="fm-surv-name">RECRUITER</span>
-      <span class="fm-surv-cap">COMPOSING (EMAIL / TEXT / VOICE)</span>
+      <span class="fm-surv-cap">ARMED and SENDING (TEXT / Quo)</span>
       <span class="fm-surv-live" data-surv-live>ALIVE</span>
-      <span class="fm-surv-verb" data-surv-verb>composing</span>
-      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-11-29T07:02:18Z">…</time></span>
+      <span class="fm-surv-verb" data-surv-verb>SENDING</span>
+      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-11-29T07:53:07Z">…</time></span>
     </li><li data-surv-agent="builder">
       <span class="fm-surv-dot is-pulse" aria-hidden="true"></span>
       <span class="fm-surv-name">BUILDER</span>
@@ -129,14 +136,14 @@
       <span class="fm-surv-cap">DEFENDING</span>
       <span class="fm-surv-live" data-surv-live>ALIVE</span>
       <span class="fm-surv-verb" data-surv-verb>defending</span>
-      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-11-29T07:02:18Z">…</time></span>
+      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-11-29T07:53:07Z">…</time></span>
     </li><li data-surv-agent="legal">
       <span class="fm-surv-dot is-pulse" aria-hidden="true"></span>
       <span class="fm-surv-name">LEGAL TEAM</span>
       <span class="fm-surv-cap">DRAFTING</span>
       <span class="fm-surv-live" data-surv-live>ALIVE</span>
       <span class="fm-surv-verb" data-surv-verb>drafting</span>
-      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-11-29T07:02:45.037Z">…</time></span>
+      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-11-29T07:56:01.049Z">…</time></span>
     </li><li data-surv-agent="intel">
       <span class="fm-surv-dot is-pulse" aria-hidden="true"></span>
       <span class="fm-surv-name">INTELLIGENCE</span>
@@ -145,7 +152,7 @@
       <span class="fm-surv-verb" data-surv-verb>monitoring</span>
       <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-11-29T02:19:50Z">…</time></span>
     </li></ul>
-      <p class="fm-surv-disc">Heartbeats are packed timestamps from Hunt, wall snapshot, intel, and rebuild. Recruiter send stays HOLD until the mailbox is armed.</p>
+      <p class="fm-surv-disc">Heartbeats are packed timestamps from Hunt, wall snapshot, intel, and rebuild. Recruiter is ARMED and SENDING on TEXT (Quo). EMAIL and VOICE stay pending.</p>
     </div>
   </section>
     <section class="fm-esc" data-escalation aria-label="Operation timeline">
@@ -168,14 +175,14 @@
       <div class="fm-esc-progress">
         <div class="fm-esc-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82"><i data-esc-bar-i style="width:82%"></i></div>
         <p class="fm-esc-fill" data-esc-fill>████████░░ IN PROGRESS</p>
-        <p class="fm-esc-caption" data-esc-caption>35 identified · 31 of 35 reached · MAILBOX ARMED</p>
+        <p class="fm-esc-caption" data-esc-caption>35 identified · 31 of 35 reached · MAILBOX ARMED and SENDING</p>
       </div>
       <div class="fm-esc-detail">
-        <p class="fm-esc-current">35 households identified on the recorded PMG LLC → PMG Fund 1 assignments. Fight Back kits live. 35 letters generated on this Mac. Recruiter HOLD. Mailbox STANDBY. 0 of 35 reached.</p>
+        <p class="fm-esc-current">35 households identified on the recorded PMG LLC → PMG Fund 1 assignments. Fight Back kits live. Recruiter ARMED and SENDING. 515 Quo texts sent. HOMEOWNERS CONTACTED 31 / 35. NOT REACHED 4. TEXT (Quo) active. EMAIL (SendGrid not wired) and VOICE (Twilio not wired) pending.</p>
         <p class="fm-esc-k">TARGETS</p>
         <ul><li><a href="./carolcorp/#find-your-name">35 recorded households — Dallas 33, Denton 2</a></li><li><a href="./carolcorp/#fight-back">Fight Back kits on the wall</a></li><li><a href="./carolcorp/">Dallas County clerk — watching</a></li><li><a href="./carolcorp/">Denton County clerk — watching</a></li><li><a href="./carolcorp/">Collin / Tarrant / Rockwall clerks — watching (packed PDFs are Dallas + Denton)</a></li></ul>
         <p class="fm-esc-k">CHANNELS</p>
-        <ul><li>Email <span class="fm-esc-ch">— STANDBY — 0 verified addresses, Recruiter unarmed</span></li><li>Text <span class="fm-esc-ch">— STANDBY</span></li><li>Voice call <span class="fm-esc-ch">— STANDBY — TCPA, no voice drop</span></li><li>Physical mail <span class="fm-esc-ch">— 35 letters generated, not mailed</span></li></ul>
+        <ul><li>Email <span class="fm-esc-ch">— PENDING — SendGrid not wired</span></li><li>Text <span class="fm-esc-ch">— ACTIVE — Quo, 515 sent</span></li><li>Voice call <span class="fm-esc-ch">— PENDING — Twilio not wired</span></li><li>Physical mail <span class="fm-esc-ch">— 35 letters generated, not mailed</span></li></ul>
       </div>
     </article><article class="fm-esc-week is-queued" data-week="2" aria-expanded="false">
       <button type="button" class="fm-esc-head" data-esc-toggle aria-expanded="false">
@@ -247,7 +254,7 @@
         <p class="fm-esc-caption" data-esc-caption>QUEUED</p>
       </div>
       <div class="fm-esc-detail">
-        <p class="fm-esc-current">Target list staged. Outreach queued. Mailbox STANDBY.</p>
+        <p class="fm-esc-current">Target list staged. Industry outreach queued. War Room ACTIVE. Homeowner TEXT channel live.</p>
         <p class="fm-esc-k">TARGETS</p>
         <ul><li><a href="./carolcorp/">Title companies handling CarolCorp properties</a></li><li><a href="./press/">DFW real estate attorneys</a></li><li><a href="./entities/">Competing lenders</a></li><li><a href="./press/">National Association of Mortgage Brokers</a></li></ul>
         <p class="fm-esc-k">CHANNELS</p>
@@ -293,7 +300,7 @@
       </div>
     </article></div>
       <p class="fm-esc-foot">The operation does not stop. The operation does not slow down. The operation grows.</p>
-      <p class="fm-esc-note">Week status is the published calendar. Outreach send stays off until the mailbox is armed. Agency packets on this site are prepared, not filed. Not legal advice.</p>
+      <p class="fm-esc-note">Week status is the published calendar. Recruiter is ARMED and SENDING on TEXT (Quo). Email and voice wait on SendGrid and Twilio. Agency packets on this site are prepared, not filed. Not legal advice.</p>
     </div>
   </section>
     <section class="fm-doors" aria-label="Target doors">

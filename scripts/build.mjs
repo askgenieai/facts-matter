@@ -1342,12 +1342,22 @@ function warRoomHtml(root) {
             `<li><time>${esc(String(e.at || "").replace("T", " ").slice(0, 16))} UTC</time>${esc(e.public || e.org || "")}</li>`
         )
         .join("")
-    : "<li>No notices have gone out yet. The clock is running. Send waits on a SendGrid or mailbox key.</li>";
+    : (colonyPublic.recruiter || {}).send_armed
+      ? "<li>War Room ACTIVE. Quo TEXT live. Outreach sent " +
+        esc(String((colonyPublic.recruiter || {}).sms_sent || 0)) +
+        ". " +
+        esc(String((colonyPublic.recruiter || {}).household_sent || 0)) +
+        " of " +
+        esc(String((colonyPublic.recruiter || {}).household_queued || 35)) +
+        " homeowners contacted.</li>"
+      : "<li>No notices have gone out yet. The clock is running. Send waits on a SendGrid or mailbox key.</li>";
+  const warStatus = (colonyPublic.war_room && colonyPublic.war_room.status) || warState.status || ((colonyPublic.recruiter || {}).send_armed ? "ACTIVE" : "STANDBY");
   return `<section data-war-room>
     <div class="war-clock">
       <div class="war-clock-face">
         <span class="kicker">Countdown to next send</span>
         <strong data-countdown>00:00:00</strong>
+        <p class="war-status" data-war-status>${esc(warStatus)}</p>
         <p class="war-pace" data-pace>${esc(warState.pace_label || "One notice every 6–8 hours")}</p>
         <p data-next-send></p>
       </div>
@@ -1525,7 +1535,7 @@ function opsTeaserHtml(root) {
   const rec = colonyPublic.recruiter || {};
   const docs = size.documents ?? 2127;
   const homes = size.homeowners ?? 35;
-  const sent = rec.sent || 0;
+  const sent = rec.sms_sent || rec.sent || 0;
   return `<section class="ops-teaser" data-ops-floor="teaser" data-ops aria-label="Live operations">
     <div class="ops-teaser-head">
       <h2><span class="ops-live-dot" aria-hidden="true"></span>Operations — live</h2>
@@ -1586,12 +1596,28 @@ function tickerTargets() {
 
 function tickerPayload() {
   const rec = colonyPublic.recruiter || {};
+  const hh = colonyPublic.households || {};
+  const skip = colonyPublic.skip_trace || {};
+  const queued = Number(rec.household_queued || hh.total || 35);
+  const contacted = Number(rec.household_sent || 0);
+  const sms = Number(rec.sms_sent || skip.sms_sent || 0);
+  const notReached = Number((hh.status || {}).NOT_REACHED || Math.max(0, queued - contacted));
+  const war = colonyPublic.war_room || {};
   return {
     armed: !!rec.send_armed,
+    status: rec.send_armed ? (sms > 0 ? "ARMED and SENDING" : "ARMED") : "NOT ARMED",
     cadence_hours: warState.cadence_hours || 7,
     next_send: warState.next_send || "",
-    pace_label: warState.pace_label || "One notice every 6–8 hours",
+    pace_label: warState.pace_label || warState.status || "One notice every 6–8 hours",
     smtp_ready: !!(warState.smtp_ready || rec.smtp_ready),
+    sms_sent: sms,
+    household_sent: contacted,
+    household_queued: queued,
+    not_reached: notReached,
+    channels_active: rec.channels_active || (rec.channels && rec.channels.text ? ["TEXT (Quo)"] : []),
+    channels_pending: rec.channels_pending || ["EMAIL (SendGrid not wired)", "VOICE (Twilio not wired)"],
+    war_status: war.status || warState.status || (rec.send_armed ? "ACTIVE" : "STANDBY"),
+    incoming_traffic: !!(colonyPublic.traffic && colonyPublic.traffic.incoming),
     queue: tickerTargets()
   };
 }
@@ -1620,12 +1646,22 @@ function tickerHtml() {
   const meta = [currentAddr, tickerChannel(current)].filter(Boolean).join(" · ");
   const nextLine = `UP NEXT: ${nxt.name}${nxt.address || tickerAddress(nxt) ? " — " + (nxt.address || tickerAddress(nxt)) : ""} — ${tickerChannel(nxt)}`;
   const json = JSON.stringify(payload).replace(/</g, "\\u003c");
+  const active = (payload.channels_active || []).join(" · ") || "TEXT (Quo)";
+  const pending = (payload.channels_pending || []).join(" · ") || "EMAIL (SendGrid not wired) · VOICE (Twilio not wired)";
+  const armedLabel = armed ? (Number(payload.sms_sent || 0) > 0 ? "ARMED and SENDING" : "ARMED — LIVE SEND") : "STANDBY — MAILBOX NOT ARMED";
   return `<section class="detonator" data-outreach-ticker data-armed="${armed ? "true" : "false"}" data-cadence-hours="${esc(String(payload.cadence_hours))}" data-next-send="${esc(payload.next_send || "")}" aria-label="Live outreach ticker">
     <div class="detonator-scan" aria-hidden="true"></div>
     <div class="detonator-head">
       <p class="detonator-kicker">Live outreach ticker</p>
-      <p class="detonator-armed" data-ticker-armed>${armed ? "ARMED — LIVE SEND" : "STANDBY — MAILBOX NOT ARMED"}</p>
+      <p class="detonator-armed" data-ticker-armed>${esc(armedLabel)}</p>
       <button type="button" class="detonator-mute" data-ticker-mute aria-pressed="true">SOUND OFF</button>
+    </div>
+    <div class="detonator-outreach" data-ticker-outreach>
+      <p><span>OUTREACH SENT</span><strong data-ticker-sent>${esc(String(payload.sms_sent || 0))}</strong></p>
+      <p><span>HOMEOWNERS CONTACTED</span><strong data-ticker-contacted>${esc(String(payload.household_sent || 0))} / ${esc(String(payload.household_queued || 35))}</strong></p>
+      <p><span>NOT REACHED</span><strong data-ticker-not-reached>${esc(String(payload.not_reached || 0))}</strong></p>
+      <p><span>CHANNELS ACTIVE</span><strong data-ticker-ch-active>${esc(active)}</strong></p>
+      <p><span>CHANNELS PENDING</span><strong data-ticker-ch-pending>${esc(pending)}</strong></p>
     </div>
     <p class="detonator-clock" data-ticker-clock aria-live="polite">00:00:00</p>
     <div class="detonator-fuse-track" aria-hidden="true"><span class="detonator-fuse" data-ticker-fuse></span></div>
@@ -1687,24 +1723,37 @@ function writeTickerData() {
 }
 
 function recruiterStatusLabel(rec) {
+  const sms = Number(rec.sms_sent || rec.household_sent || 0);
+  if (rec.send_armed && sms > 0) return "ARMED and SENDING";
   if (rec.send_armed) return "ARMED";
   const ch = rec.channels || {};
   if (ch.email && ch.text && ch.voice) return "CHANNELS ARMED — SEND HOLD";
   return "NOT ARMED";
 }
 
+function recruiterChannelSpan(key, rec) {
+  const ch = rec.channels || {};
+  if (key === "text") return ch.text ? "ACTIVE (Quo)" : "PENDING";
+  if (key === "email") return ch.email ? "ARMED" : "PENDING (SendGrid not wired)";
+  if (key === "voice") return ch.voice ? "ARMED" : "PENDING (Twilio not wired)";
+  return ch[key] ? "ARMED" : "STANDBY";
+}
+
 function recruiterChannelsHtml(rec) {
   const ch = rec.channels || {};
   const row = (key, label) => {
     const ready = !!ch[key];
-    return `<li data-ch="${esc(key)}" data-ready="${ready ? "1" : "0"}">${esc(label)} <span>${ready ? "ARMED" : "STANDBY"}</span></li>`;
+    return `<li data-ch="${esc(key)}" data-ready="${ready ? "1" : "0"}">${esc(label)} <span>${esc(recruiterChannelSpan(key, rec))}</span></li>`;
   };
-  const sent = Number(rec.sent || rec.household_sent || 0);
+  const sms = Number(rec.sms_sent || 0);
+  const contacted = Number(rec.household_sent || 0);
+  const queued = Number(rec.household_queued || 35);
+  const notReached = Math.max(0, queued - contacted);
   const holdLine = rec.send_armed
-    ? `Mailbox ARMED. Sent ${esc(String(sent))}. Voice waits on TCPA consent.`
-    : `Mailbox STANDBY. Operator arms send. Sent ${esc(String(sent))}. No voice drop without TCPA consent.`;
+    ? `Mailbox ARMED and SENDING. Outreach sent ${esc(String(sms))}. Homeowners contacted ${esc(String(contacted))} / ${esc(String(queued))}. Not reached ${esc(String(notReached))}. EMAIL (SendGrid not wired). VOICE (Twilio not wired).`
+    : `Mailbox STANDBY. Operator arms send. Sent ${esc(String(sms || contacted))}. No voice drop without TCPA consent.`;
   return `<ul class="ops-channels" data-ops-channels aria-label="Recruiter channels">${row("email", "EMAIL")}${row("text", "TEXT")}${row("voice", "VOICE")}</ul>
-  <p class="ops-send-hold">${holdLine}</p>`;
+  <p class="ops-send-hold" data-ops-send-hold>${holdLine}</p>`;
 }
 
 function opsCard(id, name, status, stage, metrics, extra) {
@@ -1883,13 +1932,14 @@ function opsFloorHtml(root) {
         <p class="ops-kicker">Command center</p>
         <h1>Operations</h1>
         <p>${esc(opsConfig.lede || site.disclaimer_ops || "")}</p>
+        <p class="ops-traffic-flag" data-ops-traffic ${colonyPublic.traffic && colonyPublic.traffic.incoming ? "" : "hidden"}>INCOMING TRAFFIC</p>
       </div>
       <p class="ops-mode" data-ops-mode>TELEMETRY + SCAN SIM</p>
     </header>
     <div class="ops-stats">
       ${opsStat("Documents on wall", Number(docs).toLocaleString(), "data-ops-docs")}
       ${opsStat("Homeowners tracked", homes, "data-ops-homes")}
-      ${opsStat("Outreach sent", rec.sent || 0, "data-ops-sent")}
+      ${opsStat("Outreach sent", rec.sms_sent || rec.sent || 0, "data-ops-sent")}
       ${opsStat("Complaints via site", "0", "data-ops-filed")}
       ${opsStat("Downloads", "not counted", "data-ops-downloads")}
       ${opsStat("Uptime", "—", "data-ops-uptime")}
@@ -1908,7 +1958,7 @@ function opsFloorHtml(root) {
       <article class="ops-card ops-card-war" data-panel="war">
         <div class="ops-live-top">
           <span class="ops-live-name"><span class="ops-live-dot" aria-hidden="true"></span>The War Room</span>
-          <span class="ops-live-status">CLOCK LIVE</span>
+          <span class="ops-live-status" data-ops-war-status>${esc((colonyPublic.war_room && colonyPublic.war_room.status) || warState.status || (rec.send_armed ? "ACTIVE" : "STANDBY"))}</span>
         </div>
         ${warStage}
         <p class="ops-live-tier" data-ops-tier>WEEK 1: HOMEOWNERS</p>
@@ -1932,7 +1982,7 @@ function opsFloorHtml(root) {
         "The Recruiter",
         recruiterStatusLabel(rec),
         recruiterStage,
-        `Contacted: <strong data-ops-contacted>${esc(String(rec.household_sent || 0))} of ${esc(String(rec.household_queued || homes))}</strong> · Delivered: <strong data-ops-delivered>0</strong> · Response: <strong data-ops-response>—</strong>`,
+        `Contacted: <strong data-ops-contacted>${esc(String(rec.household_sent || 0))} of ${esc(String(rec.household_queued || homes))}</strong> · Not reached: <strong data-ops-not-reached>${esc(String(((colonyPublic.households || {}).status || {}).NOT_REACHED || Math.max(0, (rec.household_queued || homes) - (rec.household_sent || 0))))}</strong> · Engaged: <strong data-ops-engaged>${esc(String(((colonyPublic.households || {}).status || {}).ENGAGED || 0))}</strong> · Response: <strong data-ops-response>—</strong>`,
         recruiterChannelsHtml(rec)
       )}
       <article class="ops-card" data-panel="map">
@@ -2225,6 +2275,7 @@ function writeOpsSeed() {
     return { lat: ll[0], lng: ll[1], x: Math.round(x * 10) / 10, y: Math.round(y * 10) / 10 };
   };
   const people = homeownerList.people || [];
+  const pubHH = Object.fromEntries((householdsPublic.households || []).map((h) => [h.id, h]));
   const households = people.map((p) => {
     const city = String(p.city || "").split("(")[0].trim();
     const pt = mapPoint(p.id, city);
@@ -2236,7 +2287,7 @@ function writeOpsSeed() {
       county: p.county || "",
       instrument: (p.instruments || [])[0] || "",
       legal: p.legal || "",
-      status: "NOT_REACHED",
+      status: (pubHH[p.id] && pubHH[p.id].status) || "NOT_REACHED",
       lat: pt.lat,
       lng: pt.lng,
       x: pt.x,
@@ -2943,9 +2994,9 @@ function survivalHeartbeats() {
     },
     recruiter: {
       heartbeat: colonyPublic.updated || packed,
-      verb: rec.send_armed ? "composing" : "HOLD",
+      verb: rec.send_armed ? "SENDING" : "HOLD",
       note: rec.send_armed
-        ? "mailbox armed"
+        ? `ARMED and SENDING · ${rec.sms_sent || 0} texts · ${rec.household_sent || 0} of ${rec.household_queued || homes} contacted`
         : `mailbox STANDBY · sent ${rec.household_sent || 0} of ${rec.household_queued || homes}`
     },
     builder: {
@@ -3013,7 +3064,7 @@ function escalationHtml(root) {
         .join("");
       const caption =
         n === 1
-          ? `${prog.queued} identified · ${prog.sent} of ${prog.queued} reached · ${prog.armed ? "MAILBOX ARMED" : "mailbox STANDBY"}`
+          ? `${prog.queued} identified · ${prog.sent} of ${prog.queued} reached · ${prog.armed ? "MAILBOX ARMED and SENDING" : "mailbox STANDBY"}`
           : n >= 7
             ? "PENDING"
             : "QUEUED";
@@ -3325,7 +3376,7 @@ function capabilitiesHtml() {
     {
       id: "recruiter",
       name: "RECRUITER",
-      cap: "COMPOSING (EMAIL / TEXT / VOICE)"
+      cap: rec.send_armed ? "ARMED and SENDING (TEXT / Quo)" : "COMPOSING (EMAIL / TEXT / VOICE)"
     },
     { id: "builder", name: "BUILDER", cap: "VERIFYING" },
     { id: "guard", name: "GUARD DOG", cap: "DEFENDING" },
@@ -3352,7 +3403,7 @@ function capabilitiesHtml() {
       <p class="fm-surv-kicker">COLONY</p>
       <h2 class="fm-surv-title">AI COLONY — ACTIVE CAPABILITIES</h2>
       <ul class="fm-surv-agents fm-caps-list">${rows}</ul>
-      <p class="fm-surv-disc">Heartbeats are packed timestamps from Hunt, wall snapshot, intel, and rebuild. Recruiter send stays HOLD until the mailbox is armed.</p>
+      <p class="fm-surv-disc">Heartbeats are packed timestamps from Hunt, wall snapshot, intel, and rebuild. Recruiter is ARMED and SENDING on TEXT (Quo). EMAIL and VOICE stay pending.</p>
     </div>
   </section>`;
 }
@@ -4375,7 +4426,7 @@ copyData("intelligence", ["feed.json"]);
   }
 }
 copyData("challenges", ["log.json"]);
-copyData("colony", ["public.json", "agents.json", "households-public.json", "budget-rules.json", "budget-public.json", "hunt-targets.json", "hunt-state.json"]);
+copyData("colony", ["public.json", "agents.json", "households-public.json", "budget-rules.json", "budget-public.json", "hunt-targets.json", "hunt-state.json", "traffic-log.json"]);
 writeLegalContext();
 writeAssistantKb();
 writeOpsSeed();

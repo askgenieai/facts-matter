@@ -18,10 +18,10 @@
       "id": "survival",
       "mode": "SURVIVAL MODE",
       "unlock": "current",
-      "blurb": "The colony is alive on the public record. Hunt, verify, defend. Mailbox STANDBY. Paid tools wait on a recorded balance.",
+      "blurb": "The colony is alive on the public record. Hunt, verify, defend. Recruiter ARMED and SENDING on TEXT (Quo). EMAIL and VOICE pending.",
       "items": [
         "Hunter scanning public records (Crawl4AI, no credits)",
-        "Recruiter HOLD — 0 of 35 reached",
+        "Recruiter ARMED and SENDING — 515 texts, 31 of 35 contacted, 4 not reached",
         "Builder verifying the wall — 2,127 documents",
         "Guard Dog defending — 0 challenges",
         "Legal Team drafting Fight Back maps",
@@ -84,9 +84,9 @@
       "Scanning public records... research this week 45... contactable 0... the funding event depends on finding people..."
     ],
     "recruiter": [
-      "Composing notice — queue 35, sent 0 — mailbox STANDBY — settlement pressure increases with each contact — HOLD",
-      "Physical-mail letter on desk — 35 generated, 0 mailed — colony funding event depends on contact — HOLD",
-      "Next channel waiting on a Facts Matter key — 0 of 35 reached — accelerating the queue, not the send"
+      "ARMED and SENDING — queue 35, outreach sent 515 — TEXT (Quo) live — 31 of 35 contacted — 4 not reached",
+      "Physical-mail letter on desk — 35 generated, 0 mailed — EMAIL (SendGrid not wired) pending",
+      "VOICE (Twilio not wired) pending — TEXT channel active"
     ],
     "builder": [
       "Verifying 2,127 documents... credibility is survival... one bad file is a virus...",

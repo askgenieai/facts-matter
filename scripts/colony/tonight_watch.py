@@ -1,0 +1,555 @@
+#!/usr/bin/env python3
+"""Tonight watch: Cloudflare visitor counts + Quo inbound replies.
+
+Public traffic-log.json stores timestamps and counts only. No IPs, cities,
+phones, or message bodies. Inbound replies go on the private outreach log
+as last4 + household_id. ENGAGED is set only on a matched homeowner reply.
+"""
+from __future__ import annotations
+
+import json
+import os
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import (  # noqa: E402
+    COLONY,
+    PUBLIC_HOUSEHOLDS_PATH,
+    PUBLIC_PATH,
+    UA,
+    WAR_ROOM_COLONY,
+    bump_status,
+    iso,
+    load_colony_env,
+    load_households_private,
+    load_json,
+    load_public,
+    save_households_private,
+    save_json,
+)
+from find_contacts import normalize_phone, public_row, summarize  # noqa: E402
+from recruit import operator_numbers, quo_headers, quo_ready  # noqa: E402
+
+TRACK_CONFIG = Path.home() / "WAR_ROOM" / "FACTS_MATTER_SECURITY" / "track" / "config.json"
+WORKER = "https://facts-matter-track.dear-pasta.workers.dev"
+OUTREACH_LOG = WAR_ROOM_COLONY / "outreach-log.json"
+TRAFFIC_LOG = COLONY / "traffic-log.json"
+SPIKE_VISITORS = 10
+HOUR_MS = 60 * 60 * 1000
+
+
+def last4(phone: str) -> str:
+    digits = "".join(ch for ch in str(phone or "") if ch.isdigit())
+    return digits[-4:] if len(digits) >= 4 else ""
+
+
+def load_outreach() -> dict:
+    data = load_json(OUTREACH_LOG, {"sends": []})
+    if isinstance(data, list):
+        return {"updated": iso(), "sent": 0, "failed": 0, "skipped": 0, "sends": data}
+    data.setdefault("sends", [])
+    return data
+
+
+def save_outreach(data: dict) -> None:
+    rows = list(data.get("sends") or [])
+    data["updated"] = iso()
+    data["sent"] = sum(1 for r in rows if r.get("status") == "sent")
+    data["failed"] = sum(1 for r in rows if r.get("status") == "failed")
+    data["skipped"] = sum(1 for r in rows if str(r.get("status") or "").startswith("skip"))
+    data["inbound"] = sum(
+        1
+        for r in rows
+        if str(r.get("type") or "").lower() in ("inbound", "reply")
+        or str(r.get("status") or "").lower() in ("received", "inbound")
+    )
+    save_json(OUTREACH_LOG, data)
+
+
+def unique_sent(rows: list[dict]) -> int:
+    seen = set()
+    n = 0
+    for row in rows:
+        if row.get("status") != "sent":
+            continue
+        key = str(row.get("to") or row.get("to_last4") or "")
+        if key in seen:
+            continue
+        seen.add(key)
+        n += 1
+    return n
+
+
+def unique_failed(rows: list[dict]) -> int:
+    sent = {str(r.get("to") or r.get("to_last4") or "") for r in rows if r.get("status") == "sent"}
+    failed = set()
+    for row in rows:
+        if row.get("status") != "failed":
+            continue
+        key = str(row.get("to") or row.get("to_last4") or "")
+        if key and key not in sent:
+            failed.add(key)
+    return len(failed)
+
+
+def phone_book(households: list[dict]) -> dict[str, str]:
+    book: dict[str, str] = {}
+    for h in households:
+        hid = str(h.get("id") or "")
+        if not hid:
+            continue
+        for person in h.get("people") or []:
+            for row in person.get("phones") or []:
+                raw = row.get("phone") if isinstance(row, dict) else row
+                phone = normalize_phone(str(raw or ""))
+                if phone and phone not in book:
+                    book[phone] = hid
+    return book
+
+
+def tally_outreach(data: dict, households: list[dict]) -> dict:
+    rows = list(data.get("sends") or [])
+    sent = unique_sent(rows)
+    failed = unique_failed(rows)
+    contacted = sum(1 for h in households if (h.get("status") or "") in ("CONTACTED", "DELIVERED", "ENGAGED", "ACTIVE"))
+    engaged = sum(1 for h in households if (h.get("status") or "") in ("ENGAGED", "ACTIVE"))
+    total = len(households) or 35
+    inbound = sum(
+        1
+        for r in rows
+        if str(r.get("type") or "").lower() in ("inbound", "reply")
+        or str(r.get("status") or "").lower() in ("received", "inbound")
+    )
+    return {
+        "sms_sent": sent,
+        "sms_failed": failed,
+        "household_queued": total,
+        "household_sent": contacted,
+        "not_reached": max(0, total - contacted),
+        "engaged": engaged,
+        "inbound": inbound,
+    }
+
+
+def http_json(url: str, headers: dict, timeout: int = 30) -> tuple[int, dict | list | None, str]:
+    req = urllib.request.Request(url, headers=headers, method="GET")
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            raw = resp.read().decode("utf-8", "replace")
+            try:
+                return resp.status, json.loads(raw), ""
+            except json.JSONDecodeError:
+                return resp.status, None, "not-json"
+    except urllib.error.HTTPError as exc:
+        body = ""
+        try:
+            body = exc.read().decode("utf-8", "replace")[:240]
+        except Exception:
+            body = ""
+        return exc.code, None, body or str(exc.code)
+    except (urllib.error.URLError, TimeoutError, OSError) as exc:
+        return 0, None, str(exc)[:160]
+
+
+def cloudflare_sample() -> dict:
+    cfg = load_json(TRACK_CONFIG, {})
+    token = str(cfg.get("admin_token") or os.environ.get("FACTS_MATTER_TRACK_TOKEN") or "").strip()
+    sample = {
+        "at": iso(),
+        "live": 0,
+        "today_pageviews": 0,
+        "unique_visitors": 0,
+        "unique_last_hour": 0,
+        "pageviews_last_hour": 0,
+        "ok": False,
+    }
+    if not token:
+        sample["error"] = "no-admin-token"
+        return sample
+    status, data, err = http_json(
+        f"{WORKER}/api?format=json",
+        {
+            "Accept": "application/json",
+            "x-admin-token": token,
+            "User-Agent": UA,
+        },
+    )
+    if status != 200 or not isinstance(data, dict):
+        sample["error"] = f"http-{status}" if status else "unreachable"
+        if err and "http-" not in sample["error"]:
+            sample["error"] = "unreachable"
+        return sample
+    now_ms = int(data.get("now") or datetime.now(timezone.utc).timestamp() * 1000)
+    cutoff = now_ms - HOUR_MS
+    hits = data.get("hits") or []
+    hour_ids: set[str] = set()
+    pageviews_hour = 0
+    for hit in hits:
+        if not isinstance(hit, dict):
+            continue
+        t = hit.get("t") or 0
+        try:
+            t = int(t)
+        except (TypeError, ValueError):
+            continue
+        if t < cutoff:
+            continue
+        event = str(hit.get("event") or "pageview")
+        if event == "pageview":
+            pageviews_hour += 1
+        vid = str(hit.get("vid") or "").strip()
+        sid = str(hit.get("sid") or "").strip()
+        key = vid or sid or f"anon-{len(hour_ids)}"
+        if key:
+            hour_ids.add(key)
+    sample.update(
+        {
+            "ok": True,
+            "live": int(data.get("liveCount") or 0),
+            "today_pageviews": int(data.get("today") or 0),
+            "unique_visitors": int(data.get("uniqueIps") or 0),
+            "unique_last_hour": len(hour_ids),
+            "pageviews_last_hour": pageviews_hour,
+        }
+    )
+    return sample
+
+
+def load_traffic() -> dict:
+    data = load_json(
+        TRAFFIC_LOG,
+        {"updated": None, "incoming_traffic": False, "spike_threshold": SPIKE_VISITORS, "samples": []},
+    )
+    data.setdefault("samples", [])
+    data.setdefault("spike_threshold", SPIKE_VISITORS)
+    return data
+
+
+def incoming_from_log(samples: list[dict], latest: dict) -> bool:
+    if int(latest.get("unique_last_hour") or 0) > SPIKE_VISITORS:
+        return True
+    if int(latest.get("pageviews_last_hour") or 0) > SPIKE_VISITORS:
+        return True
+    latest_at = latest.get("at") or ""
+    try:
+        latest_dt = datetime.fromisoformat(str(latest_at).replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    window = latest_dt - timedelta(hours=1)
+    unique_then = None
+    for row in samples:
+        try:
+            at = datetime.fromisoformat(str(row.get("at") or "").replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if at <= window:
+            unique_then = int(row.get("unique_visitors") or 0)
+    if unique_then is None:
+        return False
+    return int(latest.get("unique_visitors") or 0) - unique_then > SPIKE_VISITORS
+
+
+def append_traffic(sample: dict) -> dict:
+    log = load_traffic()
+    public_sample = {
+        "at": sample["at"],
+        "live": int(sample.get("live") or 0),
+        "today_pageviews": int(sample.get("today_pageviews") or 0),
+        "unique_visitors": int(sample.get("unique_visitors") or 0),
+        "unique_last_hour": int(sample.get("unique_last_hour") or 0),
+        "pageviews_last_hour": int(sample.get("pageviews_last_hour") or 0),
+        "ok": bool(sample.get("ok")),
+    }
+    if sample.get("error"):
+        public_sample["error"] = str(sample["error"])
+    samples = list(log.get("samples") or [])
+    incoming = incoming_from_log(samples, public_sample) if public_sample["ok"] else False
+    public_sample["incoming_traffic"] = incoming
+    samples.append(public_sample)
+    if len(samples) > 96:
+        samples = samples[-96:]
+    log["samples"] = samples
+    log["updated"] = sample["at"]
+    log["incoming_traffic"] = incoming
+    log["spike_threshold"] = SPIKE_VISITORS
+    log["latest"] = {
+        "at": public_sample["at"],
+        "live": public_sample["live"],
+        "unique_visitors": public_sample["unique_visitors"],
+        "unique_last_hour": public_sample["unique_last_hour"],
+        "today_pageviews": public_sample["today_pageviews"],
+    }
+    save_json(TRAFFIC_LOG, log)
+    return log
+
+
+def quo_get(path: str, params: dict | None = None, version: str | None = None) -> tuple[int, dict | None]:
+    load_colony_env()
+    key = (os.environ.get("QUO_API_KEY") or "").strip()
+    if not key:
+        return 0, None
+    base = (os.environ.get("QUO_API_BASE") or "https://api.quo.com/v1").rstrip("/")
+    if version == "2026-03-30":
+        url = "https://api.quo.com" + path
+    else:
+        url = base + path
+    if params:
+        url += "?" + urllib.parse.urlencode(params, doseq=True)
+    headers = quo_headers(key)
+    if version:
+        headers["Quo-Api-Version"] = version
+    status, data, _err = http_json(url, headers)
+    if isinstance(data, dict):
+        return status, data
+    return status, None
+
+
+def list_conversations(phone_id: str) -> list[dict]:
+    out: list[dict] = []
+    page = None
+    for _ in range(12):
+        params: dict = {"maxResults": 100, "phoneNumbers": phone_id}
+        if page:
+            params["pageToken"] = page
+        status, data = quo_get("/conversations", params)
+        if status != 200 or not data:
+            break
+        rows = data.get("data") or []
+        out.extend(r for r in rows if isinstance(r, dict))
+        page = data.get("nextPageToken") or data.get("nextCursor")
+        if not page or not rows:
+            break
+    return out
+
+
+def list_incoming_2026(phone_id: str, after: str) -> list[dict]:
+    params = {
+        "direction": "incoming",
+        "phoneNumberId": phone_id,
+        "limit": 50,
+        "createdAt[gte]": after,
+    }
+    status, data = quo_get("/messages", params, version="2026-03-30")
+    if status != 200 or not data:
+        return []
+    return [r for r in (data.get("data") or []) if isinstance(r, dict)]
+
+
+def messages_for_participant(phone_id: str, participant: str, after: str) -> list[dict]:
+    params = {
+        "phoneNumberId": phone_id,
+        "participants": participant,
+        "maxResults": 20,
+        "createdAfter": after,
+    }
+    status, data = quo_get("/messages", params)
+    if status != 200 or not data:
+        return []
+    return [r for r in (data.get("data") or []) if isinstance(r, dict)]
+
+
+def last_outbound_at(rows: list[dict], hid: str) -> str:
+    latest = ""
+    for row in rows:
+        if row.get("household_id") != hid:
+            continue
+        if row.get("status") != "sent":
+            continue
+        at = str(row.get("at") or "")
+        if at > latest:
+            latest = at
+    return latest or "2026-11-29T00:00:00Z"
+
+
+def pull_inbound(households: list[dict], outreach: dict) -> dict:
+    rows = list(outreach.get("sends") or [])
+    seen_ids = {str(r.get("message_id") or "") for r in rows if r.get("message_id")}
+    book = phone_book(households)
+    skip = {normalize_phone(p) for p in operator_numbers() if normalize_phone(p)}
+    phone_id = (os.environ.get("QUO_FROM_NUMBER_ID") or "").strip()
+    after = "2026-11-29T00:00:00Z"
+    incoming: list[dict] = []
+    convos = 0
+    unmatched = 0
+    if not quo_ready() or not phone_id:
+        return {"new": 0, "conversations": 0, "unmatched": 0, "api": "not-ready"}
+
+    incoming = list_incoming_2026(phone_id, after)
+    api = "2026-messages" if incoming or incoming == [] else "none"
+    if not incoming:
+        convos_list = list_conversations(phone_id)
+        convos = len(convos_list)
+        api = "v1-conversations"
+        by_hid_activity: dict[str, str] = {}
+        for conv in convos_list:
+            parts = conv.get("participants") or []
+            hid = ""
+            part = ""
+            for p in parts:
+                phone = normalize_phone(str(p or ""))
+                if phone and phone in book:
+                    hid = book[phone]
+                    part = phone
+                    break
+            if not hid or not part:
+                continue
+            activity = str(conv.get("lastActivityAt") or conv.get("updatedAt") or "")
+            if activity > by_hid_activity.get(hid, ""):
+                by_hid_activity[hid] = activity
+            last_sent = last_outbound_at(rows, hid)
+            if activity and last_sent and activity <= last_sent:
+                continue
+            for msg in messages_for_participant(phone_id, part, after):
+                incoming.append(msg)
+
+    new_rows = 0
+    engaged_ids: set[str] = set()
+    houses_by_id = {h.get("id"): h for h in households}
+    for msg in incoming:
+        direction = str(msg.get("direction") or "").lower()
+        if direction not in ("incoming", "inbound"):
+            continue
+        mid = str(msg.get("id") or "")
+        if mid and mid in seen_ids:
+            continue
+        frm = normalize_phone(str(msg.get("from") or ""))
+        if not frm or frm in skip:
+            continue
+        hid = book.get(frm) or ""
+        if not hid:
+            unmatched += 1
+            continue
+        house = houses_by_id.get(hid)
+        if house is None:
+            unmatched += 1
+            continue
+        rec = {
+            "at": str(msg.get("createdAt") or iso()),
+            "household_id": hid,
+            "role": "homeowner",
+            "to_last4": last4(frm),
+            "type": "inbound",
+            "via": "quo",
+            "status": "received",
+            "channel": "sms",
+            "note": "homeowner reply",
+            "message_id": mid,
+        }
+        rows.append(rec)
+        seen_ids.add(mid)
+        new_rows += 1
+        house["status"] = bump_status(house.get("status"), "ENGAGED")
+        engaged_ids.add(hid)
+    outreach["sends"] = rows
+    if new_rows:
+        save_outreach(outreach)
+        save_households_private({"households": households, "summary": summarize(households)})
+        save_json(
+            PUBLIC_HOUSEHOLDS_PATH,
+            {
+                "updated": iso(),
+                "summary": summarize(households),
+                "households": [public_row(h) for h in households],
+            },
+        )
+    return {
+        "new": new_rows,
+        "conversations": convos,
+        "unmatched": unmatched,
+        "engaged_new": len(engaged_ids),
+        "api": api,
+        "incoming_seen": len(incoming),
+    }
+
+
+def persist_overlay(tally: dict, traffic: dict, inbound: dict) -> None:
+    public = load_public()
+    rec = public.get("recruiter") or {}
+    rec["sent"] = int(tally["household_sent"])
+    rec["household_sent"] = int(tally["household_sent"])
+    rec["household_queued"] = int(tally["household_queued"])
+    rec["sms_sent"] = int(tally["sms_sent"])
+    rec["sms_failed"] = int(tally["sms_failed"])
+    rec["send_armed"] = True
+    rec["quo_ready"] = True
+    rec["status"] = "ARMED and SENDING"
+    rec["channels"] = {"email": False, "text": True, "voice": False}
+    rec["channels_active"] = ["TEXT (Quo)"]
+    rec["channels_pending"] = ["EMAIL (SendGrid not wired)", "VOICE (Twilio not wired)"]
+    rec["smtp_ready"] = False
+    rec["twilio_ready"] = False
+    public["recruiter"] = rec
+    public["war_room"] = {"status": "ACTIVE"}
+    latest = traffic.get("latest") or {}
+    public["traffic"] = {
+        "incoming": bool(traffic.get("incoming_traffic")),
+        "last_check": traffic.get("updated") or iso(),
+        "unique_visitors": int(latest.get("unique_visitors") or 0),
+        "unique_last_hour": int(latest.get("unique_last_hour") or 0),
+        "live": int(latest.get("live") or 0),
+        "today_pageviews": int(latest.get("today_pageviews") or 0),
+    }
+    skip = public.get("skip_trace") or {}
+    skip["sms_sent"] = int(tally["sms_sent"])
+    skip["sms_failed"] = int(tally["sms_failed"])
+    public["skip_trace"] = skip
+    houses = load_households_private().get("households") or []
+    summary = summarize(houses) if houses else (public.get("households") or {})
+    public["households"] = summary
+    public["updated"] = iso()
+    save_json(PUBLIC_PATH, public)
+
+
+def main() -> int:
+    load_colony_env()
+    outreach = load_outreach()
+    private = load_households_private()
+    households = list(private.get("households") or [])
+    sample = cloudflare_sample()
+    traffic = append_traffic(sample)
+    inbound = pull_inbound(households, outreach)
+    households = list(load_households_private().get("households") or households)
+    tally = tally_outreach(load_outreach(), households)
+    persist_overlay(tally, traffic, inbound)
+    incoming = bool(traffic.get("incoming_traffic"))
+    print(
+        "watch",
+        json.dumps(
+            {
+                "traffic_ok": bool(sample.get("ok")),
+                "traffic_error": sample.get("error") or "",
+                "unique_visitors": tally_safe(traffic),
+                "unique_last_hour": int((traffic.get("latest") or {}).get("unique_last_hour") or 0),
+                "live": int((traffic.get("latest") or {}).get("live") or 0),
+                "today_pageviews": int((traffic.get("latest") or {}).get("today_pageviews") or 0),
+                "incoming_traffic": incoming,
+                "sms_sent": tally["sms_sent"],
+                "sms_failed": tally["sms_failed"],
+                "contacted": tally["household_sent"],
+                "queued": tally["household_queued"],
+                "not_reached": tally["not_reached"],
+                "engaged": tally["engaged"],
+                "inbound_total": tally["inbound"],
+                "inbound_new": inbound.get("new") or 0,
+                "quo_api": inbound.get("api") or "",
+                "conversations": inbound.get("conversations") or 0,
+                "unmatched_inbound": inbound.get("unmatched") or 0,
+            }
+        ),
+    )
+    if incoming or int(inbound.get("new") or 0) > 0:
+        print("ACTION_REQUIRED: overlay changed — incoming_traffic or new ENGAGED")
+    return 0
+
+
+def tally_safe(traffic: dict) -> int:
+    return int((traffic.get("latest") or {}).get("unique_visitors") or 0)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

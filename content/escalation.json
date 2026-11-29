@@ -6,14 +6,14 @@
   "week_ms": 604800000,
   "footer": "The operation does not stop. The operation does not slow down. The operation grows.",
   "pressure": "Week 2 is federal agencies. The clock is the schedule.",
-  "disclaimer": "Week status is the published calendar. Outreach send stays off until the mailbox is armed. Agency packets on this site are prepared, not filed. Not legal advice.",
+  "disclaimer": "Week status is the published calendar. Recruiter is ARMED and SENDING on TEXT (Quo). Email and voice wait on SendGrid and Twilio. Agency packets on this site are prepared, not filed. Not legal advice.",
   "weeks": [
     {
       "id": "week-1",
       "week": 1,
       "label": "WEEK 1: HOMEOWNERS (35 FAMILIES)",
       "blurb": "Direct contact with every affected homeowner. Email, text, voice call. Personalized messages with links to their specific instruments. Fight Back Kits delivered.",
-      "current": "35 households identified on the recorded PMG LLC → PMG Fund 1 assignments. Fight Back kits live. 35 letters generated on this Mac. Recruiter HOLD. Mailbox STANDBY. 0 of 35 reached.",
+      "current": "35 households identified on the recorded PMG LLC → PMG Fund 1 assignments. Fight Back kits live. Recruiter ARMED and SENDING. 515 Quo texts sent. HOMEOWNERS CONTACTED 31 / 35. NOT REACHED 4. TEXT (Quo) active. EMAIL (SendGrid not wired) and VOICE (Twilio not wired) pending.",
       "targets": [
         { "name": "35 recorded households — Dallas 33, Denton 2", "href": "carolcorp/#find-your-name" },
         { "name": "Fight Back kits on the wall", "href": "carolcorp/#fight-back" },
@@ -22,9 +22,9 @@
         { "name": "Collin / Tarrant / Rockwall clerks — watching (packed PDFs are Dallas + Denton)", "href": "carolcorp/" }
       ],
       "channels": [
-        { "name": "Email", "state": "STANDBY — 0 verified addresses, Recruiter unarmed" },
-        { "name": "Text", "state": "STANDBY" },
-        { "name": "Voice call", "state": "STANDBY — TCPA, no voice drop" },
+        { "name": "Email", "state": "PENDING — SendGrid not wired" },
+        { "name": "Text", "state": "ACTIVE — Quo, 515 sent" },
+        { "name": "Voice call", "state": "PENDING — Twilio not wired" },
         { "name": "Physical mail", "state": "35 letters generated, not mailed" }
       ]
     },
@@ -96,7 +96,7 @@
       "week": 5,
       "label": "WEEK 5: INDUSTRY",
       "blurb": "Outreach to title companies, real estate attorneys, competing mortgage companies, investor groups, and housing advocacy organizations in DFW. Evidence that every CarolCorp title is defective reaches the people who do business with them.",
-      "current": "Target list staged. Outreach queued. Mailbox STANDBY.",
+      "current": "Target list staged. Industry outreach queued. War Room ACTIVE. Homeowner TEXT channel live.",
       "targets": [
         { "name": "Title companies handling CarolCorp properties", "href": "carolcorp/" },
         { "name": "DFW real estate attorneys", "href": "press/" },

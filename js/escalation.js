@@ -92,7 +92,7 @@
     var fill = card.querySelector("[data-esc-fill]");
     var bar = card.querySelector("[data-esc-bar-i]");
     var cap = card.querySelector("[data-esc-caption]");
-    var armed = overlay.armed ? "MAILBOX ARMED" : "mailbox STANDBY";
+    var armed = overlay.armed ? "MAILBOX ARMED and SENDING" : "mailbox STANDBY";
     if (fill) fill.textContent = blocks(pct) + " IN PROGRESS";
     if (bar) {
       bar.style.width = pct + "%";

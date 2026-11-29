@@ -382,6 +382,46 @@ h1, h2, h3,
   color: var(--hold);
 }
 
+.detonator-outreach {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.45rem 0.7rem;
+  margin: 0 0 0.75rem;
+  padding: 0.55rem 0 0.7rem;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.detonator-outreach p {
+  margin: 0;
+}
+
+.detonator-outreach span {
+  display: block;
+  font-size: 0.52rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--faint);
+  margin-bottom: 0.22rem;
+}
+
+.detonator-outreach strong {
+  display: block;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--green);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+@media (max-width: 900px) {
+  .detonator-outreach {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .detonator-mute {
   margin-left: auto;
   background: transparent;
@@ -569,6 +609,14 @@ h1, h2, h3,
   color: var(--hold);
   text-align: right;
   letter-spacing: 0.14em;
+}
+
+.war-status {
+  margin: 0.35rem 0 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--green);
 }
 
 .detonator-note {

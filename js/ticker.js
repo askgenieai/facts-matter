@@ -8,6 +8,12 @@
     armed: rootEl.getAttribute("data-armed") === "true",
     cadenceHours: Number(rootEl.getAttribute("data-cadence-hours") || 7),
     nextSend: rootEl.getAttribute("data-next-send") || "",
+    smsSent: 0,
+    householdSent: 0,
+    householdQueued: 35,
+    notReached: 0,
+    channelsActive: "TEXT (Quo)",
+    channelsPending: "EMAIL (SendGrid not wired) · VOICE (Twilio not wired)",
     queue: []
   };
 
@@ -18,6 +24,16 @@
       if (packed.next_send) state.nextSend = packed.next_send;
       if (packed.cadence_hours) state.cadenceHours = Number(packed.cadence_hours);
       if (typeof packed.armed === "boolean") state.armed = packed.armed;
+      if (packed.sms_sent != null) state.smsSent = Number(packed.sms_sent);
+      if (packed.household_sent != null) state.householdSent = Number(packed.household_sent);
+      if (packed.household_queued != null) state.householdQueued = Number(packed.household_queued);
+      if (packed.not_reached != null) state.notReached = Number(packed.not_reached);
+      if (packed.channels_active && packed.channels_active.length) {
+        state.channelsActive = packed.channels_active.join(" · ");
+      }
+      if (packed.channels_pending && packed.channels_pending.length) {
+        state.channelsPending = packed.channels_pending.join(" · ");
+      }
     }
   } catch (e) {}
 
@@ -137,8 +153,26 @@
   function setArmedUI() {
     rootEl.setAttribute("data-armed", state.armed ? "true" : "false");
     if (armedEl) {
-      armedEl.textContent = state.armed ? "ARMED — LIVE SEND" : "STANDBY — MAILBOX NOT ARMED";
+      armedEl.textContent = state.armed
+        ? state.smsSent > 0
+          ? "ARMED and SENDING"
+          : "ARMED — LIVE SEND"
+        : "STANDBY — MAILBOX NOT ARMED";
     }
+    renderOutreach();
+  }
+
+  function renderOutreach() {
+    var sentEl = rootEl.querySelector("[data-ticker-sent]");
+    var conEl = rootEl.querySelector("[data-ticker-contacted]");
+    var nrEl = rootEl.querySelector("[data-ticker-not-reached]");
+    var actEl = rootEl.querySelector("[data-ticker-ch-active]");
+    var pendEl = rootEl.querySelector("[data-ticker-ch-pending]");
+    if (sentEl) sentEl.textContent = String(state.smsSent || 0);
+    if (conEl) conEl.textContent = (state.householdSent || 0) + " / " + (state.householdQueued || 35);
+    if (nrEl) nrEl.textContent = String(state.notReached || 0);
+    if (actEl) actEl.textContent = state.channelsActive || "TEXT (Quo)";
+    if (pendEl) pendEl.textContent = state.channelsPending || "EMAIL (SendGrid not wired) · VOICE (Twilio not wired)";
   }
 
   function setMuteUI() {
@@ -319,6 +353,21 @@
       var wr = pair[1];
       if (pub && pub.recruiter) {
         state.armed = !!pub.recruiter.send_armed;
+        var rec = pub.recruiter;
+        var skip = pub.skip_trace || {};
+        var hh = pub.households || {};
+        state.smsSent = Number(rec.sms_sent || skip.sms_sent || state.smsSent || 0);
+        state.householdSent = Number(rec.household_sent || 0);
+        state.householdQueued = Number(rec.household_queued || hh.total || 35);
+        state.notReached = Number((hh.status || {}).NOT_REACHED || Math.max(0, state.householdQueued - state.householdSent));
+        if (rec.channels_active && rec.channels_active.length) {
+          state.channelsActive = rec.channels_active.join(" · ");
+        } else if (rec.channels && rec.channels.text) {
+          state.channelsActive = "TEXT (Quo)";
+        }
+        if (rec.channels_pending && rec.channels_pending.length) {
+          state.channelsPending = rec.channels_pending.join(" · ");
+        }
         setArmedUI();
       }
       if (wr) {

@@ -31,6 +31,8 @@
     })
     .then(function (state) {
       if (pace && state.pace_label) pace.textContent = state.pace_label;
+      var statusEl = floor.querySelector("[data-war-status]");
+      if (statusEl && state.status) statusEl.textContent = state.status;
       var target = state.next_send ? new Date(state.next_send) : null;
       if (target && target.getTime() < Date.now() && state.cadence_hours) {
         var step = Number(state.cadence_hours) * 3600 * 1000;

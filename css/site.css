@@ -2094,6 +2094,24 @@ html:has([data-ops-floor="full"]) .site-footer-legal {
   white-space: nowrap;
 }
 
+.ops-traffic-flag {
+  display: inline-block;
+  margin: 0.55rem 0 0;
+  font-family: var(--ops-mono, ui-monospace, Menlo, monospace);
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #fff;
+  background: #c62828;
+  padding: 0.35rem 0.75rem;
+  box-shadow: 0 0 14px rgba(198, 40, 40, 0.7);
+  animation: ops-live-pulse 1s ease-in-out infinite;
+}
+
+.ops-traffic-flag[hidden] {
+  display: none;
+}
+
 .ops-live-metrics {
   display: flex;
   flex-wrap: wrap;
