@@ -2,8 +2,8 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46214798220` until this push ships). `gh` is authenticated as **askgenieai**.  
-HEAD when last updated: incentive protocol (this session) 2026-11-28. Prior escalation + survival `637c5e1`; entity registry `c599c3a`; dump.js polish `ba33a1c`; WE'RE WATCHING `6a41005`.  
+Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46215352341`). `gh` is authenticated as **askgenieai**.  
+HEAD when last updated: incentive protocol `d82dd23` 2026-11-28. Prior escalation + survival `637c5e1`; entity registry `c599c3a`; dump.js polish `ba33a1c`; WE'RE WATCHING `6a41005`.  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
 
 Mute on `/carolcorp/` Exhibit Reel narrator: **LIVE**.  
@@ -12,7 +12,7 @@ WE'RE WATCHING: **LIVE** on five target pages + homepage combined feed.
 Entity registry: **BUILT** at `/entities/` (47 cards). Homepage cast ticker + connected-entity panels on the five target pages. Wall entity chips. Clickable enterprise map.  
 Operation timeline: **LIVE** on homepage, `/ops/`, five target pages. Week 1 IN PROGRESS, mailbox STANDBY, 0 of 35 reached.  
 Colony Survival Protocol: **LIVE** on `/ops/` and five target pages. Six agents ALIVE. Recruiter HOLD. Heartbeats from packed Hunt / snapshot / intel / rebuild.  
-Colony Incentive Protocol: **BUILT** on `/ops/` and five target pages. SURVIVAL MODE current. Budget **$0.00**. Planned burn $0.12. Runway 0 days. GROWTH/EXPANSION/SELF-SUSTAINING locked.
+Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL MODE current. Budget **$0.00**. Planned burn $0.12. Runway 0 days. GROWTH/EXPANSION/SELF-SUSTAINING locked.
 
 ## Front page
 
@@ -23,7 +23,7 @@ Colony Incentive Protocol: **BUILT** on `/ops/` and five target pages. SURVIVAL 
 | **Who's involved** | **OPEN** | `/entities/` 47 cards. Homepage ticker `47 ENTITIES CONNECTED — 1,727 INSTRUMENTS — 5 COUNTY CLERKS — EXPOSED`. Connected-entity panels on the five target pages (below watch). Entity chips on CarolCorp + UWM walls. `/carolcorp/scheme/` 47 clickable nodes. Packed counts (not draft chips): SN 977, FBLIC 547, PMG LLC 134, Fund 1 83, HOInvest400 21, BMG 3,840, Cenlar 64, McCarthy 88. | Invent counts. Cite ICN. Call Garden Homes an officer. Mix Judge Scholer with Scholer & Tornquist. Claim 5 packed counties. |
 | **Operation timeline** | **LIVE** | Full-width seven-week ladder on `/`, `/ops/`, `/carolcorp/`, `/uwm/`, `/rocket/`, `/uwm/bmg/`, `/uwm/mccarthy-holthus/`. Week start `2026-11-28T06:00:00Z`. Week 1 homeowners IN PROGRESS (35 identified, 0 reached, mailbox STANDBY). Week 2 federal agencies ~7 days. Current week pulses red. Click expands targets/channels. | Fake SENT. Mark Week 1 COMPLETE while sent=0. File Agency 1–9. Claim 35 households across five counties (Dallas 33 / Denton 2). |
 | **Colony Survival Protocol** | **LIVE** | `/ops/` + five target pages. Six agents ALIVE: Hunter scanning, Recruiter HOLD, Builder verifying, Guard Dog defending, Legal Team drafting, Intelligence monitoring. Heartbeats = packed Hunt `2026-11-28T20:49:13Z` / wall snapshot / intel / rebuild. Relative-ago ticks in the browser. | Fake “2 min ago.” Recruiter composing-as-send. Claim the colony is emailing. |
-| **Colony Incentive Protocol** | **BUILT** | `/ops/` + five target pages under Survival. SURVIVAL MODE pulsing. GROWTH / EXPANSION / SELF-SUSTAINING grayed until packed settlement flags. Budget from `content/colony/budget-public.json` (**$0.00**, PayPal Business not created). Planned burn $0.12, actual spend $0, runway 0 days. Donation bar 0% of $50 reserve. Agent logs carry incentive language in HOLD/scan state. | Invent PayPal balance. Unlock GROWTH without a settlement on the record. Put donor emails or tx logs on Pages. Fake notice #14 of 35. |
+| **Colony Incentive Protocol** | **LIVE** | `/ops/` + five target pages under Survival. SURVIVAL MODE pulsing. GROWTH / EXPANSION / SELF-SUSTAINING grayed until packed settlement flags. Budget from `content/colony/budget-public.json` (**$0.00**, PayPal Business not created). Planned burn $0.12, actual spend $0, runway 0 days. Donation bar 0% of $50 reserve. Agent logs carry incentive language in HOLD/scan state. | Invent PayPal balance. Unlock GROWTH without a settlement on the record. Put donor emails or tx logs on Pages. Fake notice #14 of 35. |
 | Donate | **LIVE** (buttons) | `/donate/` + homepage `#keep-running` + footer + FYN/fight-back prompts. PayPal forms to `factsmatter.tips@gmail.com`. Thank-you `/donate/thanks/?tier=`. | Invent hosted_button_id. Put donor emails on Pages. Claim 501(c)(3) or that PayPal KYC is done. |
 | Operations | **OPEN** | `/ops/` Hunter panel **ENGINE: Crawl4AI**. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. Recruiter envelopes HOLD until armed. Timeline + Survival Protocol on this floor. | Fake sent counts. LinkedIn scrape. Voice drops. SENT ✓ while unarmed. Arm Recruiter. |
 | 1 CarolCorp Enterprise | **OPEN** | 2,127 wall listings, 22 shelves, **dump view** (654 thumbs, 36 self-deals closet), **How the scam works** (`#scam-walk`, 7 steps + CTA), Find Your Name (35), How to Fight Back | Re-upload county / rewrite `wall.json`. Fake SOS screenshot. Five counties. $655,473.09 as scheme total. |
@@ -77,7 +77,7 @@ Colony Incentive Protocol: **BUILT** on `/ops/` and five target pages. SURVIVAL 
 
 - `gh auth status`: **askgenieai** (user id 297029921), protocol ssh, scopes `gist,read:org,repo,user`. Refreshed 2026-11-28 (device flow).
 - SSH deploy key `~/.ssh/github_askgenieai_ed25519` still greets `Hi askgenieai/facts-matter!`.
-- Pages deploy `46214798220` succeeded (HEAD `637c5e1`). Live `/`, `/carolcorp/`, `/uwm/`, `/ops/`, `/js/escalation.js`, `/js/survival.js`, `/data/escalation.json`, `/data/survival.json`, `/js/watch.js`, `/data/watch.json`, `/js/dump.js`, `/js/walk.js` return HTTP 200. CarolCorp HTML includes `#scam-walk`, dump stage, timeline, and survival.
+- Pages deploy `46215352341` succeeded (HEAD `d82dd23`). Live `/ops/`, `/carolcorp/`, `/js/incentive.js`, `/data/incentive.json`, `/js/escalation.js`, `/js/survival.js` return HTTP 200. CarolCorp HTML includes `#scam-walk`, dump stage, timeline, survival, and incentive.
 - Do not dump recovery codes, the TOTP secret, or the GitHub password in chat.
 
 ## Keys still needed (not this session)

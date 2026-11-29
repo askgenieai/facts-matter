@@ -30,7 +30,7 @@ Live: https://askgenieai.github.io/facts-matter/
 - Engine: `content/incentive.json` + `content/colony/budget-public.json` → `data/incentive.json`; `js/incentive.js`. Colony `agents.json` survival copy updated.
 
 ### Pages
-- Local Playwright PASS. Deploy next.
+- Live: https://askgenieai.github.io/facts-matter/ops/ — **HTTP 200**. Deploy run `46215352341` green. HEAD `d82dd23`. `/js/incentive.js`, `/data/incentive.json` 200. Playwright live PASS (SURVIVAL current, $0.00, Recruiter HOLD, dump+walk).
 
 ### Do not
 - Invent a PayPal balance. Put donor emails or transaction logs on Pages.
