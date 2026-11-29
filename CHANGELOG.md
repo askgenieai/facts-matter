@@ -20,6 +20,19 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-29 ~16:20 CST
+
+### Target pages — evidence first
+- `/carolcorp/`, `/uwm/`, `/rocket/`, `/uwm/bmg/`, `/uwm/mccarthy-holthus/`: identity + Find Your Property + homeowner chips/cards + What You Can Do at the top. Watch tree, live feed, connected entities, and agent panels (timeline / survival / incentive) moved below the evidence.
+- CarolCorp chips and cards come from packed `homeowners.json` (35 households). UWM / Rocket / BMG / McCarthy do not dump those 35 names; their search filters the evidence on that page.
+- Homeowner cards: big name + address, instrument count, one-sentence defect from the recorded labels, OPEN buttons. Dark cards, light text. No green-on-white docs list.
+- Kept dump view, scam-walk, theater, evidence wall, fight-back, survival, incentive, watch, entity panels. Homepage `?q=` / `?h=` still open CarolCorp Find Your Property.
+
+### Do not
+- Invent homeowner–target links. Dump 35 PMG households onto UWM/Rocket/BMG/McCarthy. Fake ENGAGED. Auto-pay Quo A2P $19.50. Commit `mirrors.yml`.
+
+---
+
 ## Session: 2026-11-29 ~15:45 CST
 
 ### Facts Matter AI → Big Pickle

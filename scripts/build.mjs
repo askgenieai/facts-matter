@@ -607,30 +607,127 @@ function folderHtml(docs, root) {
   </div>`;
 }
 
-function findNameHtml(root) {
-  const people = homeownerList.people || [];
+function homeownerDefectLine(p) {
+  const docs = p.docs || [];
+  const n = docs.length;
+  const blob = docs
+    .map((d) => [d.label, d.kind, d.type, d.filename].filter(Boolean).join(" "))
+    .join(" ")
+    .toLowerCase();
+  const assignN = docs.filter((d) => /assign/i.test(`${d.kind || ""} ${d.type || ""} ${d.label || ""}`)).length;
+  if (/ussery both sides|both sides/.test(blob) || /self-deal/.test(blob)) {
+    return "Carol Ussery appears on both sides of a recorded assignment on this property.";
+  }
+  if (/name-swap|name swapping|name swap/.test(blob)) {
+    return "A name-swap appears on a recorded instrument for this property.";
+  }
+  if (/double-sell|double selling|double-sale/.test(blob)) {
+    return "Competing assignments were recorded on this property.";
+  }
+  if (/triple-stack|triple stacking/.test(blob)) {
+    return "Stacked assignments were recorded on this property.";
+  }
+  if (/correction/.test(blob)) {
+    return "A correction instrument was recorded on this property after earlier paper.";
+  }
+  if (/cancel/.test(blob)) {
+    return "A cancellation was recorded on this property after an assignment.";
+  }
+  if (assignN >= 2) {
+    return `${assignN} assignments were recorded on this property.`;
+  }
+  if (n) return "County clerk instruments for this property are listed below.";
+  return "No packed instruments for this property are on the wall yet.";
+}
+
+function homeownerChipsHtml(people) {
+  const chips = [];
+  for (const p of people || []) {
+    const names = p.names && p.names.length ? p.names : [];
+    for (const name of names) {
+      chips.push(
+        `<a class="fm-name-chip" href="#${esc(p.id)}" title="${esc((p.address || "").trim())}">${esc(name)}</a>`
+      );
+    }
+  }
+  if (!chips.length) return "";
+  return `<div class="fm-name-chips" role="navigation" aria-label="Homeowners on this page">${chips.join("")}</div>`;
+}
+
+function findNameHtml(root, opts = {}) {
+  const people = opts.people != null ? opts.people : homeownerList.people || [];
   const cards = people
     .map((p) => {
       const name = (p.names || []).join(" & ");
       const n = (p.docs || []).length;
+      const countLine = n
+        ? `${n} instrument${n === 1 ? "" : "s"} recorded on this property`
+        : "No packed instruments on this property yet";
       return `<article class="homeowner-card" data-hay="${esc(p.hay || "")}" id="${esc(p.id)}">
       <div class="card-head">
         <h2>${esc(name)}</h2>
         <button type="button" class="copy-link" data-share="${esc(shareUrlFor(p.id))}">Copy link</button>
       </div>
       <p class="addr">${esc(p.address || "")}</p>
-      <p class="meta">${esc(p.county || "")} County${p.legal ? " · " + esc(p.legal) : ""}${n ? " · " + n + " instrument" + (n === 1 ? "" : "s") : ""}</p>
+      <p class="fm-count">${esc(countLine)}</p>
+      <p class="fm-plain">${esc(homeownerDefectLine(p))}</p>
+      <p class="meta">${esc(p.county || "")} County${p.legal ? " · " + esc(p.legal) : ""}</p>
       ${folderHtml(p.docs || [], root)}
     </article>`;
     })
     .join("");
+  const emptyNote = opts.emptyNote
+    ? `<p class="fm-find-empty">${esc(opts.emptyNote)}</p>`
+    : "";
   return `<form class="find-form" role="search" onsubmit="return false">
-      <label for="find-name">Find your name or address</label>
+      <label for="find-name">Find your property — name or address</label>
       <input id="find-name" type="search" placeholder="Name or street" autocomplete="off">
     </form>
+    ${homeownerChipsHtml(people)}
+    ${emptyNote}
     <p class="empty" id="find-status"></p>
+    <p class="fm-find-jump" id="find-jump" hidden><a href="#evidence-wall">See matching files in the evidence wall</a></p>
     <div id="find-results">${cards}</div>
     ${donatePromptHtml(root, "find_your_name")}`;
+}
+
+const TARGET_FIND_EMPTY =
+  "No packed household folders are on this page yet. Type a name or street to search the evidence below. The 35 Dallas and Denton household folders are on the CarolCorp page.";
+
+function findPropertySectionHtml(root, opts = {}) {
+  const people = opts.people != null ? opts.people : homeownerList.people || [];
+  const lede =
+    opts.lede ||
+    homeownerList.note ||
+    "Search by homeowner name or street. Each result is a folder of the clerk-pulled instruments on that property — the same PDFs as the wall below.";
+  const copyBit = people.length
+    ? " Copy the link on a result and send it. That URL opens this household’s folder with no search again."
+    : "";
+  const wallSearch = opts.wallSearch ? ` data-page-find="wall"` : "";
+  return `<section class="find-block" id="find-your-name"${wallSearch}>
+    <p class="fm-find-kicker">Find your property</p>
+    <h2>Find Your Property</h2>
+    <p class="lede-inline">${esc(lede)}${esc(copyBit)}</p>
+    ${findNameHtml(root, { people, emptyNote: people.length ? "" : opts.emptyNote || TARGET_FIND_EMPTY })}
+  </section>`;
+}
+
+function targetIdentityHtml(id, lede) {
+  const t = (watchSpec.targets || {})[id] || {};
+  const title = t.title || id;
+  const addr = t.subtitle || "";
+  return `<section class="hero fm-target-id" id="target-identity">
+    <p class="kicker">Who this page is about</p>
+    <h1>${esc(title)}</h1>
+    ${addr ? `<p class="fm-target-addr">${esc(addr)}</p>` : ""}
+    ${lede ? `<p class="lede">${esc(lede)}</p>` : ""}
+  </section>`;
+}
+
+function targetAgentsHtml(root) {
+  return `${escalationHtml(root)}
+  ${survivalHtml(root)}
+  ${incentiveHtml(root)}`;
 }
 
 function fightBackHtml(root) {
@@ -3544,12 +3641,13 @@ function happenedHtml() {
   </section>`;
 }
 
-function canDoHtml(root) {
+function canDoHtml(root, fightHref) {
+  const fight = fightHref || `${root}carolcorp/#fight-back`;
   return `<section class="fm-can-do" id="what-you-can-do" aria-label="What you can do">
     <p class="fm-can-do-kicker">What you can do</p>
     <h2>What You Can Do</h2>
     <p class="fm-can-do-links">
-      <a class="btn" href="${esc(root)}carolcorp/#fight-back">Fight Back</a>
+      <a class="btn" href="${esc(fight)}">Fight Back</a>
       <a class="btn ghost" href="${esc(root)}investigators/">Investigators</a>
       <a class="btn ghost" href="mailto:${esc(site.tips)}">${esc(site.tips)}</a>
     </p>
@@ -3593,25 +3691,23 @@ add(
   "CarolCorp Enterprise",
   "carolcorp",
   [{ label: "CarolCorp Enterprise" }],
-  `${connectedEntitiesHtml("carolcorp", "../")}
-  ${pageHeader("01", "CarolCorp Enterprise", "Open the door. Find your name inside the recorded paper. Your folder is the instruments on your property. The wall below is the whole operation. Then fight back.")}
-  <p class="section-jump">${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="#find-your-name">Find your name</a> · <a href="#evidence-wall">Evidence wall</a> · <a href="../entities/">Who's involved</a> · <a href="scheme/">Enterprise map</a> · <a href="#fight-back">How to fight back</a></p>
+  `${targetIdentityHtml("carolcorp", "Open the door. Find your name inside the recorded paper. Your folder is the instruments on your property. The wall below is the whole operation. Then fight back.")}
+  <p class="section-jump"><a href="#find-your-name">Find your property</a> · <a href="#what-you-can-do">What you can do</a> · ${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="#evidence-wall">Evidence wall</a> · <a href="../entities/">Who's involved</a> · <a href="scheme/">Enterprise map</a> · <a href="#fight-back">How to fight back</a></p>
+  ${findPropertySectionHtml("../")}
+  ${canDoHtml("../", "#fight-back")}
   ${theaterHtml("carolcorp", "carolcorp", "../")}
   ${scamWalkHtml("../")}
-  <section class="find-block" id="find-your-name">
-    <h2>Find your name</h2>
-    <p class="lede-inline">${esc(homeownerList.note || "Search by homeowner name or street. Each result is a folder of the clerk-pulled instruments on that property — the same PDFs as the wall below.")} Copy the link on a result and send it. That URL opens this household’s folder with no search again.</p>
-    ${findNameHtml("../")}
-  </section>
   <section id="evidence-wall">
     <h2 class="wall-heading">Evidence wall</h2>
     <p class="lede-inline">The same documents, organized by crime pattern. Open a file to read it on this page.</p>
     <p class="empty">${esc(site.disclaimer_wall)}</p>
     ${wallHtml("../")}
   </section>
-  ${fightBackHtml("../")}`,
-  "CarolCorp evidence wall, Find Your Name, and How to Fight Back.",
-  targetLeadHtml("carolcorp", "../")
+  ${fightBackHtml("../")}
+  ${watchPanelHtml("carolcorp", "../")}
+  ${connectedEntitiesHtml("carolcorp", "../")}
+  ${targetAgentsHtml("../")}`,
+  "CarolCorp evidence wall, Find Your Name, and How to Fight Back."
 );
 
 add(
@@ -3826,8 +3922,13 @@ add(
   "United Wholesale Mortgage",
   "uwm",
   [{ label: "United Wholesale Mortgage" }],
-  `${connectedEntitiesHtml("uwm", "../")}
-  ${pageHeader("02", "United Wholesale Mortgage", "Public-record exhibits on the first-lien file at 10018 Church Road, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
+  `${targetIdentityHtml("uwm", "Public-record exhibits on the first-lien file at 10018 Church Road, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
+  ${findPropertySectionHtml("../", {
+    people: [],
+    wallSearch: true,
+    lede: "Search this page by name or address. Matching files show in the evidence wall."
+  })}
+  ${canDoHtml("../")}
   ${theaterHtml("uwm", "uwm", "../")}
   ${uwmJump(uwmWall.groups || [])}
   ${doorGrid(UWM_EVIDENCE_DOORS, "")}
@@ -3835,34 +3936,48 @@ add(
     <h2 class="wall-heading">Evidence wall</h2>
     <p class="lede-inline">Each shelf is a folder from the Dallas evidence tree. Open a door or filter the wall. Open a file to read it on this page.</p>
     ${uwmWallHtml("../")}
-  </section>`,
-  "United Wholesale Mortgage evidence hub.",
-  targetLeadHtml("uwm", "../")
+  </section>
+  ${watchPanelHtml("uwm", "../")}
+  ${connectedEntitiesHtml("uwm", "../")}
+  ${targetAgentsHtml("../")}`,
+  "United Wholesale Mortgage evidence hub."
 );
 
 for (const g of uwmWall.groups || []) {
   const n = (g.items || []).length;
   const introId = g.id === "mccarthy-holthus" ? "mccarthy" : g.id === "bmg" ? "bmg" : "";
   const top = introId ? theaterHtml(introId, introId, "../../") : "";
+  const head = introId
+    ? `${targetIdentityHtml(introId, g.lede || "")}
+    ${findPropertySectionHtml("../../", {
+      people: [],
+      wallSearch: true,
+      lede: "Search this page by name or address. Matching files show in the evidence below."
+    })}
+    ${canDoHtml("../../")}${top ? `\n    ${top}` : ""}`
+    : `${pageHeader("UWM", g.title, g.lede || "")}${top ? `\n    ${top}` : ""}`;
+  const agents = introId
+    ? `\n    ${watchPanelHtml(introId, "../../")}
+    ${connectedEntitiesHtml(introId, "../../")}
+    ${targetAgentsHtml("../../")}`
+    : "";
   add(
     `uwm/${g.id}/index.html`,
     "../../",
     g.title,
     introId || "uwm",
     [{ href: "uwm/", label: "UWM" }, { label: g.title }],
-    `${introId ? connectedEntitiesHtml(introId, "../../") : ""}
-    ${pageHeader("UWM", g.title, g.lede || "")}${top ? `\n    ${top}` : ""}
+    `${head}
     <div class="wall-bar">
       <form class="wall-search" role="search" onsubmit="return false">
         <input type="search" id="wall-q" placeholder="Filter this shelf" aria-label="Filter this shelf">
       </form>
     </div>
-    <section class="wall-group" data-group="${esc(g.id)}">
+    <section class="wall-group" data-group="${esc(g.id)}" id="evidence-wall">
       <p class="lede-inline">${n} file${n === 1 ? "" : "s"}</p>
       ${uwmShelfBody(g, "../../")}
-    </section>`,
-    g.title,
-    introId ? targetLeadHtml(introId, "../../") : ""
+    </section>${agents}`,
+    g.title
   );
 }
 
@@ -3886,12 +4001,21 @@ add(
   "Rocket Mortgage",
   "rocket",
   [{ label: "Rocket Mortgage" }],
-  `${connectedEntitiesHtml("rocket", "../")}
-  ${pageHeader("03", "Rocket Mortgage", "Second-lien file. Structure is up. Do not mix this instrument with the CarolCorp chain or the UWM first-lien file.")}
+  `${targetIdentityHtml("rocket", "Second-lien file. Structure is up. Do not mix this instrument with the CarolCorp chain or the UWM first-lien file.")}
+  ${findPropertySectionHtml("../", {
+    people: [],
+    wallSearch: true,
+    lede: "Search this page by name or address. Matching files show in the evidence below."
+  })}
+  ${canDoHtml("../")}
+  <section id="evidence-wall">
   ${doorGrid(ROCKET_DOORS, "")}
-  ${placeholderFolder("../", "rocket/", "Files in this door")}`,
-  "Rocket Mortgage evidence hub.",
-  targetLeadHtml("rocket", "../")
+  ${placeholderFolder("../", "rocket/", "Files in this door")}
+  </section>
+  ${watchPanelHtml("rocket", "../")}
+  ${connectedEntitiesHtml("rocket", "../")}
+  ${targetAgentsHtml("../")}`,
+  "Rocket Mortgage evidence hub."
 );
 
 for (const d of ROCKET_DOORS) {

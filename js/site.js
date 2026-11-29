@@ -217,6 +217,11 @@
   var cards = document.querySelectorAll(".homeowner-card");
   var status = document.getElementById("find-status");
   var canonical = document.documentElement.getAttribute("data-canonical") || "";
+  var findBlock = document.getElementById("find-your-name");
+  var wallSearch = findBlock && findBlock.getAttribute("data-page-find") === "wall";
+  var wallHits = wallSearch
+    ? document.querySelectorAll("#evidence-wall [data-hay], .wall-group [data-hay], main .docs li[data-hay]")
+    : [];
 
   function personIdFromUrl() {
     var h = (params.get("h") || "").trim();
@@ -246,27 +251,16 @@
     });
   }
 
-  if (find && cards.length) {
-    var pinId = personIdFromUrl();
-    if (pinId) {
-      var pinned = document.getElementById(pinId);
-      if (pinned) {
-        var heading = pinned.querySelector("h2");
-        if (heading) find.value = heading.textContent || "";
-      }
-    }
-    try {
-      var qParam = (params.get("q") || "").trim();
-      if (qParam && !pinId) find.value = qParam;
-    } catch (e) {}
-
-    function applyFind(opts) {
-      opts = opts || {};
-      var q = (find.value || "").trim().toLowerCase();
-      var tokens = q.split(/\s+/).filter(Boolean);
-      var n = 0;
-      var lastId = "";
-      var pin = pinId && !opts.fromInput;
+  var pinId = "";
+  function applyFind(opts) {
+    opts = opts || {};
+    if (!find) return;
+    var q = (find.value || "").trim().toLowerCase();
+    var tokens = q.split(/\s+/).filter(Boolean);
+    var n = 0;
+    var lastId = "";
+    var pin = pinId && !opts.fromInput;
+    if (cards.length) {
       cards.forEach(function (c) {
         var hay = c.getAttribute("data-hay") || "";
         var ok = pin ? c.id === pinId : !tokens.length || tokens.every(function (t) { return hay.indexOf(t) !== -1; });
@@ -292,7 +286,38 @@
       if (n === 1 && lastId && (pin || tokens.length)) {
         window.FactsMatterVisit(lastId, "find_your_name");
       }
+      return;
     }
+    if (wallHits.length) {
+      wallHits.forEach(function (el) {
+        var hay = el.getAttribute("data-hay") || "";
+        var ok = !tokens.length || tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+        el.hidden = !ok;
+        if (ok) n++;
+      });
+      if (status) {
+        if (!tokens.length) status.textContent = "Type a name or street. This search looks through the evidence on this page.";
+        else if (!n) status.textContent = "No match for “" + find.value + "” in the evidence on this page.";
+        else status.textContent = n + " file" + (n === 1 ? "" : "s") + " match.";
+      }
+      var jump = document.getElementById("find-jump");
+      if (jump) jump.hidden = !(tokens.length && n);
+    }
+  }
+
+  if (find) {
+    pinId = personIdFromUrl();
+    if (pinId) {
+      var pinned = document.getElementById(pinId);
+      if (pinned) {
+        var heading = pinned.querySelector("h2");
+        if (heading) find.value = heading.textContent || "";
+      }
+    }
+    try {
+      var qParam = (params.get("q") || "").trim();
+      if (qParam && !pinId) find.value = qParam;
+    } catch (e) {}
 
     find.addEventListener("input", function () {
       pinId = "";
@@ -329,6 +354,14 @@
         } else {
           window.prompt("Copy this link", share);
         }
+      });
+    });
+
+    document.querySelectorAll(".fm-name-chip").forEach(function (a) {
+      a.addEventListener("click", function () {
+        pinId = "";
+        find.value = "";
+        applyFind({ fromInput: true, updateUrl: true });
       });
     });
   }

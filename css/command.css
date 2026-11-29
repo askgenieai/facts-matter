@@ -2746,6 +2746,181 @@ html.command-center .entity-filters .chip {
   padding: 0.55rem 0.9rem;
 }
 
+html.command-center .fm-target-id h1 {
+  font-size: 2.05rem;
+  line-height: 1.15;
+  color: var(--ink);
+  text-transform: none;
+}
+
+html.command-center .fm-target-addr {
+  margin: 0.35rem 0 0.85rem;
+  font-size: 1.18rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+html.command-center .fm-find-kicker {
+  margin: 0 0 0.35rem;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--alert);
+}
+
+html.command-center .find-block > h2 {
+  font-size: 1.85rem;
+  color: var(--ink);
+  text-transform: none;
+}
+
+html.command-center .find-form label {
+  display: block;
+  margin: 0 0 0.45rem;
+  font-size: 1.02rem;
+  color: var(--ink);
+}
+
+html.command-center .find-form input {
+  background: #080c09;
+  color: var(--ink);
+  border: 1px solid var(--green);
+}
+
+html.command-center .fm-name-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 0.85rem 0 1.35rem;
+}
+
+html.command-center .fm-name-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.7rem 1.05rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.25;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--green);
+  text-decoration: none;
+}
+
+html.command-center .fm-name-chip:hover,
+html.command-center .fm-name-chip:focus {
+  background: #122016;
+  color: #e8ffe8;
+}
+
+html.command-center .fm-find-empty,
+html.command-center #find-status {
+  margin: 0 0 1rem;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+html.command-center .fm-find-jump {
+  margin: 0 0 1rem;
+  font-size: 1.05rem;
+}
+
+html.command-center .fm-find-jump a {
+  color: var(--green);
+}
+
+html.command-center #evidence-wall {
+  scroll-margin-top: 5.5rem;
+}
+
+html.command-center .homeowner-card {
+  background: var(--paper);
+  color: var(--ink);
+  border: 2px solid #2a5634;
+  box-shadow: inset 0 0 0 1px #142218;
+  padding: 1.45rem 1.35rem 1.05rem;
+  margin: 0 0 1.7rem;
+  scroll-margin-top: 5.5rem;
+}
+
+html.command-center .homeowner-card h2 {
+  font-size: 1.72rem;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+html.command-center .homeowner-card .addr {
+  font-size: 1.22rem;
+  line-height: 1.4;
+  color: var(--ink);
+  margin: 0.15rem 0 0.55rem;
+}
+
+html.command-center .homeowner-card .fm-count {
+  margin: 0 0 0.45rem;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+html.command-center .homeowner-card .fm-plain {
+  margin: 0 0 0.85rem;
+  font-size: 1.08rem;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+html.command-center .homeowner-card .meta {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+html.command-center .copy-link {
+  background: #080c09;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+html.command-center .copy-link:hover,
+html.command-center .copy-link.is-copied {
+  background: var(--green);
+  color: #07090b;
+}
+
+html.command-center .homeowner-card .docs,
+html.command-center .homeowner-folder .docs {
+  background: #080c09;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+html.command-center .homeowner-card .docs li,
+html.command-center .homeowner-card .docs strong,
+html.command-center .homeowner-card .docs .doc-title,
+html.command-center .homeowner-card .docs .doc-title strong {
+  font-size: 1.08rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+html.command-center .homeowner-card .docs li {
+  padding: 1.15rem 0.95rem;
+}
+
+html.command-center .homeowner-card .docs .meta {
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+html.command-center .folder-label,
+html.command-center .folder-group h3 {
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+}
+
 html.command-center .fm-assist-body p {
   margin: 0 0 0.75rem;
   line-height: 1.6;
