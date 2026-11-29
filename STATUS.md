@@ -2,11 +2,11 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-Live site: https://askgenieai.github.io/facts-matter/ — confirm HTTP 200 after this session's push. `gh` is authenticated as **askgenieai**.  
-HEAD when last updated: Facts Matter AI widget (2026-11-28 19:31 CST), on top of `248efa2` (CarolCorp narrator MUTE/UNMUTE).  
+Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200** (Pages run `46211684624`). `gh` is authenticated as **askgenieai**.  
+HEAD when last updated: `ec6b834` (Facts Matter AI widget) 2026-11-28 19:31 CST.  
 Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py` (it rewrites the CarolCorp wall and drops later shelves). Assistant tests: `node scripts/test-assistant.mjs`.
 
-Mute on `/carolcorp/` Exhibit Reel narrator: **FIXED locally** (MUTE mutes + shows UNMUTE; UNMUTE plays + shows MUTE). Shared `js/intro.js` also covers UWM / BMG / McCarthy intros. Ship with this session's Pages push.
+Mute on `/carolcorp/` Exhibit Reel narrator: **LIVE** with this Pages push (MUTE mutes + shows UNMUTE; UNMUTE plays + shows MUTE). Shared `js/intro.js` also covers UWM / BMG / McCarthy intros.
 
 ## Front page
 
@@ -14,7 +14,7 @@ Mute on `/carolcorp/` Exhibit Reel narrator: **FIXED locally** (MUTE mutes + sho
 |---|---|---|---|
 | **Live outreach ticker** | **BUILT** (top of `/`) | Detonator clock + next-5 board. Cadence 7h from War Room. Unarmed = **ARMED: STANDBY** (amber), COMPOSING→HOLD→NEXT. Queue = public household names/cities + published agency desks. Sound muted by default. | Fake SENT/DELIVERED while unarmed. Invent emails. Arm Recruiter. |
 | Donate | **LIVE** (buttons) | `/donate/` + homepage `#keep-running` + footer + FYN/fight-back prompts. PayPal forms to `factsmatter.tips@gmail.com`. Thank-you `/donate/thanks/?tier=`. | Invent hosted_button_id. Put donor emails on Pages. Claim 501(c)(3) or that PayPal KYC is done. |
-| Operations | **BUILT / Pages 404** | Local `/ops/` Hunter panel **ENGINE: Crawl4AI**. GitHub Pages `/ops/` is HTTP 404 until the `askgenieai/facts-matter` repo is reachable again. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. Recruiter envelopes HOLD until armed. | Fake sent counts. LinkedIn scrape. Voice drops. SENT ✓ while unarmed. Arm Recruiter. Claim live ops on a 404. |
+| Operations | **OPEN** | `/ops/` Hunter panel **ENGINE: Crawl4AI**. Counters = telemetry. Feeds = seed sim until `data/ops/live.json` has events. Recruiter envelopes HOLD until armed. | Fake sent counts. LinkedIn scrape. Voice drops. SENT ✓ while unarmed. Arm Recruiter. |
 | 1 CarolCorp Enterprise | **OPEN** | 2,127 wall listings, 22 shelves, Find Your Name (35), How to Fight Back | Re-upload county / rewrite `wall.json` |
 | 2 UWM | **OPEN** | `/uwm/` 25 shelves, narrated reel, PDF viewer. **6,788 files / 7.68 GB** in `files/uwm/`. Wall 6,774 listings. | Re-upload. Treat as Coming Soon. |
 | 3 Rocket Mortgage | **LOADING** on home | `/rocket/` stubs + `files/rocket/closing/UWM-second-lien.pdf` | Mix into CarolCorp or UWM |
@@ -25,7 +25,7 @@ Mute on `/carolcorp/` Exhibit Reel narrator: **FIXED locally** (MUTE mutes + sho
 | 8 Investigators | **OPEN** (new) | `/investigators/` — 9 agency panels (FBI IC3, SEC TCR, HUD OIG, CFPB, OCC, Texas AG, Collin DA, Dallas DA, State Bar) | Invent agencies. File Agency 1–9 from this page |
 | 9 Press / LE | **OPEN** | `/press/` reporter packages + contact | |
 | Legal / War Room / Intel / Colony / Challenge / Rights | Command deck on home | Same inner URLs as before | Soften the Guard Dog. Live-send. Auto-publish clerk PDFs |
-| **Facts Matter AI** | **BUILT** (every page) | Floating widget. KB `data/assistant-kb.json` (35 households, Dallas 33 / Denton 2, wall shelves 36/7/4/16/40, statutes, Fight Back, QWR). Engine is on-site keyword match. Optional LLM = Worker URL in `legal-team.json` `api.chat` (blank). | Put API keys in public JS. Legal advice. Rule 408. Brad PII. Unbacked instrument numbers. |
+| **Facts Matter AI** | **LIVE** (every page) | Floating widget. KB `data/assistant-kb.json` (35 households, Dallas 33 / Denton 2, wall shelves 36/7/4/16/40, statutes, Fight Back, QWR). Engine is on-site keyword match. Optional LLM = Worker URL in `legal-team.json` `api.chat` (blank). | Put API keys in public JS. Legal advice. Rule 408. Brad PII. Unbacked instrument numbers. |
 
 ## Evidence on disk
 
@@ -66,7 +66,7 @@ Mute on `/carolcorp/` Exhibit Reel narrator: **FIXED locally** (MUTE mutes + sho
 
 - `gh auth status`: **askgenieai** (user id 297029921), protocol ssh, scopes `gist,read:org,repo,user`. Refreshed 2026-11-28 (device flow).
 - SSH deploy key `~/.ssh/github_askgenieai_ed25519` still greets `Hi askgenieai/facts-matter!`.
-- This session pushes `main` for the AI widget. Confirm Pages HTTP 200 before dropping the live URL as done.
+- Pages deploy `46211684624` succeeded. Live `/`, `/ops/`, `/js/assistant.js`, `/data/assistant-kb.json` return HTTP 200.
 - Do not dump recovery codes, the TOTP secret, or the GitHub password in chat.
 
 ## Keys still needed (not this session)

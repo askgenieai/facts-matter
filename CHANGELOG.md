@@ -52,7 +52,7 @@ Live: https://askgenieai.github.io/facts-matter/
 - Existing Legal Team in-page chat on `/`, `/legal/`, `/challenge/` still loads `legal-team.js`.
 
 ### Pages
-- Push `origin main` this session. Confirm https://askgenieai.github.io/facts-matter/ HTTP 200 and the widget launcher before treating it as live.
+- Live: https://askgenieai.github.io/facts-matter/ — **HTTP 200**. Deploy run `46211684624` green. Widget JS + `data/assistant-kb.json` 200. Playwright on the live homepage: welcome sentence + 4021 Cedar Creek Dr → Vallejo / 202400223442.
 
 ### Do not
 - Put `XAI_API_KEY` / `GROQ_API_KEY` / any secret in public JS.
