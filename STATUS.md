@@ -3,11 +3,12 @@
 Update this file every session. The next session should be able to act from this page alone.
 
 Live site: https://askgenieai.github.io/facts-matter/ — confirm 200 after this Pages push. `gh` is authenticated as **askgenieai**.  
-HEAD when last updated: `b04ed52` dump view + scam walk (2026-11-28 19:45 CST).  
-Rebuild: `npm run build` (HTML only). Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
+HEAD when last updated: watch-panel ship 2026-11-28 19:46 CST (hash after this commit). Prior dump/walk `b04ed52` / `b95306f`.  
+Rebuild: `npm run rebuild`. Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`.
 
 Mute on `/carolcorp/` Exhibit Reel narrator: **LIVE**.  
-Dump view + How the scam works: **local PASS**; Pages TBD this push.
+Dump view + How the scam works: **in carolcorp HTML** (dump.js / walk.js).  
+WE'RE WATCHING: **in HTML** on five target pages + homepage combined feed. Confirm live after Pages.
 
 ## Front page
 
