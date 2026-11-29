@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T20:46:36Z",
-  "last_scan": "2026-11-29T20:46:36Z",
+  "updated": "2026-11-29T22:42:40Z",
+  "last_scan": "2026-11-29T22:42:40Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,91 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 8,
+  "new_findings": 15,
   "items": [
+    {
+      "id": "7a3f5866e3e9ca71",
+      "at": "2026-11-29T22:42:40Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)885,339\u25bc 9,353 [30-yr Fixed Rate](https://www.housingwire.com/\u2026",
+      "url": "https://www.housingwire.com/?s=Cenlar",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "ff04795d2ad1f249",
+      "at": "2026-11-29T22:42:40Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)885,339\u25bc 9,353 [30-yr Fixed Rate](https://www.housingwire.com/\u2026",
+      "url": "https://www.housingwire.com/?s=United+Wholesale+Mortgage",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "9c0c3aa8c0befdfd",
+      "at": "2026-11-29T22:42:20Z",
+      "title": "BBB hit: Private Mortgage Group",
+      "url": "https://www.bbb.org/search?find_country=USA&find_text=Private+Mortgage+Group",
+      "source": "BBB",
+      "query": "Private Mortgage Group",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "f27bf627113e3604",
+      "at": "2026-11-29T22:42:20Z",
+      "title": "BBB hit: CarolCorp",
+      "url": "https://www.bbb.org/search?find_country=USA&find_text=CarolCorp",
+      "source": "BBB",
+      "query": "CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "8a3e32a817d97bcc",
+      "at": "2026-11-29T22:42:20Z",
+      "title": "BBB hit: Rocket Mortgage",
+      "url": "https://www.bbb.org/search?find_country=USA&find_text=Rocket+Mortgage",
+      "source": "BBB",
+      "query": "Rocket Mortgage",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "c2296e7b45d5f808",
+      "at": "2026-11-29T22:42:20Z",
+      "title": "BBB hit: Cenlar",
+      "url": "https://www.bbb.org/search?find_country=USA&find_text=Cenlar",
+      "source": "BBB",
+      "query": "Cenlar",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "620d8831cb8dc7d7",
+      "at": "2026-11-29T22:42:20Z",
+      "title": "BBB hit: United Wholesale Mortgage",
+      "url": "https://www.bbb.org/search?find_country=USA&find_text=United+Wholesale+Mortgage",
+      "source": "BBB",
+      "query": "United Wholesale Mortgage",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
     {
       "id": "8801e91ab4bb5d2b",
       "at": "2026-11-29T20:46:36Z",
@@ -493,6 +576,48 @@
       "id": "8801e91ab4bb5d2b",
       "title": "How Rocket Mortgage is reimagining the journey home with AI. - Sierra AI Agents",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFTXc1UUNMdV9tbmFlR2xyRm9yd2xrZFk1SHRiVjVnYzhfa1Z2NmFrWjNTVFZzTjlucGRIWG9USndJQXlwbGZFYndDUVdORG5SZW5QTUhn?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "620d8831cb8dc7d7",
+      "title": "BBB hit: United Wholesale Mortgage",
+      "url": "https://www.bbb.org/search?find_country=USA&find_text=United+Wholesale+Mortgage",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "c2296e7b45d5f808",
+      "title": "BBB hit: Cenlar",
+      "url": "https://www.bbb.org/search?find_country=USA&find_text=Cenlar",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "8a3e32a817d97bcc",
+      "title": "BBB hit: Rocket Mortgage",
+      "url": "https://www.bbb.org/search?find_country=USA&find_text=Rocket+Mortgage",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "f27bf627113e3604",
+      "title": "BBB hit: CarolCorp",
+      "url": "https://www.bbb.org/search?find_country=USA&find_text=CarolCorp",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "9c0c3aa8c0befdfd",
+      "title": "BBB hit: Private Mortgage Group",
+      "url": "https://www.bbb.org/search?find_country=USA&find_text=Private+Mortgage+Group",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "ff04795d2ad1f249",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)885,339\u25bc 9,353 [30-yr Fixed Rate](https://www.housingwire.com/\u2026",
+      "url": "https://www.housingwire.com/?s=United+Wholesale+Mortgage",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "7a3f5866e3e9ca71",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)885,339\u25bc 9,353 [30-yr Fixed Rate](https://www.housingwire.com/\u2026",
+      "url": "https://www.housingwire.com/?s=Cenlar",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
