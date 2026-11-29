@@ -75,10 +75,6 @@
     a.addEventListener("click", function (e) {
       e.preventDefault();
       if (window.FactsMatterAssistantOpen) window.FactsMatterAssistantOpen();
-      else {
-        var launch = document.querySelector(".fm-assist-launch");
-        if (launch) launch.click();
-      }
     });
   });
 

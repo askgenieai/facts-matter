@@ -4,69 +4,76 @@
 
   var root = document.documentElement.getAttribute("data-root") || "./";
   var Engine = window.FactsMatterAssistantEngine;
-  if (!Engine) return;
-
   var kb = null;
   var engine = null;
   var api = "";
   var history = [];
-  var open = false;
+  var queued = [];
+  var mobile = window.matchMedia && window.matchMedia("(max-width: 700px)").matches;
+  var open = true;
+  try {
+    if (sessionStorage.getItem("fm-assist-open") === "0") open = false;
+    else if (sessionStorage.getItem("fm-assist-open") === "1") open = true;
+    else open = !mobile;
+  } catch (e) {
+    open = !mobile;
+  }
 
   var wrap = document.createElement("div");
-  wrap.className = "fm-assist";
+  wrap.className = "fm-assist" + (open ? " is-open" : "");
   wrap.setAttribute("data-fm-assist", "");
   wrap.innerHTML =
-    '<button class="fm-assist-launch" type="button" aria-expanded="false" aria-controls="fm-assist-panel">' +
-    '<span class="fm-assist-pulse" aria-hidden="true"></span>' +
-    '<span class="fm-assist-avatar" aria-hidden="true">█</span>' +
-    '<span class="fm-assist-launch-copy">' +
-    '<span class="fm-assist-launch-label">Facts Matter AI</span>' +
-    '<span class="fm-assist-launch-sub">Ask about your title</span>' +
-    "</span>" +
-    "</button>" +
-    '<section class="fm-assist-panel" id="fm-assist-panel" hidden>' +
+    '<section class="fm-assist-panel" id="fm-assist-panel" role="dialog" aria-label="Facts Matter AI chat">' +
     '<header class="fm-assist-head">' +
     '<span class="fm-assist-live"><span class="fm-assist-dot" aria-hidden="true"></span> LIVE</span>' +
+    '<button type="button" class="fm-assist-title" aria-expanded="' +
+    (open ? "true" : "false") +
+    '" aria-controls="fm-assist-log">' +
     "<strong>Facts Matter AI</strong>" +
-    '<button class="fm-assist-close" type="button" aria-label="Close chat">×</button>' +
+    '<span class="fm-assist-sub">Ask about your title</span>' +
+    "</button>" +
+    '<button class="fm-assist-toggle" type="button" aria-label="' +
+    (open ? "Minimize chat" : "Open chat") +
+    '">' +
+    (open ? "–" : "+") +
+    "</button>" +
     "</header>" +
-    '<div class="fm-assist-log" role="log" aria-live="polite"></div>' +
+    '<div class="fm-assist-log" id="fm-assist-log" role="log" aria-live="polite"></div>' +
     '<div class="fm-assist-prompts"></div>' +
     '<form class="fm-assist-form">' +
     '<label class="skip" for="fm-assist-q">Your question</label>' +
-    '<input class="fm-assist-input" id="fm-assist-q" name="q" type="text" required autocomplete="off" placeholder="Street, name, instrument, or question">' +
+    '<input class="fm-assist-input" id="fm-assist-q" name="q" type="text" required autocomplete="off" enterkeyhint="send" placeholder="Type a question about your property">' +
     '<button class="btn fm-assist-send" type="submit">Ask</button>' +
     "</form>" +
     '<p class="fm-assist-foot">Not legal advice. Public records only.</p>' +
     "</section>";
   document.body.appendChild(wrap);
 
-  var launch = wrap.querySelector(".fm-assist-launch");
-  var panel = wrap.querySelector(".fm-assist-panel");
-  var closeBtn = wrap.querySelector(".fm-assist-close");
+  var titleBtn = wrap.querySelector(".fm-assist-title");
+  var toggleBtn = wrap.querySelector(".fm-assist-toggle");
   var logEl = wrap.querySelector(".fm-assist-log");
   var form = wrap.querySelector(".fm-assist-form");
   var input = wrap.querySelector(".fm-assist-input");
   var promptsEl = wrap.querySelector(".fm-assist-prompts");
 
-  function addMsg(role, html, typing) {
-    var art = document.createElement("article");
-    art.className = "fm-assist-msg fm-assist-" + role + (typing ? " is-typing" : "");
-    var label = role === "user" ? "You" : (kb && kb.identity) || "Facts Matter AI";
-    art.innerHTML = "<p class='fm-assist-role'>" + Engine.esc(label) + "</p><div class='fm-assist-body'>" + html + "</div>";
-    logEl.appendChild(art);
-    logEl.scrollTop = logEl.scrollHeight;
-    return art;
+  function persist() {
+    try {
+      sessionStorage.setItem("fm-assist-open", open ? "1" : "0");
+    } catch (e) {}
   }
 
   function setOpen(on) {
     open = !!on;
     wrap.classList.toggle("is-open", open);
-    panel.hidden = !open;
-    launch.setAttribute("aria-expanded", open ? "true" : "false");
+    titleBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    toggleBtn.setAttribute("aria-label", open ? "Minimize chat" : "Open chat");
+    toggleBtn.textContent = open ? "–" : "+";
+    persist();
     if (open) {
       setTimeout(function () {
-        input.focus();
+        try {
+          input.focus();
+        } catch (e) {}
       }, 40);
     }
   }
@@ -74,27 +81,43 @@
     setOpen(true);
   };
 
-  function typingHtml() {
-    return '<p class="fm-assist-cursor">composing<span class="fm-assist-blink">_</span></p>';
+  function addMsg(role, html, typing) {
+    var art = document.createElement("article");
+    art.className = "fm-assist-msg fm-assist-" + role + (typing ? " is-typing" : "");
+    var label = role === "user" ? "You" : (kb && kb.identity) || "Facts Matter AI";
+    art.innerHTML = "<p class='fm-assist-role'>" + (Engine ? Engine.esc(label) : label) + "</p><div class='fm-assist-body'>" + html + "</div>";
+    logEl.appendChild(art);
+    logEl.scrollTop = logEl.scrollHeight;
+    return art;
   }
 
-  function finish(text, local, typing) {
-    function paint(html) {
-      if (typing && typing.parentNode) typing.parentNode.removeChild(typing);
-      addMsg("bot", html);
-      history.push({ role: "assistant", content: String(html).replace(/<[^>]+>/g, " ") });
-      if (local.people && local.people[0] && local.people[0].id && window.FactsMatterVisit) {
-        window.FactsMatterVisit(local.people[0].id, local.id === "drafter" ? "complaint" : "assistant");
-      }
+  function localAnswer(text) {
+    if (engine) return engine.answer(text);
+    return {
+      id: "loading",
+      html: "<p>The evidence file is still loading. Ask again in a moment.</p>",
+      people: []
+    };
+  }
+
+  function paintBot(art, html, local) {
+    if (!art || !art.parentNode) art = addMsg("bot", html);
+    else art.querySelector(".fm-assist-body").innerHTML = html;
+    art.classList.remove("is-typing");
+    logEl.scrollTop = logEl.scrollHeight;
+    history.push({ role: "assistant", content: String(html).replace(/<[^>]+>/g, " ") });
+    if (local && local.people && local.people[0] && local.people[0].id && window.FactsMatterVisit) {
+      window.FactsMatterVisit(local.people[0].id, local.id === "drafter" ? "complaint" : "assistant");
     }
-    if (!api) {
-      paint(local.html);
-      return;
-    }
+    return art;
+  }
+
+  function askPickle(text, local, art) {
+    if (!api) return;
     var ctrl = typeof AbortController === "function" ? new AbortController() : null;
     var timer = setTimeout(function () {
       if (ctrl) ctrl.abort();
-    }, 75000);
+    }, 25000);
     var req = {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -111,12 +134,12 @@
         return r.json();
       })
       .then(function (data) {
-        if (data && data.html) paint(data.html);
-        else paint(local.html);
+        if (data && data.html) {
+          history.pop();
+          paintBot(art, data.html, local);
+        }
       })
-      .catch(function () {
-        paint(local.html);
-      })
+      .catch(function () {})
       .then(function () {
         clearTimeout(timer);
       });
@@ -124,37 +147,74 @@
 
   function reply(text) {
     text = String(text || "").trim();
-    if (!text || !engine) return;
-    addMsg("user", "<p>" + Engine.esc(text) + "</p>");
+    if (!text) return;
+    setOpen(true);
+    addMsg("user", "<p>" + (Engine ? Engine.esc(text) : text) + "</p>");
     history.push({ role: "user", content: text });
-    var typing = addMsg("bot", typingHtml(), true);
-    var local = engine.answer(text);
-    var wait = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 480;
-    setTimeout(function () {
-      finish(text, local, typing);
-    }, wait);
+    if (!engine) {
+      queued.push(text);
+      addMsg("bot", "<p>Loading the evidence file…</p>");
+      return;
+    }
+    var local = localAnswer(text);
+    var art = paintBot(null, local.html, local);
+    askPickle(text, local, art);
   }
 
-  launch.addEventListener("click", function () {
+  function toggle() {
     setOpen(!open);
+  }
+  titleBtn.addEventListener("click", function () {
+    if (!open) setOpen(true);
   });
-  closeBtn.addEventListener("click", function () {
-    setOpen(false);
-    launch.focus();
+  toggleBtn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    toggle();
+  });
+  wrap.addEventListener("click", function () {
+    if (!open) setOpen(true);
   });
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && open) {
-      setOpen(false);
-      launch.focus();
-    }
+    if (e.key === "Escape" && open) setOpen(false);
   });
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     var text = (input.value || "").trim();
-    if (!text) return;
+    if (!text) {
+      setOpen(true);
+      input.focus();
+      return;
+    }
     input.value = "";
     reply(text);
   });
+  input.addEventListener("focus", function () {
+    if (!open) setOpen(true);
+  });
+
+  function ready() {
+    if (!engine) return;
+    if (!logEl.querySelector(".fm-assist-msg")) {
+      addMsg("bot", engine.welcome());
+    }
+    (kb.prompts || []).forEach(function (row) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.textContent = row[0];
+      btn.setAttribute("data-ask", row[1] || row[0]);
+      btn.addEventListener("click", function () {
+        reply(btn.getAttribute("data-ask"));
+      });
+      promptsEl.appendChild(btn);
+    });
+    var leftover = queued.slice();
+    queued = [];
+    leftover.forEach(function (q) {
+      var local = localAnswer(q);
+      var art = paintBot(null, local.html, local);
+      askPickle(q, local, art);
+    });
+  }
 
   fetch(root + "data/assistant-kb.json")
     .then(function (r) {
@@ -162,24 +222,14 @@
     })
     .then(function (data) {
       kb = data || {};
-      engine = Engine.createEngine(kb, { root: root });
+      if (Engine) engine = Engine.createEngine(kb, { root: root });
       api = (kb.api && kb.api.chat) || "";
       input.placeholder = kb.placeholder || input.placeholder;
-      addMsg("bot", engine.welcome());
-      (kb.prompts || []).forEach(function (row) {
-        var btn = document.createElement("button");
-        btn.type = "button";
-        btn.textContent = row[0];
-        btn.setAttribute("data-ask", row[1] || row[0]);
-        btn.addEventListener("click", function () {
-          reply(btn.getAttribute("data-ask"));
-        });
-        promptsEl.appendChild(btn);
-      });
+      ready();
     })
     .catch(function () {
       kb = { identity: "Facts Matter AI" };
-      engine = Engine.createEngine(kb, { root: root });
+      if (Engine) engine = Engine.createEngine(kb, { root: root });
       addMsg(
         "bot",
         "<p>I'm the Facts Matter AI. The knowledge file did not load. Ask anyway — I will still refuse legal advice — or reload the page.</p>"

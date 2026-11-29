@@ -20,6 +20,18 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-29 ~16:30 CST
+
+### Facts Matter AI is a real chat window
+- Bottom-right dock on every layout page is a chat window with a visible text box and Ask button. Not a badge. Desktop opens the transcript. Mobile keeps the composer visible; + expands the log.
+- Click / focus / Ask opens the full window. z-index 10050. `pointer-events` stay on so Safari/iOS can type.
+- Keyword engine from `data/assistant-kb.json` answers immediately. Big Pickle at `https://facts-ai.homegenieai.com/chat` upgrades the same bubble when it returns. Timeout 25s. Fallback stays on screen if the Mac/tunnel is down.
+
+### Do not
+- Put API keys in public JS. Hijack `homegenie-voice`. Fake ENGAGED. Auto-pay Quo A2P $19.50. Commit `mirrors.yml`.
+
+---
+
 ## Session: 2026-11-29 ~17:15 CST
 
 ### Evidence / We're Watching tabs on five target pages
