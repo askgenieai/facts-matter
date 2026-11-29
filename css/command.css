@@ -2722,14 +2722,15 @@ html.command-center .site-footer p {
 html.command-center .docs li,
 html.command-center .wall-docs li {
   padding: 0.95rem 0.75rem;
-  border-bottom: 1px solid #1c3a24;
+  border-bottom: 1px solid #c8c4b8;
   border-top: 1px solid transparent;
-  background: rgba(0, 0, 0, 0.12);
+  background: #f4f1ea;
+  color: #121212;
 }
 
 html.command-center .docs li:nth-child(odd),
 html.command-center .wall-docs li:nth-child(odd) {
-  background: rgba(124, 255, 154, 0.035);
+  background: #ebe8df;
 }
 
 html.command-center .chip,
@@ -2836,10 +2837,10 @@ html.command-center #evidence-wall {
 }
 
 html.command-center .homeowner-card {
-  background: var(--paper);
-  color: var(--ink);
-  border: 2px solid #2a5634;
-  box-shadow: inset 0 0 0 1px #142218;
+  background: #f4f1ea;
+  color: #121212;
+  border: 2px solid #2a2a2a;
+  box-shadow: none;
   padding: 1.45rem 1.35rem 1.05rem;
   margin: 0 0 1.7rem;
   scroll-margin-top: 5.5rem;
@@ -2848,13 +2849,13 @@ html.command-center .homeowner-card {
 html.command-center .homeowner-card h2 {
   font-size: 1.72rem;
   line-height: 1.2;
-  color: var(--ink);
+  color: #121212;
 }
 
 html.command-center .homeowner-card .addr {
   font-size: 1.22rem;
   line-height: 1.4;
-  color: var(--ink);
+  color: #121212;
   margin: 0.15rem 0 0.55rem;
 }
 
@@ -2862,38 +2863,38 @@ html.command-center .homeowner-card .fm-count {
   margin: 0 0 0.45rem;
   font-size: 1.08rem;
   font-weight: 700;
-  color: var(--ink);
+  color: #121212;
 }
 
 html.command-center .homeowner-card .fm-plain {
   margin: 0 0 0.85rem;
   font-size: 1.08rem;
   line-height: 1.65;
-  color: var(--ink);
+  color: #121212;
 }
 
 html.command-center .homeowner-card .meta {
-  color: var(--muted);
+  color: #3d3d3d;
   font-size: 0.92rem;
 }
 
 html.command-center .copy-link {
-  background: #080c09;
-  color: var(--ink);
-  border: 1px solid var(--line);
+  background: #f4f1ea;
+  color: #121212;
+  border: 1px solid #2a2a2a;
 }
 
 html.command-center .copy-link:hover,
 html.command-center .copy-link.is-copied {
-  background: var(--green);
-  color: #07090b;
+  background: #121212;
+  color: #f4f1ea;
 }
 
 html.command-center .homeowner-card .docs,
 html.command-center .homeowner-folder .docs {
-  background: #080c09;
-  color: var(--ink);
-  border: 1px solid var(--line);
+  background: #f4f1ea;
+  color: #121212;
+  border: 1px solid #c8c4b8;
 }
 
 html.command-center .homeowner-card .docs li,
@@ -2902,7 +2903,7 @@ html.command-center .homeowner-card .docs .doc-title,
 html.command-center .homeowner-card .docs .doc-title strong {
   font-size: 1.08rem;
   line-height: 1.55;
-  color: var(--ink);
+  color: #121212;
 }
 
 html.command-center .homeowner-card .docs li {
@@ -2911,14 +2912,14 @@ html.command-center .homeowner-card .docs li {
 
 html.command-center .homeowner-card .docs .meta {
   font-size: 0.92rem;
-  color: var(--muted);
+  color: #3d3d3d;
 }
 
 html.command-center .folder-label,
 html.command-center .folder-group h3 {
   font-size: 0.95rem;
   letter-spacing: 0.04em;
-  color: var(--ink);
+  color: #121212;
 }
 
 html.command-center .fm-assist-body p {
@@ -2971,4 +2972,94 @@ html.command-center .fm-ent-people {
   flex-wrap: wrap;
   gap: 0.35rem;
   margin-top: 0.55rem;
+}
+
+/* Contrast — dark text on light reading surfaces. Green stays on dark chrome only. */
+html.command-center .docs,
+html.command-center .wall-docs,
+html.command-center .homeowner-card,
+html.command-center .homeowner-folder,
+html.command-center .flow .box,
+html.command-center .fight-step.teaser,
+html.command-center .donate-prompt,
+html.command-center .specialist,
+html.command-center .chat,
+html.command-center .colony-loop li,
+html.command-center .colony-agent,
+html.command-center .hh-filters button,
+html.command-center .thanks-pick .btn,
+html.command-center .skip:focus {
+  background: #f4f1ea;
+  color: #121212;
+}
+
+html.command-center .docs a,
+html.command-center .docs .doc-title,
+html.command-center .docs .doc-title strong,
+html.command-center .docs strong,
+html.command-center .wall-docs a,
+html.command-center .wall-docs .doc-title,
+html.command-center .wall-docs strong,
+html.command-center .homeowner-card,
+html.command-center .homeowner-card a:not(.btn),
+html.command-center .homeowner-card h2,
+html.command-center .homeowner-card h3,
+html.command-center .homeowner-card p,
+html.command-center .homeowner-card .addr,
+html.command-center .homeowner-card .fm-count,
+html.command-center .homeowner-card .fm-plain,
+html.command-center .homeowner-card .folder-label,
+html.command-center .homeowner-card .folder-group h3,
+html.command-center .flow .box,
+html.command-center .flow .box strong,
+html.command-center .flow .box span,
+html.command-center a.scheme-node,
+html.command-center a.scheme-node strong,
+html.command-center a.scheme-node span,
+html.command-center .donate-prompt,
+html.command-center .donate-prompt-copy,
+html.command-center .specialist,
+html.command-center .specialist strong,
+html.command-center .specialist p,
+html.command-center .chat,
+html.command-center .colony-loop li,
+html.command-center .colony-agent,
+html.command-center .colony-agent strong,
+html.command-center .colony-agent p {
+  color: #121212;
+}
+
+html.command-center .docs .meta,
+html.command-center .wall-docs .meta,
+html.command-center .homeowner-card .meta {
+  color: #3d3d3d;
+}
+
+html.command-center .docs .btn.ghost,
+html.command-center .wall-docs .btn.ghost,
+html.command-center .homeowner-card .btn.ghost,
+html.command-center .homeowner-card .copy-link {
+  background: #f4f1ea;
+  color: #121212;
+  border: 1px solid #121212;
+}
+
+html.command-center .docs .btn.ghost:hover,
+html.command-center .wall-docs .btn.ghost:hover,
+html.command-center .homeowner-card .btn.ghost:hover,
+html.command-center .homeowner-card .copy-link:hover,
+html.command-center .homeowner-card .copy-link.is-copied {
+  background: #121212;
+  color: #f4f1ea;
+}
+
+html.command-center .hh-status[data-status="CONTACTED"],
+html.command-center .hh-status[data-status="DELIVERED"],
+html.command-center .hh-status[data-status="ENGAGED"] {
+  color: #121212;
+}
+
+html.command-center a.scheme-node {
+  background: #f4f1ea;
+  border-color: #2a2a2a;
 }

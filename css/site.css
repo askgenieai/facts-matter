@@ -57,7 +57,8 @@ a:hover { text-decoration: underline; }
 .skip:focus {
   left: 1rem;
   top: 1rem;
-  background: #fff;
+  background: #f4f1ea;
+  color: #121212;
   padding: 0.4rem 0.7rem;
   z-index: 50;
 }
@@ -127,7 +128,8 @@ a:hover { text-decoration: underline; }
   padding: 0.4rem 0.55rem;
   font: inherit;
   font-size: 0.85rem;
-  background: #fff;
+  background: #f4f1ea;
+  color: #121212;
 }
 
 .search-form button,
@@ -151,15 +153,16 @@ a:hover { text-decoration: underline; }
 }
 
 .btn.ghost {
-  background: #fff;
-  color: var(--ink);
+  background: #f4f1ea;
+  color: #121212;
 }
 
 .nav-toggle {
   display: none;
   margin-left: auto;
   border: 1px solid var(--line);
-  background: #fff;
+  background: #f4f1ea;
+  color: #121212;
   padding: 0.35rem 0.6rem;
   font-size: 0.72rem;
   letter-spacing: 0.12em;
@@ -383,14 +386,15 @@ th {
 }
 
 .flow .box {
-  border: 1px solid var(--ink);
-  background: #fff;
+  border: 1px solid #2a2a2a;
+  background: #f4f1ea;
+  color: #121212;
   padding: 0.7rem 0.85rem;
   min-width: 9.5rem;
 }
 
-.flow .box strong { display: block; font-family: var(--serif); font-weight: 400; }
-.flow .box span { display: block; font-size: 0.78rem; color: var(--muted); margin-top: 0.25rem; }
+.flow .box strong { display: block; font-family: var(--serif); font-weight: 400; color: #121212; }
+.flow .box span { display: block; font-size: 0.78rem; color: #3d3d3d; margin-top: 0.25rem; }
 .flow .arrow { color: var(--faint); font-size: 1.2rem; }
 
 .steps { counter-reset: step; list-style: none; padding: 0; }
@@ -519,7 +523,8 @@ main form textarea {
   padding: 0.7rem 0.75rem;
   font: inherit;
   margin-bottom: 1rem;
-  background: #fff;
+  background: #f4f1ea;
+  color: #121212;
 }
 
 textarea { min-height: 150px; resize: vertical; }
@@ -528,7 +533,7 @@ textarea { min-height: 150px; resize: vertical; }
   position: sticky;
   top: 3.4rem;
   z-index: 20;
-  background: rgba(255, 255, 255, 0.97);
+  background: rgba(7, 9, 11, 0.94);
   padding: 0.7rem 0 0.85rem;
   margin: 0 0 1.4rem;
   border-bottom: 1px solid var(--line);
@@ -543,7 +548,7 @@ textarea { min-height: 150px; resize: vertical; }
 
 .chip {
   border: 1px solid var(--line);
-  background: #fff;
+  background: var(--paper);
   color: var(--ink);
   padding: 0.5rem 0.85rem;
   font: inherit;
@@ -662,9 +667,9 @@ textarea { min-height: 150px; resize: vertical; }
 
 .copy-link {
   flex-shrink: 0;
-  border: 1px solid var(--ink);
-  background: #fff;
-  color: var(--ink);
+  border: 1px solid #2a2a2a;
+  background: #f4f1ea;
+  color: #121212;
   padding: 0.35rem 0.65rem;
   font: inherit;
   font-size: 0.68rem;
@@ -676,8 +681,8 @@ textarea { min-height: 150px; resize: vertical; }
 
 .copy-link:hover,
 .copy-link.is-copied {
-  background: var(--ink);
-  color: #fff;
+  background: #121212;
+  color: #f4f1ea;
 }
 
 .homeowner-card .addr {
@@ -692,9 +697,10 @@ textarea { min-height: 150px; resize: vertical; }
 }
 
 .homeowner-card .docs {
-  background: #fff;
+  background: #f4f1ea;
+  color: #121212;
   padding: 0 0.85rem;
-  border: 1px solid var(--line);
+  border: 1px solid #c8c4b8;
   margin: 0 0 0.7rem;
 }
 
@@ -806,7 +812,8 @@ textarea { min-height: 150px; resize: vertical; }
 }
 
 .fight-step.teaser {
-  background: #fff;
+  background: #f4f1ea;
+  color: #121212;
 }
 
 .teaser-soon {
@@ -1381,9 +1388,10 @@ textarea { min-height: 150px; resize: vertical; }
   margin: 0 0 1.4rem;
 }
 .specialist {
-  border: 1px solid var(--line);
+  border: 1px solid #c8c4b8;
   padding: 0.85rem 0.9rem;
-  background: #fff;
+  background: #f4f1ea;
+  color: #121212;
 }
 .specialist strong {
   display: block;
@@ -1391,11 +1399,12 @@ textarea { min-height: 150px; resize: vertical; }
   font-weight: 400;
   margin: 0 0 0.35rem;
 }
-.specialist p { margin: 0; color: var(--muted); font-size: 0.86rem; }
+.specialist p { margin: 0; color: #3d3d3d; font-size: 0.86rem; }
 
 .chat {
-  border: 1px solid var(--line);
-  background: #fff;
+  border: 1px solid #c8c4b8;
+  background: #f4f1ea;
+  color: #121212;
 }
 .chat-bar {
   display: flex;
@@ -1567,9 +1576,10 @@ textarea { min-height: 150px; resize: vertical; }
   counter-reset: loop;
 }
 .colony-loop li {
-  border: 1px solid var(--line);
+  border: 1px solid #c8c4b8;
   padding: 0.85rem 0.9rem;
-  background: #fff;
+  background: #f4f1ea;
+  color: #121212;
   counter-increment: loop;
 }
 .colony-loop li::before {
@@ -1588,9 +1598,10 @@ textarea { min-height: 150px; resize: vertical; }
   margin: 0 0 1.6rem;
 }
 .colony-agent {
-  border: 1px solid var(--line);
+  border: 1px solid #c8c4b8;
   padding: 1rem 1.05rem;
-  background: #fff;
+  background: #f4f1ea;
+  color: #121212;
 }
 .colony-agent strong {
   display: block;
@@ -1599,7 +1610,7 @@ textarea { min-height: 150px; resize: vertical; }
   font-size: 1.25rem;
   margin: 0 0 0.45rem;
 }
-.colony-agent p { margin: 0 0 0.55rem; color: var(--muted); font-size: 0.92rem; }
+.colony-agent p { margin: 0 0 0.55rem; color: #3d3d3d; font-size: 0.92rem; }
 .colony-agent p:last-child { margin: 0; }
 .colony-survive {
   font-size: 0.82rem;
@@ -1652,8 +1663,9 @@ textarea { min-height: 150px; resize: vertical; }
   font-size: 0.78rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  border: 1px solid var(--line);
-  background: #fff;
+  border: 1px solid #2a2a2a;
+  background: #f4f1ea;
+  color: #121212;
   padding: 0.35rem 0.65rem;
   cursor: pointer;
 }
@@ -1672,9 +1684,9 @@ textarea { min-height: 150px; resize: vertical; }
   white-space: nowrap;
 }
 .hh-status[data-status="NOT_REACHED"] { color: var(--faint); border-color: var(--line); }
-.hh-status[data-status="CONTACTED"] { background: #fff6d8; }
-.hh-status[data-status="DELIVERED"] { background: #e8f4ff; }
-.hh-status[data-status="ENGAGED"] { background: #e6f6ea; }
+.hh-status[data-status="CONTACTED"] { background: #fff6d8; color: #121212; }
+.hh-status[data-status="DELIVERED"] { background: #e8f4ff; color: #121212; }
+.hh-status[data-status="ENGAGED"] { background: #e6f6ea; color: #121212; }
 .hh-status[data-status="ACTIVE"] { background: #121212; color: #fff; }
 .hh-table td, .hh-table th { font-size: 0.88rem; }
 .intake-warn {
@@ -2998,8 +3010,9 @@ html:has([data-ops-floor="full"]) .site-footer-legal {
 .donate-prompt {
   margin: 1.4rem 0 0;
   padding: 1.1rem 1.15rem;
-  border: 1px solid var(--ink);
-  background: #fff;
+  border: 1px solid #2a2a2a;
+  background: #f4f1ea;
+  color: #121212;
 }
 
 .thanks-pick[hidden],
@@ -3046,8 +3059,8 @@ html:has([data-ops-floor="full"]) .site-footer-legal {
 }
 
 .thanks-pick .btn {
-  background: #fff;
-  color: var(--ink);
+  background: #f4f1ea;
+  color: #121212;
 }
 
 @media (max-width: 900px) {

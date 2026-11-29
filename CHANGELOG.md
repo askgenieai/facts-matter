@@ -20,6 +20,17 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-29 ~16:45 CST
+
+### Target page order + no green on light
+- Five target pages now follow the numbered stack: identity → Find Your Property (chips/cards) → What You Can Do → WE'RE WATCHING + feed → connected entities → evidence shelves (theater / scam-walk / wall / fight-back) → agent panels.
+- Contrast: homeowner cards, instrument lists, assignment boxes, donate prompts, specialists, colony cards, and leftover white UI are cream (`#f4f1ea`) with `#121212` text. OPEN / Copy link on those surfaces are dark on cream. Green ink stays on dark chrome only (nav, watch, doors, chips on the dark wall bar).
+
+### Do not
+- Invent homeowner–target links. Fake ENGAGED. Auto-pay Quo A2P $19.50. Commit `mirrors.yml`.
+
+---
+
 ## Session: 2026-11-29 ~16:20 CST
 
 ### Target pages — evidence first

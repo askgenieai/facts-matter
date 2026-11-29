@@ -3695,6 +3695,8 @@ add(
   <p class="section-jump"><a href="#find-your-name">Find your property</a> · <a href="#what-you-can-do">What you can do</a> · ${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="#evidence-wall">Evidence wall</a> · <a href="../entities/">Who's involved</a> · <a href="scheme/">Enterprise map</a> · <a href="#fight-back">How to fight back</a></p>
   ${findPropertySectionHtml("../")}
   ${canDoHtml("../", "#fight-back")}
+  ${watchPanelHtml("carolcorp", "../")}
+  ${connectedEntitiesHtml("carolcorp", "../")}
   ${theaterHtml("carolcorp", "carolcorp", "../")}
   ${scamWalkHtml("../")}
   <section id="evidence-wall">
@@ -3704,8 +3706,6 @@ add(
     ${wallHtml("../")}
   </section>
   ${fightBackHtml("../")}
-  ${watchPanelHtml("carolcorp", "../")}
-  ${connectedEntitiesHtml("carolcorp", "../")}
   ${targetAgentsHtml("../")}`,
   "CarolCorp evidence wall, Find Your Name, and How to Fight Back."
 );
@@ -3929,6 +3929,8 @@ add(
     lede: "Search this page by name or address. Matching files show in the evidence wall."
   })}
   ${canDoHtml("../")}
+  ${watchPanelHtml("uwm", "../")}
+  ${connectedEntitiesHtml("uwm", "../")}
   ${theaterHtml("uwm", "uwm", "../")}
   ${uwmJump(uwmWall.groups || [])}
   ${doorGrid(UWM_EVIDENCE_DOORS, "")}
@@ -3937,8 +3939,6 @@ add(
     <p class="lede-inline">Each shelf is a folder from the Dallas evidence tree. Open a door or filter the wall. Open a file to read it on this page.</p>
     ${uwmWallHtml("../")}
   </section>
-  ${watchPanelHtml("uwm", "../")}
-  ${connectedEntitiesHtml("uwm", "../")}
   ${targetAgentsHtml("../")}`,
   "United Wholesale Mortgage evidence hub."
 );
@@ -3954,13 +3954,11 @@ for (const g of uwmWall.groups || []) {
       wallSearch: true,
       lede: "Search this page by name or address. Matching files show in the evidence below."
     })}
-    ${canDoHtml("../../")}${top ? `\n    ${top}` : ""}`
+    ${canDoHtml("../../")}
+    ${watchPanelHtml(introId, "../../")}
+    ${connectedEntitiesHtml(introId, "../../")}${top ? `\n    ${top}` : ""}`
     : `${pageHeader("UWM", g.title, g.lede || "")}${top ? `\n    ${top}` : ""}`;
-  const agents = introId
-    ? `\n    ${watchPanelHtml(introId, "../../")}
-    ${connectedEntitiesHtml(introId, "../../")}
-    ${targetAgentsHtml("../../")}`
-    : "";
+  const agents = introId ? `\n    ${targetAgentsHtml("../../")}` : "";
   add(
     `uwm/${g.id}/index.html`,
     "../../",
@@ -4008,12 +4006,12 @@ add(
     lede: "Search this page by name or address. Matching files show in the evidence below."
   })}
   ${canDoHtml("../")}
+  ${watchPanelHtml("rocket", "../")}
+  ${connectedEntitiesHtml("rocket", "../")}
   <section id="evidence-wall">
   ${doorGrid(ROCKET_DOORS, "")}
   ${placeholderFolder("../", "rocket/", "Files in this door")}
   </section>
-  ${watchPanelHtml("rocket", "../")}
-  ${connectedEntitiesHtml("rocket", "../")}
   ${targetAgentsHtml("../")}`,
   "Rocket Mortgage evidence hub."
 );
