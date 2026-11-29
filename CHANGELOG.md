@@ -34,7 +34,7 @@ Live: https://askgenieai.github.io/facts-matter/
 - Rebuild keeps dump view + How the scam works on `/carolcorp/` (dump.js / walk.js present). Playwright watch panels PASS; dump-stage and scam-walk still in carolcorp HTML.
 
 ### Pages
-- Push this commit to `main`. Confirm https://askgenieai.github.io/facts-matter/carolcorp/ HTTP 200, watch panel first, `/js/watch.js` 200.
+- Live: https://askgenieai.github.io/facts-matter/ — **HTTP 200**. Deploy run `46212868855` green. HEAD `6a41005`. `/js/watch.js` and `/data/watch.json` 200. Playwright on live `/carolcorp/`, `/uwm/`, `/`: USSERY panel, feed timestamps tick, UWMC $1.18 FROM PEAK, five homepage chips.
 
 ### Do not
 - Fake SENT / DELIVERED. Recruiter stays unarmed.
