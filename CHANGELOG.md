@@ -32,8 +32,9 @@ Live: https://askgenieai.github.io/facts-matter/
 - Find Your Name box on `/` posts to `carolcorp/?q=#find-your-name`. Footer: operator, JobGenie AI, public records, not legal advice, `factsmatter.tips@gmail.com`, Donate. No social accounts.
 
 ### Pages
-- Feature HEAD `299715a`. Deploy run `46216501586` **green** (~1m8s). Live `https://askgenieai.github.io/facts-matter/`.
-- Follow-up: fix broken `data-ticker-meta"` attribute so UP NEXT city/channel binds. Live Playwright after Pages ships this SHA.
+- Feature HEAD `299715a`. Deploy run `46216501586` **green** (~1m8s).
+- Follow-up HEAD `d8ab141`. Deploy run `46217028965` **green** (~1m4s). Live `https://askgenieai.github.io/facts-matter/`.
+- Live Playwright PASS: eleven sections, STANDBY mailbox, Recruiter HOLD, UWMC 91.8%, HOME round-trip, FYN Vallejo → `carolcorp/?q=Vallejo#find-your-name`.
 
 ### Do not
 - Fake SENT/DELIVERED while unarmed. Recruiter composing-as-send. Print 81.16% or 29,492 UWM pages.
