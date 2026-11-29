@@ -1,6 +1,6 @@
 {
-  "title": "OPERATION TIMELINE — ESCALATION SCHEDULE",
-  "kicker": "ESCALATION",
+  "title": "What Happened",
+  "kicker": "Timeline",
   "subtitle": "Each week the pressure increases. Each week the audience grows.",
   "week_start": "2026-11-28T06:00:00Z",
   "week_ms": 604800000,
@@ -11,7 +11,7 @@
     {
       "id": "week-1",
       "week": 1,
-      "label": "WEEK 1: HOMEOWNERS (35 FAMILIES)",
+      "label": "Week 1: Homeowners (35 families)",
       "blurb": "Direct contact with every affected homeowner. Email, text, voice call. Personalized messages with links to their specific instruments. Fight Back Kits delivered.",
       "current": "35 households identified on the recorded PMG LLC → PMG Fund 1 assignments. Fight Back kits live. Recruiter ARMED and SENDING. 515 Quo texts sent. HOMEOWNERS CONTACTED 31 / 35. NOT REACHED 4. TEXT (Quo) active. EMAIL (SendGrid not wired) and VOICE (Twilio not wired) pending.",
       "targets": [
@@ -31,7 +31,7 @@
     {
       "id": "week-2",
       "week": 2,
-      "label": "WEEK 2: FEDERAL AGENCIES",
+      "label": "Week 2: Federal agencies",
       "blurb": "Pre-built criminal referral packages delivered to FBI, SEC, IRS Criminal Investigation, OCC, CFPB, FinCEN. Each package contains the statutes violated, the evidence, and the exhibit references. One click to download.",
       "current": "Packets live on Investigators. Delivery queued. Agency 1–9 prepared, not filed.",
       "targets": [
@@ -51,7 +51,7 @@
     {
       "id": "week-3",
       "week": 3,
-      "label": "WEEK 3: STATE AGENCIES",
+      "label": "Week 3: State agencies",
       "blurb": "Referral packages delivered to Texas Attorney General Consumer Protection, Texas State Bar Chief Disciplinary Counsel, Texas Department of Savings and Mortgage Lending, County District Attorneys across 5 counties.",
       "current": "Texas AG, State Bar, Dallas DA, and Collin DA desks are on Investigators. Denton / Tarrant / Rockwall DA and Texas SML are named desks. Nothing filed.",
       "targets": [
@@ -73,7 +73,7 @@
     {
       "id": "week-4",
       "week": 4,
-      "label": "WEEK 4: MEDIA",
+      "label": "Week 4: Media",
       "blurb": "Story packages delivered to investigative reporters, legal news outlets, housing advocacy organizations. Full narrative arc with source documents, timeline, and enterprise map.",
       "current": "Press door holds reporter packages. Pitches queued. No send.",
       "targets": [
@@ -94,7 +94,7 @@
     {
       "id": "week-5",
       "week": 5,
-      "label": "WEEK 5: INDUSTRY",
+      "label": "Week 5: Industry",
       "blurb": "Outreach to title companies, real estate attorneys, competing mortgage companies, investor groups, and housing advocacy organizations in DFW. Evidence that every CarolCorp title is defective reaches the people who do business with them.",
       "current": "Target list staged. Industry outreach queued. War Room ACTIVE. Homeowner TEXT channel live.",
       "targets": [
@@ -111,7 +111,7 @@
     {
       "id": "week-6",
       "week": 6,
-      "label": "WEEK 6: INVESTORS & TRUSTEES",
+      "label": "Week 6: Investors and trustees",
       "blurb": "PSA waterfall — notices sent to certificate holders, rating agencies, underwriters, and trustees of every securitized trust holding affected loans. Bond-level exposure documentation.",
       "current": "GSMBS 2021-PJ8 shelf is on the UWM wall. Notices queued. Nothing sent.",
       "targets": [
@@ -130,7 +130,7 @@
     {
       "id": "week-7",
       "week": 7,
-      "label": "WEEK 7+: ACCELERATION",
+      "label": "Week 7+: Acceleration",
       "blurb": "Frequency increases. All channels run simultaneously. New evidence added automatically. New victims found and contacted. Media follow-ups. Agency follow-ups. The operation does not stop. The operation does not slow down. The operation grows.",
       "current": "Pending the week-7 clock. Hunter, Recruiter, Builder, Guard Dog, Legal, and Intelligence stay on the public record.",
       "targets": [

@@ -20,6 +20,20 @@ Live: https://askgenieai.github.io/facts-matter/
 
 ---
 
+## Session: 2026-11-29 ~15:20 CST
+
+### Readability (all pages) + on-site AI
+- Body copy is 17px / 1.65 line-height site-wide. Paragraphs have spacing. Evidence shelf rows have padding, borders, and a light zebra. Monitoring tree rows alternate background so the eye can track across.
+- Section titles are plain English: **What Happened** (was OPERATION TIMELINE), **How the AI works**, **What keeps this running**, **Carol L. Ussery** (dropped LIVE MONITORING), **Week 1: Homeowners (35 families)**. Kickers stay small labels.
+- Entity name chips are larger `<a class="chip">` links (cmd-click opens the entity; click still filters the wall). People names on `/entities/` are chips to Players. Scheme-map nodes stack name then status.
+- Facts Matter AI stays the on-site widget (`js/assistant.js` + `data/assistant-kb.json`) on every layout page, fixed bottom-right. Prompt **What is a correction instrument?** plus a dedicated engine answer (later county filing, 40 faces, not a cure, Find Your Name / corrections / Fight Back links).
+- Big Pickle is not a website chatbot widget (bigpickle.ai → Prizm). Elfsight free dies at 50 messages / 200 views and needs a new account plus off-site KB. Did not create either account. Colony spend this job **$0**.
+
+### Do not
+- Put API keys in public JS. Sign up for Elfsight or Big Pickle. Fake ENGAGED. Auto-pay Quo A2P $19.50. Commit `mirrors.yml`.
+
+---
+
 ## Session: 2026-11-29 ~15:05 CST
 
 ### Homepage reorder for homeowners

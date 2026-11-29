@@ -7,6 +7,7 @@
   "api_note": "Leave legal-team.json api.chat blank for the on-site engine. Never put XAI_API_KEY, GROQ_API_KEY, or any secret in public JS. Optional SpaceXAI path is a server-side Worker at api.x.ai with grok-4.7.",
   "prompts": [
     ["What happened to my property?", "What happened to my property?"],
+    ["What is a correction instrument?", "What is a correction instrument?"],
     ["Who is CarolCorp?", "Who is CarolCorp?"],
     ["What should I do?", "What should I do?"],
     ["What is triple-stacking?", "What is triple-stacking?"]

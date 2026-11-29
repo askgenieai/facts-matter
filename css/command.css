@@ -25,6 +25,8 @@ html.command-center {
 html.command-center body {
   background: var(--bg);
   color: var(--ink);
+  font-size: 17px;
+  line-height: 1.65;
 }
 
 html.command-center::before {
@@ -800,14 +802,14 @@ html.pdfv-lock.command-center::after {
   align-items: center;
   gap: 0.55rem;
   margin: 0;
-  padding: 0.55rem 0.85rem 0.55rem 0.7rem;
-  border: 1px solid var(--line);
+  padding: 0.8rem 1.1rem 0.8rem 0.9rem;
+  border: 1px solid var(--green);
   background: #050807;
   color: var(--green);
   font: inherit;
-  font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 0.92rem;
+  letter-spacing: 0.06em;
+  text-transform: none;
   cursor: pointer;
   box-shadow: 0 0 0 1px #000, 0 12px 40px rgba(0, 0, 0, 0.45);
 }
@@ -834,14 +836,16 @@ html.pdfv-lock.command-center::after {
   display: none;
 }
 .fm-assist-panel {
-  width: min(26.5rem, calc(100vw - 1.6rem));
-  max-height: min(36rem, calc(100vh - 2.2rem));
+  width: min(28rem, calc(100vw - 1.6rem));
+  max-height: min(38rem, calc(100vh - 2.2rem));
   display: flex;
   flex-direction: column;
   background: #050807;
   border: 1px solid var(--line);
   color: var(--ink);
   box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  font-size: 16px;
+  line-height: 1.6;
 }
 .fm-assist-panel[hidden] { display: none; }
 .fm-assist-head {
@@ -1014,10 +1018,10 @@ html.pdfv-lock .fm-assist { display: none; }
   margin: 0;
   font-family: var(--mono);
   font-size: clamp(1.15rem, 3.4vw, 2.05rem);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
   color: #fff;
-  line-height: 1.15;
+  line-height: 1.25;
 }
 .fm-watch-sub {
   margin: 0.35rem 0 0.85rem;
@@ -1044,9 +1048,16 @@ html.pdfv-lock .fm-assist { display: none; }
   grid-template-columns: 1.35rem 0.7rem minmax(0, 1fr) auto;
   gap: 0.35rem 0.45rem;
   align-items: baseline;
-  margin: 0.12rem 0;
-  font-size: clamp(0.72rem, 1.7vw, 0.86rem);
-  padding: 0.12rem 0.2rem;
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  padding: 0.42rem 0.55rem;
+}
+.fm-watch-row:nth-child(odd) {
+  background: rgba(124, 255, 154, 0.045);
+}
+.fm-watch-row:nth-child(even) {
+  background: rgba(0, 0, 0, 0.22);
 }
 .fm-watch-branch {
   color: #5a2a2a;
@@ -1129,9 +1140,10 @@ html.pdfv-lock .fm-assist { display: none; }
   border-top: 1px solid #3a1515;
   border-bottom: 1px solid #3a1515;
   color: #ffd0d0;
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+  text-transform: none;
 }
 .fm-watch-feed-label {
   margin: 0.7rem 0 0.3rem;
@@ -1180,10 +1192,13 @@ html.pdfv-lock .fm-assist { display: none; }
   border: 1px solid #5a2a2a;
   color: #ffd0d0;
   text-decoration: none;
-  padding: 0.22rem 0.5rem;
-  font-size: 0.68rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  padding: 0.45rem 0.75rem;
+  font-size: 0.88rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  display: inline-flex;
+  align-items: center;
+  line-height: 1.3;
 }
 .fm-watch-chip:hover { border-color: var(--alert); color: #fff; }
 .fm-watch-note {
@@ -1221,10 +1236,21 @@ html.pdfv-lock .fm-assist { display: none; }
     text-align: left;
     white-space: normal;
   }
-  .fm-assist { right: 0.7rem; bottom: 0.7rem; }
-  .fm-assist-launch-label { display: none; }
+  .fm-assist { right: 0.45rem; bottom: 0.45rem; left: auto; }
+  .fm-assist-launch {
+    padding: 0.5rem 0.55rem 0.5rem 0.5rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.02em;
+    gap: 0.28rem;
+    max-width: min(18rem, calc(100vw - 0.9rem));
+  }
+  .fm-assist-launch-label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
   .fm-assist-panel {
-    width: calc(100vw - 1.2rem);
+    width: calc(100vw - 1.1rem);
     max-height: calc(100vh - 1.4rem);
   }
 }
@@ -1306,15 +1332,21 @@ html.pdfv-lock .fm-assist { display: none; }
   display: grid;
   grid-template-columns: minmax(8rem, 0.9fr) minmax(0, 1.6fr) auto auto;
   gap: 0.45rem 0.8rem;
-  padding: 0.38rem 0;
+  padding: 0.55rem 0.35rem;
   border-bottom: 1px solid #1c2a1c;
-  font-size: 0.78rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
   align-items: baseline;
+}
+.fm-cast-list li:nth-child(odd) {
+  background: rgba(124, 255, 154, 0.04);
 }
 .fm-cast-list a {
   color: var(--green);
-  text-decoration: none;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
   font-weight: 700;
+  font-size: 1.02rem;
 }
 .fm-cast-list a:hover { text-decoration: underline; color: #fff; }
 .fm-cast-role { color: var(--muted); }
@@ -1352,8 +1384,8 @@ html.pdfv-lock .fm-assist { display: none; }
 .fm-ent-card[data-status="ACTIVE"] .fm-ent-st { color: var(--green); }
 .fm-ent-card h2 {
   margin: 0 0 0.4rem;
-  font-size: 1.02rem;
-  letter-spacing: 0.04em;
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
 }
 .fm-ent-card h2 a { color: #fff; text-decoration: none; }
 .fm-ent-card h2 a:hover { color: var(--alert); }
@@ -1476,10 +1508,10 @@ a.fm-ent-link {
   margin: 0;
   font-family: var(--mono);
   font-size: clamp(1.05rem, 3.2vw, 1.85rem);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
   color: #fff;
-  line-height: 1.15;
+  line-height: 1.25;
 }
 .fm-esc-sub {
   margin: 0.35rem 0 0.85rem;
@@ -1571,9 +1603,10 @@ a.fm-ent-link {
 .fm-esc-week.is-pending .fm-esc-mark { color: var(--hold); }
 .fm-esc-label {
   color: #fff;
-  font-size: 0.78rem;
-  letter-spacing: 0.04em;
-  line-height: 1.25;
+  font-size: 0.92rem;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+  text-transform: none;
 }
 .fm-esc-state {
   font-size: 0.62rem;
@@ -1586,8 +1619,8 @@ a.fm-ent-link {
 .fm-esc-blurb {
   margin: 0.55rem 0 0.45rem;
   color: var(--muted);
-  font-size: 0.74rem;
-  line-height: 1.45;
+  font-size: 0.88rem;
+  line-height: 1.65;
 }
 .fm-esc-progress { margin: 0.35rem 0 0; }
 .fm-esc-bar {
@@ -1710,16 +1743,16 @@ a.fm-ent-link {
   margin: 0;
   font-family: var(--mono);
   font-size: clamp(1.05rem, 3.2vw, 1.85rem);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
   color: #fff;
-  line-height: 1.15;
+  line-height: 1.25;
 }
 .fm-surv-lede {
   margin: 0.45rem 0 0.95rem;
   color: var(--muted);
-  font-size: 0.8rem;
-  line-height: 1.5;
+  font-size: 1rem;
+  line-height: 1.65;
   max-width: 70rem;
 }
 .fm-surv-agents {
@@ -1837,17 +1870,17 @@ html.is-drive-hot .fm-surv-dot.is-pulse {
   margin: 0;
   font-family: var(--mono);
   font-size: clamp(1.05rem, 3.2vw, 1.85rem);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
   color: #fff;
-  line-height: 1.15;
+  line-height: 1.25;
 }
 .fm-inc-lede,
 .fm-inc-understand {
-  margin: 0.45rem 0 0.7rem;
+  margin: 0.45rem 0 0.9rem;
   color: var(--muted);
-  font-size: 0.8rem;
-  line-height: 1.5;
+  font-size: 1rem;
+  line-height: 1.65;
   max-width: 70rem;
 }
 .fm-inc-understand { color: #ffd0d0; }
@@ -2335,9 +2368,9 @@ html.is-home .detonator {
 
 .fm-doors > h2 {
   margin: 0 0 0.9rem;
-  font-size: 1.15rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 1.2rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
   color: var(--green);
 }
 
@@ -2398,12 +2431,12 @@ html.is-home .door-main {
 
 .door-chain li {
   margin: 0;
-  padding: 0.28rem 0 0.28rem 1rem;
+  padding: 0.45rem 0 0.45rem 1.1rem;
   position: relative;
   border-bottom: 1px dotted #3a1515;
   font-family: var(--mono);
-  font-size: 0.78rem;
-  line-height: 1.4;
+  font-size: 0.95rem;
+  line-height: 1.5;
 }
 
 .door-chain li:last-child {
@@ -2432,8 +2465,11 @@ html.is-home .door-main {
 .door-chain-name {
   color: var(--green);
   font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  font-size: 1.02rem;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 
 .door-chain-dash {
@@ -2479,8 +2515,8 @@ html.command-center .door .door-chain-kicker {
 .fm-fyn-home h2 {
   margin: 0 0 0.85rem;
   font-size: 1.2rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-transform: none;
   color: var(--green);
 }
 
@@ -2574,17 +2610,17 @@ html.command-center .door .door-chain-kicker {
 .fm-happened h2,
 .fm-can-do h2 {
   margin: 0 0 0.75rem;
-  font-size: 1.15rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 1.2rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
   color: var(--green);
 }
 
 .fm-happened p {
-  margin: 0;
+  margin: 0 0 0.85rem;
   max-width: 46rem;
-  font-size: 1.02rem;
-  line-height: 1.55;
+  font-size: 1.05rem;
+  line-height: 1.65;
   color: var(--ink);
 }
 
@@ -2650,4 +2686,97 @@ html.command-center .ops-send-hold {
   .fm-happened p {
     overflow-wrap: break-word;
   }
+}
+
+/* Readability — body copy, shelves, chips, chatbot */
+html.command-center .lede,
+html.command-center .lede-inline,
+html.command-center .panel > p,
+html.command-center .fight-step p,
+html.command-center .homeowner-card p,
+html.command-center .inv-panel p,
+html.command-center .fm-front-badge p,
+html.command-center .disclaimer p,
+html.command-center .site-footer p {
+  line-height: 1.65;
+  margin-bottom: 0.9rem;
+}
+
+html.command-center .docs li,
+html.command-center .wall-docs li {
+  padding: 0.95rem 0.75rem;
+  border-bottom: 1px solid #1c3a24;
+  border-top: 1px solid transparent;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+html.command-center .docs li:nth-child(odd),
+html.command-center .wall-docs li:nth-child(odd) {
+  background: rgba(124, 255, 154, 0.035);
+}
+
+html.command-center .chip,
+html.command-center a.chip {
+  font-size: 0.88rem;
+  padding: 0.5rem 0.85rem;
+  letter-spacing: 0.03em;
+  text-transform: none;
+  text-decoration: none;
+}
+
+html.command-center .entity-filters .chip {
+  font-size: 0.92rem;
+  padding: 0.55rem 0.9rem;
+}
+
+html.command-center .fm-assist-body p {
+  margin: 0 0 0.75rem;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+html.command-center .fm-assist-input {
+  font-size: 1rem;
+  padding: 0.7rem 0.75rem;
+}
+
+html.command-center .fm-assist-prompts button {
+  font-size: 0.82rem;
+  padding: 0.4rem 0.65rem;
+  line-height: 1.35;
+}
+
+html.command-center .flow .box,
+html.command-center a.scheme-node {
+  padding: 0.85rem 1.7rem 0.85rem 1rem;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+html.command-center .flow .box strong,
+html.command-center a.scheme-node strong {
+  display: block;
+  font-size: 1.08rem;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+html.command-center a.scheme-node span {
+  display: block;
+  margin-top: 0.22rem;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+html.command-center .fm-person-chip {
+  margin: 0.15rem 0.2rem 0.15rem 0;
+  font-size: 0.88rem;
+}
+
+html.command-center .fm-ent-people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.55rem;
 }

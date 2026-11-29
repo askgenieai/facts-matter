@@ -374,7 +374,7 @@ const WALL_CHIPS = {
   "county-denton": "Denton index"
 };
 
-function entityChipsHtml(wallKey) {
+function entityChipsHtml(wallKey, root) {
   const chips = (entitiesSpec.entities || [])
     .filter((e) => e.chip && e.counts && e.counts[wallKey] > 0)
     .sort((a, b) => b.counts[wallKey] - a.counts[wallKey]);
@@ -384,7 +384,7 @@ function entityChipsHtml(wallKey) {
     .map((e) => {
       const needles = (e.aliases || []).map((a) => String(a).toLowerCase()).join("|");
       const groups = (e[groupKey] || []).join("|");
-      return `<button type="button" class="chip" data-entity="${esc(e.id)}" data-needles="${esc(needles)}" data-groups="${esc(groups)}">${esc(e.chip)} <span class="n">${e.counts[wallKey]}</span></button>`;
+      return `<a class="chip" href="${esc(entityHref(e, root))}" data-entity="${esc(e.id)}" data-needles="${esc(needles)}" data-groups="${esc(groups)}">${esc(e.chip)} <span class="n">${e.counts[wallKey]}</span></a>`;
     })
     .join("");
   return `<div class="wall-filters entity-filters" role="toolbar" aria-label="Filter by entity">
@@ -424,7 +424,7 @@ function wallHtml(root) {
         )
         .join("")}
     </div>
-    ${entityChipsHtml("carolcorp")}
+    ${entityChipsHtml("carolcorp", root)}
     <form class="wall-search" role="search" onsubmit="return false">
       <input type="search" id="wall-q" placeholder="Filter by instrument, name, or legal" aria-label="Filter this wall">
     </form>
@@ -520,7 +520,7 @@ function uwmWallHtml(root) {
         )
         .join("")}
     </div>
-    ${entityChipsHtml("uwm")}
+    ${entityChipsHtml("uwm", root)}
     <form class="wall-search" role="search" onsubmit="return false">
       <input type="search" id="wall-q" placeholder="Filter by filename or folder" aria-label="Filter this wall">
     </form>
@@ -778,7 +778,7 @@ function doorChainHtml(rows, title) {
     })
     .join("");
   return `<div class="door-chain-wrap">
-      <p class="door-chain-kicker">NAMED CHAIN — ${rows.length} NAMES</p>
+      <p class="door-chain-kicker">Named chain — ${rows.length} names</p>
       <ul class="door-chain" aria-label="${esc(title)} named chain">${items}</ul>
     </div>`;
 }
@@ -1029,7 +1029,7 @@ function schemeSvg(root) {
     })
     .join("");
   return `<div class="scheme scheme-map" id="enterprise-map" role="navigation" aria-label="Enterprise map">
-    <p class="scheme-kicker">ENTERPRISE MAP — EVERY NODE OPENS THAT ENTITY'S DOCUMENTS</p>
+    <p class="scheme-kicker">Enterprise map — every name opens that company's documents</p>
     <div class="flow">
       <a class="box scheme-node" href="${esc(root)}carolcorp/?entity=pmg-llc#evidence-wall"><strong>CarolCorp / PMG LLC</strong><span>Originating entity. Carol L. Ussery signs.</span></a>
       <div class="arrow" aria-hidden="true">→</div>
@@ -1358,7 +1358,7 @@ function warRoomHtml(root) {
         <span class="kicker">Countdown to next send</span>
         <strong data-countdown>00:00:00</strong>
         <p class="war-status" data-war-status>${esc(warStatus)}</p>
-        <p class="war-pace" data-pace>${esc(warState.pace_label || "One notice every 6–8 hours")}</p>
+        <p class="war-pace" data-pace>${esc(armedPaceLabel())}</p>
         <p data-next-send></p>
       </div>
       <div class="war-clock-face">
@@ -1385,7 +1385,7 @@ function warRoomTeaser(root) {
       <div class="war-clock-face">
         <span class="kicker">Next notice</span>
         <strong data-countdown>00:00:00</strong>
-        <p class="war-pace" data-pace>${esc(warState.pace_label || "")}</p>
+        <p class="war-pace" data-pace>${esc(armedPaceLabel())}</p>
       </div>
     </div>
     <p><a class="btn" href="${esc(root)}war-room/">Open the War Room</a></p>
@@ -1594,6 +1594,13 @@ function tickerTargets() {
   return queue;
 }
 
+function armedPaceLabel() {
+  const rec = colonyPublic.recruiter || {};
+  const sms = Number(rec.sms_sent || 0);
+  if (rec.send_armed && sms > 0) return "War Room ACTIVE — TEXT (Quo) sending";
+  return warState.pace_label || warState.status || "One notice every 6–8 hours";
+}
+
 function tickerPayload() {
   const rec = colonyPublic.recruiter || {};
   const hh = colonyPublic.households || {};
@@ -1608,7 +1615,7 @@ function tickerPayload() {
     status: rec.send_armed ? (sms > 0 ? "ARMED and SENDING" : "ARMED") : "NOT ARMED",
     cadence_hours: warState.cadence_hours || 7,
     next_send: warState.next_send || "",
-    pace_label: warState.pace_label || warState.status || "One notice every 6–8 hours",
+    pace_label: armedPaceLabel(),
     smtp_ready: !!(warState.smtp_ready || rec.smtp_ready),
     sms_sent: sms,
     household_sent: contacted,
@@ -1961,8 +1968,8 @@ function opsFloorHtml(root) {
           <span class="ops-live-status" data-ops-war-status>${esc((colonyPublic.war_room && colonyPublic.war_room.status) || warState.status || (rec.send_armed ? "ACTIVE" : "STANDBY"))}</span>
         </div>
         ${warStage}
-        <p class="ops-live-tier" data-ops-tier>WEEK 1: HOMEOWNERS</p>
-        <p class="ops-live-pace" data-ops-pace>${esc(warState.pace_label || "One notice every 6–8 hours")}</p>
+        <p class="ops-live-tier" data-ops-tier>Week 1: Homeowners</p>
+        <p class="ops-live-pace" data-ops-pace>${esc(armedPaceLabel())}</p>
         <p class="ops-live-quiet">Next five in queue</p>
         <ol class="ops-live-queue" data-ops-queue><li>Loading queue…</li></ol>
         <div class="ops-ticker" aria-hidden="true"><div class="ops-ticker-track" data-ops-ticker></div></div>
@@ -2737,8 +2744,8 @@ function watchPanelHtml(id, root) {
   const combined = id === "all";
   const t = combined ? watchSpec.home || {} : (watchSpec.targets || {})[id];
   if (!t) return "";
-  const title = combined ? "ALL FIVE OPERATIONS RUNNING" : t.title || "LIVE MONITORING";
-  const kicker = combined ? "COMBINED AGENT FEED" : watchSpec.kicker || "WE'RE WATCHING";
+  const title = combined ? "All five companies" : t.title || "What we're watching";
+  const kicker = combined ? "Live updates" : watchSpec.kicker || "What we're watching";
   const sub = combined
     ? "CarolCorp · UWM · Rocket Mortgage · Black Mann & Graham LLP · McCarthy Holthus LLP"
     : t.subtitle || "";
@@ -2789,13 +2796,13 @@ function watchPanelHtml(id, root) {
       <p class="fm-watch-kicker">${esc(kicker)}</p>
       <h2 class="fm-watch-title">${esc(title)}</h2>
       <p class="fm-watch-sub">${esc(sub)}</p>
-      <p class="fm-watch-target">MONITORING TARGET: <strong>${esc(name)}</strong></p>
+      <p class="fm-watch-target">Watching: <strong>${esc(name)}</strong></p>
       ${chips}
       ${tree}
       ${stock}
       ${status}
-      <p class="fm-watch-totals">TOTAL SOURCES: <span data-watch-total>${esc(String(total))}</span> | LAST FULL SCAN: <span data-watch-last>Hunt pass</span> | CHANGES THIS WEEK: <span data-watch-changes>${esc(String(changes))}</span></p>
-      <p class="fm-watch-feed-label">LIVE FEED</p>
+      <p class="fm-watch-totals">Total sources: <span data-watch-total>${esc(String(total))}</span> | Last full scan: <span data-watch-last>Hunt pass</span> | Changes this week: <span data-watch-changes>${esc(String(changes))}</span></p>
+      <p class="fm-watch-feed-label">Latest updates</p>
       <ol class="fm-watch-feed" data-watch-feed aria-live="polite">${watchFeedHtml(feedLines)}</ol>
       <p class="fm-watch-note">${esc(watchSpec.disclaimer || "Hunter watch of public-record sources. Not legal advice.")}</p>
     </div>
@@ -2820,8 +2827,8 @@ function connectedEntitiesHtml(targetId, root) {
     })
     .join("");
   return `<section class="fm-cast-panel" data-cast-panel="${esc(targetId)}" aria-label="Connected entities">
-    <p class="fm-cast-kicker">CONNECTED ENTITIES</p>
-    <h2>THE WEB AROUND THIS TARGET</h2>
+    <p class="fm-cast-kicker">Who's connected</p>
+    <h2>People and companies in this chain</h2>
     <ul class="fm-cast-list">${rows}</ul>
     <p class="fm-cast-more"><a href="${esc(root)}entities/">Full cast — ${(entitiesSpec.entities || []).length} entities</a></p>
   </section>`;
@@ -2850,7 +2857,9 @@ function entitiesPageHtml(root) {
         .filter((e) => e.group === g.id)
         .map((e) => {
           const n = (e.counts && e.counts.total) || 0;
-          const people = (e.people || []).map((p) => esc(p)).join(" · ");
+          const people = (e.people || [])
+            .map((p) => `<a class="chip fm-person-chip" href="${esc(root)}carolcorp/players/">${esc(p)}</a>`)
+            .join("");
           return `<article class="fm-ent-card" id="${esc(e.id)}" data-status="${esc(e.status || "")}">
       <p class="fm-ent-st">${esc(e.status || "")}</p>
       <h2><a href="${esc(entityHref(e, root))}">${esc(e.name)}</a></h2>
@@ -3092,8 +3101,8 @@ function escalationHtml(root) {
     .join("");
   return `<section class="fm-esc" data-escalation aria-label="Operation timeline">
     <div class="fm-esc-inner">
-      <p class="fm-esc-kicker">${esc(spec.kicker || "ESCALATION")}</p>
-      <h2 class="fm-esc-title">${esc(spec.title || "OPERATION TIMELINE")}</h2>
+      <p class="fm-esc-kicker">${esc(spec.kicker || "Timeline")}</p>
+      <h2 class="fm-esc-title">${esc(spec.title || "What Happened")}</h2>
       <p class="fm-esc-sub">${esc(spec.subtitle || "")}</p>
       <div class="fm-esc-countbox">
         <p class="fm-esc-next" data-esc-next>Next week begins in</p>
@@ -3129,8 +3138,8 @@ function survivalHtml(_root) {
     .join("");
   return `<section class="fm-surv" data-survival aria-label="Colony survival protocol">
     <div class="fm-surv-inner">
-      <p class="fm-surv-kicker">${esc(spec.kicker || "COLONY")}</p>
-      <h2 class="fm-surv-title">${esc(spec.title || "COLONY SURVIVAL PROTOCOL")}</h2>
+      <p class="fm-surv-kicker">${esc(spec.kicker || "AI team")}</p>
+      <h2 class="fm-surv-title">${esc(spec.title || "How the AI works")}</h2>
       <p class="fm-surv-lede">${esc(spec.lede || "")}</p>
       <ul class="fm-surv-agents">${rows}</ul>
       <p class="fm-surv-foot">${esc(spec.footer || "")}</p>
@@ -3220,8 +3229,8 @@ function incentiveHtml(root) {
     : `${ov.pct}% of $${Number(ov.runway_target_usd).toFixed(0)} donation reserve. GROWTH MODE stays locked until a CarolCorp settlement is on the record.`;
   return `<section class="fm-inc" data-incentive aria-label="Colony incentive protocol">
     <div class="fm-inc-inner">
-      <p class="fm-inc-kicker">${esc(spec.kicker || "INCENTIVE")}</p>
-      <h2 class="fm-inc-title">${esc(spec.title || "COLONY INCENTIVE PROTOCOL")}</h2>
+      <p class="fm-inc-kicker">${esc(spec.kicker || "Funding")}</p>
+      <h2 class="fm-inc-title">${esc(spec.title || "What keeps this running")}</h2>
       <p class="fm-inc-lede">${esc(spec.lede || "")}</p>
       <div class="fm-inc-now">
         <p>CURRENT STATE: <strong class="fm-inc-mode" data-inc-mode>SURVIVAL MODE</strong></p>
@@ -3400,8 +3409,8 @@ function capabilitiesHtml() {
     .join("");
   return `<section class="fm-caps fm-surv" data-survival aria-label="AI colony capabilities">
     <div class="fm-surv-inner">
-      <p class="fm-surv-kicker">COLONY</p>
-      <h2 class="fm-surv-title">AI COLONY — ACTIVE CAPABILITIES</h2>
+      <p class="fm-surv-kicker">AI team</p>
+      <h2 class="fm-surv-title">What the AI is doing</h2>
       <ul class="fm-surv-agents fm-caps-list">${rows}</ul>
       <p class="fm-surv-disc">Heartbeats are packed timestamps from Hunt, wall snapshot, intel, and rebuild. Recruiter is ARMED and SENDING on TEXT (Quo). EMAIL and VOICE stay pending.</p>
     </div>
@@ -3430,8 +3439,8 @@ function targetDoorsHtml(root) {
   const uwmStock = stockLine(((watchSpec.targets || {}).uwm || {}).stock, "UWMC");
   const rktStock = stockLine(((watchSpec.targets || {}).rocket || {}).stock, "RKT");
   return `<section class="fm-doors" aria-label="Target doors">
-    <p class="fm-doors-kicker">TARGET DOORS</p>
-    <h2>Five named targets. Click a door.</h2>
+    <p class="fm-doors-kicker">The companies</p>
+    <h2>Five named companies. Click a door.</h2>
     ${doorGrid(
       [
         {
@@ -3510,7 +3519,7 @@ function targetDoorsHtml(root) {
 
 function findNameHomeHtml(root) {
   return `<section class="fm-fyn-home is-lead" id="find-your-name" aria-label="Search your address or name">
-    <p class="fm-fyn-kicker">SEARCH YOUR ADDRESS</p>
+    <p class="fm-fyn-kicker">Search</p>
     <h2>Search your address or name</h2>
     <form class="fm-fyn-form" action="${esc(root)}carolcorp/" method="get" data-fyn-home role="search">
       <label class="sr-only" for="home-find-q">Search your address or name</label>
@@ -3529,15 +3538,15 @@ function frontBadgeHtml() {
 
 function happenedHtml() {
   return `<section class="fm-happened" id="heres-what-happened" aria-label="Here's what happened">
-    <p class="fm-happened-kicker">HERE'S WHAT HAPPENED</p>
-    <h2>Here's What Happened</h2>
+    <p class="fm-happened-kicker">What Happened</p>
+    <h2>What Happened</h2>
     <p>Companies involved in your mortgage transaction filed defective title documents. We found the public records that prove it. Search your address above to see if your property is affected.</p>
   </section>`;
 }
 
 function canDoHtml(root) {
   return `<section class="fm-can-do" id="what-you-can-do" aria-label="What you can do">
-    <p class="fm-can-do-kicker">WHAT YOU CAN DO</p>
+    <p class="fm-can-do-kicker">What you can do</p>
     <h2>What You Can Do</h2>
     <p class="fm-can-do-links">
       <a class="btn" href="${esc(root)}carolcorp/#fight-back">Fight Back</a>

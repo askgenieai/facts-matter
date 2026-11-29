@@ -179,7 +179,9 @@
     });
   });
   entityChips.forEach(function (btn) {
-    btn.addEventListener("click", function () {
+    btn.addEventListener("click", function (e) {
+      if (btn.tagName === "A" && (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)) return;
+      if (btn.tagName === "A") e.preventDefault();
       entityChips.forEach(function (c) { c.classList.remove("is-on"); });
       btn.classList.add("is-on");
       var id = btn.getAttribute("data-entity");

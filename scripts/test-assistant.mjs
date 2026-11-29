@@ -15,7 +15,8 @@ const tests = [
   "What happened to 4021 Cedar Creek Dr?",
   "Who is Carol Ussery?",
   "How do I file a complaint?",
-  "What is triple-stacking?"
+  "What is triple-stacking?",
+  "What is a correction instrument?"
 ];
 
 let failed = 0;
@@ -42,6 +43,14 @@ for (const q of tests) {
     checks.push(["202400223442", /202400223442/.test(text)]);
     checks.push(["202500047911", /202500047911/.test(text)]);
     checks.push(["shelf link", /carolcorp\/triple-stacking/.test(out.html)]);
+  } else if (q.includes("correction")) {
+    checks.push(["later filing", /later filing/i.test(text)]);
+    checks.push(["paper over", /paper over/i.test(text)]);
+    checks.push(["40 faces", /\b40\b/.test(text)]);
+    checks.push(["not a cure", /not a cure/i.test(text)]);
+    checks.push(["Find Your Name", /carolcorp\/#find-your-name/.test(out.html)]);
+    checks.push(["corrections shelf", /carolcorp\/corrections/.test(out.html)]);
+    checks.push(["Fight Back", /carolcorp\/#fight-back/.test(out.html)]);
   }
   const miss = checks.filter((c) => !c[1]).map((c) => c[0]);
   if (miss.length) {
@@ -56,4 +65,4 @@ for (const q of tests) {
 if (failed) {
   process.exit(1);
 }
-console.log("All four required questions passed.");
+console.log("All five required questions passed.");

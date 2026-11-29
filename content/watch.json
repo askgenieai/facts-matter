@@ -1,9 +1,9 @@
 {
   "updated": "2026-11-28T20:49:13Z",
   "disclaimer": "Hunter watch of public-record sources. Last Crawl4AI pass packed at rebuild. Scan lines overlay published households, players, and intelligence items. Not legal advice.",
-  "kicker": "WE'RE WATCHING",
+  "kicker": "What we're watching",
   "home": {
-    "title": "ALL TARGETS — LIVE MONITORING",
+    "title": "All five companies",
     "subtitle": "CarolCorp · UWM · Rocket Mortgage · Black Mann & Graham LLP · McCarthy Holthus LLP",
     "monitor_name": "FIVE NAMED TARGETS",
     "total_sources": 47
@@ -12,7 +12,7 @@
     "carolcorp": {
       "id": "carolcorp",
       "href": "carolcorp/",
-      "title": "CAROL L. USSERY — LIVE MONITORING",
+      "title": "Carol L. Ussery",
       "subtitle": "8404 Fisher Dr, Frisco TX 75033 — CarolCorp LLC — PMG LLC — PMG Fund 1",
       "monitor_name": "CAROL L. USSERY",
       "total_sources": 47,
@@ -203,7 +203,7 @@
     "uwm": {
       "id": "uwm",
       "href": "uwm/",
-      "title": "UNITED WHOLESALE MORTGAGE — LIVE MONITORING",
+      "title": "United Wholesale Mortgage",
       "subtitle": "585 S. Boulevard E, Pontiac MI 48341 — UWM Holdings Corp (NYSE: UWMC)",
       "monitor_name": "UNITED WHOLESALE MORTGAGE LLC",
       "total_sources": 28,
@@ -360,7 +360,7 @@
     "rocket": {
       "id": "rocket",
       "href": "rocket/",
-      "title": "ROCKET MORTGAGE — LIVE MONITORING",
+      "title": "Rocket Mortgage",
       "subtitle": "1050 Woodward Ave, Detroit MI 48226 — Rocket Companies (NYSE: RKT)",
       "monitor_name": "ROCKET MORTGAGE LLC",
       "total_sources": 16,
@@ -462,7 +462,7 @@
     "bmg": {
       "id": "bmg",
       "href": "uwm/bmg/",
-      "title": "BLACK MANN & GRAHAM LLP — LIVE MONITORING",
+      "title": "Black Mann & Graham LLP",
       "subtitle": "Attorneys at Law — Closing Counsel / Named Trustee / Fee Recipient",
       "monitor_name": "BLACK MANN & GRAHAM LLP",
       "total_sources": 12,
@@ -549,7 +549,7 @@
     "mccarthy": {
       "id": "mccarthy",
       "href": "uwm/mccarthy-holthus/",
-      "title": "McCARTHY HOLTHUS LLP — LIVE MONITORING",
+      "title": "McCarthy Holthus LLP",
       "subtitle": "The Foreclosure Mill",
       "monitor_name": "McCARTHY HOLTHUS LLP",
       "total_sources": 14,

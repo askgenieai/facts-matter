@@ -324,8 +324,23 @@
           "<p>Name-swapping on this wall is identity movement on the recorded chain. The name-swapping shelf has 16 faces. Featured: Carcamo name on Aguilera Town North Lot 14 Blk 3 — Dallas 202500043336 (PMG → Fund 1 of Faustino’s deed of trust) and Dallas 202600136330 (same legal, Kelvin Oneal Carcamo and 1010 Irene Dr in the body).</p>";
         html += shelfDump("name-swapping", 8);
       } else if (id === "corrections" || /correction|forgery|void instrument/.test(q)) {
+        var corrPlain = kindPlain(kb, "Correction") || "They came back later to paper over an earlier instrument.";
         html +=
-          "<p>The recorded-corrections shelf has 40 faces, including the exhibit “39 times they tried to fix their own paperwork.” A correction is not a cure. It is a later recorded admission that the first paper was wrong.</p>";
+          "<p>A correction instrument is a later filing at the county clerk. After the first deed, assignment, or affidavit is already on the public record, they record another paper labeled Correction. " +
+          esc(corrPlain) +
+          "</p>";
+        html +=
+          "<p>The recorded-corrections shelf has 40 faces, including the exhibit “39 times they tried to fix their own paperwork.” A correction is not a cure. Recording a later paper does not make the first paper lawful. It is a later recorded admission that the first paper was wrong.</p>";
+        html +=
+          "<p>Published example: Dallas 202600109521 is the correction of the first Vallejo assignment on Hubbard Hill (4021 Cedar Creek Dr), after Dallas 202400223442, Dallas 202500047911, and cancellation Dallas 202600106645.</p>";
+        html +=
+          "<p>Search your address in " +
+          filterLink("find-your-name", "Find Your Name") +
+          " to see if a correction sits on your chain. Open the " +
+          filterLink("corrections", "corrections shelf") +
+          ". If your property is on this wall, " +
+          filterLink("fight-back", "How to Fight Back") +
+          " walks the next public-records steps.</p>";
         html += shelfDump("corrections", 6);
       } else {
         html +=
@@ -654,7 +669,7 @@
         html =
           "<p>Name a street, a homeowner, an instrument number, an entity, or a pattern. I sit on the 35 Find Your Name folders, the enterprise map, and the wall shelves (36 self-dealing, 7 double-selling, 4 triple-stacking, 16 name-swapping, 40 corrections).</p>";
         html +=
-          "<p>Try: “What happened to 4021 Cedar Creek Dr?” · “Who is Carol Ussery?” · “How do I file a complaint?” · “What is triple-stacking?”</p>";
+          "<p>Try: “What happened to 4021 Cedar Creek Dr?” · “Who is Carol Ussery?” · “How do I file a complaint?” · “What is a correction instrument?” · “What is triple-stacking?”</p>";
         html += disclaimer("homeowner");
       }
       return { id: id, html: html, people: people };
