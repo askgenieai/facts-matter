@@ -24,6 +24,7 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 - Four full recordings over GitHub Pages 1 GB (Nov 6 58 MB, Nov 12 51 MB, Nov 17 intake 31 MB, Nov 10 27 MB) play from `raw.githubusercontent.com`. Clips stay on Pages. `pages.yml` excludes those four files.
 - Hunter source `pacer_34868` every 6h (CourtListener public path; PACER is a paid login). Supervisor already watched `26-34868` every 15 min.
+- Operator SMS last4 4272 via Quo: live URL, 80 files, missing list. Spend $0.01. Remaining **$35.62**.
 
 ### Do not
 - Run `python3 scripts/load-wall.py`. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Fake SENT/ENGAGED.

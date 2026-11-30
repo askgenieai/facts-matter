@@ -53,8 +53,8 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 
 - PayPal Business: **not created**. Candidate email `factsmatter.tips@gmail.com`. Operator name B&N Digital Holdings Trust / DBA Facts Matter.
 - Public rules: `content/colony/budget-rules.json` (copied to `data/colony/`).
-- Spend gate: `scripts/colony/budget.py`. Desk working balance is remaining colony funds (**$35.63**). PayPal Business still not created.
-- Lifetime log: **$64.37 / $100** (Telnyx $2 + Quo $38 + Apify caps $9 + SMS + Namecheap factsmatterproject.org $8.68 order 220900524 + Twilio Email + CarolCorp Monday SMS ~$0.12 + two homeowner follow-ups $0.62). Remaining **$35.63**. Ask before any item above $20. Do not auto-pay Quo A2P $19.50.
+- Spend gate: `scripts/colony/budget.py`. Desk working balance is remaining colony funds (**$35.62**). PayPal Business still not created.
+- Lifetime log: **$64.38 / $100** (Telnyx $2 + Quo $38 + Apify caps $9 + SMS + Namecheap factsmatterproject.org $8.68 order 220900524 + Twilio Email + CarolCorp Monday SMS ~$0.12 + two homeowner follow-ups $0.62 + operator Everett SMS $0.01). Remaining **$35.62**. Ask before any item above $20. Do not auto-pay Quo A2P $19.50.
 - Private desk + logs: `~/WAR_ROOM/FACTS_MATTER_SECURITY/budget/` (`serve.sh`, localhost:8788). Token in `config.json`. Setup in `SETUP.md`.
 - Donations are gifts. Not tax-deductible unless a 501(c)(3) determination is published.
 
