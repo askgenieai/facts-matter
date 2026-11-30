@@ -1,0 +1,111 @@
+name: Ops brain
+
+on:
+  schedule:
+    # America/Chicago 02:05 / 08:05 / 14:05 / 20:05 — both DST offsets.
+    - cron: "5 1,7,13,19 * * *"
+    - cron: "5 2,8,14,20 * * *"
+    # 09:10 CT missed-report watchdog — both DST offsets.
+    - cron: "10 14 * * *"
+    - cron: "10 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ops-brain
+  cancel-in-progress: false
+
+jobs:
+  ops:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      CRAWL4AI_NO_CLOUD_NOTICE: "1"
+      COLONY_SKIP_BING: "1"
+      OPS_BRAIN_FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+      COLONY_LEADS_WEBHOOK: ${{ secrets.COLONY_LEADS_WEBHOOK }}
+      COLONY_SUPPRESSION_JSON: ${{ secrets.COLONY_SUPPRESSION_JSON }}
+      COLONY_LEADS_JSON: ${{ secrets.COLONY_LEADS_JSON }}
+      GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+      REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+      REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+      COURTLISTENER_TOKEN: ${{ secrets.COURTLISTENER_TOKEN }}
+      SENDGRID_API_KEY: ${{ secrets.SENDGRID_API_KEY }}
+      SENDGRID_FROM: ${{ secrets.SENDGRID_FROM }}
+      TWILIO_API_KEY: ${{ secrets.TWILIO_API_KEY }}
+      TWILIO_API_SECRET: ${{ secrets.TWILIO_API_SECRET }}
+      TWILIO_EMAIL_FROM: ${{ secrets.TWILIO_EMAIL_FROM }}
+      SMTP_HOST: ${{ secrets.SMTP_HOST }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASS: ${{ secrets.SMTP_PASS }}
+      SMTP_PORT: ${{ secrets.SMTP_PORT }}
+      SMTP_TIPS_EMAIL: ${{ secrets.SMTP_TIPS_EMAIL }}
+      TWILIO_ACCOUNT_SID: ${{ secrets.TWILIO_ACCOUNT_SID }}
+      TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
+      TWILIO_FROM: ${{ secrets.TWILIO_FROM }}
+      TWILIO_VOICE_FROM: ${{ secrets.TWILIO_VOICE_FROM }}
+      TELNYX_API_KEY: ${{ secrets.TELNYX_API_KEY }}
+      TELNYX_FROM: ${{ secrets.TELNYX_FROM }}
+      TELNYX_CONNECTION_ID: ${{ secrets.TELNYX_CONNECTION_ID }}
+      TELNYX_TEXML_APP: ${{ secrets.TELNYX_TEXML_APP }}
+      TELNYX_MESSAGING_PROFILE_ID: ${{ secrets.TELNYX_MESSAGING_PROFILE_ID }}
+      QUO_API_KEY: ${{ secrets.QUO_API_KEY }}
+      QUO_FROM: ${{ secrets.QUO_FROM }}
+      QUO_FROM_NUMBER_ID: ${{ secrets.QUO_FROM_NUMBER_ID }}
+      QUO_API_BASE: ${{ secrets.QUO_API_BASE }}
+      APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+      FACTS_MATTER_COLONY_SEND: ${{ secrets.FACTS_MATTER_COLONY_SEND }}
+      FACTS_MATTER_OPERATOR_SMS: ${{ secrets.FACTS_MATTER_OPERATOR_SMS }}
+      HUNTER_API_KEY: ${{ secrets.HUNTER_API_KEY }}
+      PDL_API_KEY: ${{ secrets.PDL_API_KEY }}
+      SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+      COLONY_HOUSEHOLDS_JSON: ${{ secrets.COLONY_HOUSEHOLDS_JSON }}
+      COLONY_VISITS_JSON: ${{ secrets.COLONY_VISITS_JSON }}
+      TINYFISH_API_KEY: ${{ secrets.TINYFISH_API_KEY }}
+      COLONY_NTFY_TOPIC: ${{ secrets.COLONY_NTFY_TOPIC }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/files/carolcorp/county
+            !/files/uwm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/ms-playwright
+            ~/.crawl4ai
+          key: crawl4ai-0.9.6-${{ runner.os }}
+      - name: Install Crawl4AI
+        run: |
+          python -m pip install -U pip
+          python -m pip install -r scripts/colony/requirements.txt
+          crawl4ai-setup || python -m playwright install chromium || true
+      - name: Ops brain
+        run: python scripts/colony/ops-brain.py --once
+      - name: Rebuild pages
+        run: npm run build
+      - name: Commit ops-brain state
+        run: |
+          git config user.name "facts-matter-desk"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/colony/ops-brain-state.json content/colony/public.json \
+            content/colony/seen.json content/colony/hunt-state.json \
+            content/colony/hunt-targets.json content/colony/households-public.json \
+            content/intelligence/feed.json data/intelligence/feed.json \
+            data/colony/public.json data/colony/agents.json data/colony/households-public.json \
+            colony/index.html colony/intake/index.html colony/desk/index.html \
+            colony/households/index.html intelligence/index.html \
+            ops/index.html index.html search-index.json unsubscribe/index.html
+          git diff --cached --quiet || git commit -m "Update ops-brain state"
+          git push

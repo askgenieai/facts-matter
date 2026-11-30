@@ -7,12 +7,14 @@ API (SendGrid product inside Twilio). Crawl4AI scrapes. Quo texts the operator.
 Household email (296) stays gated on FACTS_MATTER_COLONY_EMAIL=1.
 Entity / regulator email and scraping run on this process.
 
-LaunchAgent: com.factsmatter.ops-brain (every 6 hours, including 8am CST).
+Schedule: GitHub Actions `.github/workflows/ops-brain.yml` (cloud, Mac asleep is fine).
+Local LaunchAgent `com.factsmatter.ops-brain` is retired so jobs do not double-send.
 """
 from __future__ import annotations
 
 import argparse
 import fcntl
+import hashlib
 import json
 import logging
 import os
@@ -52,12 +54,11 @@ from crawl_engine import crawl_one  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 TARGETS_PATH = COLONY / "ops-targets.json"
-STATE_PATH = WAR_ROOM_COLONY / "ops-brain-state.json"
-LOCK_PATH = WAR_ROOM_COLONY / "ops-brain.lock"
-LOG_PATH = WAR_ROOM_COLONY / "ops-brain.log"
 TZ = ZoneInfo("America/Chicago")
 OPERATOR_FALLBACK = "+12144994272"
 HOUSEHOLD_CAP = 100
+OPS_SLOTS = {2, 8, 14, 20}
+WARMUP_DEFAULT = ((1, 10), (2, 20), (4, 40), (6, 80), (8, 100))
 GEMINI_MODELS = (
     "gemini-2.5-flash",
     "gemini-2.5-flash-lite",
@@ -68,7 +69,7 @@ GEMINI_SYS = (
     "You are the Facts Matter operations brain. Public records only. "
     "Not legal advice. Not a Rule 408 communication. Do not invent instrument "
     "numbers, emails, phone numbers, or facts. Do not mention skip-traced data. "
-    "Do not use the words loan, lender, or borrower. Keep the unsubscribe line. "
+    "Do not use the words loan, lender, or borrower. Keep the unsubscribe URL. "
     "Return JSON only with keys subject and body."
 )
 EMAIL_RE = re.compile(r"[A-Z0-9._%+\-]+@[A-Z0-9.\-]+\.[A-Z]{2,}", re.I)
@@ -90,17 +91,45 @@ PREF_LOCAL = (
 log = logging.getLogger("ops-brain")
 
 
+def resolve_state_path() -> Path:
+    override = (os.environ.get("OPS_BRAIN_STATE") or "").strip()
+    if override:
+        return Path(override)
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        return COLONY / "ops-brain-state.json"
+    if WAR_ROOM_COLONY.exists():
+        return WAR_ROOM_COLONY / "ops-brain-state.json"
+    return COLONY / "ops-brain-state.json"
+
+
+def resolve_lock_path() -> Path:
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        return Path("/tmp/ops-brain.lock")
+    return WAR_ROOM_COLONY / "ops-brain.lock"
+
+
+def resolve_log_path() -> Path:
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        return Path("/tmp/ops-brain.log")
+    return WAR_ROOM_COLONY / "ops-brain.log"
+
+
 def setup_logging() -> None:
-    WAR_ROOM_COLONY.mkdir(parents=True, exist_ok=True)
-    LOG_PATH.touch(exist_ok=True)
-    os.chmod(LOG_PATH, 0o600)
+    handlers: list[logging.Handler] = [logging.StreamHandler(sys.stdout)]
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        try:
+            WAR_ROOM_COLONY.mkdir(parents=True, exist_ok=True)
+            log_path = resolve_log_path()
+            log_path.touch(exist_ok=True)
+            os.chmod(log_path, 0o600)
+            handlers.append(logging.FileHandler(log_path))
+        except OSError:
+            pass
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s %(levelname)s %(message)s",
-        handlers=[
-            logging.FileHandler(LOG_PATH),
-            logging.StreamHandler(sys.stdout),
-        ],
+        handlers=handlers,
+        force=True,
     )
 
 
@@ -123,19 +152,104 @@ def default_state() -> dict:
 
 
 def load_state() -> dict:
-    data = load_json(STATE_PATH, default_state())
+    data = load_json(resolve_state_path(), default_state())
     for key, val in default_state().items():
         data.setdefault(key, val)
+    data.setdefault("household", {}).setdefault("warmup_started", "")
     return data
+
+
+def household_key(hid: str, email: str) -> str:
+    digest = hashlib.sha256(f"{hid}:{(email or '').strip().lower()}".encode()).hexdigest()[:16]
+    return f"hh:{digest}"
+
+
+def sanitize_state(state: dict) -> dict:
+    """Never persist raw household emails in a committable state file."""
+    for row in state.get("messages") or []:
+        if row.get("kind") != "household":
+            continue
+        row["to"] = ""
+        key = str(row.get("key") or "")
+        if "@" in key:
+            parts = key.split(":", 2)
+            hid = parts[1] if len(parts) > 1 else ""
+            email = parts[2] if len(parts) > 2 else key
+            row["key"] = household_key(hid, email)
+    return state
 
 
 def save_state(state: dict) -> None:
     state["updated"] = iso()
-    save_json(STATE_PATH, state)
+    sanitize_state(state)
+    path = resolve_state_path()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    save_json(path, state)
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        try:
+            os.chmod(path, 0o600)
+        except OSError:
+            pass
+
+
+def ops_slot_due() -> bool:
+    if os.environ.get("OPS_BRAIN_FORCE") == "1":
+        return True
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return True
+    return now_ct().hour in OPS_SLOTS
+
+
+def household_daily_cap(state: dict) -> int:
+    """Warm-up ramp: 10 day 1, 20 day 2, then double every 2 days, ceiling 100."""
+    book = targets()
+    ceiling = int(book.get("household_daily_cap") or HOUSEHOLD_CAP)
+    table = book.get("household_warmup") or [
+        {"from_day": day, "cap": cap} for day, cap in WARMUP_DEFAULT
+    ]
+    started = str((state.get("household") or {}).get("warmup_started") or "").strip()
+    if not started:
+        first = 10
+        if table:
+            try:
+                first = int(table[0].get("cap") or 10)
+            except (TypeError, ValueError):
+                first = 10
+        return min(ceiling, HOUSEHOLD_CAP, first)
     try:
-        os.chmod(STATE_PATH, 0o600)
-    except OSError:
-        pass
+        if "T" in started:
+            start = datetime.fromisoformat(started.replace("Z", "+00:00")).astimezone(TZ)
+            start_day = start.date()
+        else:
+            start_day = datetime.strptime(started[:10], "%Y-%m-%d").date()
+    except ValueError:
+        start_day = now_ct().date()
+    day = (now_ct().date() - start_day).days + 1
+    if day < 1:
+        day = 1
+    cap = 10
+    rows = sorted(table, key=lambda r: int(r.get("from_day") or 1))
+    for row in rows:
+        try:
+            if day >= int(row.get("from_day") or 1):
+                cap = int(row.get("cap") or cap)
+        except (TypeError, ValueError):
+            continue
+    return min(ceiling, HOUSEHOLD_CAP, cap)
+
+
+def warmup_day(state: dict) -> int:
+    started = str((state.get("household") or {}).get("warmup_started") or "").strip()
+    if not started:
+        return 0
+    try:
+        if "T" in started:
+            start_day = datetime.fromisoformat(started.replace("Z", "+00:00")).astimezone(TZ).date()
+        else:
+            start_day = datetime.strptime(started[:10], "%Y-%m-%d").date()
+    except ValueError:
+        return 1
+    return max(1, (now_ct().date() - start_day).days + 1)
 
 
 def targets() -> dict:
@@ -212,7 +326,7 @@ def gemini_draft(subject: str, body: str, context: str, state: dict) -> tuple[st
         return subject, body
     prompt = (
         "Rewrite this public-records email. Keep the facts, the URL, and the "
-        "unsubscribe line. Do not add new claims.\n\n"
+        "unsubscribe URL. Do not add new claims.\n\n"
         f"Context: {context}\n\n"
         f"SUBJECT: {subject}\n\n{body}\n"
     )
@@ -301,6 +415,7 @@ def record_message(state: dict, row: dict) -> None:
 
 
 def send_email(to_email: str, subject: str, body: str, state: dict, meta: dict) -> dict:
+    body = mailer.ensure_unsub_footer(body)
     result = {
         "at": iso(),
         "to": "" if meta.get("kind") == "household" else to_email,
@@ -510,6 +625,9 @@ def run_household(state: dict) -> dict:
     summary["bank"] = contact_bank_counts()
     live = mailer.email_live_armed() and mailer.email_ready()
     summary["gated"] = not live
+    cap = household_daily_cap(state)
+    summary["cap"] = cap
+    summary["warmup_day"] = warmup_day(state)
     sent_today = 0
     today = now_ct().strftime("%Y-%m-%d")
     for row in state.get("messages") or []:
@@ -521,7 +639,7 @@ def run_household(state: dict) -> dict:
 
     for rec in rows:
         email = rec["email"]
-        key = f"hh:{rec['household_id']}:{email.lower()}"
+        key = household_key(rec["household_id"], email)
         first = next(
             (
                 m
@@ -560,9 +678,13 @@ def run_household(state: dict) -> dict:
             if step == "followup":
                 summary["followups_queued"] += 1
             continue
-        if sent_today >= HOUSEHOLD_CAP:
+        if sent_today >= cap:
             summary["queued"] += 1
             continue
+        hh = state.setdefault("household", {})
+        if not hh.get("warmup_started"):
+            hh["warmup_started"] = today
+            summary["warmup_day"] = 1
         subject, body = gemini_draft(subject, body, "household public-records notice", state)
         row = send_email(
             email,
@@ -823,6 +945,28 @@ def run_report(state: dict, scrape: dict, force: bool = False) -> dict:
     return {"sent": True, "via": via}
 
 
+def run_watchdog(state: dict) -> dict:
+    """If the 8am CT report never went out, text Brad at 9am CT."""
+    hour = now_ct().hour
+    today = now_ct().strftime("%Y-%m-%d")
+    last = state.setdefault("last", {})
+    if hour < 9 or hour > 10:
+        return {"skipped": True, "reason": f"hour {hour}"}
+    if last.get("report_day") == today:
+        return {"skipped": True, "reason": "report sent"}
+    if last.get("watchdog_day") == today:
+        return {"skipped": True, "reason": "already alerted"}
+    via = sms_operator(
+        "FACTS MATTER ALERT: daily report missed 9am CT. Something broke. Check GitHub Actions ops-brain."
+    )
+    last["watchdog_day"] = today
+    state.setdefault("alerts", []).append(
+        {"at": iso(), "key": f"watchdog:{today}", "via": via, "kind": "missed_report"}
+    )
+    state["alerts"] = state["alerts"][-100:]
+    return {"sent": True, "via": via}
+
+
 def alert_changes(state: dict, scrape: dict) -> dict:
     changed = scrape.get("changed") or []
     if not changed:
@@ -841,15 +985,22 @@ def update_public(state: dict, scrape: dict, entity_sum: dict, hh_sum: dict) -> 
     public = load_public()
     prev = public.get("ops_brain") or {}
     mail = message_counts(state, None)
-    queued = hh_sum.get("queued") if hh_sum else prev.get("household_queued")
+    queued = prev.get("household_queued")
+    if hh_sum:
+        bank_emails = int((hh_sum.get("bank") or {}).get("emails") or 0)
+        if bank_emails or hh_sum.get("sent") or mailer.email_live_armed():
+            queued = hh_sum.get("queued")
     public["ops_brain"] = {
         "live": True,
         "updated": iso(),
+        "schedule": "github-actions",
         "model": state.get("gemini_model") or ("gemini-2.5-flash" if gemini_key() else "templates"),
         "gemini_keyed": bool(gemini_key()),
         "mail": "twilio_email" if mailer.twilio_email_ready() else ("sendgrid" if mailer.sendgrid_ready() else "none"),
         "scrape_engine": "Crawl4AI",
         "household_email_gated": not mailer.email_live_armed(),
+        "household_daily_cap": household_daily_cap(state),
+        "household_warmup_day": warmup_day(state),
         "household_queued": queued if queued is not None else 0,
         "entity_sent": mail["entity"],
         "regulator_sent": mail["regulator"],
@@ -866,8 +1017,9 @@ def update_public(state: dict, scrape: dict, entity_sum: dict, hh_sum: dict) -> 
 
 
 def acquire_lock():
-    LOCK_PATH.parent.mkdir(parents=True, exist_ok=True)
-    fh = open(LOCK_PATH, "a+")
+    path = resolve_lock_path()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fh = open(path, "a+")
     try:
         fcntl.flock(fh.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
     except BlockingIOError:
@@ -883,7 +1035,7 @@ def acquire_lock():
 def parse_args(argv: list[str] | None) -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Facts Matter ops brain")
     p.add_argument("--once", action="store_true", help="Run due jobs once and exit")
-    p.add_argument("--job", action="append", dest="jobs", help="scrape, entity, household, report, poll, all")
+    p.add_argument("--job", action="append", dest="jobs", help="scrape, entity, household, report, poll, watchdog, all")
     p.add_argument("--force-report", action="store_true")
     p.add_argument("--probe-gemini", action="store_true")
     return p.parse_args(argv)
@@ -919,38 +1071,56 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     jobs = args.jobs or ["all"]
     if "all" in jobs:
-        jobs = ["scrape", "poll", "entity", "household", "report"]
-    summary: dict = {"at": iso(), "jobs": jobs}
+        jobs = ["scrape", "poll", "entity", "household", "report", "watchdog"]
+    summary: dict = {"at": iso(), "jobs": jobs, "slot": ops_slot_due()}
     try:
         scrape = state.get("scrape") or {}
+        slot = ops_slot_due()
         if "scrape" in jobs:
-            log.info("scrape start")
-            scrape = run_scrape()
-            state["scrape"] = scrape
-            state.setdefault("last", {})["scrape"] = iso()
-            summary["scrape"] = {k: scrape.get(k) for k in ("hits", "changed", "ran")}
-            alert = alert_changes(state, scrape)
-            summary["alert"] = alert
+            if slot:
+                log.info("scrape start")
+                try:
+                    scrape = run_scrape()
+                    state["scrape"] = scrape
+                    state.setdefault("last", {})["scrape"] = iso()
+                    summary["scrape"] = {k: scrape.get(k) for k in ("hits", "changed", "ran")}
+                    alert = alert_changes(state, scrape)
+                    summary["alert"] = alert
+                except Exception as exc:  # noqa: BLE001
+                    log.exception("scrape failed")
+                    summary["scrape"] = {"failed": True, "error": str(exc)[:300]}
+                    scrape = state.get("scrape") or {}
+            else:
+                summary["scrape"] = {"skipped": True, "reason": "off-slot"}
         if "poll" in jobs:
             summary["poll"] = poll_statuses(state)
         entity_sum: dict = {}
         if "entity" in jobs:
-            log.info("entity start")
-            entity_sum = run_entity(state)
-            state.setdefault("last", {})["entity"] = iso()
-            summary["entity"] = entity_sum
+            if slot:
+                log.info("entity start")
+                entity_sum = run_entity(state)
+                state.setdefault("last", {})["entity"] = iso()
+                summary["entity"] = entity_sum
+            else:
+                summary["entity"] = {"skipped": True, "reason": "off-slot"}
         hh_sum: dict = {}
         if "household" in jobs:
-            log.info("household start (gated=%s)", not mailer.email_live_armed())
-            hh_sum = run_household(state)
-            state.setdefault("last", {})["household"] = iso()
-            summary["household"] = {
-                k: hh_sum.get(k) for k in ("queued", "sent", "gated", "followups_queued")
-            }
-            if hh_sum.get("bank"):
-                summary["household_bank"] = hh_sum["bank"]
+            if slot:
+                log.info("household start (gated=%s)", not mailer.email_live_armed())
+                hh_sum = run_household(state)
+                state.setdefault("last", {})["household"] = iso()
+                summary["household"] = {
+                    k: hh_sum.get(k)
+                    for k in ("queued", "sent", "gated", "followups_queued", "cap", "warmup_day")
+                }
+                if hh_sum.get("bank"):
+                    summary["household_bank"] = hh_sum["bank"]
+            else:
+                summary["household"] = {"skipped": True, "reason": "off-slot"}
         if "report" in jobs:
             summary["report"] = run_report(state, scrape, force=args.force_report)
+        if "watchdog" in jobs:
+            summary["watchdog"] = run_watchdog(state)
         update_public(state, scrape, entity_sum, hh_sum)
         save_state(state)
         log.info("ops-brain done %s", json.dumps(summary)[:1200])

@@ -50,6 +50,7 @@ from common import (
 )
 
 UNSUB = "factsmatter.tips@gmail.com"
+UNSUB_URL = CANONICAL + "unsubscribe/"
 WORKING = CANONICAL + "carolcorp/#find-your-name"
 
 
@@ -91,7 +92,8 @@ def notice_body(lead: dict, followup: bool = False) -> str:
         f"{head}{text}\n\n"
         f"Working archive: {WORKING}\n\n"
         "This notice references public records only. It is not legal advice.\n\n"
-        f"Unsubscribe: email {UNSUB} with the subject UNSUBSCRIBE.\n\n"
+        f"Unsubscribe: {UNSUB_URL}\n"
+        f"Or email {UNSUB} with the subject UNSUBSCRIBE.\n\n"
         f"{POSTAL}\n"
     )
 
@@ -119,7 +121,7 @@ def send_sendgrid(to_email: str, subject: str, body: str, from_email: str) -> No
         "from": {"email": from_email, "name": "Facts Matter / B&N Digital Holdings Trust"},
         "subject": subject,
         "content": [{"type": "text/plain", "value": body}],
-        "headers": {"List-Unsubscribe": f"<mailto:{UNSUB}?subject=UNSUBSCRIBE>"},
+        "headers": {"List-Unsubscribe": f"<mailto:{UNSUB}?subject=UNSUBSCRIBE>, <{UNSUB_URL}>"},
     }
     req = urllib.request.Request(
         "https://api.sendgrid.com/v3/mail/send",
@@ -143,7 +145,7 @@ def send_smtp(to_email: str, subject: str, body: str) -> None:
     msg["From"] = f"Facts Matter / B&N Digital Holdings Trust <{from_email}>"
     msg["To"] = to_email
     msg["Subject"] = subject
-    msg["List-Unsubscribe"] = f"<mailto:{UNSUB}?subject=UNSUBSCRIBE>"
+    msg["List-Unsubscribe"] = f"<mailto:{UNSUB}?subject=UNSUBSCRIBE>, <{UNSUB_URL}>"
     msg.set_content(body)
     with smtplib.SMTP(host, port, timeout=30) as client:
         client.ehlo()
@@ -434,7 +436,8 @@ def household_body(household: dict, person: dict, followup: bool = False) -> str
         f"{head}{text}\n\n"
         f"Working archive: {link}\n\n"
         "This notice references public records only. It is not legal advice.\n\n"
-        f"Unsubscribe: email {UNSUB} with the subject UNSUBSCRIBE.\n\n"
+        f"Unsubscribe: {UNSUB_URL}\n"
+        f"Or email {UNSUB} with the subject UNSUBSCRIBE.\n\n"
         f"{POSTAL}\n"
     )
 

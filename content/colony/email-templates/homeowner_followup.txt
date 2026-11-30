@@ -8,7 +8,9 @@ The recorded instruments are still on the site. Search the address or your name:
 
 {{folder}}
 
-If you already saw it, you can ignore this. If you want no further mail, email {{unsub}} with the subject UNSUBSCRIBE.
+If you already saw it, you can ignore this. If you want no further mail, unsubscribe here:
+{{unsub_url}}
+Or email {{unsub}} with the subject UNSUBSCRIBE.
 
 This is an automated notice from Facts Matter / B&N Digital Holdings Trust. Public records only. Not legal advice.
 

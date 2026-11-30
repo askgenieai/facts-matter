@@ -7,8 +7,9 @@ Facts Matter is a public-records desk. Homeowners in Dallas and Denton sit on a 
 Packet: {{folder}}
 
 The site is {{site}}. Tips mailbox {{unsub}}.
+Unsubscribe: {{unsub_url}}
 
-This is not a solicitation for a particular client, not legal advice, and not a Rule 408 communication. If you do not want further packets, reply UNSUBSCRIBE.
+This is not a solicitation for a particular client, not legal advice, and not a Rule 408 communication. If you do not want further packets, unsubscribe at the link above or reply UNSUBSCRIBE.
 
 Facts Matter / B&N Digital Holdings Trust
 10018 Church Road

@@ -3,6 +3,13 @@
   "updated": "2026-11-30",
   "canonical": "https://factsmatterproject.org/",
   "household_daily_cap": 100,
+  "household_warmup": [
+    {"from_day": 1, "cap": 10},
+    {"from_day": 2, "cap": 20},
+    {"from_day": 4, "cap": 40},
+    {"from_day": 6, "cap": 80},
+    {"from_day": 8, "cap": 100}
+  ],
   "household_followup_hours": 48,
   "entity_days": [1, 7, 14],
   "scrape_sources": ["pmg_site", "pmg_domain", "courtlistener", "pacer", "county_clerks"],

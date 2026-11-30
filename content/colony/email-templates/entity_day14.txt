@@ -10,7 +10,10 @@ The file is still public. The chain is still on the wall.
 
 This is a public-records notice. It is not legal advice. It is not a Rule 408 communication.
 
-Unsubscribe: {{unsub}} with subject UNSUBSCRIBE.
+Unsubscribe: {{unsub_url}}
+Or email {{unsub}} with subject UNSUBSCRIBE.
 
 Facts Matter / B&N Digital Holdings Trust
+10018 Church Road
+Dallas, TX 75238
 {{site}}

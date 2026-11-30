@@ -10,7 +10,10 @@ The instruments are still public. Homeowners can search their own names. Reporte
 
 This is the follow-up. Public records only. Not legal advice. Not a Rule 408 communication.
 
-Unsubscribe: {{unsub}} with subject UNSUBSCRIBE.
+Unsubscribe: {{unsub_url}}
+Or email {{unsub}} with subject UNSUBSCRIBE.
 
 Facts Matter / B&N Digital Holdings Trust
+10018 Church Road
+Dallas, TX 75238
 {{site}}

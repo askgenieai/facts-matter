@@ -1,0 +1,378 @@
+{
+  "updated": "2026-11-30T02:57:04Z",
+  "gemini_model": "",
+  "household": {
+    "queued": [],
+    "sent": [],
+    "followups": [],
+    "warmup_started": ""
+  },
+  "entity": {
+    "carolcorp": {
+      "started_at": "2026-11-30T02:45:11Z",
+      "entity_inboxes": [],
+      "day1": "2026-11-30T02:45:20Z"
+    },
+    "uwm": {
+      "started_at": "2026-11-30T02:45:20Z",
+      "entity_inboxes": [
+        "info@uwm.com"
+      ],
+      "day1": "2026-11-30T02:45:33Z"
+    },
+    "bmg": {
+      "started_at": "2026-11-30T02:45:33Z",
+      "entity_inboxes": [
+        "contact@bmgattorneys.com"
+      ],
+      "day1": "2026-11-30T02:45:43Z"
+    },
+    "mccarthy": {
+      "started_at": "2026-11-30T02:45:43Z",
+      "entity_inboxes": [
+        "info@mccarthyholthus.com"
+      ],
+      "day1": "2026-11-30T02:45:51Z"
+    },
+    "rocket": {
+      "started_at": "2026-11-30T02:45:51Z",
+      "entity_inboxes": [],
+      "day1": "2026-11-30T02:45:58Z"
+    },
+    "sn": {
+      "started_at": "2026-11-30T02:45:58Z",
+      "entity_inboxes": [],
+      "day1": "2026-11-30T02:46:04Z"
+    }
+  },
+  "messages": [
+    {
+      "at": "2026-11-30T02:45:15Z",
+      "to": "communications@oag.texas.gov",
+      "subject": "Public-records tip \u2014 CarolCorp / Carol Ussery title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_3aa659xdypbhj9b67thsw8r22w",
+      "kind": "regulator",
+      "key": "carolcorp:reg:communications@oag.texas.gov:day1",
+      "step": "day1",
+      "entity": "carolcorp",
+      "org": "Texas Attorney General \u2014 Communications",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:17Z",
+      "to": "dallasdapress@dallascounty.org",
+      "subject": "Public-records tip \u2014 CarolCorp / Carol Ussery title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_3075xfjfmrax59c4cm443rh3yp",
+      "kind": "regulator",
+      "key": "carolcorp:reg:dallasdapress@dallascounty.org:day1",
+      "step": "day1",
+      "entity": "carolcorp",
+      "org": "Dallas County District Attorney \u2014 Press",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:18Z",
+      "to": "information@trec.texas.gov",
+      "subject": "Public-records tip \u2014 CarolCorp / Carol Ussery title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_79vy9fmsc7bvm9b8tccdsav8v4",
+      "kind": "regulator",
+      "key": "carolcorp:reg:information@trec.texas.gov:day1",
+      "step": "day1",
+      "entity": "carolcorp",
+      "org": "Texas Real Estate Commission",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:25Z",
+      "to": "info@uwm.com",
+      "subject": "We know what you did. Come look.",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_2gdqnw867dbzk8fnn10pdm1q2q",
+      "kind": "entity",
+      "key": "uwm:entity:info@uwm.com:day1",
+      "step": "day1",
+      "entity": "uwm",
+      "org": "United Wholesale Mortgage",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:27Z",
+      "to": "press@cfpb.gov",
+      "subject": "Public-records tip \u2014 United Wholesale Mortgage title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_1b8yg4k4bkbeqb0dsb8497mm7t",
+      "kind": "regulator",
+      "key": "uwm:reg:press@cfpb.gov:day1",
+      "step": "day1",
+      "entity": "uwm",
+      "org": "Consumer Financial Protection Bureau \u2014 Press",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:28Z",
+      "to": "PublicAffairs3@occ.treas.gov",
+      "subject": "Public-records tip \u2014 United Wholesale Mortgage title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_0q1h67pggtaxytmnpttcjecyj9",
+      "kind": "regulator",
+      "key": "uwm:reg:publicaffairs3@occ.treas.gov:day1",
+      "step": "day1",
+      "entity": "uwm",
+      "org": "Office of the Comptroller of the Currency \u2014 Media Relations",
+      "provider_status": "UNDELIVERED",
+      "bounced": true
+    },
+    {
+      "at": "2026-11-30T02:45:29Z",
+      "to": "miag@michigan.gov",
+      "subject": "Public-records tip \u2014 United Wholesale Mortgage title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_4b3ybd6m3gbv0bj83dm6ddgshv",
+      "kind": "regulator",
+      "key": "uwm:reg:miag@michigan.gov:day1",
+      "step": "day1",
+      "entity": "uwm",
+      "org": "Michigan Department of Attorney General",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:30Z",
+      "to": "communications@oag.texas.gov",
+      "subject": "Public-records tip \u2014 United Wholesale Mortgage title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_6eneg8kwpka1s9fshk3dwvq2a0",
+      "kind": "regulator",
+      "key": "uwm:reg:communications@oag.texas.gov:day1",
+      "step": "day1",
+      "entity": "uwm",
+      "org": "Texas Attorney General \u2014 Communications",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:32Z",
+      "to": "dfw@sec.gov",
+      "subject": "Public-records tip \u2014 United Wholesale Mortgage title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_45h6150s9abcs9zvt48bxfydbm",
+      "kind": "regulator",
+      "key": "uwm:reg:dfw@sec.gov:day1",
+      "step": "day1",
+      "entity": "uwm",
+      "org": "U.S. Securities and Exchange Commission \u2014 Fort Worth",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:39Z",
+      "to": "contact@bmgattorneys.com",
+      "subject": "We know what you did. Come look.",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_561hvpyq8faakbrptshwe6b5pk",
+      "kind": "entity",
+      "key": "bmg:entity:contact@bmgattorneys.com:day1",
+      "step": "day1",
+      "entity": "bmg",
+      "org": "Black Mann & Graham LLP",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:40Z",
+      "to": "CDCPublicAffairs@Texasbar.com",
+      "subject": "Public-records tip \u2014 Black Mann & Graham LLP title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_7hn7enntwvbmvvcg4q373wtmc8",
+      "kind": "regulator",
+      "key": "bmg:reg:cdcpublicaffairs@texasbar.com:day1",
+      "step": "day1",
+      "entity": "bmg",
+      "org": "State Bar of Texas \u2014 Chief Disciplinary Counsel Public Affairs",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:41Z",
+      "to": "dallasdapress@dallascounty.org",
+      "subject": "Public-records tip \u2014 Black Mann & Graham LLP title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_1ssearz0pnane8p3r3jabmtx55",
+      "kind": "regulator",
+      "key": "bmg:reg:dallasdapress@dallascounty.org:day1",
+      "step": "day1",
+      "entity": "bmg",
+      "org": "Dallas County District Attorney \u2014 Press",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:48Z",
+      "to": "info@mccarthyholthus.com",
+      "subject": "We know what you did. Come look.",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_7706rvx9hqbagb7f3xqvrnhatp",
+      "kind": "entity",
+      "key": "mccarthy:entity:info@mccarthyholthus.com:day1",
+      "step": "day1",
+      "entity": "mccarthy",
+      "org": "McCarthy Holthus LLP",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:49Z",
+      "to": "CDCPublicAffairs@Texasbar.com",
+      "subject": "Public-records tip \u2014 McCarthy Holthus LLP title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_06ftzpcm21ar1s9qbv862t7w53",
+      "kind": "regulator",
+      "key": "mccarthy:reg:cdcpublicaffairs@texasbar.com:day1",
+      "step": "day1",
+      "entity": "mccarthy",
+      "org": "State Bar of Texas \u2014 Chief Disciplinary Counsel Public Affairs",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:54Z",
+      "to": "press@cfpb.gov",
+      "subject": "Public-records tip \u2014 Rocket Mortgage title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_5g8eh2ytm8b32v0g27fyqd2bd8",
+      "kind": "regulator",
+      "key": "rocket:reg:press@cfpb.gov:day1",
+      "step": "day1",
+      "entity": "rocket",
+      "org": "Consumer Financial Protection Bureau \u2014 Press",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:55Z",
+      "to": "miag@michigan.gov",
+      "subject": "Public-records tip \u2014 Rocket Mortgage title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_2jk8x6ezgcbcnrh7g1q7hyfk4w",
+      "kind": "regulator",
+      "key": "rocket:reg:miag@michigan.gov:day1",
+      "step": "day1",
+      "entity": "rocket",
+      "org": "Michigan Department of Attorney General",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:45:56Z",
+      "to": "communications@oag.texas.gov",
+      "subject": "Public-records tip \u2014 Rocket Mortgage title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_37p44h9vmcang99gmmjjvvygve",
+      "kind": "regulator",
+      "key": "rocket:reg:communications@oag.texas.gov:day1",
+      "step": "day1",
+      "entity": "rocket",
+      "org": "Texas Attorney General \u2014 Communications",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:46:02Z",
+      "to": "complaintsubmission@sml.texas.gov",
+      "subject": "Public-records tip \u2014 SN Servicing title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_2ayx084zxab6maqnts9t7w0bnn",
+      "kind": "regulator",
+      "key": "sn:reg:complaintsubmission@sml.texas.gov:day1",
+      "step": "day1",
+      "entity": "sn",
+      "org": "Texas Department of Savings and Mortgage Lending \u2014 Complaints",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    },
+    {
+      "at": "2026-11-30T02:46:03Z",
+      "to": "press@cfpb.gov",
+      "subject": "Public-records tip \u2014 SN Servicing title-chain file, DFW",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_email_6h4ke9vzw8b4a98tbq3fsm6bqg",
+      "kind": "regulator",
+      "key": "sn:reg:press@cfpb.gov:day1",
+      "step": "day1",
+      "entity": "sn",
+      "org": "Consumer Financial Protection Bureau \u2014 Press",
+      "provider_status": "DELIVERED",
+      "delivered": true
+    }
+  ],
+  "alerts": [
+    {
+      "at": "2026-11-30T02:44:39Z",
+      "key": "2026-11-30T02|pmg_site",
+      "via": "quo",
+      "changed": [
+        "pmg_site"
+      ]
+    }
+  ],
+  "last": {
+    "scrape": "2026-11-30T02:48:29Z",
+    "entity": "2026-11-30T02:48:44Z",
+    "household": "2026-11-30T02:48:44Z"
+  },
+  "scrape": {
+    "at": "2026-11-30T02:48:29Z",
+    "hits": 0,
+    "ran": [
+      "courtlistener",
+      "county_clerks",
+      "pmg_site",
+      "pmg_domain",
+      "pacer"
+    ],
+    "notes": {
+      "courtlistener": "skipped \u2014 CourtListener v4 needs COURTLISTENER_TOKEN; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
+      "county_clerks": "Dallas: index loaded, no target names on landing page; Collin: index loaded, no target names on landing page; Denton: index loaded, no target names on landing page; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page; engine Crawl4AI",
+      "pmg_site": "engine urllib; ONLINE www; apex TLS infra (not a takedown); wayback 20261129153000; no content change",
+      "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=5; pinged",
+      "pacer": "skipped \u2014 PACER is a paid login system; CourtListener is the public docket path",
+      "tinyfish": "backup idle \u2014 set TINYFISH_API_KEY (free at agent.tinyfish.ai)"
+    },
+    "changed": [],
+    "sources": {
+      "courtlistener": 0,
+      "county_clerks": 0,
+      "pmg_site": 0,
+      "pmg_domain": 0,
+      "pacer": 0
+    }
+  },
+  "reports": []
+}

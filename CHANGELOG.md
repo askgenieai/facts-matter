@@ -20,6 +20,20 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-29 ~21:20 CST
+
+### Five live-readiness fixes
+- **Warm-up:** household live send ramps 10 / 20 / 40 / 80 / 100 (day 1 / 2 / 4 / 6 / 8+). Ceiling stays 100. Starts on the first live household send. Household still gated on `FACTS_MATTER_COLONY_EMAIL=1`.
+- **Unsubscribe:** every template has `{{unsub_url}}` (`https://factsmatterproject.org/unsubscribe/`). Mailer autolinks the URL in HTML and sets `List-Unsubscribe` to mailto + HTTPS. New `/unsubscribe/` FormSubmit page. Footer link on every page.
+- **Schedule:** GitHub Actions `.github/workflows/ops-brain.yml` (cloud, Mac asleep is fine). Local LaunchAgent `com.factsmatter.ops-brain` unloaded so jobs do not double-send. Redacted state at `content/colony/ops-brain-state.json` (entity day-1 already_sent preserved; household keys hashed).
+- **Watchdog:** if the 8am CT report is missing at 9:10 CT, Quo texts last4 4272. Window is hour 9–10 CT only.
+- **DNS:** DKIM `s1`/`s2` and `em7892` SendGrid SPF already live (current From `tips@em7892.factsmatterproject.org`). `_dmarc` now `p=none` plus rua/ruf to factsmatter.tips@gmail.com. Apex SPF still Namecheap email-forwarding (`include:spf.efwd.registrar-servers.com`) — UI is locked by Domain Redirect; do not add a second SPF TXT. GitHub Pages A records untouched. Leftover Namecheap cart not confirmed.
+
+### Do not
+- Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Guess the Google password. Re-send day 1. Confirm the leftover Namecheap cart. Commit `mirrors.yml` or private household JSON.
+
+---
+
 ## Session: 2026-11-29 ~20:57 CST
 
 ### Ops brain tracking backfill

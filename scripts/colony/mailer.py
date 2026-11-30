@@ -14,6 +14,7 @@ import base64
 import html as html_lib
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -27,8 +28,10 @@ ROOT = Path(__file__).resolve().parents[2]
 TEMPLATES = ROOT / "content" / "colony" / "email-templates"
 SENDERS_PATH = ROOT / "content" / "colony" / "email-senders.json"
 UNSUB = "factsmatter.tips@gmail.com"
+UNSUB_URL = CANONICAL + "unsubscribe/"
 FROM_NAME = "Facts Matter / B&N Digital Holdings Trust"
 POSTAL = "Facts Matter / B&N Digital Holdings Trust\n10018 Church Road\nDallas, TX 75238"
+URL_RE = re.compile(r"(https?://[^\s<]+)")
 SMOKE_TO = "patrickbradspam@gmail.com"
 TWILIO_EMAILS = "https://comms.twilio.com/v1/Emails"
 
@@ -38,6 +41,7 @@ def default_senders() -> dict:
         "from_name": FROM_NAME,
         "reply_to": UNSUB,
         "unsub": UNSUB,
+        "unsub_url": UNSUB_URL,
         "site": CANONICAL,
         "note": "Add and verify these inside Twilio Email / SendGrid. Do not create Gmail accounts for rotation. Domain auth on factsmatterproject.org unlocks the @org addresses.",
         "identities": [
@@ -118,10 +122,29 @@ def email_live_armed() -> bool:
     return os.environ.get("FACTS_MATTER_COLONY_EMAIL") == "1"
 
 
+def unsub_url() -> str:
+    bank = senders()
+    return str(bank.get("unsub_url") or UNSUB_URL)
+
+
+def list_unsubscribe_value() -> str:
+    return f"<mailto:{UNSUB}?subject=UNSUBSCRIBE>, <{unsub_url()}>"
+
+
+def ensure_unsub_footer(body: str) -> str:
+    """CAN-SPAM / SendGrid: every body carries a clickable unsubscribe URL."""
+    text = body or ""
+    url = unsub_url()
+    if url in text:
+        return text
+    return text.rstrip() + f"\n\nUnsubscribe: {url}\n"
+
+
 def text_to_html(body: str) -> str:
     paras = []
     for block in (body or "").split("\n\n"):
         line = html_lib.escape(block).replace("\n", "<br>\n")
+        line = URL_RE.sub(r'<a href="\1">\1</a>', line)
         paras.append(f"<p>{line}</p>")
     inner = "\n".join(paras) if paras else "<p></p>"
     return f"<html><body>{inner}</body></html>"
@@ -159,6 +182,7 @@ def fill(text: str, **fields: str) -> str:
         "folder": CANONICAL + "carolcorp/#find-your-name",
         "site": bank.get("site") or CANONICAL,
         "unsub": bank.get("unsub") or UNSUB,
+        "unsub_url": bank.get("unsub_url") or UNSUB_URL,
         "postal": POSTAL,
     }
     values.update({k: (v or values.get(k, "")) for k, v in fields.items()})
@@ -196,7 +220,7 @@ def send_twilio_email(to_email: str, subject: str, body: str, from_email: str) -
             "subject": subject,
             "html": text_to_html(body),
             "text": body,
-            "headers": {"List-Unsubscribe": f"<mailto:{UNSUB}?subject=UNSUBSCRIBE>"},
+            "headers": {"List-Unsubscribe": list_unsubscribe_value()},
         },
     }
     req = urllib.request.Request(
@@ -247,8 +271,11 @@ def send_sendgrid(to_email: str, subject: str, body: str, from_email: str) -> No
         "personalizations": [{"to": [{"email": to_email}]}],
         "from": {"email": from_email, "name": FROM_NAME},
         "subject": subject,
-        "content": [{"type": "text/plain", "value": body}],
-        "headers": {"List-Unsubscribe": f"<mailto:{UNSUB}?subject=UNSUBSCRIBE>"},
+        "content": [
+            {"type": "text/plain", "value": body},
+            {"type": "text/html", "value": text_to_html(body)},
+        ],
+        "headers": {"List-Unsubscribe": list_unsubscribe_value()},
     }
     req = urllib.request.Request(
         "https://api.sendgrid.com/v3/mail/send",
@@ -284,6 +311,7 @@ def send_notice_result(
     to_email: str, subject: str, body: str, from_email: str | None = None
 ) -> dict:
     frm = from_email or pick_from()
+    body = ensure_unsub_footer(body)
     if twilio_email_ready():
         raw = send_twilio_email(to_email, subject, body, frm)
         return {

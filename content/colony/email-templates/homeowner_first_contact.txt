@@ -10,7 +10,9 @@ Recorded instruments involving {{entity}} sit on that chain. You can open the do
 
 This is a public-records notice from Facts Matter, operated by B&N Digital Holdings Trust. It is not legal advice. It is not a collection call.
 
-If this is not your property, or you want no further mail, email {{unsub}} with the subject UNSUBSCRIBE.
+If this is not your property, or you want no further mail, unsubscribe here:
+{{unsub_url}}
+Or email {{unsub}} with the subject UNSUBSCRIBE.
 
 Facts Matter / B&N Digital Holdings Trust
 10018 Church Road

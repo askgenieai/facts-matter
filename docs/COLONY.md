@@ -50,7 +50,7 @@ Public GitHub Actions cannot keep household names. The Action commits counts. Le
 - Suppression list checked before send
 - Notice identifies as automated from B&N Digital Holdings Trust
 - Public records only; template is verbatim from `content/colony/agents.json`
-- CAN-SPAM unsubscribe + postal address on every email
+- CAN-SPAM unsubscribe URL (`https://factsmatterproject.org/unsubscribe/`) + postal address on every email
 - TCPA: no voice/SMS without consent flags
 - One follow-up maximum, then cold list
 - Five intake steps before anything is even *ready* for a files/ drop

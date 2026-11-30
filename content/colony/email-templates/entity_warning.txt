@@ -10,7 +10,10 @@ The file is public. The chain is on the wall. Come look.
 
 This notice exists because a name on a public record sits on a defective title chain. It is not a settlement communication. It is not legal advice.
 
-Unsubscribe: {{unsub}} with subject UNSUBSCRIBE.
+Unsubscribe: {{unsub_url}}
+Or email {{unsub}} with subject UNSUBSCRIBE.
 
 Facts Matter / B&N Digital Holdings Trust
+10018 Church Road
+Dallas, TX 75238
 {{site}}

@@ -2,7 +2,7 @@
 
 Plain-text notices the Recruiter and War Room drip can fire.
 
-First line of each file is `SUBJECT:`. Body uses `{{name}}` `{{address}}` `{{entity}}` `{{folder}}` `{{site}}` `{{unsub}}`.
+First line of each file is `SUBJECT:`. Body uses `{{name}}` `{{address}}` `{{entity}}` `{{folder}}` `{{site}}` `{{unsub}}` `{{unsub_url}}`. Every template carries a clickable `{{unsub_url}}` (CAN-SPAM / SendGrid).
 
 | File | Use |
 |---|---|

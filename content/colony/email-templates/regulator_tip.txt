@@ -10,6 +10,7 @@ The file is public. No interview is required to see the paper. Start here:
 
 Canonical: {{site}}
 Press / tips: {{unsub}}
+Unsubscribe: {{unsub_url}}
 
 This is a public-records tip. It is not legal advice. It is not a settlement communication.
 

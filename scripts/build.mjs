@@ -1194,11 +1194,12 @@ function disclaimerFooter(root, current) {
         <li>All content sourced from public records</li>
         <li>This is not legal advice</li>
         <li>Contact: <a href="mailto:${esc(site.tips)}">${esc(site.tips)}</a></li>
+        <li><a href="${esc(root)}unsubscribe/">Unsubscribe</a></li>
       </ul>
       <p>${main}</p>
       ${wall ? `<p>${esc(wall)}</p>` : ""}
       ${extra ? `<p>${esc(extra)}</p>` : ""}
-      <p>Have a documented story? <a href="${esc(root)}submit/">Submit it</a>. Contact: <a href="mailto:${esc(site.tips)}">${esc(site.tips)}</a></p>
+      <p>Have a documented story? <a href="${esc(root)}submit/">Submit it</a>. Contact: <a href="mailto:${esc(site.tips)}">${esc(site.tips)}</a>. <a href="${esc(root)}unsubscribe/">Unsubscribe</a>.</p>
       <p class="footer-donate"><a class="btn ghost donate-btn-sm" href="${esc(root)}donate/">Donate</a></p>
       <p class="site-footer-legal">${esc(site.disclaimer_copy || "")}</p>
     </div>
@@ -4464,6 +4465,29 @@ add(
   "Submit a public record."
 );
 
+add(
+  "unsubscribe/index.html",
+  "../",
+  "Unsubscribe",
+  "",
+  [{ label: "Unsubscribe" }],
+  `${pageHeader("Archive", "Unsubscribe", "Stop Facts Matter public-records email. This is the CAN-SPAM opt-out.")}
+  <p class="flash" id="flash" hidden>Received. We will not email this address again.</p>
+  <form action="https://formsubmit.co/${esc(site.tips)}" method="POST">
+    <input type="hidden" name="_subject" value="FACTS MATTER unsubscribe">
+    <input type="hidden" name="_next" value="${esc(site.canonical)}unsubscribe/?sent=1">
+    <input type="hidden" name="_captcha" value="false">
+    <label for="email">Email to remove</label>
+    <input id="email" name="email" type="email" required>
+    <label for="message">Optional note</label>
+    <textarea id="message" name="message" placeholder="UNSUBSCRIBE"></textarea>
+    <button class="btn" type="submit">Unsubscribe</button>
+  </form>
+  <p class="empty">You can also email <a href="mailto:${esc(site.tips)}?subject=UNSUBSCRIBE">${esc(site.tips)}</a> with the subject UNSUBSCRIBE. Postal: Facts Matter / B&amp;N Digital Holdings Trust, 10018 Church Road, Dallas, TX 75238.</p>
+  <script>if (location.search.indexOf("sent=1") !== -1) { var el = document.getElementById("flash"); if (el) el.hidden = false; }</script>`,
+  "Unsubscribe from Facts Matter email."
+);
+
 const redirects = [
   ["pride-over-people", "Pride Over People", "../carolcorp/"],
   ["the-machine", "The Machine", "../uwm/"],
@@ -4544,6 +4568,7 @@ pushIdx("McCarthy Holthus LLP", "./uwm/mccarthy-holthus/", "The foreclosure mill
 for (const a of investigators.agencies || []) {
   pushIdx(a.name, "./investigators/#" + a.id, a.summary || a.role || "", a.short || a.id);
 }
+pushIdx("Unsubscribe", "./unsubscribe/", "Stop Facts Matter public-records email.", "unsubscribe opt-out can-spam");
 pushIdx("Keep the Machine Running", "./donate/", "Donate so the AI keeps scanning, the evidence stays public, and the outreach keeps going.", "donate paypal gift machine running");
 pushIdx("Thank you", "./donate/thanks/", "Your donation keeps Facts Matter running. The AI is working right now.", "donate thanks upload watch");
 pushIdx("Operations", "./ops/", "Animated command center. Hunter, Recruiter, Builder, Guard Dog, Intelligence, Legal Team, War Room, DFW map.", "ops live activity colony hunter recruiter builder guard dog war room map");
