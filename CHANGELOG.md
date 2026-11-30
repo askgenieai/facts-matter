@@ -20,6 +20,17 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-29 ~19:56 CST
+
+### INCOMING TRAFFIC on
+- Tonight watch `bb541e1`: unique browsers **62**, unique last hour **17** (>10), live **2**, today pageviews **19**. Overlay rebuilt and pushed. ENGAGED **0**.
+- PayPal Activity (Work Chrome): pending **NAME-CHEAP.COM* NYRKG5 −$8.68** on debit x-5660. Wallet available **$747.15**. Domain https://factsmatterproject.org/ live with HTTPS.
+
+### Do not
+- Fake ENGAGED. Auto-pay Quo A2P $19.50. Commit `mirrors.yml`. Invent visitor counts.
+
+---
+
 ## Session: 2026-11-29 ~19:20 CST
 
 ### Bought factsmatterproject.org and pointed it at GitHub Pages
