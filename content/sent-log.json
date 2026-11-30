@@ -1,7 +1,7 @@
 {
   "kicker": "SENT LOG",
   "lede": "Packed deliveries. The public-records file is already in these inboxes.",
-  "note": "Times are America/Chicago. Only DELIVERED rows. CarolCorp Monday blitz is upcoming. OCC media and Congressional Affairs bounced. lk@lk-law.com bounced. FBI Dallas is portal-only. DFPI consumer-complaint portal was not filed. Household email stays pending.",
+  "note": "Times are America/Chicago. Only DELIVERED rows. CarolCorp Monday people packed 12:30 PM. OCC media and Congressional Affairs bounced. lk@lk-law.com bounced. FBI Dallas is portal-only. DFPI consumer-complaint portal was not filed. Household email stays pending.",
   "sent": [
     {
       "id": "txag-day1",
@@ -60,7 +60,7 @@
     {
       "id": "sms-households",
       "at": "2026-11-29T06:00:00Z",
-      "when": "Nov 28–29",
+      "when": "Nov 28\u201329",
       "text": "Public-records text notices delivered to 31 of 35 identified households"
     },
     {
@@ -152,14 +152,21 @@
       "at": "2026-11-30T06:22:42Z",
       "when": "Nov 30, 12:22 AM",
       "text": "Public-records texts delivered to SN Servicing published numbers"
+    },
+    {
+      "id": "carolcorp-monday",
+      "at": "2026-11-30T18:30:58Z",
+      "when": "Nov 30, 12:30 PM",
+      "text": "Notice delivered to Carol Ussery, Nick Zuetel, Amy Sayre, and SN Servicing"
+    },
+    {
+      "id": "carolcorp-monday-sms",
+      "at": "2026-11-30T18:31:10Z",
+      "when": "Nov 30, 12:31 PM",
+      "text": "Public-records texts delivered to Carol Ussery, August REI, and SN Servicing published numbers"
     }
   ],
   "upcoming": [
-    {
-      "id": "carolcorp-monday",
-      "when": "Nov 30, 8:00 AM",
-      "text": "Notice to Carol Ussery, Nick Zuetel, Amy Sayre (SN Servicing already noticed)"
-    },
     {
       "id": "media-dec2",
       "when": "Dec 2",

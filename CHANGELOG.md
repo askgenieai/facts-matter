@@ -20,6 +20,21 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 12:30 PM CST — CarolCorp Monday people blitz SENT
+
+### Carol Ussery / Nick Zuetel / Amy Sayre / SN Servicing
+- One Twilio Email from `evidence@factsmatterproject.org` with all packed inboxes in **To** so they see each other's names. Twilio Email **rejected** the `cc` field (HTTP 400). Body names all four.
+- **5/5 DELIVERED** at 2026-11-30T18:30:58Z (12:30 PM CST): Carol directory gmail, Carol@PrivateMortgageGroup.com, Admin@PrivateMortgageGroup.com (Nick — published PMG shop desk, no packed personal inbox), amy@augustrei.com, customserv@snsc.com.
+- **12/12 Quo SMS accepted** to packed published numbers (Carol directory + PMG office + PMG line, August REI main + toll-free, seven SN Contact.aspx numbers). Landline/800 carrier delivery unknown.
+- Entity email running total **48 accepted / 45 DELIVERED / 3 UNDELIVERED** (OCC PublicAffairs3, OCC CongressionalLiaison, lk@lk-law.com). Household 296 still gated. Amy Rockwall home not used. Skip-traced personal emails not put on Pages.
+- SENT LOG moved `carolcorp-monday` out of UPCOMING. 8AM auto-fire was copy-only (no launchd / no GHA cron). This was the live send.
+- Spend: ~$0.12 SMS + $0.001 email. Remaining **$36.25** of $100.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Invent personal emails. Invent CFPB 803+. Put vendor names back on the ticker, ops floor, or chatbot. Restore the 11rem nav clip. Dump DallasCounty_Foreclosure_April_* other-homeowner names. Mix Rocket second-lien into CarolCorp or dump UWM first-lien ghost-stamp onto Rocket. Rename `opencode/big-pickle`. Put skip-traced personal emails or Amy's Rockwall home on Pages. Resend `lk@lk-law.com`. Mark OCC delivered.
+
+---
+
 ## Session: 2026-11-30 nav company row
 
 ### Nav on every page
