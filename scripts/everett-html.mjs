@@ -8,8 +8,17 @@ export function everettEvidenceHtml(root, h) {
       rows.map(([href, label, meta]) => ({ root, href, label, type: meta || "" })),
       "Receipt loads next."
     );
+  const RAW_AUDIO = "https://raw.githubusercontent.com/askgenieai/facts-matter/main/files/everett/audio/";
+  const LARGE_AUDIO = new Set([
+    "FULL_Recording_Nov6_2026.mp3",
+    "FULL_Recording_Nov10_2026.mp3",
+    "FULL_Recording_Nov12_Court_Filing_Dispute.mp3",
+    "FULL_Recording_Nov17_Bankruptcy_Court_Intake.mp3",
+  ]);
   const audio = (file, label, quote) => {
-    const href = publicFileHref(root, `files/everett/audio/${file}`);
+    const href = LARGE_AUDIO.has(file)
+      ? `${RAW_AUDIO}${file}`
+      : publicFileHref(root, `files/everett/audio/${file}`);
     return `<figure class="fm-audio">
       <figcaption>${esc(label)}</figcaption>
       ${quote ? `<blockquote>${esc(quote)}</blockquote>` : ""}

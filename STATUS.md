@@ -47,7 +47,7 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 - **CarolCorp** `files/carolcorp/`: county index ~2.7 GB plus **99 court exhibits** at `files/carolcorp/case-exhibits/` (233 MB, ON Pages). Wall 2,226 / 23 shelves. Pages artifact **excludes** `files/carolcorp/county/`. Public hrefs are `/files/...`. Viewer + `sw.js` fetch county bytes from GitHub internally on 404.
 - **UWM** `files/uwm/`: 6,788 files, 7.68 GB, git-tracked, Pages artifact **excludes** `files/uwm/`. Same site-relative hrefs + internal fallback. Empty folder: `transfer-of-lien`.
 - **Rocket** `files/rocket/`: one PDF (`UWM-second-lien.pdf`) plus gitkeeps.
-- **Everett** `files/everett/`: 80 files ~215 MB (PDFs, transcripts, emails, JEFS 2021–2025, 11 MP3s). ON Pages (`files/everett` is not in the pages.yml exclude list). Missing: Nov 20 Plaud, SF-95 form, stack photos, official PACER Dkt 372 PDF, Stanford Adv. 25-4034, Jones precedent.
+- **Everett** `files/everett/`: 80 files ~215 MB (PDFs, transcripts, emails, JEFS 2021–2025, 11 MP3s). Four full recordings (Nov 6 / 10 / 12 / 17 intake) play from GitHub raw so the Pages artifact stays under 1 GB. Clips stay on Pages. Missing: Nov 20 Plaud, SF-95 form, stack photos, official PACER Dkt 372 PDF, Stanford Adv. 25-4034, Jones precedent.
 
 ## PayPal / colony budget (2026-11-28)
 

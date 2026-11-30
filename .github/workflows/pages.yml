@@ -46,6 +46,10 @@ jobs:
             --exclude 'templates/' \
             --exclude 'files/carolcorp/county/' \
             --exclude 'files/uwm/' \
+            --exclude 'files/everett/audio/FULL_Recording_Nov6_2026.mp3' \
+            --exclude 'files/everett/audio/FULL_Recording_Nov10_2026.mp3' \
+            --exclude 'files/everett/audio/FULL_Recording_Nov12_Court_Filing_Dispute.mp3' \
+            --exclude 'files/everett/audio/FULL_Recording_Nov17_Bankruptcy_Court_Intake.mp3' \
             --exclude 'CHANGELOG.md' \
             --exclude 'STATUS.md' \
             --exclude 'SESSION_LOG.md' \

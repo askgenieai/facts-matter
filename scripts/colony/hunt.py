@@ -104,6 +104,17 @@ COURT_QUERIES = [
     "Black Mann Graham",
     '"quiet title" (Dallas OR Collin OR Denton OR Tarrant OR Rockwall)',
     "DTPA (mortgage OR assignment) (Dallas OR Collin OR Denton)",
+    "26-34868-swe13",
+    "26-34868",
+    '"Scott W. Everett"',
+]
+
+PACER_34868_QUERIES = [
+    "26-34868-swe13",
+    "26-03117-swe",
+    "26-03119-swe",
+    "26-03120-swe",
+    '"Scott W. Everett"',
 ]
 
 INTERVALS = {
@@ -123,6 +134,7 @@ INTERVALS = {
     "nmls": 7 * 24 * 3600,
     "texas_sos": 24 * 3600,
     "pacer": 24 * 3600,
+    "pacer_34868": 6 * 3600,
 }
 
 
@@ -357,6 +369,65 @@ def courtlistener_scan() -> tuple[list[dict], str]:
     return uniq, "; ".join(notes)
 
 
+def pacer_34868_scan() -> tuple[list[dict], str]:
+    """Public-path watch for 26-34868-swe13. PACER is a paid login; CourtListener is the path."""
+    out: list[dict] = []
+    notes = []
+    token = (os.environ.get("COURTLISTENER_TOKEN") or os.environ.get("COURTLISTENER_API_KEY") or "").strip()
+    headers = {"Authorization": f"Token {token}"} if token else None
+    if not token:
+        notes.append("skipped — CourtListener v4 needs COURTLISTENER_TOKEN; PACER is a paid login")
+        return out, "; ".join(notes)
+    for query in PACER_34868_QUERIES:
+        for kind in ("r", "d"):
+            url = "https://www.courtlistener.com/api/rest/v4/search/?" + urllib.parse.urlencode(
+                {"q": query, "type": kind, "order_by": "dateFiled desc"}
+            )
+            try:
+                raw = fetch(url, timeout=25, headers=headers)
+                data = json.loads(raw.decode())
+            except (OSError, urllib.error.URLError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+                notes.append(f"{kind}:{exc}")
+                continue
+            for row in (data.get("results") or [])[:8]:
+                title = row.get("caseName") or row.get("snippet") or query
+                abs_url = row.get("absolute_url") or ""
+                if abs_url.startswith("/"):
+                    abs_url = "https://www.courtlistener.com" + abs_url
+                court = row.get("court") or row.get("court_id") or ""
+                out.append(
+                    lead_row(
+                        source="pacer_34868",
+                        url=abs_url,
+                        said=title,
+                        location=str(court),
+                        name="",
+                    )
+                )
+                out[-1]["handoff"] = "legal"
+                out[-1]["legal_review"] = True
+                handoff.to_intel(
+                    {
+                        "id": out[-1]["id"],
+                        "title": title,
+                        "url": abs_url,
+                        "source": "CourtListener 26-34868",
+                        "query": query,
+                        "kind": "legal_review",
+                        "legal_review": True,
+                    }
+                )
+            time.sleep(0.3)
+    seen = set()
+    uniq = []
+    for row in out:
+        if row["id"] in seen:
+            continue
+        seen.add(row["id"])
+        uniq.append(row)
+    return uniq, "; ".join(notes) or "ok"
+
+
 def google_reviews_scan() -> tuple[list[dict], str]:
     key = (os.environ.get("GOOGLE_PLACES_API_KEY") or "").strip()
     if not key:
@@ -486,6 +557,7 @@ def main(argv: list[str] | None = None) -> int:
         "nmls": hunt_crawl.nmls_scan,
         "texas_sos": hunt_crawl.texas_sos_scan,
         "pacer": hunt_crawl.pacer_scan,
+        "pacer_34868": pacer_34868_scan,
     }
     if args.sources:
         want = set(args.sources)
