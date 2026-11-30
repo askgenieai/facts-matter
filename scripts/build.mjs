@@ -1542,7 +1542,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
   <link rel="stylesheet" href="${esc(root)}css/site.css">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130i">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130j">
   ${extraHead || ""}
 </head>
 <body>
@@ -1576,7 +1576,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js?v=20261130e"></script>
-  <script src="${esc(root)}js/assistant.js?v=20261130e"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261130i"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant.js?v=20261130e"></script>${body.includes("data-evidence-carousel") ? `\n  <script src="${esc(root)}js/evidence-carousel.js?v=20261130j"></script>` : ""}${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261130i"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -4010,6 +4010,135 @@ function targetDoorsHtml(root) {
   </section>`;
 }
 
+function evidenceCarouselHtml(root) {
+  const openBtn = (href) => {
+    const full = publicFileHref(root, href);
+    const kind = viewerKind(full);
+    const viewer = kind ? ` data-viewer="${kind}"` : "";
+    return `<a class="btn fm-ecarousel-open" href="${esc(full)}"${viewer}>OPEN</a>`;
+  };
+  const slides = [
+    {
+      entity: "CarolCorp",
+      headline: "Carol Ussery Signed Both Sides of This Assignment",
+      href: "files/carolcorp/assignments/Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+      layout: "two",
+      docs: [
+        {
+          src: "img/proof/carolcorp/01-assignment-face.jpg",
+          alt: "Dallas 202400223442 Assignment of Deed of Trust — PMG LLC to PMG Fund 1"
+        },
+        {
+          src: "img/proof/carolcorp/02-both-sides-sign.jpg",
+          alt: "Carol Ussery signs as Managing Member of Private Mortgage Group, LLC on the same assignment"
+        }
+      ]
+    },
+    {
+      entity: "United Wholesale Mortgage",
+      headline: "Payment Routed to Dead Trust WW7",
+      href: "files/uwm/ghost-stamps/Ghost-stamp-decode.pdf",
+      layout: "one",
+      docs: [
+        {
+          src: "img/carousel/02-uwm-ww7-ghost.jpg",
+          alt: "Chase check with ghost endorsement stamp. Cenlar applied investor code WW7, a dead trust."
+        }
+      ]
+    },
+    {
+      entity: "Black Mann & Graham",
+      headline: "Same Firm Acting as Trustee AND Foreclosure Counsel",
+      href: "files/uwm/bmg/5P_Dual_Role_Root_18pg.pdf",
+      layout: "one",
+      docs: [
+        {
+          src: "img/carousel/03-bmg-dual-role.jpg",
+          alt: "BMG letterhead and Deed of Trust trustee line print the same address: 2905 Corporate Circle, Flower Mound."
+        }
+      ]
+    },
+    {
+      entity: "McCarthy Holthus",
+      headline: "$75,000 Bankruptcy Sanction",
+      href: "files/uwm/mccarthy-holthus/InRe_Allen_06-60121_Doc116_2007-06-18_Sanctions_75000.pdf",
+      layout: "one",
+      docs: [
+        {
+          src: "img/carousel/04-mccarthy-allen.jpg",
+          alt: "United States Bankruptcy Court memorandum opinion in In re Allen imposing $75,000 in sanctions."
+        }
+      ]
+    },
+    {
+      entity: "United Wholesale Mortgage",
+      headline: "Four Versions of the Same Note",
+      href: "files/uwm/money/17_Four_Forged_Notes.pdf",
+      layout: "four",
+      docs: [
+        {
+          src: "img/carousel/05a-note-closing.jpg",
+          alt: "Closing Documents Note signed August 26, 2021",
+          cap: "Closing Note"
+        },
+        {
+          src: "img/carousel/05b-note-copy1.jpg",
+          alt: "Altered Copy #1 of the same note — 836-IUD81 batch code not on the original",
+          cap: "Copy #1"
+        },
+        {
+          src: "img/carousel/05c-note-copy2.jpg",
+          alt: "Altered Copy #2 of the same note",
+          cap: "Copy #2"
+        },
+        {
+          src: "img/carousel/05d-note-copy3.jpg",
+          alt: "Altered Copy #3 of the same note — 836-IMQ65 batch code not on the original",
+          cap: "Copy #3"
+        }
+      ]
+    }
+  ];
+  const cards = slides
+    .map((s, i) => {
+      const eager = i === 0;
+      const docs = s.docs
+        .map((d) => {
+          const load = eager ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"';
+          const img = `<img src="${esc(root)}${esc(d.src)}" alt="${esc(d.alt)}"${load} decoding="async">`;
+          if (s.layout === "four") {
+            return `<figure>${img}<figcaption>${esc(d.cap || "")}</figcaption></figure>`;
+          }
+          return img;
+        })
+        .join("");
+      const layout = s.layout === "two" ? " is-two" : s.layout === "four" ? " is-four" : "";
+      return `<article class="fm-ecarousel-slide${i === 0 ? " is-on" : ""}" data-slide="${i}"${i === 0 ? "" : ' aria-hidden="true"'}>
+        <div class="fm-ecarousel-docs${layout}">${docs}</div>
+        <div class="fm-ecarousel-overlay">
+          <p class="fm-ecarousel-entity">${esc(s.entity)}</p>
+          <h2>${esc(s.headline)}</h2>
+          ${openBtn(s.href)}
+        </div>
+      </article>`;
+    })
+    .join("");
+  const dots = slides
+    .map(
+      (s, i) =>
+        `<button type="button" class="fm-ecarousel-dot${i === 0 ? " is-on" : ""}" data-ecarousel-dot aria-label="Show ${esc(s.headline)}"${i === 0 ? ' aria-current="true"' : ""}></button>`
+    )
+    .join("");
+  return `<section class="fm-ecarousel" id="evidence" data-evidence-carousel tabindex="0" aria-roledescription="carousel" aria-label="The documents">
+    <div class="fm-ecarousel-stage">${cards}</div>
+    <div class="fm-ecarousel-nav">
+      <div class="fm-ecarousel-dots">${dots}</div>
+      <button type="button" class="fm-ecarousel-pause" data-ecarousel-pause aria-pressed="false">PAUSE</button>
+    </div>
+    <div class="fm-ecarousel-progress" aria-hidden="true"><span class="fm-ecarousel-bar" data-ecarousel-bar></span></div>
+  </section>`;
+}
+
 function findNameHomeHtml(root) {
   return `<section class="fm-fyn-home is-lead" id="find-your-name" aria-label="Search your address or name">
     <p class="fm-fyn-kicker">Search</p>
@@ -4057,7 +4186,8 @@ pages.push({
     root: "./",
     title: "War room",
     current: "home",
-    body: `${findNameHomeHtml("./")}
+    body: `${evidenceCarouselHtml("./")}
+    ${findNameHomeHtml("./")}
     ${frontBadgeHtml()}
     ${headlinesHtml()}
     ${happenedHtml()}

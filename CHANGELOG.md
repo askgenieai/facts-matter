@@ -20,6 +20,22 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 homepage evidence carousel
+
+### Full-width document carousel on `/`
+- Homepage now opens on a packed five-slide evidence carousel. Full viewport width. Auto-plays. Each slide holds 9 seconds.
+- Slide 1 CarolCorp — Dallas 202400223442 face + both-sides signature. OPEN the assignment PDF.
+- Slide 2 United Wholesale Mortgage — Ghost-stamp-decode check with WW7 dead-trust routing. OPEN the decode PDF.
+- Slide 3 Black Mann & Graham — dual-role deed page (letterhead vs trustee line, same address). OPEN 5P Dual Role.
+- Slide 4 McCarthy Holthus — In re Allen Doc 116, $75,000 sanction order. OPEN the court PDF.
+- Slide 5 Four versions of the same note, side by side, from `17_Four_Forged_Notes.pdf`. OPEN that PDF.
+- Cache `20261130j`. Reduced-motion skips autoplay. UWM PDFs still open through the existing GitHub-raw viewer fallback.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Send the Monday CarolCorp blitz early. Invent personal emails.
+
+---
+
 ## Session: 2026-11-30 ~00:05 CST
 
 ### Permanent SENT LOG on every entity door
