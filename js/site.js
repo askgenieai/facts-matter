@@ -1,4 +1,11 @@
 (function () {
+  if (location.hostname === "askgenieai.github.io") {
+    var path = location.pathname.replace(/^\/facts-matter\/?/, "/") || "/";
+    if (path.charAt(0) !== "/") path = "/" + path;
+    location.replace("https://factsmatterproject.org" + path + location.search + location.hash);
+    return;
+  }
+
   var mast = document.querySelector(".mast");
   var toggle = document.querySelector(".nav-toggle");
   if (toggle && mast) {

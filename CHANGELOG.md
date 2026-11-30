@@ -20,6 +20,20 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 12:37 PM CST — homeowner official-site follow-up SENT
+
+### 31 CONTACTED households
+- Exact operator copy from **(972) 218-0138** / Quo `PNissEFaVa`: official site + search at factsmatterproject.org.
+- **31/31 Quo accepted**, 0 failed, 0 skipped. One previously reached number per CONTACTED household (wireless first). 4 NOT REACHED households were not texted.
+- Ticker **OUTREACH SENT 546** (first wave 515 + this follow-up 31). Households still **31 / 35 CONTACTED**. Household email 296 still gated.
+- Spend $0.31. Remaining **$35.94** of $100.
+- Old link `https://askgenieai.github.io/facts-matter/` already **HTTP 301** to `https://factsmatterproject.org/` (path and query preserved). Client-side host fallback in `js/site.js` (`?v=20261130r`). Private lead URLs rewritten off github.io.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Invent personal emails. Invent CFPB 803+. Put vendor names back on the ticker, ops floor, or chatbot. Restore the 11rem nav clip. Dump DallasCounty_Foreclosure_April_* other-homeowner names. Mix Rocket second-lien into CarolCorp or dump UWM first-lien ghost-stamp onto Rocket. Rename `opencode/big-pickle`. Put skip-traced personal emails or Amy's Rockwall home on Pages. Resend `lk@lk-law.com`. Mark OCC delivered. Resend the Monday CarolCorp five inboxes. Count this follow-up as email.
+
+---
+
 ## Session: 2026-11-30 12:30 PM CST — CarolCorp Monday people blitz SENT
 
 ### Carol Ussery / Nick Zuetel / Amy Sayre / SN Servicing

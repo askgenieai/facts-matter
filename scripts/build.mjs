@@ -265,12 +265,12 @@ function sanitizePublicText(s) {
     .replace(/TEXT \/ Quo/gi, "TEXT")
     .replace(/\(Quo\)/g, "")
     .replace(/Quo TEXT/gi, "TEXT")
-    .replace(/515 Quo texts/gi, "515 texts")
+    .replace(/\d+ Quo texts/gi, function (m) { return m.replace(/Quo /i, ""); })
     .replace(/EMAIL \(Twilio Email wired[^)]*\)/gi, "EMAIL")
     .replace(/EMAIL \(SendGrid not wired\)/gi, "EMAIL")
     .replace(/VOICE \(Twilio not wired\)/gi, "VOICE")
     .replace(/WIRED — Twilio Email, live send gated/gi, "PENDING")
-    .replace(/ACTIVE — Quo, 515 sent/gi, "ACTIVE")
+    .replace(/ACTIVE — Quo, \d+ sent/gi, "ACTIVE")
     .replace(/PENDING — Twilio not wired/gi, "PENDING")
     .replace(/WIRED \(live send gated\)/gi, "PENDING")
     .replace(/ACTIVE \(Quo\)/gi, "ACTIVE")
@@ -1734,7 +1734,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
     navigator.serviceWorker.register("${esc(root)}sw.js").catch(function () {});
   }
   </script>
-  <script src="${esc(root)}js/site.js"></script>${body.includes("data-headlines") ? `\n  <script src="${esc(root)}js/headlines.js"></script>` : ""}
+  <script src="${esc(root)}js/site.js?v=20261130r"></script>${body.includes("data-headlines") ? `\n  <script src="${esc(root)}js/headlines.js"></script>` : ""}
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js?v=20261130p"></script>
