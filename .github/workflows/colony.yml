@@ -53,6 +53,7 @@ jobs:
       PDL_API_KEY: ${{ secrets.PDL_API_KEY }}
       SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
       COLONY_HOUSEHOLDS_JSON: ${{ secrets.COLONY_HOUSEHOLDS_JSON }}
+      COLONY_PHONE_INDEX: ${{ secrets.COLONY_PHONE_INDEX }}
       COLONY_VISITS_JSON: ${{ secrets.COLONY_VISITS_JSON }}
       COLONY_SKIP_BING: "1"
       TINYFISH_API_KEY: ${{ secrets.TINYFISH_API_KEY }}

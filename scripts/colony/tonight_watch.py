@@ -28,6 +28,7 @@ from common import (  # noqa: E402
     load_colony_env,
     load_households_private,
     load_json,
+    load_phone_index,
     load_public,
     save_households_private,
     save_json,
@@ -112,6 +113,8 @@ def phone_book(households: list[dict]) -> dict[str, str]:
                 phone = normalize_phone(str(raw or ""))
                 if phone and phone not in book:
                     book[phone] = hid
+    for phone, hid in load_phone_index().items():
+        book.setdefault(phone, hid)
     return book
 
 

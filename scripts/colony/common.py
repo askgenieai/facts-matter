@@ -346,6 +346,39 @@ def load_households_private() -> dict:
     return merged
 
 
+def load_phone_index() -> dict[str, str]:
+    """Map +1XXXXXXXXXX -> household_id from COLONY_PHONE_INDEX.
+
+    Compact GitHub secret for GHA inbound matching. Never prints numbers.
+    """
+    book: dict[str, str] = {}
+    raw = (os.environ.get("COLONY_PHONE_INDEX") or "").strip()
+    if not raw:
+        return book
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError:
+        return book
+    src = data
+    if isinstance(data, dict):
+        if isinstance(data.get("index"), dict):
+            src = data["index"]
+        elif isinstance(data.get("phones"), dict):
+            src = data["phones"]
+    if not isinstance(src, dict):
+        return book
+    for phone, hid in src.items():
+        hid_s = str(hid or "").strip()
+        if not hid_s:
+            continue
+        digits = "".join(ch for ch in str(phone) if ch.isdigit())
+        if len(digits) == 11 and digits.startswith("1"):
+            digits = digits[1:]
+        if len(digits) == 10:
+            book["+1" + digits] = hid_s
+    return book
+
+
 def save_households_private(data: dict) -> None:
     data = dict(data)
     data["updated"] = iso()

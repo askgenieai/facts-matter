@@ -58,6 +58,7 @@ TZ = ZoneInfo("America/Chicago")
 OPERATOR_FALLBACK = "+12144994272"
 HOUSEHOLD_CAP = 100
 OPS_SLOTS = {2, 8, 14, 20}
+CHECKIN_HOURS = {8, 20}
 WARMUP_DEFAULT = ((1, 10), (2, 20), (4, 40), (6, 80), (8, 100))
 GEMINI_MODELS = (
     "gemini-2.5-flash",
@@ -917,54 +918,120 @@ def message_counts(state: dict, since_hours: int | None = 24) -> dict:
     return counts
 
 
+def run_inbound(state: dict) -> dict:
+    """Immediate homeowner-reply and court-filing flags. Dedup in supervisor-state."""
+    try:
+        import supervisor as sup
+    except Exception as exc:  # noqa: BLE001
+        return {"failed": True, "error": str(exc)[:200]}
+    try:
+        watch = sup.watch_once(sms_flags=True)
+        inbound = watch.get("inbound") or {}
+        court = watch.get("court") or {}
+        return {
+            "inbound_matched": inbound.get("matched") or 0,
+            "inbound_new": inbound.get("new") or 0,
+            "court_new": court.get("new") or 0,
+            "pmg": (watch.get("sites") or {}).get("pmg") or "",
+            "brain_ok": bool((watch.get("brain") or {}).get("ok")),
+        }
+    except Exception as exc:  # noqa: BLE001
+        log.exception("supervisor watch failed")
+        return {"failed": True, "error": str(exc)[:200]}
+
+
 def run_report(state: dict, scrape: dict, force: bool = False) -> dict:
-    hour = now_ct().hour
-    last = (state.get("last") or {}).get("report_day")
-    today = now_ct().strftime("%Y-%m-%d")
-    if not force and hour != 8:
-        return {"skipped": True, "reason": f"hour {hour}"}
-    if not force and last == today:
-        return {"skipped": True, "reason": "already sent today"}
-    mail = message_counts(state, 24)
-    traffic = traffic_snapshot()
-    changed = scrape.get("changed") or (state.get("scrape") or {}).get("changed") or []
-    court = [c for c in changed if c in {"courtlistener", "pacer", "county_clerks"}]
-    site = [c for c in changed if c.startswith("pmg")]
-    body = (
-        "FACTS MATTER 8am: "
-        f"email sent {mail['sent']} opened {mail['opened']} bounced {mail['bounced']} clicked {mail['clicked']}. "
-        f"visitors {traffic['unique_visitors']} last-hr {traffic['unique_last_hour']} pv {traffic['today_pageviews']}. "
-        f"site {('CHANGE '+','.join(site)) if site else 'no PMG change'}. "
-        f"court {('NEW '+','.join(court)) if court else 'no new filings'}."
-    )
-    via = sms_operator(body[:450])
-    row = {"at": iso(), "via": via, "text": body}
-    state.setdefault("reports", []).append(row)
-    state["reports"] = state["reports"][-60:]
-    state.setdefault("last", {})["report_day"] = today
-    return {"sent": True, "via": via}
-
-
-def run_watchdog(state: dict) -> dict:
-    """If the 8am CT report never went out, text Brad at 9am CT."""
+    """8am and 8pm CT operator check-in. Morning also stamps report_day for the 9:10 watchdog."""
     hour = now_ct().hour
     today = now_ct().strftime("%Y-%m-%d")
     last = state.setdefault("last", {})
-    if hour < 9 or hour > 10:
+    if hour == 8:
+        slot = "morning"
+    elif hour == 20:
+        slot = "evening"
+    elif force:
+        slot = "evening" if hour >= 14 else "morning"
+    else:
         return {"skipped": True, "reason": f"hour {hour}"}
-    if last.get("report_day") == today:
-        return {"skipped": True, "reason": "report sent"}
-    if last.get("watchdog_day") == today:
-        return {"skipped": True, "reason": "already alerted"}
-    via = sms_operator(
-        "FACTS MATTER ALERT: daily report missed 9am CT. Something broke. Check GitHub Actions ops-brain."
-    )
-    last["watchdog_day"] = today
-    state.setdefault("alerts", []).append(
-        {"at": iso(), "key": f"watchdog:{today}", "via": via, "kind": "missed_report"}
-    )
-    state["alerts"] = state["alerts"][-100:]
-    return {"sent": True, "via": via}
+    stamp_key = "checkin_morning" if slot == "morning" else "checkin_evening"
+    if not force and last.get(stamp_key) == today:
+        return {"skipped": True, "reason": f"{slot} already sent"}
+    if not force and slot == "morning" and last.get("report_day") == today:
+        return {"skipped": True, "reason": "already sent today"}
+
+    watch: dict = {}
+    try:
+        import supervisor as sup
+
+        watch = sup.watch_once(sms_flags=True)
+        body = sup.checkin_body(
+            watch,
+            slot,
+            mail=message_counts(state, 24),
+            traffic=traffic_snapshot(),
+        )
+    except Exception as exc:  # noqa: BLE001
+        log.exception("check-in watch failed")
+        mail = message_counts(state, 24)
+        traffic = traffic_snapshot()
+        changed = scrape.get("changed") or (state.get("scrape") or {}).get("changed") or []
+        court = [c for c in changed if c in {"courtlistener", "pacer", "county_clerks"}]
+        site = [c for c in changed if c.startswith("pmg")]
+        label = "8am" if slot == "morning" else "8pm"
+        body = (
+            f"FACTS MATTER {label}: "
+            f"brain WARN ({str(exc)[:40]}). "
+            f"email sent {mail['sent']} del {mail['delivered']} bounce {mail['bounced']} opens n/a. "
+            f"visitors {traffic['unique_visitors']} hr {traffic['unique_last_hour']} pv {traffic['today_pageviews']}. "
+            f"site {('CHANGE '+','.join(site)) if site else 'no PMG change'}. "
+            f"court {('NEW '+','.join(court)) if court else 'no new filings'}."
+        )
+    via = sms_operator(body[:450])
+    row = {"at": iso(), "via": via, "text": body, "slot": slot}
+    state.setdefault("reports", []).append(row)
+    state["reports"] = state["reports"][-60:]
+    if str(via).startswith("fail"):
+        return {"sent": False, "via": via, "slot": slot, "watch": {k: watch.get(k) for k in ("inbound", "court") if watch}}
+    last[stamp_key] = today
+    if slot == "morning":
+        last["report_day"] = today
+    return {"sent": True, "via": via, "slot": slot}
+
+
+def run_watchdog(state: dict) -> dict:
+    """If the 8am or 8pm CT check-in never went out, text Brad."""
+    hour = now_ct().hour
+    today = now_ct().strftime("%Y-%m-%d")
+    last = state.setdefault("last", {})
+    if 9 <= hour <= 10:
+        if last.get("report_day") == today or last.get("checkin_morning") == today:
+            return {"skipped": True, "reason": "morning sent"}
+        if last.get("watchdog_day") == today:
+            return {"skipped": True, "reason": "already alerted"}
+        via = sms_operator(
+            "FACTS MATTER ALERT: 8am check-in missed 9am CT. Something broke. Check GitHub Actions ops-brain."
+        )
+        last["watchdog_day"] = today
+        state.setdefault("alerts", []).append(
+            {"at": iso(), "key": f"watchdog:{today}", "via": via, "kind": "missed_report"}
+        )
+        state["alerts"] = state["alerts"][-100:]
+        return {"sent": True, "via": via, "slot": "morning"}
+    if 21 <= hour <= 22:
+        if last.get("checkin_evening") == today:
+            return {"skipped": True, "reason": "evening sent"}
+        if last.get("watchdog_evening") == today:
+            return {"skipped": True, "reason": "already alerted"}
+        via = sms_operator(
+            "FACTS MATTER ALERT: 8pm check-in missed 9pm CT. Something broke. Check GitHub Actions ops-brain."
+        )
+        last["watchdog_evening"] = today
+        state.setdefault("alerts", []).append(
+            {"at": iso(), "key": f"watchdog-evening:{today}", "via": via, "kind": "missed_evening"}
+        )
+        state["alerts"] = state["alerts"][-100:]
+        return {"sent": True, "via": via, "slot": "evening"}
+    return {"skipped": True, "reason": f"hour {hour}"}
 
 
 def alert_changes(state: dict, scrape: dict) -> dict:
@@ -974,7 +1041,12 @@ def alert_changes(state: dict, scrape: dict) -> dict:
     key = iso()[:13] + "|" + ",".join(sorted(changed))
     if any(a.get("key") == key for a in (state.get("alerts") or [])):
         return {"sent": False, "reason": "dup"}
-    body = "FACTS MATTER ALERT: " + ", ".join(changed) + ". " + CANONICAL
+    notes = scrape.get("notes") or {}
+    bits = []
+    for src in changed:
+        note = str(notes.get(src) or "").strip()
+        bits.append(f"{src}: {note[:70]}" if note else src)
+    body = "FACTS MATTER ALERT: " + "; ".join(bits)
     via = sms_operator(body[:300])
     state.setdefault("alerts", []).append({"at": iso(), "key": key, "via": via, "changed": changed})
     state["alerts"] = state["alerts"][-100:]
@@ -1011,6 +1083,8 @@ def update_public(state: dict, scrape: dict, entity_sum: dict, hh_sum: dict) -> 
         "last_scrape": scrape.get("at") or prev.get("last_scrape"),
         "scrape_hits": scrape.get("hits") if scrape else prev.get("scrape_hits") or 0,
         "changed": scrape.get("changed") if scrape else prev.get("changed") or [],
+        "checkin": "8am+8pm CT",
+        "watch": "15min inbound+court",
     }
     public["updated"] = iso()
     save_json(PUBLIC_PATH, public)
@@ -1035,7 +1109,7 @@ def acquire_lock():
 def parse_args(argv: list[str] | None) -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Facts Matter ops brain")
     p.add_argument("--once", action="store_true", help="Run due jobs once and exit")
-    p.add_argument("--job", action="append", dest="jobs", help="scrape, entity, household, report, poll, watchdog, all")
+    p.add_argument("--job", action="append", dest="jobs", help="scrape, entity, household, inbound, report, poll, watchdog, all")
     p.add_argument("--force-report", action="store_true")
     p.add_argument("--probe-gemini", action="store_true")
     return p.parse_args(argv)
@@ -1071,7 +1145,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     jobs = args.jobs or ["all"]
     if "all" in jobs:
-        jobs = ["scrape", "poll", "entity", "household", "report", "watchdog"]
+        jobs = ["scrape", "poll", "entity", "household", "inbound", "report", "watchdog"]
     summary: dict = {"at": iso(), "jobs": jobs, "slot": ops_slot_due()}
     try:
         scrape = state.get("scrape") or {}
@@ -1117,6 +1191,8 @@ def main(argv: list[str] | None = None) -> int:
                     summary["household_bank"] = hh_sum["bank"]
             else:
                 summary["household"] = {"skipped": True, "reason": "off-slot"}
+        if "inbound" in jobs:
+            summary["inbound"] = run_inbound(state)
         if "report" in jobs:
             summary["report"] = run_report(state, scrape, force=args.force_report)
         if "watchdog" in jobs:

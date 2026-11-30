@@ -20,6 +20,22 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-29 ~21:30 CST
+
+### Supervisor — 8am/8pm check-in + immediate flags
+- Cloud supervisor on GitHub Actions. Mac can sleep. LaunchAgent stays unloaded.
+- **8am and 8pm CT** operator SMS from ops-brain (`run_report` now covers both). One combined 8am text (ops health, Twilio Email sent/delivered/bounced, visitors, replies, PMG, court). Opens are n/a on the Twilio Email list record.
+- **9:10 CT** missed-morning watchdog kept. **21:10 CT** missed-evening watchdog added.
+- **15-minute** `.github/workflows/watch.yml` polls Quo inbound + CourtListener urllib (no Crawl4AI). Homeowner reply or new filing texts last4 4272 immediately. Dedup in `content/colony/supervisor-state.json` (ids only).
+- `COLONY_PHONE_INDEX` GitHub secret (10-digit → household_id, ~20 KB) so GHA can match replies without the 395 KB household JSON.
+- Catch-up 8pm SMS sent via Quo this session: brain OK, email 19/18/1, visitors 77, replies none, PMG online, site live, court no token.
+- PMG www hash still `0156357e4ceecea1dc77d03e`. Do not display SITE DOWN.
+
+### Do not
+- Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Guess the Google password. Re-send day 1. Confirm the leftover Namecheap cart. Commit `mirrors.yml` or private household JSON. Invent email opens.
+
+---
+
 ## Session: 2026-11-29 ~21:20 CST
 
 ### Five live-readiness fixes

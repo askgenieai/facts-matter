@@ -5,9 +5,12 @@ on:
     # America/Chicago 02:05 / 08:05 / 14:05 / 20:05 — both DST offsets.
     - cron: "5 1,7,13,19 * * *"
     - cron: "5 2,8,14,20 * * *"
-    # 09:10 CT missed-report watchdog — both DST offsets.
+    # 09:10 CT missed-morning-checkin watchdog — both DST offsets.
     - cron: "10 14 * * *"
     - cron: "10 15 * * *"
+    # 21:10 CT missed-evening-checkin watchdog — both DST offsets.
+    - cron: "10 2 * * *"
+    - cron: "10 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -62,6 +65,7 @@ jobs:
       PDL_API_KEY: ${{ secrets.PDL_API_KEY }}
       SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
       COLONY_HOUSEHOLDS_JSON: ${{ secrets.COLONY_HOUSEHOLDS_JSON }}
+      COLONY_PHONE_INDEX: ${{ secrets.COLONY_PHONE_INDEX }}
       COLONY_VISITS_JSON: ${{ secrets.COLONY_VISITS_JSON }}
       TINYFISH_API_KEY: ${{ secrets.TINYFISH_API_KEY }}
       COLONY_NTFY_TOPIC: ${{ secrets.COLONY_NTFY_TOPIC }}
@@ -102,6 +106,7 @@ jobs:
           git add content/colony/ops-brain-state.json content/colony/public.json \
             content/colony/seen.json content/colony/hunt-state.json \
             content/colony/hunt-targets.json content/colony/households-public.json \
+            content/colony/supervisor-state.json content/colony/spending-log.json \
             content/intelligence/feed.json data/intelligence/feed.json \
             data/colony/public.json data/colony/agents.json data/colony/households-public.json \
             colony/index.html colony/intake/index.html colony/desk/index.html \
