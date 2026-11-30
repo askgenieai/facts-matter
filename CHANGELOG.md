@@ -20,6 +20,19 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 ~00:05 CST
+
+### Permanent SENT LOG on every entity door
+- CarolCorp, UWM, Rocket, BMG, and McCarthy now open on a packed **SENT LOG** plus **UPCOMING** above the live scan. Green checks for Twilio DELIVERED. Hourglass for what is still queued.
+- Packed past: Texas AG, CFPB, SEC Fort Worth, Dallas DA, Texas State Bar, TREC, UWM, BMG, McCarthy (Nov 29, 8:45 PM); Woodcock, Ohio AG, Jason Fine, Seana Willing, Levi, Kaplan Fox, Bleichmar (Nov 29, 11:45 PM); text notices to 31 of 35 households.
+- Upcoming: Nov 30 8:00 AM Carol Ussery / Nick Zuetel / Amy Sayre / SN Servicing; Dec 2 media tips; Dec 7 second notice; Dec 14 homeowner email. CarolCorp Monday is **not** marked sent.
+- Cache `20261130i`. Ticker OUTREACH SENT **515** unchanged. Household email still gated.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Send the Monday CarolCorp blitz early. Invent personal emails.
+
+---
+
 ## Session: 2026-11-30 ~23:50 CST
 
 ### Tonight named-desk evidence emails

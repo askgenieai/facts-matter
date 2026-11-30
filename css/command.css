@@ -3513,6 +3513,76 @@ html.command-center .fm-tab-panel.is-evidence .agency-list li {
   color: var(--muted);
   font-size: 0.78rem;
 }
+.fm-sent {
+  margin: 0 0 0.95rem;
+  padding: 0.7rem 0.75rem 0.75rem;
+  background: rgba(0, 0, 0, 0.42);
+  border: 1px solid #2a6a3a;
+  box-shadow: inset 0 0 24px rgba(0, 40, 12, 0.35);
+}
+.fm-sent-kicker {
+  margin: 0 0 0.28rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--green);
+}
+.fm-sent-kicker.fm-sent-next {
+  margin-top: 0.75rem;
+  color: var(--hold);
+}
+.fm-sent-lede {
+  margin: 0 0 0.55rem;
+  color: var(--muted);
+  font-size: 0.74rem;
+}
+.fm-sent-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+.fm-sent-list li {
+  display: grid;
+  grid-template-columns: 1.1rem 9.6rem minmax(0, 1fr);
+  gap: 0.45rem;
+  align-items: start;
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.35;
+  color: #d7f5d7;
+}
+.fm-sent-list li time {
+  color: var(--green);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.fm-sent-mark {
+  color: var(--green);
+  font-weight: 700;
+}
+.fm-sent-soon li {
+  color: #d8c98a;
+}
+.fm-sent-soon li time,
+.fm-sent-soon .fm-sent-mark {
+  color: var(--hold);
+}
+@media (max-width: 640px) {
+  .fm-sent-list li {
+    grid-template-columns: 1.1rem minmax(0, 1fr);
+  }
+  .fm-sent-list li time {
+    grid-column: 2;
+    font-size: 0.7rem;
+  }
+  .fm-sent-list li .fm-sent-text {
+    grid-column: 2;
+  }
+}
 .fm-scrape-desks {
   list-style: none;
   margin: 0 0 0.85rem;
