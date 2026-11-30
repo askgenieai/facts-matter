@@ -20,6 +20,18 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 nav legal names
+
+### Spell the names on every page
+- Nav on every page: **CarolCorp / Carol L. Ussery**, **United Wholesale Mortgage / United Shore Financial Services**, **Rocket Mortgage**, **Black Mann & Graham LLP**. McCarthy Holthus stays spelled.
+- UWM identity now prints the full name chain: **United Wholesale Mortgage, LLC / United Shore Financial Services, LLC / UWM Holdings Corporation (NYSE: UWMC) / formerly Shore Mortgage**. Homepage UWM door and named-chain stack carry those names. Packed CFPB 2,535 complaints as United Shore Financial Services, LLC.
+- Cenlar FSB stays the sub-servicer section under UWM (`/uwm/cenlar-fsb/`). Cache `20261130m`.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Send the Monday CarolCorp people early. Invent personal emails. Invent CFPB 803+.
+
+---
+
 ## Session: 2026-11-30 Cenlar FSB nav + section
 
 ### United Wholesale Mortgage / Cenlar FSB

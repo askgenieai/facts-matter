@@ -883,9 +883,11 @@ function targetIdentityHtml(id, lede) {
   const t = (watchSpec.targets || {})[id] || {};
   const title = t.title || id;
   const addr = t.subtitle || "";
+  const names = t.legal_names || "";
   return `<section class="hero fm-target-id" id="target-identity">
     <p class="kicker">Who this page is about</p>
     <h1>${esc(title)}</h1>
+    ${names ? `<p class="fm-target-names">${esc(names)}</p>` : ""}
     ${addr ? `<p class="fm-target-addr">${esc(addr)}</p>` : ""}
     ${lede ? `<p class="lede">${esc(lede)}</p>` : ""}
   </section>`;
@@ -1542,7 +1544,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
   <link rel="stylesheet" href="${esc(root)}css/site.css">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130l">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130m">
   ${extraHead || ""}
 </head>
 <body>
@@ -1576,7 +1578,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js?v=20261130e"></script>
-  <script src="${esc(root)}js/assistant.js?v=20261130e"></script>${body.includes("data-evidence-carousel") ? `\n  <script src="${esc(root)}js/evidence-carousel.js?v=20261130j"></script>` : ""}${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261130l"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant.js?v=20261130e"></script>${body.includes("data-evidence-carousel") ? `\n  <script src="${esc(root)}js/evidence-carousel.js?v=20261130j"></script>` : ""}${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261130m"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -3164,7 +3166,7 @@ function redirectPage(file, root, title, dest, mapHashToH) {
       extraHead: `<script>${js}</script>
   <noscript><meta http-equiv="refresh" content="0;url=${esc(dest)}"></noscript>
   <link rel="canonical" href="${esc(site.canonical)}carolcorp/#find-your-name">`,
-      crumb: crumb(root, [{ href: "carolcorp/", label: "CarolCorp" }, { label: title }]),
+      crumb: crumb(root, [{ href: "carolcorp/", label: "CarolCorp / Carol L. Ussery" }, { label: title }]),
       body: `${pageHeader("Moved", title, "Find Your Name now lives inside CarolCorp. The homeowner walks into the enterprise and finds their own name in the recorded paper.")}
       <p><a class="btn" href="${esc(dest)}">Open Find Your Name</a></p>`
     })
@@ -3941,7 +3943,7 @@ function targetDoorsHtml(root) {
           href: "carolcorp/",
           target: true,
           featured: true,
-          title: "CAROLCORP ENTERPRISE",
+          title: "CAROLCORP / CAROL L. USSERY",
           summary: "Shell companies. Self-dealing assignments. 36 times she signed both sides.",
           badge: "AGENTS ACTIVE",
           status: "AGENTS ACTIVE",
@@ -3956,8 +3958,8 @@ function targetDoorsHtml(root) {
           href: "uwm/",
           target: true,
           featured: true,
-          title: "UNITED WHOLESALE MORTGAGE / CENLAR FSB",
-          summary: "Dead trusts. Ghost stamps. Cenlar FSB (Federal Savings Bank) processed the payments. Financial crime during federal probation.",
+          title: "UNITED WHOLESALE MORTGAGE / UNITED SHORE FINANCIAL SERVICES",
+          summary: "United Wholesale Mortgage, LLC / United Shore Financial Services, LLC / UWM Holdings Corporation (NYSE: UWMC) / formerly Shore Mortgage. Dead trusts. Ghost stamps.",
           badge: "AGENTS ACTIVE",
           status: "AGENTS ACTIVE",
           stats: [
@@ -4036,7 +4038,7 @@ function evidenceCarouselHtml(root) {
       ]
     },
     {
-      entity: "United Wholesale Mortgage / Cenlar FSB",
+      entity: "United Wholesale Mortgage / United Shore Financial Services",
       headline: "Payment Routed to Dead Trust WW7",
       href: "files/uwm/ghost-stamps/Ghost-stamp-decode.pdf",
       layout: "one",
@@ -4215,9 +4217,9 @@ add(
 add(
   "carolcorp/index.html",
   "../",
-  "CarolCorp Enterprise",
+  "CarolCorp / Carol L. Ussery",
   "carolcorp",
-  [{ label: "CarolCorp Enterprise" }],
+  [{ label: "CarolCorp / Carol L. Ussery" }],
   `${scrapeFeedHtml("carolcorp")}
   ${targetIdentityHtml("carolcorp", "The recorded paper is on this page. Carol L. Ussery signs both sides. Open any document.")}
   ${killShotsHtml("carolcorp", "../")}
@@ -4252,7 +4254,7 @@ add(
   "../../",
   "Scheme map",
   "carolcorp",
-  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "Scheme map" }],
+  [{ href: "carolcorp/", label: "CarolCorp / Carol L. Ussery" }, { label: "Scheme map" }],
   `${pageHeader("CarolCorp", "Scheme map", "Visual pipeline of the recorded assignment mill.")}
   ${schemeSvg("../../")}
   ${placeholderFolder("../../", "carolcorp/scheme/", "Scheme documents")}`,
@@ -4264,7 +4266,7 @@ add(
   "../../",
   "Players",
   "carolcorp",
-  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "Players" }],
+  [{ href: "carolcorp/", label: "CarolCorp / Carol L. Ussery" }, { label: "Players" }],
   `${pageHeader("CarolCorp", "Players", players.note)}
   <div class="table-wrap"><table>
     <thead><tr><th>Name</th><th>Role</th></tr></thead>
@@ -4307,7 +4309,7 @@ add(
   "../../",
   "Defective assignments",
   "carolcorp",
-  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "Assignments" }],
+  [{ href: "carolcorp/", label: "CarolCorp / Carol L. Ussery" }, { label: "Assignments" }],
   `${pageHeader("CarolCorp", "Defective assignments", assignments.note)}
   <div class="table-wrap"><table>
     <thead><tr><th>#</th><th>County</th><th>Instrument</th><th>File</th></tr></thead>
@@ -4335,7 +4337,7 @@ add(
   "../../",
   "CarolCorp / ICM / FBLIC",
   "carolcorp",
-  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "ICM chain" }],
+  [{ href: "carolcorp/", label: "CarolCorp / Carol L. Ussery" }, { label: "ICM chain" }],
   `${pageHeader("CarolCorp", "CarolCorp to ICM to FBLIC", "Seven recorded assignments on three properties: Church Road, Griffin Parc, Creeks Willow Bend.")}
   ${placeholderFolder("../../", "carolcorp/icm/", "ICM chain PDFs")}`,
   "CarolCorp to ICM and ICM to FBLIC assignments."
@@ -4345,7 +4347,7 @@ add(
   "../../",
   "FBLIC releases",
   "carolcorp",
-  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "FBLIC releases" }],
+  [{ href: "carolcorp/", label: "CarolCorp / Carol L. Ussery" }, { label: "FBLIC releases" }],
   `${pageHeader("CarolCorp", "FBLIC releases", "Family Benefit Life Insurance Company releases on the Dallas, Collin, and Denton unique index.")}
   ${placeholderFolder("../../", "carolcorp/fblic-releases/", "FBLIC release PDFs")}`,
   "FBLIC releases."
@@ -4355,7 +4357,7 @@ add(
   "../../",
   "HOInvest400",
   "carolcorp",
-  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "HOInvest400" }],
+  [{ href: "carolcorp/", label: "CarolCorp / Carol L. Ussery" }, { label: "HOInvest400" }],
   `${pageHeader("CarolCorp", "HOInvest400 transfers", "FBLIC to HOInvest400 LLC on the Dallas index.")}
   ${placeholderFolder("../../", "carolcorp/hoinvest400/", "HOInvest400 PDFs")}`,
   "HOInvest400 transfers."
@@ -4365,7 +4367,7 @@ add(
   "../../",
   "SOS filings",
   "carolcorp",
-  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "SOS filings" }],
+  [{ href: "carolcorp/", label: "CarolCorp / Carol L. Ussery" }, { label: "SOS filings" }],
   `${pageHeader("CarolCorp", "Texas Secretary of State filings", "Entity records for CarolCorp, Inc., Private Mortgage Group, LLC, PMG Fund I, LLC, PMG Fund Manager LLC, August REI, and HOInvest400. Those SOS PDFs are not in SYKES_ARSENAL_BACKUP.")}
   <p class="prose"><a href="https://www.sos.state.tx.us/corp/sosda/index.shtml">Texas SOSDirect</a></p>
   ${placeholderFolder("../../", "carolcorp/sos/", "SOS PDFs")}`,
@@ -4377,7 +4379,7 @@ add(
   "../../",
   "SEC Form D",
   "carolcorp",
-  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "SEC Form D" }],
+  [{ href: "carolcorp/", label: "CarolCorp / Carol L. Ussery" }, { label: "SEC Form D" }],
   `${pageHeader("CarolCorp", "SEC Form D discrepancy", "PMG FUND I, LLC, CIK 0001974172, EIN 92-2649997, SEC file 021-481155. Form D filed May 8, 2023 and Form D/A filed April 8, 2024 both claim Rule 506(b), a $30,000,000 offering, $0 sold, first sale yet to occur, and 0 investors. Recorded assignments into that fund document millions of dollars of paper.")}
   <p class="prose"><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001974172">EDGAR — PMG Fund I, LLC</a></p>
   ${placeholderFolder("../../", "carolcorp/sec/", "SEC PDFs")}`,
@@ -4410,7 +4412,7 @@ function patternPage(slug, spec, folder) {
     "../../",
     spec.title,
     "carolcorp",
-    [{ href: "carolcorp/", label: "CarolCorp" }, { label: spec.title }],
+    [{ href: "carolcorp/", label: "CarolCorp / Carol L. Ussery" }, { label: spec.title }],
     `${pageHeader("CarolCorp", spec.title, spec.lede)}
     ${groups}
     ${placeholderFolder("../../", folder, "Evidence files")}`,
@@ -4427,7 +4429,7 @@ add(
   "../../",
   "SN self-dealing",
   "carolcorp",
-  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "SN self-dealing" }],
+  [{ href: "carolcorp/", label: "CarolCorp / Carol L. Ussery" }, { label: "SN self-dealing" }],
   `${pageHeader("CarolCorp", "SN Servicing self-dealing", "Recorded assignments where SN Servicing appears on both sides of the transfer.")}
   ${placeholderFolder("../../", "carolcorp/sn-self-dealing/", "SN self-dealing PDFs")}`,
   "SN Servicing self-dealing assignments."
@@ -4437,7 +4439,7 @@ add(
   "../../",
   "Notary defects",
   "carolcorp",
-  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "Notary defects" }],
+  [{ href: "carolcorp/", label: "CarolCorp / Carol L. Ussery" }, { label: "Notary defects" }],
   `${pageHeader("CarolCorp", "Notary defects", "Wrong-county acknowledgments and blank notary blocks that the clerk still recorded.")}
   ${placeholderFolder("../../", "carolcorp/notary/", "Notary PDFs")}`,
   "Notary defects on CarolCorp paper."
@@ -4447,7 +4449,7 @@ add(
   "../../",
   "Correction agreements",
   "carolcorp",
-  [{ href: "carolcorp/", label: "CarolCorp" }, { label: "Correction agreements" }],
+  [{ href: "carolcorp/", label: "CarolCorp / Carol L. Ussery" }, { label: "Correction agreements" }],
   `${pageHeader("CarolCorp", "Correction agreements", "HSTX, CarolCorp, and PMG correction affidavits on the recorded chain.")}
   ${placeholderFolder("../../", "carolcorp/corrections/", "Correction PDFs")}`,
   "Correction agreements on the CarolCorp chain."
@@ -4456,9 +4458,9 @@ add(
 add(
   "uwm/index.html",
   "../",
-  "United Wholesale Mortgage / Cenlar FSB",
+  "United Wholesale Mortgage / United Shore Financial Services",
   "uwm",
-  [{ label: "United Wholesale Mortgage / Cenlar FSB" }],
+  [{ label: "United Wholesale Mortgage / United Shore Financial Services" }],
   `${scrapeFeedHtml("uwm")}
   ${targetIdentityHtml("uwm", "Public-record exhibits on the first-lien file at 10018 Church Road, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
   <p class="lede-inline"><a href="cenlar-fsb/">Cenlar FSB (Federal Savings Bank)</a> is the sub-servicer on this file. They process the payments from 425 Phillips Blvd, Ewing NJ 08618. OCC consent AA-ENF-2021-45 / EA-2021-043. Terminated April 8, 2026 (AA-ENF-2026-20). Open the Cenlar FSB complaints and fraud section.</p>
@@ -4482,7 +4484,7 @@ add(
   ${connectedEntitiesHtml("uwm", "../")}
   ${targetAgentsHtml("../")}`
   })}`,
-  "United Wholesale Mortgage and Cenlar FSB (Federal Savings Bank) evidence hub. Sub-servicer at 425 Phillips Blvd, Ewing NJ 08618. OCC AA-ENF-2021-45. Ghost-stamp routing to WW7."
+  "United Wholesale Mortgage, LLC / United Shore Financial Services, LLC / UWM Holdings Corporation (NYSE: UWMC) / formerly Shore Mortgage. Cenlar FSB (Federal Savings Bank) is the sub-servicer."
 );
 
 for (const g of uwmWall.groups || []) {
@@ -4536,7 +4538,7 @@ for (const g of uwmWall.groups || []) {
     "../../",
     shelfName,
     introId || "uwm",
-    [{ href: "uwm/", label: "United Wholesale Mortgage / Cenlar FSB" }, { label: shelfName }],
+    [{ href: "uwm/", label: "United Wholesale Mortgage / United Shore Financial Services" }, { label: shelfName }],
     body,
     pageDesc
   );
@@ -4549,7 +4551,7 @@ for (const d of UWM_LEGACY_DOORS) {
     "../../",
     d.title,
     "uwm",
-    [{ href: "uwm/", label: "United Wholesale Mortgage / Cenlar FSB" }, { label: d.title }],
+    [{ href: "uwm/", label: "United Wholesale Mortgage / United Shore Financial Services" }, { label: d.title }],
     `${pageHeader("UWM", d.title, d.summary)}
     ${placeholderFolder("../../", folder, "Documents")}`,
     d.title
@@ -4590,7 +4592,7 @@ for (const d of ROCKET_DOORS) {
     "../../",
     d.title,
     "rocket",
-    [{ href: "rocket/", label: "Rocket" }, { label: d.title }],
+    [{ href: "rocket/", label: "Rocket Mortgage" }, { label: d.title }],
     `${pageHeader("Rocket", d.title, d.summary + " Folder is ready. PDFs load next.")}
     ${placeholderFolder("../../", folder, "Documents")}`,
     d.title
@@ -5101,7 +5103,7 @@ for (const d of CAROL_DOORS) {
                 : "";
   pushIdx(d.title, "./carolcorp/" + d.href, d.summary, extra);
 }
-pushIdx("United Wholesale Mortgage", "./uwm/", "First-lien evidence hub. Sub-servicer Cenlar FSB (Federal Savings Bank).", "ghost stamp escrow rckt 2025 ces1 0168805869 10018 church dc-26-22025 bmg cenlar fsb federal savings bank ewing");
+pushIdx("United Wholesale Mortgage / United Shore Financial Services", "./uwm/", "United Wholesale Mortgage, LLC / United Shore Financial Services, LLC / UWM Holdings Corporation (NYSE: UWMC) / formerly Shore Mortgage.", "ghost stamp escrow rckt 2025 ces1 0168805869 10018 church dc-26-22025 bmg cenlar fsb united shore financial services shore mortgage uwmc");
 pushIdx(
   "Cenlar FSB (Federal Savings Bank)",
   "./uwm/cenlar-fsb/",

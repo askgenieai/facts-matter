@@ -25,7 +25,10 @@
     { "id": "shasteen", "name": "MICHAEL SHASTEEN", "role": "Originator (NMLS 1098861; Shastain in some copy)" }
   ],
   "uwm": [
-    { "id": "uwm", "name": "UNITED WHOLESALE MORTGAGE LLC", "role": "Mortgagee" },
+    { "id": "uwm", "name": "UNITED WHOLESALE MORTGAGE, LLC", "role": "Current operating name" },
+    { "id": null, "name": "UNITED SHORE FINANCIAL SERVICES, LLC", "role": "Prior legal name — CFPB 2,535 complaints", "href": "uwm/" },
+    { "id": null, "name": "UWM HOLDINGS CORPORATION (NYSE: UWMC)", "role": "Public parent", "href": "uwm/" },
+    { "id": null, "name": "SHORE MORTGAGE", "role": "Former name", "href": "uwm/" },
     { "id": "cenlar", "name": "CENLAR FSB (FEDERAL SAVINGS BANK)", "role": "Sub-servicer — payments / OCC AA-ENF-2021-45" },
     { "id": "schneider", "name": "DAVID SCHNEIDER", "role": "SEC Certifications (EX-33)" },
     { "id": "pete-g", "name": "PETE G", "role": "UWM Attorney" },

@@ -203,9 +203,10 @@
     "uwm": {
       "id": "uwm",
       "href": "uwm/",
-      "title": "United Wholesale Mortgage / Cenlar FSB",
-      "subtitle": "585 S. Boulevard E, Pontiac MI 48341 — sub-servicer Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618",
-      "monitor_name": "UNITED WHOLESALE MORTGAGE / CENLAR FSB",
+      "title": "United Wholesale Mortgage / United Shore Financial Services",
+      "legal_names": "United Wholesale Mortgage, LLC / United Shore Financial Services, LLC / UWM Holdings Corporation (NYSE: UWMC) / formerly Shore Mortgage",
+      "subtitle": "585 S. Boulevard E, Pontiac MI 48341 — UWM Holdings Corporation (NYSE: UWMC) — sub-servicer Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618",
+      "monitor_name": "UNITED WHOLESALE MORTGAGE / UNITED SHORE",
       "total_sources": 28,
       "changes_week": 2,
       "stock": {

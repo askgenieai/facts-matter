@@ -137,9 +137,9 @@
   },
   "uwm": {
     "id": "uwm",
-    "entity": "United Wholesale Mortgage",
+    "entity": "United Wholesale Mortgage / United Shore Financial Services",
     "kicker": "LIVE DISPATCH",
-    "headline": "Sending evidence — United Wholesale Mortgage",
+    "headline": "Sending evidence — United Wholesale Mortgage, LLC / United Shore Financial Services, LLC",
     "counties": [
       { "id": "dallas", "label": "Dallas County", "target": 1 },
       { "id": "edgar", "label": "SEC EDGAR", "target": 1 },

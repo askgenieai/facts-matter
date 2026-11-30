@@ -32,9 +32,9 @@
     },
     {
       "id": "uwm",
-      "name": "United Wholesale Mortgage",
-      "aliases": ["uwm", "uwmc", "united wholesale", "united wholesale mortgage", "uwm holdings", "uwm holdings corp", "nyse: uwmc", "nyse uwmc", "united shore"],
-      "answer": "UWM is United Wholesale Mortgage. The public company is UWM Holdings Corp, NYSE: UWMC, at 585 S. Boulevard E, Pontiac MI 48341. It services the first lien on 10018 Church Road. Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618, is the sub-servicer that processes the payments. Federal OCC consent-order paper is on this wall, including Cenlar AA-ENF-2021-45. Ghost stamps, escrow, and the payment trace live on the UWM door."
+      "name": "United Wholesale Mortgage, LLC / United Shore Financial Services, LLC",
+      "aliases": ["uwm", "uwmc", "united wholesale", "united wholesale mortgage", "united wholesale mortgage llc", "uwm holdings", "uwm holdings corp", "uwm holdings corporation", "nyse: uwmc", "nyse uwmc", "united shore", "united shore financial", "united shore financial services", "united shore financial services llc", "shore mortgage"],
+      "answer": "UWM is United Wholesale Mortgage, LLC — also United Shore Financial Services, LLC, the public parent UWM Holdings Corporation (NYSE: UWMC), and formerly Shore Mortgage. Pontiac, Michigan, 585 S. Boulevard E. The CFPB database packs 2,535 complaints under United Shore Financial Services, LLC. Cenlar FSB (Federal Savings Bank) in Ewing, New Jersey is the sub-servicer that processes the payments. Ghost stamps, escrow, and the payment trace live on the UWM door."
     },
     {
       "id": "mccarthy",

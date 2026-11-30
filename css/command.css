@@ -2213,14 +2213,11 @@ html.command-center .nav {
 }
 
 html.command-center .nav a {
-  font-size: 0.68rem;
-  letter-spacing: 0.1em;
-}
-
-html.command-center .nav a[href$="uwm/"] {
-  max-width: 12.5rem;
-  line-height: 1.25;
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
   white-space: normal;
+  max-width: 11rem;
   text-align: center;
 }
 
@@ -2795,6 +2792,16 @@ html.command-center .fm-target-id h1 {
 html.command-center .fm-target-id .lede {
   margin: 0.35rem 0 0;
   max-width: 46rem;
+}
+
+html.command-center .fm-target-names {
+  margin: 0.45rem 0 0.25rem;
+  max-width: 54rem;
+  font-family: var(--mono);
+  font-size: 0.98rem;
+  line-height: 1.5;
+  letter-spacing: 0.03em;
+  color: var(--green);
 }
 
 html.command-center .fm-target-addr {
