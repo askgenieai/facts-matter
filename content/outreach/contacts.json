@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T05:50:00+00:00",
+  "updated": "2026-11-30T06:22:00+00:00",
   "note": "Published press offices, complaint desks, and newsroom tips lines. Role inboxes only. No LinkedIn harvest. Dedup is by email across every agent, 30 days. Portal-only rows have an empty email so compose skips them.",
   "contacts": [
     {
@@ -698,6 +698,34 @@
       "beat": "broker-dealer records",
       "source_url": "https://www.finra.org/contact-finra/file-tip",
       "priority": 2
+    },
+    {
+      "id": "ca-dfpi-ask",
+      "agents": [
+        "sn",
+        "carolcorp"
+      ],
+      "org": "California Department of Financial Protection and Innovation",
+      "role": "Ask.DFPI mortgage-servicer desk",
+      "email": "Ask.DFPI@dfpi.ca.gov",
+      "jurisdiction": "California",
+      "beat": "mortgage servicing, residential mortgage lending",
+      "source_url": "https://dfpi.ca.gov/news/insights/how-to-file-a-complaint-with-the-dfpi/",
+      "priority": 1
+    },
+    {
+      "id": "ca-ag-housing",
+      "agents": [
+        "sn",
+        "carolcorp"
+      ],
+      "org": "California Attorney General — Housing Strike Force",
+      "role": "Housing / mortgage origination and servicing tips",
+      "email": "housing@doj.ca.gov",
+      "jurisdiction": "California",
+      "beat": "mortgage origination, servicing, housing fraud",
+      "source_url": "https://oag.ca.gov/housing",
+      "priority": 1
     }
   ],
   "scan_pages": [

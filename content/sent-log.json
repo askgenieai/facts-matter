@@ -1,7 +1,7 @@
 {
   "kicker": "SENT LOG",
   "lede": "Packed deliveries. The public-records file is already in these inboxes.",
-  "note": "Times are America/Chicago. Only Twilio DELIVERED rows. CarolCorp Monday blitz is upcoming. OCC media bounced. lk@lk-law.com bounced. Household email stays gated.",
+  "note": "Times are America/Chicago. Only Twilio DELIVERED rows. CarolCorp Monday blitz is upcoming. OCC media and Congressional Affairs bounced. lk@lk-law.com bounced. FBI Dallas is portal-only. DFPI consumer-complaint portal was not filed. Household email stays gated.",
   "sent": [
     {
       "id": "txag-day1",
@@ -104,13 +104,61 @@
       "at": "2026-11-30T05:45:51Z",
       "when": "Nov 29, 11:45 PM",
       "text": "Evidence package delivered to Bleichmar Fonti & Auld LLP"
+    },
+    {
+      "id": "dfpi-tonight",
+      "at": "2026-11-30T06:21:56Z",
+      "when": "Nov 30, 12:21 AM",
+      "text": "Crime-ring exhibit delivered to California DFPI"
+    },
+    {
+      "id": "caag-tonight",
+      "at": "2026-11-30T06:21:58Z",
+      "when": "Nov 30, 12:21 AM",
+      "text": "Crime-ring exhibit delivered to California Attorney General Housing Strike Force"
+    },
+    {
+      "id": "sml-crime-tonight",
+      "at": "2026-11-30T06:21:59Z",
+      "when": "Nov 30, 12:21 AM",
+      "text": "Crime-ring exhibit delivered to Texas SML"
+    },
+    {
+      "id": "sn-tonight",
+      "at": "2026-11-30T06:22:01Z",
+      "when": "Nov 30, 12:22 AM",
+      "text": "Evidence package delivered to SN Servicing Corp"
+    },
+    {
+      "id": "cfpb-uwm-tonight",
+      "at": "2026-11-30T06:22:11Z",
+      "when": "Nov 30, 12:22 AM",
+      "text": "UWM Holdings Corp evidence package delivered to CFPB"
+    },
+    {
+      "id": "miag-uwm-tonight",
+      "at": "2026-11-30T06:22:13Z",
+      "when": "Nov 30, 12:22 AM",
+      "text": "UWM Holdings Corp evidence package delivered to Michigan Attorney General"
+    },
+    {
+      "id": "uwm-media-tonight",
+      "at": "2026-11-30T06:22:15Z",
+      "when": "Nov 30, 12:22 AM",
+      "text": "UWM Holdings Corp evidence package delivered to United Wholesale Mortgage"
+    },
+    {
+      "id": "sn-sms-tonight",
+      "at": "2026-11-30T06:22:42Z",
+      "when": "Nov 30, 12:22 AM",
+      "text": "Public-records texts delivered to SN Servicing published numbers"
     }
   ],
   "upcoming": [
     {
       "id": "carolcorp-monday",
       "when": "Nov 30, 8:00 AM",
-      "text": "Notice to Carol Ussery, Nick Zuetel, Amy Sayre, SN Servicing"
+      "text": "Notice to Carol Ussery, Nick Zuetel, Amy Sayre (SN Servicing already noticed)"
     },
     {
       "id": "media-dec2",

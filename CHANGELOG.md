@@ -20,6 +20,23 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 ~00:22 CST
+
+### SN Servicing + UWM Holdings Corp (NYSE: UWMC) wave
+- SN Servicing added to the money-pipeline blitz. Official CA office 323 5th Street, Eureka, CA 95501. Published inboxes `customserv@snsc.com` and `dpollio@snsc.com`. Licenses from snsc.com/Licensing.aspx: NMLS 5985 / 9785; CA DRE 1235918; DFPI CRMLA 415-0071 and branch 815-1141; Texas SML servicer registration 5985.
+- Crime-ring exhibit is the packed CarolCorp enterprise map (`files/carolcorp/players/CarolCorp-crime-ring-map.pdf`). No file named BMG_CrimeRing_Raw. Linked in the body (Twilio Email has no attachment field).
+- **14 DELIVERED** this wave (Twilio): SN customserv + Pollio; California DFPI Ask.DFPI; California AG Housing Strike Force (`housing@doj.ca.gov`); Texas SML crime-ring follow-up; UWM-specific package to Woodcock, Yost, Levi ZLK, Kaplan Fox, Bleichmar, CFPB Public Engagement, Michigan AG, UWM info@ and media@.
+- **1 UNDELIVERED:** OCC CongressionalLiaison@ (OCC PublicAffairs3 already bounced day-1). No packed OCC inbox accepted the file.
+- **7 Quo SMS** to official SN Contact.aspx numbers (CA office, HQ, NC, SN Properties, Pollio, two 800s).
+- **Skipped, no published mailbox:** lk@lk-law.com (dead from last night), Robbins, HousingWire, NMP, FINRA file-tip, Bloomberg Tax, FBI Dallas (tips.fbi.gov / ic3.gov). DFPI consumer-complaint **portal not filed** — Ask.DFPI is the packed inbox.
+- SN company copy is honest: Carol Ussery / Nick Zuetel / Amy Sayre stay on the Monday 8AM blitz. FBI named as portal. From `evidence@factsmatterproject.org`.
+- UWM live dispatch now lists the nightmare desks (DELIVERED / QUEUED). SENT LOG updated. SN card address is Eureka. Cache `20261130k`.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Send the Monday CarolCorp people early. Invent personal emails. Mark OCC or FBI as delivered. Claim a DFPI portal complaint was filed. Resend `lk@lk-law.com`.
+
+---
+
 ## Session: 2026-11-30 homepage evidence carousel
 
 ### Full-width document carousel on `/`
