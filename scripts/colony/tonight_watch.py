@@ -430,13 +430,16 @@ def incoming_from_log(samples: list[dict], latest: dict) -> bool:
     except ValueError:
         return False
     window = latest_dt - timedelta(hours=1)
+    # 30-min polls can land a few seconds after the exact hour; without slack
+    # unique_then jumps to the 90-min sample and a dead hour still looks like a spike.
+    slack = timedelta(minutes=5)
     unique_then = None
     for row in samples:
         try:
             at = datetime.fromisoformat(str(row.get("at") or "").replace("Z", "+00:00"))
         except ValueError:
             continue
-        if at <= window:
+        if at <= window + slack:
             unique_then = int(row.get("unique_visitors") or 0)
     if unique_then is None:
         return False
