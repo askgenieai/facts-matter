@@ -620,34 +620,121 @@ def run_scrape() -> dict:
     }
 
 
+def apply_twilio_status(row: dict, data: dict) -> None:
+    status = str(data.get("status") or "").upper()
+    if status:
+        row["provider_status"] = status
+    if not row.get("id") and data.get("id"):
+        row["id"] = str(data.get("id"))
+    if status in {"DELIVERED", "COMPLETED"}:
+        row["delivered"] = True
+        row["status"] = "sent"
+    if status in {"UNDELIVERED", "BOUNCED", "FAILED", "REJECTED"}:
+        row["bounced"] = True
+    stats = data.get("statistics") or data.get("stats") or {}
+    if isinstance(stats, dict):
+        if stats.get("delivered") or data.get("delivered"):
+            row["delivered"] = True
+        if stats.get("bounced") or data.get("bounced"):
+            row["bounced"] = True
+        if stats.get("opened") or data.get("opened"):
+            row["opened"] = True
+        if stats.get("clicked") or data.get("clicked"):
+            row["clicked"] = True
+
+
 def poll_statuses(state: dict) -> dict:
     updated = 0
+    backfilled = 0
     if not mailer.twilio_email_ready():
-        return {"updated": 0}
-    for row in state.get("messages") or []:
-        if row.get("via") != "twilio_email" or not row.get("id"):
-            continue
-        if row.get("provider_status") in {"COMPLETED", "FAILED", "delivered", "bounced"}:
-            continue
+        return {"updated": 0, "backfilled": 0}
+    listed: list[dict] = []
+    try:
+        listed = mailer.list_twilio_emails()
+    except Exception as exc:  # noqa: BLE001
+        log.warning("twilio email list: %s", exc)
+    by_id = {str(item.get("id") or ""): item for item in listed if item.get("id")}
+    used_ids = {
+        str(row.get("id"))
+        for row in (state.get("messages") or [])
+        if row.get("via") == "twilio_email" and row.get("id")
+    }
+
+    def closest(dest: str, at: str) -> dict | None:
+        want = dest.strip().lower()
+        if not want:
+            return None
+        cands = []
+        for item in listed:
+            iid = str(item.get("id") or "")
+            if not iid or iid in used_ids:
+                continue
+            recips = mailer.twilio_email_recipients(item)
+            if want not in recips:
+                continue
+            cands.append(item)
+        if not cands:
+            return None
         try:
-            data = mailer.fetch_twilio_email(row["id"])
-        except Exception as exc:  # noqa: BLE001
-            log.warning("status poll %s: %s", row.get("id"), exc)
+            target = datetime.fromisoformat(str(at or "").replace("Z", "+00:00"))
+        except ValueError:
+            return cands[0]
+        def age(item: dict) -> float:
+            try:
+                created = datetime.fromisoformat(str(item.get("createdAt") or "").replace("Z", "+00:00"))
+            except ValueError:
+                return 10**9
+            return abs((created - target).total_seconds())
+        return min(cands, key=age)
+
+    for row in state.get("messages") or []:
+        if row.get("via") != "twilio_email":
             continue
-        row["provider_status"] = data.get("status") or row.get("provider_status")
-        stats = data.get("statistics") or data.get("stats") or {}
-        if isinstance(stats, dict):
-            if stats.get("delivered") or data.get("delivered"):
-                row["delivered"] = True
-            if stats.get("bounced") or data.get("bounced"):
-                row["bounced"] = True
-            if stats.get("opened") or data.get("opened"):
-                row["opened"] = True
-            if stats.get("clicked") or data.get("clicked"):
-                row["clicked"] = True
-        updated += 1
-        time.sleep(0.2)
-    return {"updated": updated}
+        data = None
+        if row.get("id") and row["id"] in by_id:
+            data = by_id[row["id"]]
+        elif row.get("id"):
+            if row.get("provider_status") in {"DELIVERED", "COMPLETED", "FAILED", "UNDELIVERED", "BOUNCED"}:
+                continue
+            try:
+                data = mailer.fetch_twilio_email(row["id"])
+                time.sleep(0.15)
+            except Exception as exc:  # noqa: BLE001
+                log.warning("status poll %s: %s", str(row.get("id"))[-8:], exc)
+                continue
+        else:
+            dest = str(row.get("to") or "")
+            if row.get("kind") == "household":
+                continue
+            match = closest(dest, str(row.get("at") or ""))
+            if not match:
+                continue
+            data = match
+            backfilled += 1
+        if not data:
+            continue
+        before = (
+            row.get("id"),
+            row.get("provider_status"),
+            row.get("delivered"),
+            row.get("bounced"),
+            row.get("opened"),
+            row.get("clicked"),
+        )
+        apply_twilio_status(row, data)
+        if row.get("id"):
+            used_ids.add(str(row["id"]))
+        after = (
+            row.get("id"),
+            row.get("provider_status"),
+            row.get("delivered"),
+            row.get("bounced"),
+            row.get("opened"),
+            row.get("clicked"),
+        )
+        if after != before:
+            updated += 1
+    return {"updated": updated, "backfilled": backfilled, "listed": len(listed)}
 
 
 def traffic_snapshot() -> dict:
@@ -752,7 +839,9 @@ def alert_changes(state: dict, scrape: dict) -> dict:
 
 def update_public(state: dict, scrape: dict, entity_sum: dict, hh_sum: dict) -> None:
     public = load_public()
+    prev = public.get("ops_brain") or {}
     mail = message_counts(state, None)
+    queued = hh_sum.get("queued") if hh_sum else prev.get("household_queued")
     public["ops_brain"] = {
         "live": True,
         "updated": iso(),
@@ -761,12 +850,16 @@ def update_public(state: dict, scrape: dict, entity_sum: dict, hh_sum: dict) -> 
         "mail": "twilio_email" if mailer.twilio_email_ready() else ("sendgrid" if mailer.sendgrid_ready() else "none"),
         "scrape_engine": "Crawl4AI",
         "household_email_gated": not mailer.email_live_armed(),
-        "household_queued": hh_sum.get("queued") or 0,
+        "household_queued": queued if queued is not None else 0,
         "entity_sent": mail["entity"],
         "regulator_sent": mail["regulator"],
-        "last_scrape": scrape.get("at"),
-        "scrape_hits": scrape.get("hits") or 0,
-        "changed": scrape.get("changed") or [],
+        "delivered": mail["delivered"],
+        "bounced": mail["bounced"],
+        "opened": mail["opened"],
+        "clicked": mail["clicked"],
+        "last_scrape": scrape.get("at") or prev.get("last_scrape"),
+        "scrape_hits": scrape.get("hits") if scrape else prev.get("scrape_hits") or 0,
+        "changed": scrape.get("changed") if scrape else prev.get("changed") or [],
     }
     public["updated"] = iso()
     save_json(PUBLIC_PATH, public)

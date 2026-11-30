@@ -324,6 +324,61 @@ def fetch_twilio_email(op_id: str) -> dict:
         raise RuntimeError(f"Twilio Email GET HTTP {exc.code}: {detail}") from exc
 
 
+def twilio_email_recipients(row: dict) -> list[str]:
+    out = []
+    for item in row.get("to") or []:
+        if isinstance(item, str):
+            addr = item
+        elif isinstance(item, dict):
+            addr = item.get("address") or item.get("email") or ""
+        else:
+            addr = ""
+        addr = str(addr).strip().lower()
+        if addr:
+            out.append(addr)
+    return out
+
+
+def list_twilio_emails(page_size: int = 100, limit: int = 500) -> list[dict]:
+    """Recent Twilio Email records. Do not print recipient addresses."""
+    if not twilio_email_ready():
+        return []
+    out: list[dict] = []
+    url = f"{TWILIO_EMAILS}?pageSize={int(page_size)}"
+    while url and len(out) < limit:
+        req = urllib.request.Request(
+            url,
+            headers={
+                "Authorization": _twilio_basic(),
+                "Accept": "application/json",
+                "User-Agent": UA,
+            },
+            method="GET",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                raw = resp.read().decode("utf-8", "replace")
+                data = json.loads(raw) if raw.strip() else {}
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode("utf-8", "replace")[:300]
+            raise RuntimeError(f"Twilio Email LIST HTTP {exc.code}: {detail}") from exc
+        batch = data.get("emails") or data.get("data") or []
+        if not isinstance(batch, list):
+            break
+        out.extend(batch)
+        paging = data.get("pagination") or data.get("meta") or {}
+        nxt = paging.get("next") or paging.get("next_page_url") or data.get("next")
+        if isinstance(nxt, str) and nxt.startswith("http"):
+            url = nxt
+        elif isinstance(nxt, str) and nxt.startswith("/"):
+            url = "https://comms.twilio.com/v1" + nxt
+        else:
+            url = ""
+        if not batch:
+            break
+    return out[:limit]
+
+
 def main() -> int:
     load_colony_env()
     parser = argparse.ArgumentParser(description="Facts Matter email bank")

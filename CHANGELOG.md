@@ -20,6 +20,17 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-29 ~20:57 CST
+
+### Ops brain tracking backfill
+- Twilio Email list API now feeds `poll_statuses`. Day-1 19 messages got ids: 18 DELIVERED, 1 UNDELIVERED (OCC `occ.treas.gov`). Opens/clicks are not on the Twilio Email record; delivered/bounced are.
+- Overlay keeps `household_queued` when a poll-only run fires. Gemini still not keyed (AI Studio password page). Household email still gated.
+
+### Do not
+- Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Guess the Google password. Reset patrickbradspam. Re-send day 1.
+
+---
+
 ## Session: 2026-11-29 ~20:45 CST
 
 ### Ops brain wired (Gemini 2.5 Flash + Twilio Email + Crawl4AI)
