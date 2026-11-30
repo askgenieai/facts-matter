@@ -114,6 +114,22 @@
     return !/\d{2,}/.test(String(text || ""));
   }
 
+  function localKnows(local) {
+    return !!(
+      local &&
+      /^(entity|triple-stacking|double-selling|name-swapping|self-dealing|corrections|count)$/.test(local.id)
+    );
+  }
+
+  function pickleLooksLost(html) {
+    var t = String(html || "")
+      .replace(/<[^>]+>/g, " ")
+      .toLowerCase();
+    return /i don['’]t (have|know)|do not know|don't have that|not sure who|i'm not familiar|no information on|i don't have/.test(
+      t
+    );
+  }
+
   function askPickle(text, local, art) {
     function fallback() {
       paintBot(art, local && local.html ? local.html : "<p>Ask me again in a moment.</p>", local);
@@ -145,7 +161,7 @@
         return r.json();
       })
       .then(function (data) {
-        if (data && data.html && !data.fallback) {
+        if (data && data.html && !data.fallback && !pickleLooksLost(data.html)) {
           paintBot(art, data.html, local);
           return;
         }
@@ -171,7 +187,7 @@
       return;
     }
     var local = localAnswer(text);
-    if (needsAddress(text, local)) {
+    if (needsAddress(text, local) || localKnows(local)) {
       paintBot(null, local.html, local);
       return;
     }
@@ -229,7 +245,7 @@
     queued = [];
     leftover.forEach(function (q) {
       var local = localAnswer(q);
-      if (needsAddress(q, local)) {
+      if (needsAddress(q, local) || localKnows(local)) {
         paintBot(null, local.html, local);
         return;
       }
@@ -238,7 +254,7 @@
     });
   }
 
-  fetch(root + "data/assistant-kb.json?v=20261130c")
+  fetch(root + "data/assistant-kb.json?v=20261130d")
     .then(function (r) {
       return r.json();
     })

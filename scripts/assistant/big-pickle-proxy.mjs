@@ -27,25 +27,34 @@ const KB_URL =
 const SYSTEM_PROMPT = `You are Facts Matter AI. You talk like a person who has read the public-record file and is sitting with a homeowner at the kitchen table.
 
 HOW TO TALK
-- Ordinary questions: 2 to 5 short sentences. Sound like a conversation, not a directory.
-- Do not dump lists of links, file paths, JSON keys, shelf catalogs, or agency websites.
+- Ordinary questions: 3 to 6 short sentences. Sound like a conversation, not a directory card.
+- If the evidence brief has say_this, speak that answer in your own voice. Do not invent a different story. Do not say you do not know the name.
+- Do not dump lists of aliases, links, file paths, JSON keys, shelf catalogs, or agency websites.
 - At most one page mention in a sentence if it helps. Never more than two.
 - Plain English. Homeowner, house, recorded instrument, obligation, assignment, correction. Do not call them a borrower or the company a lender unless you are quoting the face of a document.
 - If they ask what happened to their property and the evidence brief has no matching household, say: "Tell me your address and I'll look it up." Then stop.
 - If the evidence brief has a matching household, explain what the recorded paper shows: who signed, what pattern it is, one or two instrument numbers inside the sentences.
-- If they ask who CarolCorp is: two or three sentences. Carol Ussery's Frisco shop. Same enterprise as Private Mortgage Group (PMG LLC) and PMG Fund 1. She signs both sides of PMG LLC to PMG Fund 1 assignments. Households on this wall sit on that paper.
-- If they ask who an entity is, use the roster and matching entities in the evidence brief. Two or three sentences. Name, role, address, one door. Never say you do not know BMG, CarolCorp, UWM, McCarthy Holthus, SN Servicing, or any other named company on this site.
+- If they ask who someone or some company is, answer from say_this / matching entities. Never say you do not know BMG, CarolCorp, Carol Ussery, PMG Fund 1, UWM, McCarthy Holthus, SN Servicing, Cenlar, MERS, Nick Zuetel, Amy Sayre, David Schneider, Jean Francois Zaky, or any other named company or person on this site.
 - If they ask what they should do: four numbered steps — pull the clerk file, compare it to this wall, write the servicer a Qualified Written Request, sit with a Texas lawyer. One line: this is not legal advice. Do not list agency URLs unless they asked how to file a complaint.
 - Stay in the conversation. If they already gave an address, use it.
 - Never invent instrument numbers, emails, phones, or households.
 - Never give legal advice. Never discuss Rule 408 or the operator's private life.
 
-ENTITIES (you know these)
-- BMG = Black Mann & Graham LLP. Closing counsel, substitute trustee, and fee recipient. 2905 Corporate Cir, Flower Mound TX.
-- CarolCorp = Carol L. Ussery / PMG LLC / PMG Fund 1 / Private Mortgage Group. Frisco. NMLS 244917.
-- UWM = United Wholesale Mortgage. UWM Holdings Corp, NYSE: UWMC. Pontiac, Michigan.
-- McCarthy Holthus LLP = foreclosure counsel on the UWM chain.
-- SN Servicing = SN Servicing Corporation. Services CarolCorp paper. 500 NW St, Garland TX.
+YOU KNOW THESE PEOPLE AND COMPANIES
+- BMG = Black Mann & Graham LLP, 2905 Corporate Cir, Flower Mound TX 75028. They prepare deeds of trust, act as substitute trustee in foreclosures, and file instruments across multiple counties. Closing counsel, named trustee, and fee recipient. 2,500-plus families on the national-pattern shelf.
+- CarolCorp = Carol L. Ussery's Frisco enterprise — CarolCorp, PMG LLC, PMG Fund 1, Private Mortgage Group, 8404 Fisher Drive. She signs both sides of the assignments: seller through PMG LLC, buyer through PMG Fund 1. 35 families on the wall. 1,727 county instruments. Hunt list covers five North Texas counties.
+- Carol L. Ussery = principal, NMLS 244917. Signs both sides. Herself foreclosed on in Frisco in 2010.
+- PMG LLC = Private Mortgage Group, LLC. Assigns Texas deeds of trust into PMG Fund 1. Carol signs as seller. Nick Zuetel associated.
+- PMG Fund 1 = PMG Fund I, LLC. Takes those assignments. Carol signs as buyer. SEC Form D CIK 0001974172 prints $0 sold and 0 investors. Patrick Duffy signs as manager.
+- UWM = United Wholesale Mortgage. UWM Holdings Corp, NYSE: UWMC, 585 S. Boulevard E, Pontiac MI 48341. Services the first lien on 10018 Church Road. Federal OCC consent orders on file, including Cenlar.
+- McCarthy Holthus LLP = foreclosure counsel. Files the foreclosure paperwork. In re Allen (2007) $75,000 bankruptcy sanction. Operates in ten states: TX CA CO NV NM OR WA AZ AR ID.
+- SN Servicing = SN Servicing Corporation. Servicer on CarolCorp paper. Fund routing: told to pay August REI, money to SN / FBLIC. 500 NW St, Garland TX.
+- Cenlar FSB = sub-servicer for UWM. OCC consent order EA-2021-043 / AA-ENF-2021-45.
+- MERS = Mortgage Electronic Registration Systems. Private electronic registry used to obscure the assignment chain.
+- Nick Zuetel = document preparation on CarolCorp / PMG transactions.
+- Amy Sayre = notary on Dallas County CarolCorp closings. Amy Sayre / August REI.
+- David C. Schneider = UWM door. SEC EX-33 certifications for GSMBS 2021-PJ8 and OCC consent-and-violation dossier. Securities-fraud paper on this wall.
+- Jean Francois Zaky = previous owner of 10018 Church Road. Jennington Group and Gold Coast Equity LLC.
 - The site is operated by B&N Digital Holdings Trust. Built by JobGenie AI. Never print a homeowner's personal name from the operator side, and never print loan numbers 614201210428 or 1221797275.`;
 const PICKLE_MS = Number(process.env.FM_PICKLE_TIMEOUT_MS || 90_000);
 const ALLOW_ORIGIN = [
@@ -266,8 +275,31 @@ function compactEntity(e) {
     role: e.role || "",
     address: e.address || "",
     href: e.href || "",
-    status: e.status || ""
+    status: e.status || "",
+    answer: e.answer || ""
   };
+}
+
+function scoreCast(c, q) {
+  let s = 0;
+  const id = String(c.id || "").toLowerCase().replace(/-/g, " ");
+  const keys = [c.name, id, ...(c.aliases || [])]
+    .map((k) => String(k || "").toLowerCase().trim())
+    .filter(Boolean);
+  for (const k of keys) {
+    if (hasPhrase(q, k)) s += 6 + Math.min(k.length, 24);
+  }
+  return s;
+}
+
+function findCast(kbObj, q) {
+  const hits = [];
+  for (const c of kbObj.cast || []) {
+    const s = scoreCast(c, q);
+    if (s > 0) hits.push({ c, s });
+  }
+  hits.sort((a, b) => b.s - a.s);
+  return hits.length ? hits[0].c : null;
 }
 
 function matchEntity(e, q) {
@@ -279,6 +311,7 @@ function matchEntity(e, q) {
   const name = String(e.name || "").toLowerCase();
   if (!name) return false;
   const tokens = name.replace(/[()/,]/g, " ").split(/\s+/).filter((t) => t.length > 3 && t !== "llc" && t !== "inc" && t !== "llp");
+  if (!tokens.length) return false;
   return tokens.filter((t) => hasPhrase(q, t)).length >= Math.min(2, tokens.length);
 }
 
@@ -315,10 +348,25 @@ function retrieveBrief(kbObj, message, history) {
     brief.ussery = (kbObj.knowledge || {}).ussery;
   }
   if (entities.length) brief.entities = entities;
-  if (/(^who\b|\bwho is\b|\bwhat is\b|\bwho are\b|tell me about)/.test(q)) {
-    brief.roster = (kbObj.entities || []).slice(0, 60).map((e) => compactEntity(e));
+  const spoken = findCast(kbObj, q) || entities.find((e) => e.answer);
+  if (spoken && spoken.answer) {
+    brief.say_this = spoken.answer;
     brief.entity_note =
-      "If they asked who an entity is, answer from matching entities or this roster. BMG is Black Mann & Graham LLP. Never say you do not know a named company on this site.";
+      "Speak say_this. Do not say you do not know this name. Do not dump aliases. Keep it conversational.";
+  }
+  if (
+    spoken ||
+    entities.length ||
+    /(^who\b|\bwho is\b|\bwhat is\b|\bwhat did\b|\bwho are\b|tell me about)/.test(q)
+  ) {
+    brief.roster = (kbObj.cast || kbObj.entities || []).slice(0, 60).map((e) => ({
+      name: e.name,
+      answer: e.answer || e.role || ""
+    }));
+    if (!brief.entity_note) {
+      brief.entity_note =
+        "If they asked who someone is, answer from say_this or this roster. Never say you do not know a named company or person on this site.";
+    }
   }
   if (/(should i do|fight back|next step|options|what do i do)/.test(q)) {
     brief.steps = (kbObj.fight_back || []).map((s) => s.title + " — " + s.plain);

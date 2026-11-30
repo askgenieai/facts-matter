@@ -1,0 +1,280 @@
+{
+  "cast": [
+    {
+      "id": "bmg",
+      "name": "Black Mann & Graham LLP",
+      "aliases": ["bmg", "black mann", "black mann & graham", "black mann and graham", "black, mann & graham", "black, mann and graham, l.l.p.", "black mann graham", "black, mann & graham, l.l.p"],
+      "answer": "BMG is Black Mann & Graham LLP, the Flower Mound law firm at 2905 Corporate Cir, Flower Mound TX 75028. They prepare deeds of trust, they step in as substitute trustee when a file goes to foreclosure, and they record instruments across multiple counties — closing counsel, named trustee, and fee recipient on the same deals. That triple role is the conflict on this wall. The national-pattern shelf covers 2,500-plus families."
+    },
+    {
+      "id": "carolcorp",
+      "name": "CarolCorp",
+      "aliases": ["carolcorp", "carol corp", "carolcorp llc", "carolcorp, inc", "carolcorp inc"],
+      "answer": "CarolCorp is Carol L. Ussery's Frisco enterprise — CarolCorp, Inc., CarolCorp LLC, Private Mortgage Group (PMG LLC), and PMG Fund 1 sitting in the same shop at 8404 Fisher Drive. NMLS 244917. She originates the paper, then signs both sides of the PMG LLC to PMG Fund 1 assignments: seller through PMG LLC, buyer through PMG Fund 1. Thirty-five families are on the published wall. The county pull is 1,727 recorded instruments. The hunt list covers five North Texas counties."
+    },
+    {
+      "id": "ussery",
+      "name": "Carol L. Ussery",
+      "aliases": ["ussery", "carol ussery", "carol l. ussery", "carol l ussery", "carol"],
+      "answer": "Carol L. Ussery is the principal of CarolCorp and Private Mortgage Group. NMLS 244917. Out of 8404 Fisher Drive in Frisco she originates the paper, then signs both sides of the PMG LLC to PMG Fund 1 assignments — officer of the company giving the deed of trust and the company taking it. In 2010 she was herself foreclosed on in Frisco. The same hand that lost a house that way is the hand on this chain."
+    },
+    {
+      "id": "pmg-llc",
+      "name": "Private Mortgage Group, LLC",
+      "aliases": ["pmg llc", "private mortgage group", "private mortgage group llc"],
+      "answer": "Private Mortgage Group, LLC — PMG LLC — is the company that assigns the recorded Texas deeds of trust into PMG Fund 1. Carol Ussery signs for PMG LLC as the seller. Nick Zuetel is associated on that paper. It is the same Frisco shop as CarolCorp. Recording the assignment does not make it arm's length."
+    },
+    {
+      "id": "pmg-fund-1",
+      "name": "PMG Fund 1",
+      "aliases": ["pmg fund 1", "pmg fund i", "pmg fund i, llc", "fund 1", "fund i"],
+      "answer": "PMG Fund 1 is PMG Fund I, LLC, the Texas LLC that takes those assignments. Carol Ussery signs for Fund 1 as the buyer on the same instruments where she signs for PMG LLC as the seller. The SEC Form D, CIK 0001974172, prints $0 sold and 0 investors against assigned volume sitting in the county index. Patrick Duffy signs the Form D as manager."
+    },
+    {
+      "id": "uwm",
+      "name": "United Wholesale Mortgage",
+      "aliases": ["uwm", "uwmc", "united wholesale", "united wholesale mortgage", "uwm holdings", "uwm holdings corp", "nyse: uwmc", "nyse uwmc", "united shore"],
+      "answer": "UWM is United Wholesale Mortgage. The public company is UWM Holdings Corp, NYSE: UWMC, at 585 S. Boulevard E, Pontiac MI 48341. It services the first lien on 10018 Church Road. Federal OCC consent-order paper is on this wall, including the Cenlar subservicing file. Ghost stamps, escrow, and the payment trace live on the UWM door."
+    },
+    {
+      "id": "mccarthy",
+      "name": "McCarthy Holthus LLP",
+      "aliases": ["mccarthy", "holthus", "mccarthy holthus", "mccarthy holthus llp", "mccarthy & holthus", "mccarthy and holthus"],
+      "answer": "McCarthy Holthus LLP is foreclosure counsel on the UWM chain — the foreclosure mill. They file the foreclosure paperwork. In re Allen (2007) they took $75,000 in bankruptcy sanctions. They operate in ten states: Texas, California, Colorado, Nevada, New Mexico, Oregon, Washington, Arizona, Arkansas, and Idaho. Obduskey v. McCarthy Holthus is the Supreme Court case on that name."
+    },
+    {
+      "id": "sn-servicing",
+      "name": "SN Servicing Corporation",
+      "aliases": ["sn", "sn servicing", "sn servicing corporation", "sn servicing corp"],
+      "answer": "SN Servicing is SN Servicing Corporation, the servicer on CarolCorp paper. Homeowners were told to pay August REI; the recorded routing runs the money to SN Servicing and Family Benefit Life Insurance Company. That is the fund-routing on this wall. The file prints 500 NW St, Garland TX. HUD MRB and FDCPA dockets sit in Active Cases."
+    },
+    {
+      "id": "cenlar",
+      "name": "Cenlar FSB",
+      "aliases": ["cenlar", "cenlar fsb"],
+      "answer": "Cenlar FSB is the sub-servicer for UWM. The OCC consent order EA-2021-043 / AA-ENF-2021-45 is packed on the Cenlar door, with the HousingWire write-up and the later termination order. When UWM is collecting, Cenlar is often the shop actually touching the account."
+    },
+    {
+      "id": "mers",
+      "name": "MERS",
+      "aliases": ["mers", "mortgage electronic registration systems", "mortgage electronic registration"],
+      "answer": "MERS is Mortgage Electronic Registration Systems. It is the private electronic registry used to move “who holds this” off the county clerk and onto a database. On this wall that is how the assignment chain gets obscured — investor-code changes, and exhibits that print securitization as N/A. The county index is the public record. MERS is the overlay that hides the hops."
+    },
+    {
+      "id": "zuetel",
+      "name": "Nick Zuetel",
+      "aliases": ["zuetel", "nick zuetel"],
+      "answer": "Nick Zuetel does document preparation on CarolCorp and Private Mortgage Group transactions. He is named on the enterprise map next to PMG LLC, the company that assigns into Fund 1. When you open a PMG assignment PDF, his name is one of the hands in that shop."
+    },
+    {
+      "id": "sayre",
+      "name": "Amy Sayre",
+      "aliases": ["sayre", "amy sayre"],
+      "answer": "Amy Sayre is the notary on the Dallas County CarolCorp closings. She is listed on this wall as Amy Sayre / August REI. Open the last pages of the assignment PDF and quote the notary block — name, commission, county. A blank block that still recorded is a defect you can see without a lawyer. Texas SOS Notary Public Unit takes the complaint; Texas requires that complaint itself to be notarized."
+    },
+    {
+      "id": "schneider",
+      "name": "David C. Schneider",
+      "aliases": ["schneider", "david schneider", "david c. schneider", "david c schneider"],
+      "answer": "David C. Schneider is on the UWM door. The packed file includes SEC EX-33 certifications for GSMBS 2021-PJ8 and an OCC consent-and-violation dossier. That is the securities-fraud paper on this wall — the certifications, the conflict exhibit, and the timeline sit under Schneider."
+    },
+    {
+      "id": "zaky",
+      "name": "Jean Francois Zaky",
+      "aliases": ["zaky", "jean francois", "jean-francois zaky", "jean francois zaky"],
+      "answer": "Jean Francois Zaky is the previous owner of 10018 Church Road. The warranty deed on this wall is Jean-Francois Zaky and Lydia Zaky into the CarolCorp instrument. He is named with the Jennington Group and Gold Coast Equity LLC on the CarolCorp enterprise map — seller/funder on that chain."
+    },
+    {
+      "id": "pmg-fund-2",
+      "name": "PMG Fund 2",
+      "aliases": ["pmg fund 2", "pmg fund ii"],
+      "answer": "PMG Fund 2 is named on the CarolCorp enterprise map and the Operations SOS hunt list. The clerk PDFs published on this wall center on Fund 1. I will not invent a Fund 2 instrument number that is not on the wall."
+    },
+    {
+      "id": "jennington",
+      "name": "The Jennington Group",
+      "aliases": ["jennington", "jennington group"],
+      "answer": "The Jennington Group is a shell vehicle on the CarolCorp enterprise map. Jean Francois Zaky is the name next to it — previous owner / seller-funder on the Church Road chain. It sits in the same web as Gold Coast Equity LLC."
+    },
+    {
+      "id": "gold-coast",
+      "name": "Gold Coast Equity LLC",
+      "aliases": ["gold coast", "gold coast equity"],
+      "answer": "Gold Coast Equity LLC is a shell vehicle on the CarolCorp enterprise map, next to the Jennington Group and Jean Francois Zaky. It is a hunt target at Texas SOS. I will not invent an instrument number that is not on this wall."
+    },
+    {
+      "id": "august-rei",
+      "name": "August REI LLC",
+      "aliases": ["august rei"],
+      "answer": "August REI is the name homeowners were told to pay. Amy Sayre is listed on this wall as Amy Sayre / August REI, the Dallas notary. The recorded routing does not stop there — the money is described as running to SN Servicing and Family Benefit Life Insurance Company."
+    },
+    {
+      "id": "august-mfg",
+      "name": "August MFG LLC",
+      "aliases": ["august mfg"],
+      "answer": "August MFG LLC is named on the CarolCorp enterprise map. I will not invent an instrument number that is not on this wall. Search Players and the clerk index."
+    },
+    {
+      "id": "fblic",
+      "name": "Family Benefit Life Insurance Company",
+      "aliases": ["fblic", "family benefit", "family benefit life"],
+      "answer": "Family Benefit Life Insurance Company — FBLIC — is the name printed on recorded releases in this chain, including a release that prints the wrong account number. Cite that legal name, not a different carrier. Pipeline 1 runs CarolCorp to ICM to FBLIC to SN Servicing to HOInvest400."
+    },
+    {
+      "id": "hoinvest400",
+      "name": "HOInvest400",
+      "aliases": ["hoinvest400", "hoinvest"],
+      "answer": "HOInvest400 is the buyer at trustee sales on this wall. The public record puts it in the same building as SN Servicing. When a CarolCorp file goes to sale, this is the name that shows up taking the property."
+    },
+    {
+      "id": "icm",
+      "name": "ICM Capital Markets, Inc.",
+      "aliases": ["icm", "icm capital", "icm capital markets"],
+      "answer": "ICM Capital Markets, Inc. is the name on the recorded CarolCorp-to-ICM assignments, including the Church Road instrument 202100086404. That is Pipeline 1. Do not swap this name with GSR Capital Markets on a citation — the recorded face says ICM."
+    },
+    {
+      "id": "rocket",
+      "name": "Rocket Mortgage LLC",
+      "aliases": ["rocket", "rocket mortgage", "rocket companies", "rckt"],
+      "answer": "Rocket Mortgage is the second-lien file on this archive, kept separate from CarolCorp and from the UWM first-lien case. Rocket Companies trades as NYSE: RKT, 1050 Woodward Ave, Detroit. The packed closing PDF is the UWM-second-lien file. The trust name on the Rocket door is RCKT MORTGAGE TRUST 2025-CES1."
+    },
+    {
+      "id": "duffy",
+      "name": "Patrick Duffy",
+      "aliases": ["duffy", "patrick duffy"],
+      "answer": "Patrick Duffy is the manager of PMG Fund I, LLC. He signs the SEC Form D and Form D/A that still print $0 sold and 0 investors, CIK 0001974172, against assigned volume in the county index."
+    },
+    {
+      "id": "shasteen",
+      "name": "Michael Shasteen",
+      "aliases": ["shasteen", "shastain", "michael shasteen"],
+      "answer": "Michael Shasteen is the originator on the CarolCorp purchase. NMLS 1098861, Highlands Residential Mortgage. The recorded name on the instruments is Michael Shasteen. Some site copy shortens it to Shastain. The note face prints his NMLS number."
+    },
+    {
+      "id": "mitchell",
+      "name": "Lisa Ann Mitchell",
+      "aliases": ["lisa ann mitchell", "mitchell"],
+      "answer": "Lisa Ann Mitchell is the notary named on Collin County instruments in this chain. Amy Sayre is the Dallas notary. Open the notary block on the PDF and quote the commission."
+    },
+    {
+      "id": "pete-g",
+      "name": "Pete G",
+      "aliases": ["pete g", "pete the tyrant"],
+      "answer": "Pete G is a UWM attorney named in the case narrative. The watch panel lists him. I will not invent a packed PDF filename that does not use that name on this wall."
+    },
+    {
+      "id": "gsmbs",
+      "name": "GSMBS 2021-PJ8",
+      "aliases": ["gsmbs", "pj8", "2021-pj8", "gsmbs 2021-pj8"],
+      "answer": "GSMBS 2021-PJ8 is the Goldman securitization trust on the UWM first-lien file. David C. Schneider's SEC EX-33 certifications for that trust are on the Schneider shelf. That is the paper that claims the loan was in a trust."
+    },
+    {
+      "id": "shellpoint",
+      "name": "Shellpoint / NewRez",
+      "aliases": ["shellpoint", "newrez"],
+      "answer": "Shellpoint Mortgage Servicing / NewRez LLC is on the UWM servicing-transfer watch list. No packed PDF filename on this wall uses those names yet. When a transfer letter lands, that is where it goes."
+    },
+    {
+      "id": "forethought",
+      "name": "Forethought",
+      "aliases": ["forethought"],
+      "answer": "Forethought is named as having held the obligation for three years undisclosed. That paper is packed under the SEC / PSA waterfall research on the UWM door."
+    },
+    {
+      "id": "mfr-title",
+      "name": "MFR Title LLC",
+      "aliases": ["mfr title"],
+      "answer": "MFR Title LLC is named on the CarolCorp enterprise map. I will not invent an instrument number that is not on this wall."
+    },
+    {
+      "id": "with-yetie",
+      "name": "With Yetie LLC",
+      "aliases": ["with yetie", "yetie"],
+      "answer": "With Yetie LLC is named on the CarolCorp enterprise map. I will not invent an instrument number that is not on this wall."
+    },
+    {
+      "id": "ntd-patterson",
+      "name": "NTD Patterson LLC",
+      "aliases": ["ntd patterson"],
+      "answer": "NTD Patterson LLC is named on the CarolCorp enterprise map. I will not invent an instrument number that is not on this wall."
+    },
+    {
+      "id": "garden-homes",
+      "name": "Garden Homes",
+      "aliases": ["garden homes"],
+      "answer": "Garden Homes is a subdivision name that appears on recorded instruments — for example Windsor Park Garden Homes on the Dallas index. It is a legal description, not a CarolCorp officer."
+    },
+    {
+      "id": "bristol",
+      "name": "John Bristol",
+      "aliases": ["bristol", "john bristol"],
+      "answer": "John Bristol is the substitute trustee named on deeds of trust in the CarolCorp pipeline. When a file is posted for sale, look at who is named as trustee on the appointment."
+    },
+    {
+      "id": "holland",
+      "name": "Allison Holland",
+      "aliases": ["holland", "allison holland"],
+      "answer": "Allison Holland appears on recorded appointments with officer titles that shift from VP (2016–2018) to EVP (2022–2026). That title movement is on the Players door."
+    },
+    {
+      "id": "alexander",
+      "name": "Krystyna Alexander",
+      "aliases": ["alexander", "krystyna", "krystyna alexander"],
+      "answer": "Krystyna Alexander is named on enterprise instruments and related filings. Search Players and the clerk index for the face that prints her name."
+    },
+    {
+      "id": "ramsey",
+      "name": "Jason Ramsey",
+      "aliases": ["ramsey", "jason ramsey"],
+      "answer": "Jason Ramsey is the HSTX Title escrow officer on the Church Road closing. That is the title shop on that file."
+    },
+    {
+      "id": "arkley",
+      "name": "Arkley / Ark-La-Tex",
+      "aliases": ["arkley", "ark-la-tex", "ark la tex"],
+      "answer": "Arkley / Ark-La-Tex is an SN Servicing affiliate that appears in federal dockets tied to this servicer chain."
+    },
+    {
+      "id": "prestige",
+      "name": "Prestige Default / Anderson Vela",
+      "aliases": ["prestige default", "anderson vela", "prestige"],
+      "answer": "Anderson Vela / Prestige Default Services is the default and substitute-trustee shop used on pipeline files. When an appointment of substitute trustee prints, this is one of the names to match."
+    },
+    {
+      "id": "cendera",
+      "name": "Cendera Bank",
+      "aliases": ["cendera", "cendera bank"],
+      "answer": "Cendera Bank is named on enterprise paper in the Church Road file. Search Players and the clerk index for the face."
+    },
+    {
+      "id": "us-bank-trust",
+      "name": "U.S. Bank Trust",
+      "aliases": ["u.s. bank", "us bank trust", "u.s. bank trust"],
+      "answer": "U.S. Bank Trust NA appears as trustee on later assignments in this chain — including a Denton double-sale face into U.S. Bank Trust NA trustee. Quote the instrument. Do not collapse this into a different bank."
+    },
+    {
+      "id": "gsr",
+      "name": "GSR Capital Markets",
+      "aliases": ["gsr capital", "gsr"],
+      "answer": "GSR Capital Markets is named on the enterprise map. The recorded face on the ICM door is ICM Capital Markets, Inc. I will not swap those names on a citation."
+    },
+    {
+      "id": "morgan-stanley",
+      "name": "Morgan Stanley",
+      "aliases": ["morgan stanley"],
+      "answer": "Morgan Stanley is named on the UWM / securitization side of this wall. Open the SEC and PSA waterfall research for the packed faces that print that name."
+    },
+    {
+      "id": "ww-codes",
+      "name": "WW codes",
+      "aliases": ["ww6", "ww7", "ww8", "winwater"],
+      "answer": "WW6 / WW7 / WW8 are investor codes on the UWM watch list — Winwater-style codes used to move the “who holds this” label. That is MERS-side movement, not a county-clerk assignment by itself."
+    },
+    {
+      "id": "scholer",
+      "name": "Scholer & Tornquist",
+      "aliases": ["tornquist", "scholer & tornquist", "scholer and tornquist"],
+      "answer": "Scholer & Tornquist is a law-firm name on this archive. Do not mix that firm with Judge Karen Gren Scholer, who is the federal judge on 3:26-cv-03913-S. They are different names."
+    }
+  ]
+}

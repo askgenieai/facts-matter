@@ -89,6 +89,12 @@ try {
 } catch {
   assistantSpec = {};
 }
+let castSpec = { cast: [] };
+try {
+  castSpec = readJson("content/cast.json");
+} catch {
+  castSpec = { cast: [] };
+}
 let education = { articles: [] };
 try {
   education = readJson("content/education.json");
@@ -1418,8 +1424,8 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/site.js"></script>${body.includes("data-headlines") ? `\n  <script src="${esc(root)}js/headlines.js"></script>` : ""}
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
-  <script src="${esc(root)}js/assistant-engine.js?v=20261130c"></script>
-  <script src="${esc(root)}js/assistant.js?v=20261130c"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/dump.js?v=20261130c"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant-engine.js?v=20261130d"></script>
+  <script src="${esc(root)}js/assistant.js?v=20261130d"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/dump.js?v=20261130d"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -2792,35 +2798,84 @@ function writeAssistantKb() {
         county: i.county || ""
       }))
     }));
-  const registryEntities = (entitiesSpec.entities || []).map((e) => ({
-    name: e.name,
-    role: e.role,
-    on_wall: !!(e.counts && e.counts.total),
-    href: e.href || "entities/",
-    status: e.status || "",
-    id: e.id,
-    aliases: e.aliases || [],
-    chip: e.chip || "",
-    address: e.address || "",
-    people: e.people || []
-  }));
-  const playerEntities = (players.people || []).map((p) => ({
-    name: p.name,
-    role: p.role,
-    on_wall: true,
-    href: "carolcorp/players/"
-  }));
+  function normKey(s) {
+    return String(s || "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, " ")
+      .trim();
+  }
+  function answerFromCast(e) {
+    const nid = String(e.id || "").toLowerCase();
+    const nname = normKey(e.name);
+    const nchip = normKey(e.chip);
+    let best = null;
+    let bestScore = 0;
+    for (const c of castSpec.cast || []) {
+      let s = 0;
+      const cid = String(c.id || "").toLowerCase();
+      if (nid && (nid === cid || nid.replace(/-(llc|inc|corp)$/, "") === cid)) s += 50;
+      if (nname && normKey(c.name) === nname) s += 40;
+      if (nchip && (normKey(c.name) === nchip || (c.aliases || []).map(normKey).includes(nchip))) s += 25;
+      if (s > bestScore) {
+        bestScore = s;
+        best = c;
+      }
+    }
+    return bestScore >= 25 && best ? best.answer : "";
+  }
+  const registryEntities = (entitiesSpec.entities || []).map((e) => {
+    const row = {
+      name: e.name,
+      role: e.role,
+      on_wall: !!(e.counts && e.counts.total),
+      href: e.href || "entities/",
+      status: e.status || "",
+      id: e.id,
+      aliases: e.aliases || [],
+      chip: e.chip || "",
+      address: e.address || "",
+      people: e.people || []
+    };
+    const ans = answerFromCast(row);
+    if (ans) row.answer = ans;
+    return row;
+  });
+  const playerEntities = (players.people || []).map((p) => {
+    const row = {
+      name: p.name,
+      role: p.role,
+      on_wall: true,
+      href: "carolcorp/players/"
+    };
+    const ans = answerFromCast(row);
+    if (ans) row.answer = ans;
+    return row;
+  });
   const seenEnt = new Set();
   const entities = [];
   for (const e of [...registryEntities, ...(assistantSpec.entities || []), ...playerEntities]) {
     const key = String(e.name || "").toLowerCase();
     if (!key || seenEnt.has(key)) continue;
     seenEnt.add(key);
-    entities.push(e);
+    const row = { ...e };
+    if (!row.answer) {
+      const ans = answerFromCast(row);
+      if (ans) row.answer = ans;
+    }
+    entities.push(row);
+    seenEnt.add(key);
   }
+  const peopleNamed = (assistantSpec.people || []).map((p) => {
+    const row = { ...p };
+    const ans = answerFromCast({ name: p.name, aliases: p.aliases || [] });
+    if (ans) row.answer = ans;
+    return row;
+  });
   const kb = {
     canonical: site.canonical,
     identity: assistantSpec.identity || legalTeam.identity || "Facts Matter AI",
+    dock_title: assistantSpec.dock_title || "Big Pickle",
+    dock_sub: assistantSpec.dock_sub || "Facts Matter AI — ask about these documents",
     welcome: assistantSpec.welcome,
     live_label: assistantSpec.live_label || "LIVE",
     placeholder: assistantSpec.placeholder,
@@ -2836,7 +2891,8 @@ function writeAssistantKb() {
     kind_plain: assistantSpec.kind_plain || {},
     enterprise: assistantSpec.enterprise || legalTeam.knowledge || {},
     entities,
-    people_named: assistantSpec.people || [],
+    people_named: peopleNamed,
+    cast: castSpec.cast || [],
     statutes: mergeStatutes(legalTeam.statutes || [], assistantSpec.statutes || []),
     fight_back: assistantSpec.fight_back || [],
     qwr: assistantSpec.qwr || {},

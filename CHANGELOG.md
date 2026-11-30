@@ -20,6 +20,18 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 ~00:30 CST
+
+### Conversational chatbot KB
+- `content/cast.json` is the spoken roster. Every named company and person on this site has a real answer (BMG, CarolCorp, Carol Ussery, PMG LLC, PMG Fund 1, UWM, McCarthy Holthus, SN Servicing, Cenlar, MERS, Nick Zuetel, Amy Sayre, David C. Schneider, Jean Francois Zaky, and the rest of the entity cards).
+- `data/assistant-kb.json` copies `cast` plus an `answer` field on matching entities. “Who is BMG?”, “What did Carol Ussery do?”, and “What is PMG Fund 1?” speak those answers. No alias-list dumps. Cache-bust `20261130d`.
+- Keyword engine routes any named entity/person to that answer (including “what did”). Local KB paints immediately; Pickle is not waited on for entity questions. Proxy prompt has the same glossary and a `say_this` brief so the model does not say it does not know.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome.
+
+---
+
 ## Session: 2026-11-29 ~23:45 CST
 
 ### Chatbot entities + homeowner name off public pages
