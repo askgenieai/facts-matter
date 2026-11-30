@@ -20,6 +20,30 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 4:25 PM CST — named-reporter media hunt SENT
+
+### Six personalized pitches, packed published inboxes only
+- From `evidence@factsmatterproject.org`. No desks. No cc. No replyTo. Household 296 still gated.
+- **6/6 DELIVERED**, operations COMPLETED, 2026-11-30T22:25Z (4:25 PM CST):
+  - Beat 1 — Alexa Shrake, The Texas Lawbook → `/everett/` (Dr. Phil conversion coverage).
+  - Beat 1 — Justin Elliott, ProPublica → `/everett/` (Friends of the Court / judicial disclosures).
+  - Beat 2 — Paul Kiel, ProPublica → `/uwm/` (GMAC false foreclosure paper).
+  - Beat 2 — David Brand, WNYC/Gothamist → `/uwm/` + `/uwm/mccarthy-holthus/` (NY foreclosure-mill investigation).
+  - Beat 3 — Michelle Casady, The Texas Lawbook → `/uwm/bmg/` + `/uwm/mccarthy-holthus/` (Jackson Walker fee clawbacks). Thompson Coe omitted (not on 3:26-cv-03913 party list).
+  - Beat 4 — Bob Ambrogi, LawSites/LawNext → `/` + `/ops/` (ChatGPT tracking tags in federal filings).
+- Entity email running total **65 accepted / 62 DELIVERED / 3 UNDELIVERED** (OCC PublicAffairs3, OCC CongressionalLiaison, lk@lk-law.com).
+- Dec 2 HousingWire / NMP / Texas Observer desk packages **dropped** from UPCOMING. Those desks still have no packed named-reporter inbox.
+- Spend: Twilio Email ~$0.001 each; `budget.money()` rounds to $0.00 so the lifetime log stays **$64.52 / $100**, remaining **$35.48**.
+
+### Skipped (no packed published inbox, or beat mismatch)
+- HousingWire (Sarah Wheeler / Send-a-tip), National Mortgage Professional, Texas Observer, Robbins, Dallas Morning News `tips@` (already UNDELIVERED), ProPublica `tips@`.
+- Reuters Teflon Robe (Berens / Shiffman), WSJ Palazzolo / Jones, Variety Todd Spangler, Mark Curriden (Texas Lawbook overlap), Richard Tromans (UK overlap), Brenda Sapino Jeffreys (Thompson Coe Harris County legal-mal piece is a different docket).
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Fake SENT/ENGAGED. Invent personal emails. Resend these six. Invent Thompson Coe on 3:26-cv-03913. Email generic tips desks.
+
+---
+
 ## Session: 2026-11-30 3:52 PM CST — CarolCorp Shasteen CC blast SENT
 
 ### Carol Ussery / Nick Zuetel / Amy Sayre / SN Servicing / Michael Shasteen
