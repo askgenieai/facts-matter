@@ -29,6 +29,8 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 - WE'RE WATCHING, connected entities, agent panels, and the detonator ticker sit **below** the evidence on `/carolcorp/` (no Evidence / Watching tabs on this door). UWM and the other doors keep tabs.
 - Big Pickle dock restored in `layout()` (`assistantDockHtml`). `js/assistant.js` hydrates the existing `[data-fm-assist]` node. Label Big Pickle / Facts Matter AI.
 
+- Big Pickle starts collapsed so it does not cover the documents. Click + to open. Form/log hidden until open.
+
 ### Do not
 - Run `python3 scripts/load-wall.py`. Re-upload county or UWM onto Pages. Raster 6Y remaining-closing pages into the public proof strip. Publish Rule 408 letters. Name Sykes personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`.
 

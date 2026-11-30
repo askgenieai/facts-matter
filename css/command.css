@@ -795,6 +795,21 @@ html.pdfv-lock.command-center::after {
 .fm-assist.is-open {
   width: min(40rem, calc(100vw - 1.2rem));
 }
+.fm-assist:not(.is-open) {
+  width: min(22rem, calc(100vw - 1.2rem));
+}
+.fm-assist:not(.is-open) .fm-assist-panel {
+  max-height: none;
+}
+.fm-assist:not(.is-open) .fm-assist-head {
+  border-bottom: 0;
+}
+.fm-assist:not(.is-open) .fm-assist-form,
+.fm-assist:not(.is-open) .fm-assist-foot,
+.fm-assist:not(.is-open) .fm-assist-log,
+.fm-assist:not(.is-open) .fm-assist-prompts {
+  display: none;
+}
 .fm-assist-panel,
 .fm-assist-toggle,
 .fm-assist-title,
@@ -1263,6 +1278,9 @@ html.pdfv-lock .fm-assist { display: none; }
     right: 0.4rem;
     bottom: 0.4rem;
     left: auto;
+    width: calc(100vw - 0.8rem);
+  }
+  .fm-assist:not(.is-open) {
     width: calc(100vw - 0.8rem);
   }
   .fm-assist-panel,

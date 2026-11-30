@@ -8,15 +8,10 @@
   var api = "";
   var history = [];
   var queued = [];
-  var mobile = window.matchMedia && window.matchMedia("(max-width: 700px)").matches;
-  var open = true;
+  var open = false;
   try {
-    if (sessionStorage.getItem("fm-assist-open") === "0") open = false;
-    else if (sessionStorage.getItem("fm-assist-open") === "1") open = true;
-    else open = !mobile;
-  } catch (e) {
-    open = !mobile;
-  }
+    if (sessionStorage.getItem("fm-assist-open") === "1") open = true;
+  } catch (e) {}
 
   var wrap = document.querySelector("[data-fm-assist]");
   if (!wrap) {
