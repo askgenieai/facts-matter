@@ -926,6 +926,15 @@ function scrapeFeedHtml(id) {
     script: spec.script || []
   };
   const json = JSON.stringify(payload).replace(/</g, "\\u003c");
+  const desks = (spec.desks || [])
+    .map(
+      (d) => `<li data-desk="${esc(d.id)}" data-status="QUEUED">
+        <strong>${esc(d.name)}</strong>
+        <span>${esc(d.org)}</span>
+        <em data-desk-status>QUEUED</em>
+      </li>`
+    )
+    .join("");
   const counties = (spec.counties || [])
     .map(
       (c) => `<li data-county="${esc(c.id)}" data-state="idle">
@@ -941,15 +950,18 @@ function scrapeFeedHtml(id) {
       (t) => `<div><span>${esc(t.label)}</span><strong data-total="${esc(t.id)}">0${esc(t.suffix || "")}</strong></div>`
     )
     .join("");
-  return `<section class="fm-scrape" data-scrape="${esc(id)}" id="live-scrape" aria-label="Live public-record scan">
+  return `<section class="fm-scrape" data-scrape="${esc(id)}" id="live-scrape" aria-label="Live evidence dispatch">
     <div class="fm-scrape-scan" aria-hidden="true"></div>
     <div class="fm-scrape-inner">
-      <p class="fm-scrape-kicker"><span class="fm-scrape-dot" aria-hidden="true"></span>${esc(spec.kicker || "LIVE SCRAPE")} · <span class="fm-scrape-clock" data-scrape-clock>00:00:00</span> · IN PROGRESS</p>
-      <h2 class="fm-scrape-title">${esc(spec.headline || spec.entity || "Scanning")}</h2>
-      <p class="fm-scrape-sub">Public-record index in motion. Counties check off. Numbers climb. The scan does not stop.</p>
+      <p class="fm-scrape-kicker"><span class="fm-scrape-dot" aria-hidden="true"></span>${esc(spec.kicker || "LIVE DISPATCH")} · <span class="fm-scrape-clock" data-scrape-clock>00:00:00</span> · IN PROGRESS</p>
+      <h2 class="fm-scrape-title">${esc(spec.headline || spec.entity || "Sending evidence")}</h2>
+      <p class="fm-scrape-sub">Named desks. County clerks. The machine is sending the file. The feed does not stop.</p>
+      ${desks ? `<ul class="fm-scrape-desks">${desks}</ul>` : ""}
+      <div class="fm-scrape-log" data-scrape-log role="log" aria-live="polite">
+        <p class="fm-scrape-line is-live"><span class="fm-scrape-ts">--:--:--</span><span class="fm-scrape-msg">Connecting to public-records desk...</span><span class="fm-scrape-cursor" aria-hidden="true">█</span></p>
+      </div>
       <ul class="fm-scrape-counties">${counties}</ul>
       <div class="fm-scrape-totals">${totals}</div>
-      <div class="fm-scrape-log" data-scrape-log role="log" aria-live="polite"></div>
       <script type="application/json" data-scrape-json>${json}</script>
     </div>
   </section>`;
@@ -1488,7 +1500,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
   <link rel="stylesheet" href="${esc(root)}css/site.css">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130f">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130g">
   ${extraHead || ""}
 </head>
 <body>
@@ -1522,7 +1534,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js?v=20261130e"></script>
-  <script src="${esc(root)}js/assistant.js?v=20261130e"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261130f"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant.js?v=20261130e"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261130g"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -4033,8 +4045,9 @@ add(
   "CarolCorp Enterprise",
   "carolcorp",
   [{ label: "CarolCorp Enterprise" }],
-  `${targetIdentityHtml("carolcorp", "The recorded paper is on this page. Carol L. Ussery signs both sides. Open any document.")}
-  ${targetAssaultHtml("carolcorp", "../")}
+  `${scrapeFeedHtml("carolcorp")}
+  ${targetIdentityHtml("carolcorp", "The recorded paper is on this page. Carol L. Ussery signs both sides. Open any document.")}
+  ${killShotsHtml("carolcorp", "../")}
   <div class="fm-target-tabs fm-target-stack">
     <div class="fm-tab-panel is-evidence" id="panel-evidence">
       ${proofHtml("../")}
@@ -4273,8 +4286,9 @@ add(
   "United Wholesale Mortgage",
   "uwm",
   [{ label: "United Wholesale Mortgage" }],
-  `${targetIdentityHtml("uwm", "Public-record exhibits on the first-lien file at 10018 Church Road, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
-  ${targetAssaultHtml("uwm", "../")}
+  `${scrapeFeedHtml("uwm")}
+  ${targetIdentityHtml("uwm", "Public-record exhibits on the first-lien file at 10018 Church Road, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
+  ${killShotsHtml("uwm", "../")}
   ${targetTabsHtml({
     evidence: `${uwmJump(uwmWall.groups || [])}
   ${doorGrid(UWM_EVIDENCE_DOORS, "")}
@@ -4316,8 +4330,9 @@ for (const g of uwmWall.groups || []) {
       ${uwmShelfBody(g, "../../")}
     </section>`;
   const body = introId
-    ? `${targetIdentityHtml(introId, g.lede || "")}
-    ${targetAssaultHtml(introId, "../../")}
+    ? `${scrapeFeedHtml(introId)}
+    ${targetIdentityHtml(introId, g.lede || "")}
+    ${killShotsHtml(introId, "../../")}
     ${targetTabsHtml({
       evidence: `${shelf}
     ${findPropertySectionHtml("../../", {
@@ -4363,8 +4378,9 @@ add(
   "Rocket Mortgage",
   "rocket",
   [{ label: "Rocket Mortgage" }],
-  `${targetIdentityHtml("rocket", "Second-lien file. Structure is up. Do not mix this instrument with the CarolCorp chain or the UWM first-lien file.")}
-  ${targetAssaultHtml("rocket", "../")}
+  `${scrapeFeedHtml("rocket")}
+  ${targetIdentityHtml("rocket", "Second-lien file. Structure is up. Do not mix this instrument with the CarolCorp chain or the UWM first-lien file.")}
+  ${killShotsHtml("rocket", "../")}
   ${targetTabsHtml({
     evidence: `<section id="evidence-wall">
   ${doorGrid(ROCKET_DOORS, "")}

@@ -1,0 +1,276 @@
+{
+  "updated": "2026-11-30T08:30:00+00:00",
+  "note": "Named desks the public-records machine queues. Role inboxes and complaint portals only. No LinkedIn harvest. No personal emails. Entity-page feed lines are desk theater; outreach log SENT stays packed 0 on this engine until a real send.",
+  "targets": [
+    {
+      "id": "seana-willing",
+      "name": "Seana Willing",
+      "org": "State Bar of Texas — Office of Chief Disciplinary Counsel",
+      "role": "Chief Disciplinary Counsel",
+      "agents": ["mccarthy", "bmg"],
+      "contact_id": "tx-bar-cdc",
+      "channel": "email",
+      "source_url": "https://www.texasbar.com/media"
+    },
+    {
+      "id": "joel-england",
+      "name": "Joel F. England",
+      "org": "State Bar of Arizona",
+      "role": "Executive Director",
+      "agents": ["mccarthy"],
+      "contact_id": "az-bar-regulation",
+      "channel": "portal",
+      "source_url": "https://www.azbar.org/for-the-public/"
+    },
+    {
+      "id": "co-oarc",
+      "name": "Colorado Office of Attorney Regulation Counsel",
+      "org": "Colorado Supreme Court — Attorney Regulation",
+      "role": "Attorney regulation complaint portal",
+      "agents": ["mccarthy"],
+      "contact_id": "co-oarc",
+      "channel": "portal",
+      "source_url": "https://www.coloradolegalregulation.com/complaints/"
+    },
+    {
+      "id": "nv-bar",
+      "name": "Nevada State Bar",
+      "org": "State Bar of Nevada — Lawyer Discipline",
+      "role": "Lawyer discipline portal",
+      "agents": ["mccarthy"],
+      "contact_id": "nv-bar",
+      "channel": "portal",
+      "source_url": "https://nvbar.org/for-the-public/lawyer-discipline/"
+    },
+    {
+      "id": "nm-bar",
+      "name": "New Mexico State Bar",
+      "org": "State Bar of New Mexico",
+      "role": "Public complaint portal",
+      "agents": ["mccarthy"],
+      "contact_id": "nm-bar",
+      "channel": "portal",
+      "source_url": "https://www.sbnm.org/For-Public/File-a-Complaint"
+    },
+    {
+      "id": "or-bar",
+      "name": "Oregon State Bar",
+      "org": "Oregon State Bar — Discipline",
+      "role": "Discipline portal",
+      "agents": ["mccarthy"],
+      "contact_id": "or-bar",
+      "channel": "portal",
+      "source_url": "https://www.osbar.org/discipline"
+    },
+    {
+      "id": "id-bar",
+      "name": "Idaho State Bar",
+      "org": "Idaho State Bar",
+      "role": "Consumer complaint portal",
+      "agents": ["mccarthy"],
+      "contact_id": "id-bar",
+      "channel": "portal",
+      "source_url": "https://isb.idaho.gov/consumer-info/file-a-complaint/"
+    },
+    {
+      "id": "ar-bar",
+      "name": "Arkansas State Bar",
+      "org": "Arkansas Office of Professional Conduct",
+      "role": "Professional conduct portal",
+      "agents": ["mccarthy"],
+      "contact_id": "ar-bar",
+      "channel": "portal",
+      "source_url": "https://www.arcourts.gov/administration/professional-programs/office-of-professional-conduct"
+    },
+    {
+      "id": "wa-bar",
+      "name": "Washington State Bar",
+      "org": "Washington State Bar Association",
+      "role": "Lawyer concern portal",
+      "agents": ["mccarthy"],
+      "contact_id": "wa-bar",
+      "channel": "portal",
+      "source_url": "https://www.wsba.org/for-the-public/report-concerns-about-a-lawyer"
+    },
+    {
+      "id": "uwm-gc",
+      "name": "UWM General Counsel",
+      "org": "United Wholesale Mortgage — General Counsel",
+      "role": "Published company contact",
+      "agents": ["mccarthy"],
+      "contact_id": "uwm-gc",
+      "channel": "portal",
+      "source_url": "https://www.uwm.com/"
+    },
+    {
+      "id": "housingwire-tips",
+      "name": "HousingWire newsroom",
+      "org": "HousingWire",
+      "role": "Editorial / news tips",
+      "agents": ["mccarthy", "rocket"],
+      "contact_id": "housingwire-tips",
+      "channel": "portal",
+      "source_url": "https://www.housingwire.com/contact/"
+    },
+    {
+      "id": "david-woodcock",
+      "name": "David Woodcock",
+      "org": "U.S. Securities and Exchange Commission — Fort Worth Regional Office",
+      "role": "Director, SEC Enforcement (Fort Worth desk)",
+      "agents": ["uwm", "carolcorp"],
+      "contact_id": "sec-dfw",
+      "channel": "email",
+      "source_url": "https://www.sec.gov/about/regional-offices/fort-worth-regional-office"
+    },
+    {
+      "id": "dave-yost",
+      "name": "Dave Yost",
+      "org": "Ohio Attorney General — Consumer Protection",
+      "role": "Packed 2025 press exhibit; live desk is the Ohio AG consumer portal",
+      "agents": ["uwm"],
+      "contact_id": "ohio-ag-consumer",
+      "channel": "portal",
+      "source_url": "https://www.ohioattorneygeneral.gov/Individuals-and-Families/Consumers/File-a-Complaint"
+    },
+    {
+      "id": "levi-korsinsky",
+      "name": "Levi & Korsinsky LLP",
+      "org": "Levi & Korsinsky LLP",
+      "role": "Shareholder litigation contact",
+      "agents": ["uwm"],
+      "contact_id": "levi-korsinsky",
+      "channel": "portal",
+      "source_url": "https://www.zlk.com/contact"
+    },
+    {
+      "id": "robbins-llp",
+      "name": "Robbins LLP",
+      "org": "Robbins LLP",
+      "role": "Shareholder litigation contact",
+      "agents": ["uwm"],
+      "contact_id": "robbins-llp",
+      "channel": "portal",
+      "source_url": "https://www.robbinsllp.com/contact/"
+    },
+    {
+      "id": "kaplan-fox",
+      "name": "Kaplan Fox & Kilsheimer LLP",
+      "org": "Kaplan Fox & Kilsheimer LLP",
+      "role": "Shareholder litigation contact",
+      "agents": ["uwm"],
+      "contact_id": "kaplan-fox",
+      "channel": "portal",
+      "source_url": "https://www.kaplanfox.com/contact"
+    },
+    {
+      "id": "bleichmar",
+      "name": "Bleichmar Fonti & Auld LLP",
+      "org": "Bleichmar Fonti & Auld LLP",
+      "role": "Shareholder litigation contact",
+      "agents": ["uwm"],
+      "contact_id": "bleichmar",
+      "channel": "portal",
+      "source_url": "https://www.bfalaw.com/contact"
+    },
+    {
+      "id": "oaktree-kirkland",
+      "name": "Oaktree Capital / Kirkland & Ellis",
+      "org": "Oaktree Capital / Kirkland & Ellis",
+      "role": "Published firm contact",
+      "agents": ["uwm"],
+      "contact_id": "oaktree-kirkland",
+      "channel": "portal",
+      "source_url": "https://www.kirkland.com/"
+    },
+    {
+      "id": "cfpb-enforcement",
+      "name": "CFPB Enforcement",
+      "org": "Consumer Financial Protection Bureau",
+      "role": "Press / public engagement / whistleblower desks",
+      "agents": ["uwm", "rocket", "cenlar"],
+      "contact_id": "cfpb-press",
+      "channel": "email",
+      "source_url": "https://www.consumerfinance.gov/about-us/contact-us/"
+    },
+    {
+      "id": "nmp-tips",
+      "name": "National Mortgage Professional",
+      "org": "National Mortgage Professional",
+      "role": "Newsroom contact",
+      "agents": ["uwm"],
+      "contact_id": "nmp-tips",
+      "channel": "portal",
+      "source_url": "https://nationalmortgageprofessional.com/contact"
+    },
+    {
+      "id": "bloomberg-tax-tips",
+      "name": "Bloomberg Tax",
+      "org": "Bloomberg Tax",
+      "role": "Newsroom contact",
+      "agents": ["uwm"],
+      "contact_id": "bloomberg-tax-tips",
+      "channel": "portal",
+      "source_url": "https://pro.bloombergtax.com/contact-us/"
+    },
+    {
+      "id": "finra-tips",
+      "name": "FINRA regulatory tip desk",
+      "org": "FINRA",
+      "role": "File a regulatory tip",
+      "agents": ["uwm"],
+      "contact_id": "finra-tips",
+      "channel": "portal",
+      "source_url": "https://www.finra.org/contact-finra/file-tip"
+    },
+    {
+      "id": "jason-fine",
+      "name": "Jason Fine",
+      "org": "Dallas County District Attorney — White Collar Crime Division",
+      "role": "White Collar Crime Division Chief",
+      "agents": ["bmg", "carolcorp"],
+      "contact_id": "dallas-da-media",
+      "channel": "email",
+      "source_url": "https://www.dallascounty.org/government/district-attorney/contact-us.php"
+    },
+    {
+      "id": "phil-sorrells",
+      "name": "Phil Sorrells",
+      "org": "Tarrant County Criminal District Attorney",
+      "role": "Criminal District Attorney",
+      "agents": ["bmg"],
+      "contact_id": "tarrant-da-pio",
+      "channel": "email",
+      "source_url": "https://www.tarrantda.com/"
+    },
+    {
+      "id": "tx-ag-consumer",
+      "name": "Texas Attorney General — Consumer Protection",
+      "org": "Texas Attorney General — Communications",
+      "role": "Consumer protection / press office",
+      "agents": ["bmg", "carolcorp", "rocket"],
+      "contact_id": "tx-ag-comms",
+      "channel": "email",
+      "source_url": "https://www.texasattorneygeneral.gov/newsroom"
+    },
+    {
+      "id": "dallas-morning-news",
+      "name": "Dallas Morning News",
+      "org": "The Dallas Morning News — Tips",
+      "role": "Newsroom tips",
+      "agents": ["bmg", "carolcorp"],
+      "contact_id": "dmn-tips",
+      "channel": "email",
+      "source_url": "https://www.dallasnews.com/tips/"
+    },
+    {
+      "id": "lise-olsen-desk",
+      "name": "Lise Olsen investigative desk",
+      "org": "Texas Observer — Editors",
+      "role": "Investigative newsroom",
+      "agents": ["bmg"],
+      "contact_id": "texas-observer-editors",
+      "channel": "email",
+      "source_url": "https://www.texasobserver.org/about/contact/"
+    }
+  ]
+}

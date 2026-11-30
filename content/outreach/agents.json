@@ -12,12 +12,12 @@
       "url": "carolcorp/",
       "issue": "recorded assignment chains, self-dealing transfers, and Texas Secretary of State / Form D discrepancies",
       "scan": [
-        "Texas Attorney General",
-        "Dallas County District Attorney",
-        "SEC regional office",
-        "NMLS",
+        "Jason Fine, Dallas DA White Collar",
+        "Texas Attorney General Consumer Protection",
+        "David Woodcock, SEC Fort Worth",
+        "NMLS Ombudsman",
+        "Dallas Morning News tips",
         "county clerks",
-        "real estate fraud reporters",
         "notary oversight",
         "Texas Secretary of State"
       ]
@@ -29,10 +29,15 @@
       "url": "uwm/",
       "issue": "first-lien servicing exhibits, payment application, and nationwide mortgage-file records",
       "scan": [
-        "CFPB",
+        "David Woodcock, SEC Fort Worth",
+        "Ohio Attorney General consumer desk",
+        "Levi & Korsinsky LLP",
+        "Robbins LLP",
+        "Kaplan Fox & Kilsheimer LLP",
+        "Bleichmar Fonti & Auld LLP",
+        "CFPB Enforcement",
+        "FINRA regulatory tips",
         "OCC",
-        "state banking regulators",
-        "mortgage fraud reporters",
         "congressional banking committees"
       ]
     },
@@ -43,11 +48,16 @@
       "url": "uwm/mccarthy-holthus/",
       "issue": "foreclosure-mill court filings and published sanctions against McCarthy Holthus",
       "scan": [
-        "State Bar of Texas",
-        "State Bar of California",
-        "legal ethics reporters",
-        "judicial conduct boards",
-        "law-firm accountability desks"
+        "Seana Willing, Texas State Bar CDC",
+        "Joel F. England, Arizona State Bar",
+        "Colorado Office of Attorney Regulation Counsel",
+        "Nevada State Bar",
+        "New Mexico State Bar",
+        "Oregon State Bar",
+        "Idaho State Bar",
+        "Arkansas Office of Professional Conduct",
+        "Washington State Bar",
+        "HousingWire newsroom"
       ]
     },
     {
@@ -57,9 +67,12 @@
       "url": "uwm/bmg-national-pattern/",
       "issue": "Black, Mann & Graham foreclosure-pattern records across multiple states",
       "scan": [
-        "state attorneys general",
-        "county district attorneys",
-        "housing reporters",
+        "Jason Fine, Dallas DA White Collar",
+        "Phil Sorrells, Tarrant County DA",
+        "Seana Willing, Texas State Bar CDC",
+        "Texas Attorney General Consumer Protection",
+        "Dallas Morning News tips",
+        "Texas Observer investigative desk",
         "HUD OIG"
       ]
     },
@@ -84,11 +97,12 @@
       "url": "rocket/",
       "issue": "second-lien closing-file records and related consumer-finance public filings",
       "scan": [
-        "CFPB",
-        "state attorneys general",
-        "constitutional law reporters",
-        "consumer advocacy groups",
-        "fintech reporters"
+        "CFPB Enforcement",
+        "Texas Department of Savings and Mortgage Lending",
+        "SEC EDGAR",
+        "NYDFS",
+        "HousingWire newsroom",
+        "state attorneys general"
       ]
     }
   ]

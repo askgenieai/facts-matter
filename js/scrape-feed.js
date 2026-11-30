@@ -1,6 +1,6 @@
 /**
- * Never-stop scrape terminal on the five target doors.
- * Lines type on. Numbers tick. Counties check off. The scan does not end.
+ * Never-stop dispatch terminal on the five target doors.
+ * Named desks type on. Badges snap. Counties check off. The feed does not end.
  */
 (function () {
   var rootEl = document.querySelector("[data-scrape]");
@@ -21,7 +21,7 @@
     window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var pass = 0;
   var lineIdx = 0;
-  var MAX_LOG = 11;
+  var MAX_LOG = 12;
   var running = true;
 
   var counties = {};
@@ -47,6 +47,22 @@
       el: rootEl.querySelector('[data-total="' + t.id + '"]')
     };
   });
+
+  function pad(n) {
+    return n < 10 ? "0" + n : String(n);
+  }
+
+  function stamp() {
+    var d = new Date();
+    return pad(d.getHours()) + ":" + pad(d.getMinutes()) + ":" + pad(d.getSeconds());
+  }
+
+  function badgeClass(status) {
+    return String(status || "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "");
+  }
 
   function fmt(n) {
     return Math.round(Math.max(0, n)).toLocaleString("en-US");
@@ -81,6 +97,15 @@
     if (!t) return;
     t.shown = n;
     if (t.el) t.el.textContent = displayTotal(t, n);
+  }
+
+  function setDesk(id, status) {
+    if (!id || !status) return;
+    var el = rootEl.querySelector('[data-desk="' + id + '"]');
+    if (!el) return;
+    el.setAttribute("data-status", status);
+    var s = el.querySelector("[data-desk-status]");
+    if (s) s.textContent = status;
   }
 
   function sumCounties() {
@@ -118,19 +143,51 @@
     window.requestAnimationFrame(frame);
   }
 
-  function addLine(kind) {
+  function addLine(kind, status) {
     var p = document.createElement("p");
     p.className = "fm-scrape-line is-live";
     if (kind === "found" || kind === "total") p.classList.add("is-found");
     if (kind === "next" || kind === "alert") p.classList.add("is-alert");
     if (kind === "work") p.classList.add("is-work");
+    if (kind === "send") p.classList.add("is-send");
+    if (status) p.setAttribute("data-status", status);
+
+    var ts = document.createElement("span");
+    ts.className = "fm-scrape-ts";
+    ts.textContent = stamp();
+
+    var msg = document.createElement("span");
+    msg.className = "fm-scrape-msg";
+
+    p.appendChild(ts);
+    p.appendChild(msg);
+
+    var badge = null;
+    if (status) {
+      badge = document.createElement("span");
+      badge.className = "fm-scrape-badge is-" + badgeClass(status);
+      badge.setAttribute("data-badge", "");
+      badge.setAttribute("aria-hidden", "true");
+      badge.style.visibility = "hidden";
+      p.appendChild(badge);
+    }
+
     logEl.appendChild(p);
     while (logEl.children.length > MAX_LOG) logEl.removeChild(logEl.firstChild);
     Array.prototype.forEach.call(logEl.children, function (el, i, arr) {
       el.classList.toggle("is-live", i === arr.length - 1);
       el.classList.toggle("is-old", i < arr.length - 1);
     });
-    return p;
+    return { p: p, msg: msg, badge: badge };
+  }
+
+  function revealBadge(badge, status, done) {
+    if (badge && status) {
+      badge.textContent = status;
+      badge.style.visibility = "visible";
+      badge.removeAttribute("aria-hidden");
+    }
+    if (done) done();
   }
 
   function typeInto(el, text, done) {
@@ -215,17 +272,28 @@
     else typeInto(el, prefix, afterPrefix);
   }
 
+  function finishLine(row, line, done) {
+    revealBadge(row.badge, line.status, function () {
+      if (line.desk && line.status) setDesk(line.desk, line.status);
+      done();
+    });
+  }
+
   function runLine(line, done) {
     if (!line) {
       done();
       return;
     }
     if (line.county && counties[line.county]) setCounty(line.county, counties[line.county].shown, "scan");
+    if (line.desk) {
+      var live = line.status === "QUEUED" ? "QUEUED" : line.status === "SCANNING" ? "SCANNING" : line.status === "IN PROGRESS" ? "IN PROGRESS" : "SENDING";
+      setDesk(line.desk, live);
+    }
 
     if (line.kind === "found" && line.count && counties[line.count]) {
       var c = counties[line.count];
       var target = c.target;
-      var el = addLine("found");
+      var rowF = addLine("found", line.status);
       var hasN = String(line.text || "").indexOf("{n}") !== -1;
       function finishFound() {
         setCounty(line.count, target, "done");
@@ -234,14 +302,14 @@
           setTotal("selfdeals", (counties.dallas ? counties.dallas.shown : 0) + (counties.denton ? counties.denton.shown : 0));
         }
         if (totals.complaints && line.count === "cfpb") setTotal("complaints", target);
-        done();
+        finishLine(rowF, line, done);
       }
       if (hasN) {
-        countedLine(el, line.text, target, function (n) {
+        countedLine(rowF.msg, line.text, target, function (n) {
           setCounty(line.count, n, "scan");
         }, finishFound);
       } else {
-        typeInto(el, line.text, function () {
+        typeInto(rowF.msg, line.text, function () {
           tickTo(c, Math.max(target, 1), 420, function (n) {
             setCounty(line.count, n, "scan");
           }, finishFound);
@@ -252,25 +320,30 @@
 
     if (line.kind === "total" && line.total && totals[line.total]) {
       var t = totals[line.total];
-      var elT = addLine("total");
+      var rowT = addLine("total", line.status);
       var targetT = t.target;
       var hasNT = String(line.text || "").indexOf("{n}") !== -1;
+      function finishTotal() {
+        finishLine(rowT, line, done);
+      }
       if (hasNT) {
-        countedLine(elT, line.text, targetT, function (n) {
+        countedLine(rowT.msg, line.text, targetT, function (n) {
           setTotal(line.total, n);
-        }, done);
+        }, finishTotal);
       } else {
-        typeInto(elT, line.text, function () {
+        typeInto(rowT.msg, line.text, function () {
           tickTo(t, targetT, 700, function (n) {
             setTotal(line.total, n);
-          }, done);
+          }, finishTotal);
         });
       }
       return;
     }
 
-    var elS = addLine(line.kind || "scan");
-    typeInto(elS, line.text || "", done);
+    var rowS = addLine(line.kind || "scan", line.status);
+    typeInto(rowS.msg, line.text || "", function () {
+      finishLine(rowS, line, done);
+    });
   }
 
   function bumpTargets() {
@@ -311,8 +384,10 @@
       var pause = line && line.pause;
       if (pause == null) {
         if (reduced) pause = 850;
+        else if (line && line.status === "DELIVERED") pause = 640;
         else if (line && (line.kind === "found" || line.kind === "total")) pause = 480;
         else if (line && line.kind === "next") pause = 640;
+        else if (line && line.kind === "send") pause = 520;
         else pause = 320;
       }
       window.setTimeout(next, pause);
@@ -322,9 +397,6 @@
   function clock() {
     var el = rootEl.querySelector("[data-scrape-clock]");
     if (!el) return;
-    function pad(n) {
-      return n < 10 ? "0" + n : String(n);
-    }
     function tick() {
       var d = new Date();
       el.textContent = pad(d.getHours()) + ":" + pad(d.getMinutes()) + ":" + pad(d.getSeconds());

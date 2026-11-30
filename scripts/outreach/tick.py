@@ -44,6 +44,39 @@ def public_draft(draft: dict) -> dict:
     }
 
 
+def named_queue(agent_id: str, limit: int = 6) -> list[dict]:
+    """Master-target desks first (portal rows included), then remaining email desks."""
+    out: list[dict] = []
+    seen: set[str] = set()
+    for t in load("master-targets.json").get("targets") or []:
+        if agent_id not in (t.get("agents") or []):
+            continue
+        name = (t.get("name") or "").strip()
+        org = (t.get("org") or "").strip()
+        if name and org and name.lower() == org.lower():
+            label = name
+        else:
+            label = " — ".join(p for p in (name, org) if p)
+        key = label.lower()
+        if not label or key in seen:
+            continue
+        out.append({"org": label, "channel": t.get("channel") or "portal"})
+        seen.add(key)
+        if org:
+            seen.add(org.lower())
+        if len(out) >= limit:
+            return out
+    for item in queue_for(agent_id, limit=limit):
+        org = (item.get("org") or "").strip()
+        if not org or org.lower() in seen:
+            continue
+        out.append(item)
+        seen.add(org.lower())
+        if len(out) >= limit:
+            break
+    return out
+
+
 def count_sends(log: dict, agent_id: str) -> int:
     return sum(1 for row in (log.get("sends") or []) if row.get("agent") == agent_id)
 
@@ -61,10 +94,12 @@ def build_state(active_id: str, drafts: dict[str, dict], sending_id: str | None 
     agents = []
     for agent in spec.get("agents") or []:
         aid = agent["id"]
-        q = queue_for(aid, limit=6)
+        q = named_queue(aid, limit=6)
         draft = drafts.get(aid)
-        if not draft and q:
-            draft = letter(agent, q[0])
+        if not draft:
+            emailed = queue_for(aid, limit=1)
+            if emailed:
+                draft = letter(agent, emailed[0])
         status = "idle"
         if aid == sending_id:
             status = "sending"

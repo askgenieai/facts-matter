@@ -20,6 +20,20 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 ~02:45 CST
+
+### Master target list on every entity door
+- Named desks are loaded into the outreach engine (`content/outreach/master-targets.json` + role inboxes/portals in `contacts.json`). Compose queued them. Outreach log SENT stays **0**. Ticker OUTREACH SENT **515** unchanged. No live send.
+- Each entity page now opens on **LIVE DISPATCH**: named people, timestamps, DELIVERED / SENDING / QUEUED / SCANNING badges, typewriter, never-stop loop. Feed is the first block on load. Identity and TOP 5 KILL SHOTS sit under it. Cache `20261130g`.
+- BMG: Jason Fine, Phil Sorrells, Seana Willing. UWM: David Woodcock, Dave Yost, shareholder firms. McCarthy: Seana Willing, Joel F. England, seven more state bars. CarolCorp and Rocket use the same format with their desks.
+- Role inboxes only (CDC public affairs, Dallas DA media, Tarrant PIO, Texas Observer editors, SEC Fort Worth). Portal-only rows have empty email so compose skips them. No personal emails. No LinkedIn harvest.
+- UWM feed line “10,100 on file at CFPB” is desk theater. Packed CFPB 10,100 stays on the Rocket door.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Treat CRT DELIVERED as a packed send.
+
+---
+
 ## Session: 2026-11-30 ~02:10 CST
 
 ### Live scrape + kill shots on every entity door

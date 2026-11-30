@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T22:46:09+00:00",
-  "active_id": "cenlar",
+  "updated": "2026-11-30T05:33:51+00:00",
+  "active_id": "carolcorp",
   "smtp_ready": false,
   "cadence_hours": 8,
   "agents": [
@@ -9,28 +9,28 @@
       "name": "CarolCorp Agent",
       "short": "CarolCorp",
       "url": "carolcorp/",
-      "status": "idle",
+      "status": "composing",
       "target": {
-        "org": "Dallas County District Attorney — Media/Community Relations"
+        "org": "Dallas County District Attorney — Jason Fine, White Collar Crime Division Chief"
       },
       "queue": [
         {
-          "org": "Dallas County District Attorney — Media/Community Relations"
+          "org": "David Woodcock — U.S. Securities and Exchange Commission — Fort Worth Regional Office"
         },
         {
-          "org": "Texas Attorney General — Communications"
+          "org": "Jason Fine — Dallas County District Attorney — White Collar Crime Division"
         },
         {
-          "org": "U.S. Securities and Exchange Commission — Fort Worth Regional Office"
+          "org": "Texas Attorney General — Consumer Protection — Texas Attorney General — Communications"
         }
       ],
       "last_sent": null,
       "sent_count": 0,
       "draft": {
-        "to_org": "Dallas County District Attorney — Media/Community Relations",
-        "to_role": "Press contact",
+        "to_org": "Dallas County District Attorney — Jason Fine, White Collar Crime Division Chief",
+        "to_role": "White Collar Crime Division / media desk",
         "subject": "Public records — CarolCorp — Facts Matter",
-        "body": "Dallas County District Attorney — Media/Community Relations,\n\nFacts Matter is a public-records archive of recorded instruments, court filings, and corporate records.\n\nPublic records documenting recorded assignment chains, self-dealing transfers, and Texas Secretary of State / Form D discrepancies are available for review at https://factsmatterproject.org/carolcorp/\n\nThose materials are clerk-recorded instruments and other public filings relevant to Dallas County, Texas and to a local prosecution, real-estate and financial crime desk. This message is a public-records notice. It is not a settlement communication and it is not legal advice.\n\nIf this is the wrong recipient, please route the notice to the unit that reviews local prosecution, real-estate and financial crime.\n\nFacts Matter Public Records Desk\nhttps://factsmatterproject.org/\n",
+        "body": "Dallas County District Attorney — Jason Fine, White Collar Crime Division Chief,\n\nFacts Matter is a public-records archive of recorded instruments, court filings, and corporate records.\n\nPublic records documenting recorded assignment chains, self-dealing transfers, and Texas Secretary of State / Form D discrepancies are available for review at https://factsmatterproject.org/carolcorp/\n\nThose materials are clerk-recorded instruments and other public filings relevant to Dallas County, Texas and to a local prosecution, real-estate and financial crime desk. This message is a public-records notice. It is not a settlement communication and it is not legal advice.\n\nIf this is the wrong recipient, please route the notice to the unit that reviews local prosecution, real-estate and financial crime.\n\nFacts Matter Public Records Desk\nhttps://factsmatterproject.org/\n",
         "url": "https://factsmatterproject.org/carolcorp/"
       }
     },
@@ -45,13 +45,13 @@
       },
       "queue": [
         {
-          "org": "Consumer Financial Protection Bureau — Press"
+          "org": "David Woodcock — U.S. Securities and Exchange Commission — Fort Worth Regional Office"
         },
         {
-          "org": "Office of the Comptroller of the Currency — Media Relations"
+          "org": "Dave Yost — Ohio Attorney General — Consumer Protection"
         },
         {
-          "org": "U.S. Securities and Exchange Commission — Fort Worth Regional Office"
+          "org": "Levi & Korsinsky LLP"
         }
       ],
       "last_sent": null,
@@ -75,13 +75,13 @@
       },
       "queue": [
         {
-          "org": "California Attorney General — Press Office"
+          "org": "Seana Willing — State Bar of Texas — Office of Chief Disciplinary Counsel"
         },
         {
-          "org": "State Bar of California — Media"
+          "org": "Joel F. England — State Bar of Arizona"
         },
         {
-          "org": "State Bar of Texas — Chief Disciplinary Counsel Public Affairs"
+          "org": "Colorado Office of Attorney Regulation Counsel — Colorado Supreme Court — Attorney Regulation"
         }
       ],
       "last_sent": null,
@@ -105,13 +105,13 @@
       },
       "queue": [
         {
-          "org": "California Attorney General — Press Office"
+          "org": "Seana Willing — State Bar of Texas — Office of Chief Disciplinary Counsel"
         },
         {
-          "org": "Dallas County District Attorney — Media/Community Relations"
+          "org": "Jason Fine — Dallas County District Attorney — White Collar Crime Division"
         },
         {
-          "org": "HUD Office of Inspector General — Media Relations"
+          "org": "Phil Sorrells — Tarrant County Criminal District Attorney"
         }
       ],
       "last_sent": null,
@@ -129,19 +129,19 @@
       "name": "Cenlar Agent",
       "short": "Cenlar",
       "url": "uwm/cenlar-fsb/",
-      "status": "composing",
+      "status": "idle",
       "target": {
         "org": "Consumer Financial Protection Bureau — Press"
       },
       "queue": [
         {
+          "org": "CFPB Enforcement — Consumer Financial Protection Bureau"
+        },
+        {
           "org": "Consumer Financial Protection Bureau — Press"
         },
         {
           "org": "HUD Office of Inspector General — Media Relations"
-        },
-        {
-          "org": "Office of the Comptroller of the Currency — Media Relations"
         }
       ],
       "last_sent": null,
@@ -165,13 +165,13 @@
       },
       "queue": [
         {
-          "org": "California Attorney General — Press Office"
+          "org": "HousingWire newsroom — HousingWire"
         },
         {
-          "org": "Consumer Financial Protection Bureau — Press"
+          "org": "CFPB Enforcement — Consumer Financial Protection Bureau"
         },
         {
-          "org": "Texas Attorney General — Communications"
+          "org": "Texas Attorney General — Consumer Protection — Texas Attorney General — Communications"
         }
       ],
       "last_sent": null,
@@ -184,27 +184,5 @@
         "url": "https://factsmatterproject.org/rocket/"
       }
     }
-  ],
-  "last_scan": {
-    "at": "2026-11-29T22:46:09+00:00",
-    "added": 0,
-    "errors": [
-      {
-        "url": "https://www.sec.gov/about/regional-offices/fort-worth-regional-office",
-        "error": "403 Client Error: Forbidden for url: https://www.sec.gov/about/regional-offices/fort-worth-regional-office"
-      },
-      {
-        "url": "https://www.sos.texas.gov/contact.shtml",
-        "error": "405 Client Error: Not Allowed for url: https://www.sos.texas.gov/contact.shtml"
-      },
-      {
-        "url": "https://www.texasbar.com/media",
-        "error": "503 Server Error: Service Unavailable for url: https://www.texasbar.com/media"
-      },
-      {
-        "url": "https://www.hudoig.gov/about-hud-oig/contact-oig",
-        "error": "403 Client Error: Forbidden for url: https://www.hudoig.gov/about-hud-oig/contact-oig"
-      }
-    ]
-  }
+  ]
 }
