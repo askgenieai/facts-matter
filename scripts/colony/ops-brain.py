@@ -61,10 +61,11 @@ OPS_SLOTS = {2, 8, 14, 20}
 CHECKIN_HOURS = {8, 20}
 WARMUP_DEFAULT = ((1, 10), (2, 20), (4, 40), (6, 80), (8, 100))
 GEMINI_MODELS = (
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-flash-latest",
     "gemini-2.5-flash",
     "gemini-2.5-flash-lite",
-    "gemini-3.5-flash-lite",
-    "gemini-flash-latest",
 )
 GEMINI_SYS = (
     "You are the Facts Matter operations brain. Public records only. "

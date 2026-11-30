@@ -20,6 +20,18 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-29 ~21:45 CST
+
+### Gemini API key
+- patrickbradspam Google account recovered and signed in. AI Studio API key created (suffix hOEA), saved to WAR_ROOM colony `.env` as `GEMINI_API_KEY` and GitHub secret. Do not commit the key.
+- New-user models: `gemini-2.5-flash` 404. Live probe OK on `gemini-3.5-flash-lite`. Ops-brain model list tries 3.5-flash-lite first.
+- AI Studio **API Keys** tab is open in the SendGrid Chrome (CDP 9555). Court Chrome untouched.
+
+### Do not
+- Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Print the Gemini key. Commit `mirrors.yml` or private household JSON.
+
+---
+
 ## Session: 2026-11-29 ~21:30 CST
 
 ### Supervisor — 8am/8pm check-in + immediate flags
