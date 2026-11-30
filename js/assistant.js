@@ -121,7 +121,7 @@
     );
   }
 
-  function pickleLooksLost(html) {
+  function looksLost(html) {
     var t = String(html || "")
       .replace(/<[^>]+>/g, " ")
       .toLowerCase();
@@ -130,7 +130,7 @@
     );
   }
 
-  function askPickle(text, local, art) {
+  function askAI(text, local, art) {
     function fallback() {
       paintBot(art, local && local.html ? local.html : "<p>Ask me again in a moment.</p>", local);
     }
@@ -161,7 +161,7 @@
         return r.json();
       })
       .then(function (data) {
-        if (data && data.html && !data.fallback && !pickleLooksLost(data.html)) {
+        if (data && data.html && !data.fallback && !looksLost(data.html)) {
           paintBot(art, data.html, local);
           return;
         }
@@ -192,7 +192,7 @@
       return;
     }
     var art = addMsg("bot", "<p>Looking that up…</p>", true);
-    askPickle(text, local, art);
+    askAI(text, local, art);
   }
 
   function toggle() {
@@ -250,11 +250,11 @@
         return;
       }
       var art = addMsg("bot", "<p>Looking that up…</p>", true);
-      askPickle(q, local, art);
+      askAI(q, local, art);
     });
   }
 
-  fetch(root + "data/assistant-kb.json?v=20261130n")
+  fetch(root + "data/assistant-kb.json?v=20261130p")
     .then(function (r) {
       return r.json();
     })

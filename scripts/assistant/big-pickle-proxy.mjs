@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
- * Facts Matter AI — Big Pickle proxy.
+ * Facts Matter AI proxy.
  *
- * Public site posts here. This process runs `opencode run` (free Big Pickle
+ * Public site posts here. This process runs `opencode run` (the free model
  * only works inside the OpenCode client). Never put OPENCODE_API_KEY in
  * public JS. Never expose an OpenCode serve port.
  *
@@ -148,7 +148,7 @@ function extractText(stdout) {
   return chunks.join("\n\n").trim();
 }
 
-function runPickle(prompt) {
+function runModel(prompt) {
   return new Promise((resolve, reject) => {
     if (!fs.existsSync(OPENCODE_BIN)) {
       reject(new Error("opencode missing"));
@@ -399,7 +399,7 @@ function retrieveBrief(kbObj, message, history) {
   return brief;
 }
 
-async function pickleAnswer(message, history) {
+async function aiAnswer(message, history) {
   const raw = await loadKb();
   let kbObj = {};
   try {
@@ -423,7 +423,7 @@ async function pickleAnswer(message, history) {
     JSON.stringify(brief) +
     "\n\nUser question:\n" +
     userText;
-  return runPickle(prompt);
+  return runModel(prompt);
 }
 
 const server = http.createServer(async (req, res) => {
@@ -438,7 +438,7 @@ const server = http.createServer(async (req, res) => {
   if (healthPath && (req.method === "GET" || req.method === "HEAD")) {
     const payload = {
       ok: true,
-      model: "big-pickle",
+      model: "facts-matter-ai",
       runner: "opencode-run",
       binary: fs.existsSync(OPENCODE_BIN)
     };
@@ -477,21 +477,21 @@ const server = http.createServer(async (req, res) => {
     return;
   }
   try {
-    const text = await pickleAnswer(message, body.history);
+    const text = await aiAnswer(message, body.history);
     if (!text) {
-      json(res, origin, { html: "", fallback: true, model: "big-pickle" });
+      json(res, origin, { html: "", fallback: true, model: "facts-matter-ai" });
       return;
     }
     json(res, origin, {
       html: toHtml(text),
       specialist: body.specialist || "assistant",
-      model: "big-pickle"
+      model: "facts-matter-ai"
     });
   } catch {
-    json(res, origin, { html: "", fallback: true, error: "pickle" }, 200);
+    json(res, origin, { html: "", fallback: true, error: "ai" }, 200);
   }
 });
 
 server.listen(PORT, "127.0.0.1", () => {
-  process.stdout.write("facts-matter big-pickle proxy on 127.0.0.1:" + PORT + "\n");
+  process.stdout.write("facts-matter-ai proxy on 127.0.0.1:" + PORT + "\n");
 });

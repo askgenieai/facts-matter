@@ -4,12 +4,12 @@
  *   POST /chat        { message, specialist, history, mode }
  *   POST /challenge   { question, answer_html, specialist }
  *
- * Secrets: OPENCODE_API_KEY (paid/Go — free Big Pickle is OpenCode-client only)
+ * Secrets: OPENCODE_API_KEY (paid/Go — free model is OpenCode-client only)
  *          GROQ_API_KEY or XAI_API_KEY or OPENAI_API_KEY
  * Vars: KB_URL (assistant-kb.json), CONTEXT_URL (legal-context.json),
  *       OPENCODE_BASE, OPENCODE_MODEL
  *
- * Live $0 path is the Mac Big Pickle proxy (scripts/assistant/big-pickle-proxy.mjs).
+ * Live $0 path is the Mac Facts Matter AI proxy (scripts/assistant/big-pickle-proxy.mjs).
  * This worker is the hosted fallback after wrangler login. Without a key the
  * site already answers from the on-page keyword engine.
  */
@@ -186,7 +186,7 @@ export default {
       { role: "user", content: String(body.message || "").slice(0, 4000) },
     ];
     const text = await llm(env, messages);
-    if (!text) return json({ html: "", specialist, fallback: true, model: "big-pickle" });
-    return json({ html: toHtml(text), specialist, model: "big-pickle" });
+    if (!text) return json({ html: "", specialist, fallback: true, model: "facts-matter-ai" });
+    return json({ html: toHtml(text), specialist, model: "facts-matter-ai" });
   },
 };

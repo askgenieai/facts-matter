@@ -20,6 +20,19 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 strip Big Pickle from public JS
+
+### FACTS MATTER AI on every public page
+- `js/assistant.js` identifiers `pickleLooksLost` / `askPickle` renamed `looksLost` / `askAI`. Dock stays **FACTS MATTER AI**.
+- Cache `20261130p` on `assistant.js`, `assistant-engine.js`, and the KB fetch.
+- Public chat JSON `model` is `facts-matter-ai`. Error code `ai`. OpenCode spawn stays `opencode/big-pickle` (that is the free model id).
+- Builder sanitizer still strips `Big Pickle` if Hunt rewrites it into overlay JSON.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Send the Monday CarolCorp people early. Invent personal emails. Invent CFPB 803+. Put vendor names back on the ticker, ops floor, or chatbot. Restore the 11rem nav clip. Dump DallasCounty_Foreclosure_April_* other-homeowner names. Mix Rocket second-lien into CarolCorp or dump UWM first-lien ghost-stamp onto Rocket. Rename `opencode/big-pickle`.
+
+---
+
 ## Session: 2026-11-30 expand entity kill shots
 
 ### Same CarolCorp layout, uncapped lists
