@@ -203,9 +203,9 @@
     "uwm": {
       "id": "uwm",
       "href": "uwm/",
-      "title": "United Wholesale Mortgage",
-      "subtitle": "585 S. Boulevard E, Pontiac MI 48341 — UWM Holdings Corp (NYSE: UWMC)",
-      "monitor_name": "UNITED WHOLESALE MORTGAGE LLC",
+      "title": "United Wholesale Mortgage / Cenlar FSB",
+      "subtitle": "585 S. Boulevard E, Pontiac MI 48341 — sub-servicer Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618",
+      "monitor_name": "UNITED WHOLESALE MORTGAGE / CENLAR FSB",
       "total_sources": 28,
       "changes_week": 2,
       "stock": {
@@ -354,6 +354,68 @@
         {
           "kind": "scan",
           "text": "SCANNING — PACER, United Wholesale Mortgage cases nationwide"
+        }
+      ]
+    },
+    "cenlar": {
+      "id": "cenlar",
+      "href": "uwm/cenlar-fsb/",
+      "title": "Cenlar FSB (Federal Savings Bank)",
+      "subtitle": "425 Phillips Blvd, Ewing NJ 08618 — Sub-servicer for United Wholesale Mortgage",
+      "monitor_name": "CENLAR FSB (FEDERAL SAVINGS BANK)",
+      "total_sources": 4,
+      "changes_week": 0,
+      "status_line": "OCC consent AA-ENF-2021-45 terminated April 8, 2026.",
+      "sources": [
+        {
+          "id": "occ-cenlar",
+          "label": "OCC AA-ENF-2021-45 / AA-ENF-2026-20",
+          "verb": "MONITORING",
+          "note": "consent terminated April 8, 2026",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "cenlar-ewing",
+          "label": "Cenlar FSB — Ewing NJ",
+          "verb": "MONITORING",
+          "note": "425 Phillips Blvd, Ewing NJ 08618",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "pennymac-8k",
+          "label": "PennyMac 8-K (Cenlar acquisition)",
+          "verb": "MONITORING",
+          "note": "Feb 11, 2026 — charter surrender at close",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "ghost-ww7",
+          "label": "Ghost stamp / investor code WW7",
+          "verb": "MONITORING",
+          "note": "payment routing to dead trust WW7",
+          "dot": "green",
+          "kind": "watch"
+        }
+      ],
+      "feed": [
+        {
+          "kind": "watch",
+          "text": "MONITORING — OCC consent AA-ENF-2021-45 / EA-2021-043 and termination AA-ENF-2026-20 (April 8, 2026)"
+        },
+        {
+          "kind": "watch",
+          "text": "MONITORING — Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618"
+        },
+        {
+          "kind": "scan",
+          "text": "SCANNING — ghost-stamp exhibits, investor code WW7"
+        },
+        {
+          "kind": "watch",
+          "text": "MONITORING — PennyMac Form 8-K February 11, 2026, Cenlar subservicing acquisition"
         }
       ]
     },

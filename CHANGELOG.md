@@ -20,6 +20,19 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 Cenlar FSB nav + section
+
+### United Wholesale Mortgage / Cenlar FSB
+- Nav label **UWM** is now **United Wholesale Mortgage / Cenlar FSB**. Homepage UWM door title matches. The UWM nav item stays highlighted on `/uwm/cenlar-fsb/`.
+- `/uwm/cenlar-fsb/` is now a full identity section under UWM (LIVE DISPATCH, identity, TOP 5 KILL SHOTS, evidence library). Full legal name **Cenlar FSB (Federal Savings Bank)** and packed address **425 Phillips Blvd, Ewing NJ 08618** are on the H1, meta, entity card, KB, and search index.
+- Packed OCC paper: consent **AA-ENF-2021-45 / EA-2021-043** (October 26, 2021) and termination **AA-ENF-2026-20** (April 8, 2026). Same-calendar-day packed fact is the April 8 **$6,624.01** payment confirmation, with the March 9, 2026 Notice of Default still inside its April 13 cure window. Ghost-stamp kill shot: Cenlar applied investor code **WW7**.
+- Title/description/search copy spell **Cenlar FSB complaints** and **Cenlar FSB fraud** so the page is findable. Cache `20261130l`.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Send the Monday CarolCorp people early. Invent personal emails. Mark OCC or FBI as delivered. Print that the OCC termination is the same day as a March 9 or August 6 default letter.
+
+---
+
 ## Session: 2026-11-30 ~00:22 CST
 
 ### SN Servicing + UWM Holdings Corp (NYSE: UWMC) wave

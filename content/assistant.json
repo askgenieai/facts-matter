@@ -12,6 +12,7 @@
     ["What is a correction instrument?", "What is a correction instrument?"],
     ["Who is CarolCorp?", "Who is CarolCorp?"],
     ["Who is BMG?", "Who is BMG?"],
+    ["Who is Cenlar FSB?", "Who is Cenlar FSB?"],
     ["What should I do?", "What should I do?"],
     ["What is triple-stacking?", "What is triple-stacking?"]
   ],
@@ -41,7 +42,8 @@
     "find-your-name": "carolcorp/#find-your-name",
     "rights": "rights/",
     "investigators": "investigators/",
-    "qwr-examples": "uwm/outgoing-letters/"
+    "qwr-examples": "uwm/outgoing-letters/",
+    "cenlar": "uwm/cenlar-fsb/"
   },
   "kind_plain": {
     "Deed of Trust": "The recorded paper that ties a payment promise to this house.",
@@ -63,10 +65,10 @@
   "entities": [
     { "name": "CarolCorp, Inc. / CarolCorp LLC", "role": "CarolCorp is Carol L. Ussery, Private Mortgage Group (PMG LLC), and PMG Fund 1. Originating hub in Frisco. She signs both sides of the PMG LLC → PMG Fund 1 assignments.", "on_wall": true, "href": "carolcorp/", "aliases": ["carolcorp", "carol corp", "carol l. ussery", "pmg", "pmg llc", "pmg fund 1", "private mortgage group"] },
     { "name": "Black Mann & Graham LLP (BMG)", "role": "Closing counsel, substitute trustee, and fee recipient. They prepare deeds of trust, act as substitute trustee in foreclosures, and file instruments across multiple counties. 2905 Corporate Cir, Flower Mound TX 75028. 2,500+ families.", "on_wall": true, "href": "uwm/bmg/", "aliases": ["bmg", "black mann", "black mann & graham", "black mann graham"] },
-    { "name": "United Wholesale Mortgage (UWM)", "role": "United Wholesale Mortgage. UWM Holdings Corp, NYSE: UWMC. 585 S. Boulevard E, Pontiac MI 48341. Services the first lien on 10018 Church Road. Federal OCC consent orders on file.", "on_wall": true, "href": "uwm/", "aliases": ["uwm", "uwmc", "united wholesale", "united wholesale mortgage", "uwm holdings", "nyse: uwmc"] },
+    { "name": "United Wholesale Mortgage (UWM)", "role": "United Wholesale Mortgage. UWM Holdings Corp, NYSE: UWMC. 585 S. Boulevard E, Pontiac MI 48341. Services the first lien on 10018 Church Road. Sub-servicer is Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618. Federal OCC consent orders on file.", "on_wall": true, "href": "uwm/", "aliases": ["uwm", "uwmc", "united wholesale", "united wholesale mortgage", "uwm holdings", "nyse: uwmc"] },
     { "name": "McCarthy Holthus LLP", "role": "Foreclosure counsel on the UWM chain. Files foreclosure paperwork. In re Allen (2007) $75,000 bankruptcy sanction. Operates in ten states.", "on_wall": true, "href": "uwm/mccarthy-holthus/", "aliases": ["mccarthy", "holthus", "mccarthy holthus"] },
     { "name": "SN Servicing Corporation", "role": "SN Servicing. Services CarolCorp paper. Payment routing on this wall runs through SN / FBLIC.", "on_wall": true, "href": "carolcorp/sn-self-dealing/", "aliases": ["sn", "sn servicing", "sn servicing corporation"] },
-    { "name": "Cenlar FSB", "role": "Sub-servicer for UWM. OCC consent order EA-2021-043 / AA-ENF-2021-45.", "on_wall": true, "href": "uwm/cenlar-fsb/", "aliases": ["cenlar", "cenlar fsb"] },
+    { "name": "Cenlar FSB (Federal Savings Bank)", "role": "Sub-servicer for United Wholesale Mortgage. Processes the payments from 425 Phillips Blvd, Ewing NJ 08618. OCC consent EA-2021-043 / AA-ENF-2021-45, terminated April 8, 2026 (AA-ENF-2026-20). Ghost-stamp routing to dead trust WW7. Public-record file for Cenlar FSB complaints and Cenlar FSB fraud exhibits.", "on_wall": true, "href": "uwm/cenlar-fsb/", "aliases": ["cenlar", "cenlar fsb", "cenlar fsb complaints", "cenlar fsb fraud", "cenlar federal savings bank", "central loan administration"] },
     { "name": "MERS", "role": "Mortgage Electronic Registration Systems. Private electronic registry used to obscure the assignment chain.", "on_wall": true, "href": "rights/mers/", "aliases": ["mers", "mortgage electronic registration systems"] },
     { "name": "Private Mortgage Group, LLC (PMG LLC)", "role": "Assignor on the 36 self-dealing assignments into PMG Fund 1. Carol Ussery signs for PMG LLC.", "on_wall": true, "href": "carolcorp/assignments/", "aliases": ["pmg", "pmg llc", "private mortgage group", "private mortgage group llc"] },
     { "name": "PMG Fund I, LLC / PMG Fund 1", "role": "Texas LLC. SEC CIK 0001974172. Assignee on the self-dealing assignments. Form D claims $0 sold and 0 investors.", "on_wall": true, "href": "carolcorp/sec-form-d/", "aliases": ["pmg fund 1", "pmg fund i", "fund 1"] },

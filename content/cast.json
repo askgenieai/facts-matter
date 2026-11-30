@@ -34,7 +34,7 @@
       "id": "uwm",
       "name": "United Wholesale Mortgage",
       "aliases": ["uwm", "uwmc", "united wholesale", "united wholesale mortgage", "uwm holdings", "uwm holdings corp", "nyse: uwmc", "nyse uwmc", "united shore"],
-      "answer": "UWM is United Wholesale Mortgage. The public company is UWM Holdings Corp, NYSE: UWMC, at 585 S. Boulevard E, Pontiac MI 48341. It services the first lien on 10018 Church Road. Federal OCC consent-order paper is on this wall, including the Cenlar subservicing file. Ghost stamps, escrow, and the payment trace live on the UWM door."
+      "answer": "UWM is United Wholesale Mortgage. The public company is UWM Holdings Corp, NYSE: UWMC, at 585 S. Boulevard E, Pontiac MI 48341. It services the first lien on 10018 Church Road. Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618, is the sub-servicer that processes the payments. Federal OCC consent-order paper is on this wall, including Cenlar AA-ENF-2021-45. Ghost stamps, escrow, and the payment trace live on the UWM door."
     },
     {
       "id": "mccarthy",
@@ -50,9 +50,9 @@
     },
     {
       "id": "cenlar",
-      "name": "Cenlar FSB",
-      "aliases": ["cenlar", "cenlar fsb"],
-      "answer": "Cenlar FSB is the sub-servicer for UWM. The OCC consent order EA-2021-043 / AA-ENF-2021-45 is packed on the Cenlar door, with the HousingWire write-up and the later termination order. When UWM is collecting, Cenlar is often the shop actually touching the account."
+      "name": "Cenlar FSB (Federal Savings Bank)",
+      "aliases": ["cenlar", "cenlar fsb", "cenlar fsb complaints", "cenlar fsb fraud", "cenlar federal savings bank", "federal savings bank", "central loan administration", "central loan administration & reporting", "central loan administration and reporting"],
+      "answer": "Cenlar FSB (Federal Savings Bank) is United Wholesale Mortgage's sub-servicer. They process the payments from 425 Phillips Blvd, Ewing NJ 08618. The OCC consent order EA-2021-043 / AA-ENF-2021-45 sat on that shop from October 26, 2021 until the OCC terminated it on April 8, 2026 (AA-ENF-2026-20) — the same calendar day packed UWM files show a $6,624.01 payment confirmation, with the March 9, 2026 Notice of Default still inside its April 13 cure window. Packed ghost-stamp exhibits show Cenlar applied investor code WW7, a dead trust. This page is the public-record file for Cenlar FSB complaints and Cenlar FSB fraud exhibits."
     },
     {
       "id": "mers",

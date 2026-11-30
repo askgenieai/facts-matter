@@ -2217,6 +2217,13 @@ html.command-center .nav a {
   letter-spacing: 0.1em;
 }
 
+html.command-center .nav a[href$="uwm/"] {
+  max-width: 12.5rem;
+  line-height: 1.25;
+  white-space: normal;
+  text-align: center;
+}
+
 html.command-center .search-form input {
   background: #050607;
   color: var(--ink);

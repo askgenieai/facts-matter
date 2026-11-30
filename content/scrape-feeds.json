@@ -208,6 +208,64 @@
       }
     ]
   },
+  "cenlar": {
+    "id": "cenlar",
+    "entity": "Cenlar FSB (Federal Savings Bank)",
+    "kicker": "LIVE DISPATCH",
+    "headline": "Sending evidence — Cenlar FSB (Federal Savings Bank)",
+    "counties": [
+      { "id": "dallas", "label": "Dallas County", "target": 1 },
+      { "id": "occ", "label": "OCC", "target": 1 },
+      { "id": "edgar", "label": "SEC EDGAR", "target": 1 },
+      { "id": "pacer", "label": "PACER", "target": 1 },
+      { "id": "ewing", "label": "Ewing NJ", "target": 1 }
+    ],
+    "totals": [
+      { "id": "files", "label": "Cenlar shelf files", "target": 39 },
+      { "id": "orders", "label": "OCC orders on this shelf", "target": 2 }
+    ],
+    "desks": [
+      { "id": "occ", "name": "OCC", "org": "AA-ENF-2021-45 / AA-ENF-2026-20" },
+      { "id": "cfpb", "name": "CFPB", "org": "Public Engagement" },
+      { "id": "woodcock", "name": "David Woodcock", "org": "SEC Fort Worth" },
+      { "id": "media", "name": "UWM info / media", "org": "Published inboxes" }
+    ],
+    "script": [
+      { "kind": "send", "desk": "occ", "text": "OCC PublicAffairs3 and Congressional Affairs bounced — Cenlar FSB consent AA-ENF-2021-45 still queued at OCC...", "status": "QUEUED" },
+      { "kind": "send", "desk": "cfpb", "text": "Sending Cenlar FSB (Federal Savings Bank) OCC file to CFPB Public Engagement...", "status": "DELIVERED" },
+      { "kind": "send", "desk": "woodcock", "text": "Sending Cenlar FSB sub-servicer / WW7 ghost-stamp package to David Woodcock, SEC Fort Worth...", "status": "DELIVERED" },
+      { "kind": "send", "desk": "media", "text": "Copy delivered to UWM published inboxes (info@ / media@) naming Cenlar FSB as sub-servicer...", "status": "DELIVERED" },
+      { "kind": "scan", "text": "Scanning packed Cenlar FSB complaints and Cenlar FSB fraud exhibits...", "status": "SCANNING" },
+      { "kind": "found", "count": "occ", "text": "OCC enforcement packed: consent AA-ENF-2021-45 (October 26, 2021) and termination AA-ENF-2026-20 (April 8, 2026)" },
+      { "kind": "found", "count": "dallas", "text": "Dallas County file 10018 Church Road... Cenlar FSB processed the payments" },
+      { "kind": "found", "count": "edgar", "text": "PennyMac Form 8-K February 11, 2026... Cenlar subservicing acquisition, charter surrender at close" },
+      { "kind": "found", "count": "ewing", "text": "Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618" },
+      { "kind": "found", "count": "pacer", "text": "Packed Cenlar FSB court opinions on this shelf... Kitelinger, Lenchitz, O'Keeffe, Lucero" },
+      { "kind": "total", "total": "files", "text": "{n} public-record files packed on the Cenlar FSB shelf..." }
+    ],
+    "kills": [
+      {
+        "title": "OCC Consent Order Against Cenlar FSB — AA-ENF-2021-45 (October 26, 2021)",
+        "href": "files/uwm/cenlar-fsb/FED_OCC_Consent_Order_AA-ENF-2021-45_2021-10-26.pdf"
+      },
+      {
+        "title": "OCC Terminated That Consent — AA-ENF-2026-20 (April 8, 2026)",
+        "href": "files/uwm/cenlar-fsb/FED_OCC_Termination_AA-ENF-2026-20_2026-04-08.pdf"
+      },
+      {
+        "title": "Ghost Stamp Decode — Cenlar Routed the Payment to Dead Trust WW7",
+        "href": "files/uwm/ghost-stamps/Ghost-stamp-decode.pdf"
+      },
+      {
+        "title": "HousingWire — OCC Sanctions Cenlar FSB (October 27, 2021)",
+        "href": "files/uwm/cenlar-fsb/NEWS_HousingWire_OCC_Sanctions_Cenlar_2021-10-27.pdf"
+      },
+      {
+        "title": "Cenlar FSB Complaints — Victim Pattern Book",
+        "href": "files/uwm/cenlar-fsb/Victim_Pattern/Cenlar_Victims_Complete_Book.pdf"
+      }
+    ]
+  },
   "rocket": {
     "id": "rocket",
     "entity": "Rocket Mortgage",

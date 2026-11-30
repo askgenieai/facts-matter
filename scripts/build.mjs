@@ -1453,7 +1453,7 @@ function schemeSvg(root) {
   </div>`;
 }
 
-const DOOR_IDS = new Set(["home", "carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights", "colony", "ops", "donate", "investigators", "bmg", "mccarthy", "entities", "search", "fight-back"]);
+const DOOR_IDS = new Set(["home", "carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights", "colony", "ops", "donate", "investigators", "bmg", "mccarthy", "cenlar", "entities", "search", "fight-back"]);
 
 function sourceBanner() {
   return `<p class="source-banner">All content is sourced from public records. <span class="source-banner-rest">See something wrong? <a href="mailto:${esc(site.tips)}">Let us know</a>.</span></p>`;
@@ -1526,7 +1526,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
     .map((n) => {
       if (n.locked) return `<span class="nav-locked">${esc(n.label)}</span>`;
       const href = root + n.href;
-      const cur = current === n.id ? ' aria-current="page"' : "";
+      const cur = current === n.id || (n.id === "uwm" && current === "cenlar") ? ' aria-current="page"' : "";
       return `<a href="${esc(href)}"${cur}>${esc(n.label)}</a>`;
     })
     .join("\n      ");
@@ -1542,7 +1542,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
   <link rel="stylesheet" href="${esc(root)}css/site.css">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130k">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130l">
   ${extraHead || ""}
 </head>
 <body>
@@ -1576,7 +1576,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js?v=20261130e"></script>
-  <script src="${esc(root)}js/assistant.js?v=20261130e"></script>${body.includes("data-evidence-carousel") ? `\n  <script src="${esc(root)}js/evidence-carousel.js?v=20261130j"></script>` : ""}${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261130k"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant.js?v=20261130e"></script>${body.includes("data-evidence-carousel") ? `\n  <script src="${esc(root)}js/evidence-carousel.js?v=20261130j"></script>` : ""}${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261130l"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -3277,11 +3277,12 @@ function watchPanelHtml(id, root) {
     stock = watchStockHtml(t.stock);
     status = t.status_line ? `<p class="fm-watch-status" data-watch-status>${esc(t.status_line)}</p>` : "";
   }
+  const fiveIds = ["carolcorp", "uwm", "rocket", "bmg", "mccarthy"];
   const total = combined
-    ? Object.values(watchSpec.targets || {}).reduce((n, x) => n + ((x.sources || []).length), 0)
+    ? fiveIds.reduce((n, k) => n + ((((watchSpec.targets || {})[k] || {}).sources || []).length), 0)
     : t.total_sources || (t.sources || []).length;
   const changes = combined
-    ? Object.values(watchSpec.targets || {}).reduce((n, x) => n + Number(x.changes_week || 0), 0)
+    ? fiveIds.reduce((n, k) => n + Number(((watchSpec.targets || {})[k] || {}).changes_week || 0), 0)
     : Number(t.changes_week || 0);
   return `<section class="fm-watch${combined ? " is-home" : ""}" data-watch="${esc(id)}" aria-label="Live monitoring">
     <div class="fm-watch-scan" aria-hidden="true"></div>
@@ -3955,8 +3956,8 @@ function targetDoorsHtml(root) {
           href: "uwm/",
           target: true,
           featured: true,
-          title: "UNITED WHOLESALE MORTGAGE (UWM)",
-          summary: "Dead trusts. Ghost stamps. Financial crime during federal probation.",
+          title: "UNITED WHOLESALE MORTGAGE / CENLAR FSB",
+          summary: "Dead trusts. Ghost stamps. Cenlar FSB (Federal Savings Bank) processed the payments. Financial crime during federal probation.",
           badge: "AGENTS ACTIVE",
           status: "AGENTS ACTIVE",
           stats: [
@@ -4035,7 +4036,7 @@ function evidenceCarouselHtml(root) {
       ]
     },
     {
-      entity: "United Wholesale Mortgage",
+      entity: "United Wholesale Mortgage / Cenlar FSB",
       headline: "Payment Routed to Dead Trust WW7",
       href: "files/uwm/ghost-stamps/Ghost-stamp-decode.pdf",
       layout: "one",
@@ -4455,11 +4456,12 @@ add(
 add(
   "uwm/index.html",
   "../",
-  "United Wholesale Mortgage",
+  "United Wholesale Mortgage / Cenlar FSB",
   "uwm",
-  [{ label: "United Wholesale Mortgage" }],
+  [{ label: "United Wholesale Mortgage / Cenlar FSB" }],
   `${scrapeFeedHtml("uwm")}
   ${targetIdentityHtml("uwm", "Public-record exhibits on the first-lien file at 10018 Church Road, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
+  <p class="lede-inline"><a href="cenlar-fsb/">Cenlar FSB (Federal Savings Bank)</a> is the sub-servicer on this file. They process the payments from 425 Phillips Blvd, Ewing NJ 08618. OCC consent AA-ENF-2021-45 / EA-2021-043. Terminated April 8, 2026 (AA-ENF-2026-20). Open the Cenlar FSB complaints and fraud section.</p>
   ${killShotsHtml("uwm", "../")}
   ${targetTabsHtml({
     evidence: `${uwmJump(uwmWall.groups || [])}
@@ -4480,18 +4482,28 @@ add(
   ${connectedEntitiesHtml("uwm", "../")}
   ${targetAgentsHtml("../")}`
   })}`,
-  "United Wholesale Mortgage evidence hub."
+  "United Wholesale Mortgage and Cenlar FSB (Federal Savings Bank) evidence hub. Sub-servicer at 425 Phillips Blvd, Ewing NJ 08618. OCC AA-ENF-2021-45. Ghost-stamp routing to WW7."
 );
 
 for (const g of uwmWall.groups || []) {
   const n = (g.items || []).length;
-  const introId = g.id === "mccarthy-holthus" ? "mccarthy" : g.id === "bmg" ? "bmg" : "";
+  const introId =
+    g.id === "mccarthy-holthus" ? "mccarthy" : g.id === "bmg" ? "bmg" : g.id === "cenlar-fsb" ? "cenlar" : "";
   const top = introId ? theaterHtml(introId, introId, "../../") : "";
-  const shelfName = evidenceTitles.shelfTitle(g.id, g.title);
+  const shelfName =
+    g.id === "cenlar-fsb"
+      ? "Cenlar FSB (Federal Savings Bank) Complaints and Fraud Evidence"
+      : evidenceTitles.shelfTitle(g.id, g.title);
+  const pageDesc =
+    g.id === "cenlar-fsb"
+      ? "Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618, is United Wholesale Mortgage's sub-servicer. Public-record evidence of Cenlar FSB complaints, Cenlar FSB fraud exhibits, OCC consent order AA-ENF-2021-45, termination AA-ENF-2026-20, and payments routed to dead trust WW7."
+      : shelfName;
   const libraryNote =
     g.id === "bmg"
       ? "The full 27-file evidence library. Open any file."
-      : `${n} file${n === 1 ? "" : "s"}`;
+      : g.id === "cenlar-fsb"
+        ? "The packed Cenlar FSB library — OCC orders, court cases, and the victim pattern. Open any file."
+        : `${n} file${n === 1 ? "" : "s"}`;
   const shelf = `<div class="wall-bar">
       <form class="wall-search" role="search" onsubmit="return false">
         <input type="search" id="wall-q" placeholder="Filter this shelf" aria-label="Filter this shelf">
@@ -4524,9 +4536,9 @@ for (const g of uwmWall.groups || []) {
     "../../",
     shelfName,
     introId || "uwm",
-    [{ href: "uwm/", label: "UWM" }, { label: shelfName }],
+    [{ href: "uwm/", label: "United Wholesale Mortgage / Cenlar FSB" }, { label: shelfName }],
     body,
-    shelfName
+    pageDesc
   );
 }
 
@@ -4537,7 +4549,7 @@ for (const d of UWM_LEGACY_DOORS) {
     "../../",
     d.title,
     "uwm",
-    [{ href: "uwm/", label: "UWM" }, { label: d.title }],
+    [{ href: "uwm/", label: "United Wholesale Mortgage / Cenlar FSB" }, { label: d.title }],
     `${pageHeader("UWM", d.title, d.summary)}
     ${placeholderFolder("../../", folder, "Documents")}`,
     d.title
@@ -5089,7 +5101,13 @@ for (const d of CAROL_DOORS) {
                 : "";
   pushIdx(d.title, "./carolcorp/" + d.href, d.summary, extra);
 }
-pushIdx("United Wholesale Mortgage", "./uwm/", "First-lien evidence hub.", "ghost stamp escrow rckt 2025 ces1 0168805869 10018 church dc-26-22025 bmg cenlar");
+pushIdx("United Wholesale Mortgage", "./uwm/", "First-lien evidence hub. Sub-servicer Cenlar FSB (Federal Savings Bank).", "ghost stamp escrow rckt 2025 ces1 0168805869 10018 church dc-26-22025 bmg cenlar fsb federal savings bank ewing");
+pushIdx(
+  "Cenlar FSB (Federal Savings Bank)",
+  "./uwm/cenlar-fsb/",
+  "Cenlar FSB complaints and Cenlar FSB fraud exhibits. UWM sub-servicer at 425 Phillips Blvd, Ewing NJ 08618. OCC AA-ENF-2021-45 terminated April 8, 2026. Payments routed to dead trust WW7.",
+  "cenlar fsb federal savings bank complaints fraud occ aa-enf-2021-45 aa-enf-2026-20 ewing phillips ww7 ghost stamp sub-servicer uwm"
+);
 for (const d of UWM_EVIDENCE_DOORS) pushIdx(d.title, "./uwm/" + d.href, d.summary, "uwm");
 for (const d of UWM_LEGACY_DOORS) pushIdx(d.title, "./uwm/" + d.href, d.summary, "uwm");
 pushIdx("Rocket Mortgage", "./rocket/", "Second-lien evidence hub.", "rocket 3553072950");
