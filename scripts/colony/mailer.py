@@ -213,7 +213,21 @@ def send_twilio_email(to_email: str, subject: str, body: str, from_email: str) -
     try:
         with urllib.request.urlopen(req, timeout=30) as resp:
             raw = resp.read().decode("utf-8", "replace")
-            return json.loads(raw) if raw.strip() else {"http": resp.status}
+            headers = {k.lower(): v for k, v in resp.headers.items()}
+            if raw.strip():
+                try:
+                    data = json.loads(raw)
+                except json.JSONDecodeError:
+                    data = {"id": raw.strip().strip('"')}
+            else:
+                data = {"http": resp.status}
+            if isinstance(data, str):
+                data = {"id": data}
+            if isinstance(data, dict):
+                loc = headers.get("location") or headers.get("x-comms-operation") or ""
+                if loc and not _id_from_twilio(data):
+                    data["id"] = loc.rstrip("/").split("/")[-1]
+            return data
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", "replace")[:500]
         raise RuntimeError(f"Twilio Email HTTP {exc.code}: {detail}") from exc
@@ -250,15 +264,64 @@ def send_sendgrid(to_email: str, subject: str, body: str, from_email: str) -> No
         resp.read()
 
 
-def send_notice(to_email: str, subject: str, body: str, from_email: str | None = None) -> str:
+def _id_from_twilio(raw) -> str:
+    if isinstance(raw, str):
+        return raw.strip().strip('"')
+    if not isinstance(raw, dict):
+        return ""
+    for key in ("sid", "id", "comms_operation", "operation_id"):
+        val = raw.get(key)
+        if val:
+            return str(val)
+    for val in raw.values():
+        if isinstance(val, str) and val.startswith("comms_operation"):
+            return val
+    op = raw.get("operation") or raw.get("comms_operation_sid") or ""
+    return str(op)
+
+
+def send_notice_result(
+    to_email: str, subject: str, body: str, from_email: str | None = None
+) -> dict:
     frm = from_email or pick_from()
     if twilio_email_ready():
-        send_twilio_email(to_email, subject, body, frm)
-        return "twilio_email"
+        raw = send_twilio_email(to_email, subject, body, frm)
+        return {
+            "via": "twilio_email",
+            "from": frm,
+            "id": _id_from_twilio(raw) if isinstance(raw, dict) else "",
+            "raw": raw if isinstance(raw, dict) else {"http": raw},
+        }
     if sendgrid_ready():
         send_sendgrid(to_email, subject, body, frm)
-        return "sendgrid"
+        return {"via": "sendgrid", "from": frm, "id": "", "raw": {}}
     raise RuntimeError("no mail transport: set TWILIO_API_KEY+TWILIO_API_SECRET or SENDGRID_API_KEY")
+
+
+def send_notice(to_email: str, subject: str, body: str, from_email: str | None = None) -> str:
+    return send_notice_result(to_email, subject, body, from_email)["via"]
+
+
+def fetch_twilio_email(op_id: str) -> dict:
+    op_id = (op_id or "").strip()
+    if not op_id:
+        return {}
+    req = urllib.request.Request(
+        f"{TWILIO_EMAILS}/{op_id}",
+        headers={
+            "Authorization": _twilio_basic(),
+            "Accept": "application/json",
+            "User-Agent": UA,
+        },
+        method="GET",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            raw = resp.read().decode("utf-8", "replace")
+            return json.loads(raw) if raw.strip() else {"http": resp.status}
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", "replace")[:400]
+        raise RuntimeError(f"Twilio Email GET HTTP {exc.code}: {detail}") from exc
 
 
 def main() -> int:

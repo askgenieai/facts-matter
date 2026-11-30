@@ -57,6 +57,7 @@ jobs:
       COLONY_SKIP_BING: "1"
       TINYFISH_API_KEY: ${{ secrets.TINYFISH_API_KEY }}
       COLONY_NTFY_TOPIC: ${{ secrets.COLONY_NTFY_TOPIC }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:

@@ -10,6 +10,10 @@ First line of each file is `SUBJECT:`. Body uses `{{name}}` `{{address}}` `{{ent
 | `homeowner_followup.txt` | One follow-up, then cold |
 | `entity_warning.txt` | Named entity on a recorded chain |
 | `entity_escalation.txt` | Entity follow-up |
+| `entity_day1.txt` | Entity pressure day 1 — come look |
+| `entity_day7.txt` | Entity pressure day 7 — still no response |
+| `entity_day14.txt` | Entity pressure day 14 — regulators notified |
+| `regulator_tip.txt` | Published agency / press inbox tip |
 | `media_tip.txt` | Press desk |
 | `attorney_referral.txt` | Counsel packet |
 

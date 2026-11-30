@@ -1,0 +1,16 @@
+SUBJECT: Regulators have been notified.
+
+{{name}},
+
+Regulators have been notified about the public record that names {{entity}}.
+
+The file is still public. The chain is still on the wall.
+
+{{folder}}
+
+This is a public-records notice. It is not legal advice. It is not a Rule 408 communication.
+
+Unsubscribe: {{unsub}} with subject UNSUBSCRIBE.
+
+Facts Matter / B&N Digital Holdings Trust
+{{site}}

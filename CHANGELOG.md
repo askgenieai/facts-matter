@@ -20,6 +20,23 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-29 ~20:45 CST
+
+### Ops brain wired (Gemini 2.5 Flash + Twilio Email + Crawl4AI)
+- Engine: `scripts/colony/ops-brain.py`. LaunchAgent `com.factsmatter.ops-brain` every 6 hours at 02:05 / 08:05 / 14:05 / 20:05 America/Chicago. Logs `~/WAR_ROOM/FACTS_MATTER_SECURITY/colony/ops-brain.log`.
+- Gemini: AI Studio sign-in for patrickbradspam is on the password page in SendGrid Chrome (CDP 9555). No Google password on file in the dedicated profiles. Brain runs on templates until `GEMINI_API_KEY` is saved. Do not guess the Gmail password. Do not enable billing.
+- Delivery is existing Salis Roofing Twilio Email (`tips@em7892.factsmatterproject.org`). Classic SendGrid v3 key still empty.
+- Household bank 35 / 296 emails / 516 phones. Live household send still gated on `FACTS_MATTER_COLONY_EMAIL=1`. First run queued 296, sent 0.
+- Entity day 1 ran: 3 company inboxes + 16 published regulator/press desks = 19 Twilio Email 202s. Day 7 / day 14 stay on the clock. Do not invent skip-traced addresses.
+- Scrape: Crawl4AI on PMG www / domain, CourtListener, PACER note, five county clerk indexes. www.privatemortgagegroup.com still ONLINE, no post-notice content change (Wayback `20261129153000`). CourtListener v4 403 without token. PACER skipped (paid login).
+- First operator SMS used a bad substring match on Hunter's "no content change" line. Detection fixed. Daily 8am CST report is armed on the 08:05 run.
+- Targets: `content/colony/ops-targets.json`. New templates `entity_day1` / `entity_day7` / `entity_day14` / `regulator_tip`.
+
+### Do not
+- Live-blast 296 household emails. Set `FACTS_MATTER_COLONY_EMAIL=1` without Brad. Fake SENT/opens. Create Gmail or a new Twilio. Auto-pay Quo A2P $19.50. Buy SendGrid Essentials. Commit `mirrors.yml`, `.env`, or private household JSON. Reset the Google password.
+
+---
+
 ## Session: 2026-11-29 ~20:25 CST
 
 ### Twilio Email wired on the existing Salis Roofing account

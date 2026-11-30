@@ -1,0 +1,14 @@
+SUBJECT: We know what you did. Come look.
+
+{{name}},
+
+We know what you did. The recorded instruments that name {{entity}} are public. Come look.
+
+{{folder}}
+
+This is a public-records notice. It is not legal advice. It is not a Rule 408 communication.
+
+Unsubscribe: {{unsub}} with subject UNSUBSCRIBE.
+
+Facts Matter / B&N Digital Holdings Trust
+{{site}}

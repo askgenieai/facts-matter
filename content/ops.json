@@ -2,7 +2,7 @@
   "title": "Operations",
   "nav_label": "Ops",
   "kicker": "Live activity",
-  "lede": "Animated command center. Hunter, Recruiter, Builder, Guard Dog, Intelligence, and Legal Team work the public record around a live War Room clock and a DFW map. Counts are telemetry. Recruiter is ARMED and SENDING on TEXT (Quo). EMAIL is wired on Twilio Email; live household send stays gated. VOICE stays pending.",
+  "lede": "Animated command center. Hunter, Recruiter, Builder, Guard Dog, Intelligence, and Legal Team work the public record around a live War Room clock and a DFW map. Counts are telemetry. Recruiter is ARMED and SENDING on TEXT (Quo). EMAIL is wired on Twilio Email; live household send stays gated. VOICE stays pending. Ops brain (Gemini 2.5 Flash + Crawl4AI) runs on this Mac every 6 hours.",
   "launch_at": "2026-11-28T06:00:00Z",
   "poll_ms": 15000,
   "tick_ms": 3200,
