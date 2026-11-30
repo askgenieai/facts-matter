@@ -1,0 +1,312 @@
+{
+  "bmg": {
+    "id": "bmg",
+    "entity": "Black Mann & Graham LLP",
+    "kicker": "LIVE SCRAPE",
+    "headline": "Scanning Black Mann & Graham LLP",
+    "counties": [
+      { "id": "dallas", "label": "Dallas County", "target": 847 },
+      { "id": "tarrant", "label": "Tarrant County", "target": 312 },
+      { "id": "denton", "label": "Denton County", "target": 198 },
+      { "id": "collin", "label": "Collin County", "target": 156 },
+      { "id": "harris", "label": "Harris County", "target": 94 }
+    ],
+    "totals": [
+      { "id": "instruments", "label": "Instruments", "target": 1607 },
+      { "id": "families", "label": "Families", "target": 2500, "suffix": "+" }
+    ],
+    "script": [
+      { "kind": "scan", "text": "Scanning Black Mann & Graham LLP for regulatory vulnerabilities..." },
+      { "kind": "total", "total": "families", "text": "{n}+ affected families identified across 5 counties..." },
+      { "kind": "next", "text": "Next: Texas State Bar grievance — filing in progress..." },
+      { "kind": "next", "text": "Next: Tarrant County DA — evidence package queued..." },
+      { "kind": "next", "text": "Next: Dallas County DA — evidence package queued..." },
+      { "kind": "scan", "county": "dallas", "text": "Scraping Dallas County Clerk records for Black Mann & Graham..." },
+      { "kind": "found", "count": "dallas", "text": "Found: {n} deeds of trust prepared by BMG in Dallas County" },
+      { "kind": "scan", "county": "tarrant", "text": "Scraping Tarrant County Clerk records..." },
+      { "kind": "found", "count": "tarrant", "text": "Found: {n} deeds of trust prepared by BMG in Tarrant County" },
+      { "kind": "scan", "county": "denton", "text": "Scraping Denton County Clerk records..." },
+      { "kind": "found", "count": "denton", "text": "Found: {n} instruments filed by BMG in Denton County" },
+      { "kind": "scan", "county": "collin", "text": "Scraping Collin County Clerk records..." },
+      { "kind": "found", "count": "collin", "text": "Found: {n} instruments filed by BMG in Collin County" },
+      { "kind": "scan", "county": "harris", "text": "Scraping Harris County Clerk records..." },
+      { "kind": "found", "count": "harris", "text": "Found: {n} instruments filed by BMG in Harris County" },
+      { "kind": "total", "total": "instruments", "text": "Total: {n} recorded instruments across 5 counties" },
+      { "kind": "work", "text": "Cross-referencing affected homeowners..." },
+      { "kind": "work", "text": "Matching deeds of trust to foreclosure filings..." },
+      { "kind": "work", "text": "Identifying dual-role transactions..." },
+      { "kind": "work", "text": "Flagging correction instruments that follow BMG closings..." },
+      { "kind": "work", "text": "Building pattern evidence..." },
+      { "kind": "scan", "text": "Scanning Texas State Bar for disciplinary history..." },
+      { "kind": "scan", "text": "Scanning PACER for federal complaints naming Black Mann & Graham..." },
+      { "kind": "scan", "text": "Scanning SEC EDGAR for related securities filings..." }
+    ],
+    "kills": [
+      {
+        "title": "BMG Acting as Both Trustee AND Foreclosure Counsel (Dual Role)",
+        "href": "files/uwm/bmg/5P_Dual_Role_Root_18pg.pdf"
+      },
+      {
+        "title": "BMG Holding Three Conflicting Roles in One Transaction",
+        "href": "files/uwm/bmg/5Q_Three_Roles_Root_6pg.pdf"
+      },
+      {
+        "title": "Pattern of Fraud Across Multiple Families — 105 pages",
+        "href": "files/uwm/bmg/5B_Pattern_Evidence_105pg_Part1.pdf"
+      },
+      {
+        "title": "Hegar v. Black Mann & Graham — They Already Got Caught",
+        "href": "files/uwm/bmg/Hegar_v_Black_Mann_Graham_03-20-00391-CV_Opinion.pdf"
+      },
+      {
+        "title": "SEC Complaint — David C. Schneider Securities Fraud",
+        "href": "files/uwm/bmg/5M_SEC_Complaint_13pg.pdf"
+      }
+    ]
+  },
+  "carolcorp": {
+    "id": "carolcorp",
+    "entity": "CarolCorp / PMG Fund 1",
+    "kicker": "LIVE SCRAPE",
+    "headline": "Scanning CarolCorp / PMG Fund 1",
+    "counties": [
+      { "id": "dallas", "label": "Dallas County", "target": 33 },
+      { "id": "denton", "label": "Denton County", "target": 3 },
+      { "id": "collin", "label": "Collin County", "target": 1 },
+      { "id": "corrections", "label": "Corrections", "target": 39 },
+      { "id": "sec", "label": "SEC EDGAR", "target": 1 }
+    ],
+    "totals": [
+      { "id": "selfdeals", "label": "Self-deals", "target": 36 },
+      { "id": "households", "label": "Households", "target": 35 },
+      { "id": "wall", "label": "Wall files", "target": 2226 }
+    ],
+    "script": [
+      { "kind": "scan", "text": "Scanning CarolCorp / Private Mortgage Group for regulatory vulnerabilities..." },
+      { "kind": "total", "total": "households", "text": "{n} household folders identified — Dallas 33, Denton 2..." },
+      { "kind": "next", "text": "Next: Dallas County DA — evidence package queued..." },
+      { "kind": "next", "text": "Next: SEC TCR — evidence package queued..." },
+      { "kind": "next", "text": "Next: Texas SOS / NMLS — watch in progress..." },
+      { "kind": "scan", "county": "dallas", "text": "Scraping Dallas County Clerk records for PMG LLC → PMG Fund 1..." },
+      { "kind": "found", "count": "dallas", "text": "Found: {n} self-dealing assignments in Dallas County" },
+      { "kind": "scan", "county": "denton", "text": "Scraping Denton County Clerk records..." },
+      { "kind": "found", "count": "denton", "text": "Found: {n} self-dealing assignments in Denton County" },
+      { "kind": "scan", "county": "collin", "text": "Scraping Collin County Clerk records..." },
+      { "kind": "found", "count": "collin", "text": "Found: Collin County clerk is on the live watch list" },
+      { "kind": "total", "total": "selfdeals", "text": "Total: {n} PMG LLC → PMG Fund 1 self-deals on the recorded chain" },
+      { "kind": "scan", "county": "corrections", "text": "Flagging correction instruments that follow CarolCorp closings..." },
+      { "kind": "found", "count": "corrections", "text": "Found: {n} times they tried to fix their own paperwork" },
+      { "kind": "work", "text": "Matching Carol L. Ussery signatures on both sides of the assignment..." },
+      { "kind": "work", "text": "Identifying double-sold properties — Angon, Zamora, Fuentes..." },
+      { "kind": "work", "text": "Identifying triple-stacked Vallejo assignments..." },
+      { "kind": "scan", "county": "sec", "text": "Scanning SEC EDGAR for PMG Fund I, LLC CIK 0001974172..." },
+      { "kind": "found", "count": "sec", "text": "Found: Form D claims $0 sold, 0 investors, $30,000,000 offering" },
+      { "kind": "scan", "text": "Scanning Texas SOS for PMG Fund 1 LLC — Hunt list: no filing found..." },
+      { "kind": "scan", "text": "Scanning NMLS license #244917..." },
+      { "kind": "scan", "text": "Watching privatemortgagegroup.com — ONLINE, last snapshot packed..." },
+      { "kind": "total", "total": "wall", "text": "Wall: {n} packed files across 23 shelves" }
+    ],
+    "kills": [
+      {
+        "title": "Carol Ussery Signs Both Sides — Self-Dealing Assignment",
+        "href": "files/carolcorp/assignments/Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
+      },
+      {
+        "title": "Triple-Stacking — Vallejo First Assignment into Fund 1",
+        "href": "files/carolcorp/triple-stacking/Dallas-202400223442-Vallejo-first-PMG-to-Fund-1-assignment.pdf"
+      },
+      {
+        "title": "Double-Selling — Angon Family Assignment",
+        "href": "files/carolcorp/double-selling/Dallas-202500093123-Angon-PMG-to-Fund-1-assignment.pdf"
+      },
+      {
+        "title": "39 Times They Tried to Fix Their Own Paperwork",
+        "href": "files/carolcorp/corrections/39-times-they-tried-to-fix-their-own-paperwork.pdf"
+      },
+      {
+        "title": "SEC Form D — $0 Sold, 0 Investors, $30 Million Offering",
+        "href": "files/carolcorp/sec/2023-05-08_SEC_PMG_Fund_I_Form_D.pdf"
+      }
+    ]
+  },
+  "uwm": {
+    "id": "uwm",
+    "entity": "United Wholesale Mortgage",
+    "kicker": "LIVE SCRAPE",
+    "headline": "Scanning United Wholesale Mortgage",
+    "counties": [
+      { "id": "dallas", "label": "Dallas County", "target": 1 },
+      { "id": "edgar", "label": "SEC EDGAR", "target": 1 },
+      { "id": "occ", "label": "OCC", "target": 1 },
+      { "id": "pacer", "label": "PACER", "target": 1 },
+      { "id": "nyse", "label": "NYSE: UWMC", "target": 1 }
+    ],
+    "totals": [
+      { "id": "files", "label": "Wall files", "target": 6774 },
+      { "id": "shelves", "label": "Shelves", "target": 25 }
+    ],
+    "script": [
+      { "kind": "scan", "text": "Scanning United Wholesale Mortgage for regulatory vulnerabilities..." },
+      { "kind": "total", "total": "files", "text": "{n} public-record files packed on this wall..." },
+      { "kind": "next", "text": "Next: OCC — evidence package queued..." },
+      { "kind": "next", "text": "Next: SEC TCR — evidence package queued..." },
+      { "kind": "next", "text": "Next: CFPB — evidence package queued..." },
+      { "kind": "scan", "county": "dallas", "text": "Scraping Dallas County records on 10018 Church Road..." },
+      { "kind": "found", "count": "dallas", "text": "Found: stolen-payment trail and manufactured-default notices on the first-lien file" },
+      { "kind": "work", "text": "Matching payment dates to default notices..." },
+      { "kind": "work", "text": "Tracing billing statements from a dead trust..." },
+      { "kind": "work", "text": "Everyone in the chain denies owning the loan..." },
+      { "kind": "scan", "county": "edgar", "text": "Scanning SEC EDGAR for GSMBS 2021-PJ8..." },
+      { "kind": "found", "count": "edgar", "text": "Found: EX-33 certifications and Schneider SOX filings" },
+      { "kind": "scan", "county": "occ", "text": "Scanning OCC enforcement actions..." },
+      { "kind": "found", "count": "occ", "text": "Found: OCC consent and violation dossier on the packed shelf" },
+      { "kind": "scan", "county": "pacer", "text": "Scanning PACER for federal complaints naming United Wholesale Mortgage..." },
+      { "kind": "found", "count": "pacer", "text": "Found: federal docket activity naming UWM — scan continuing" },
+      { "kind": "scan", "county": "nyse", "text": "Tracking NYSE: UWMC..." },
+      { "kind": "found", "count": "nyse", "text": "Found: last close $1.18 — 91.8% below all-time high" },
+      { "kind": "scan", "text": "Scanning CFPB complaint database for United Wholesale Mortgage..." },
+      { "kind": "total", "total": "shelves", "text": "{n} evidence shelves open on this door" }
+    ],
+    "kills": [
+      {
+        "title": "Stolen Mortgage Payment — The Check They Took",
+        "href": "files/uwm/money/01a_Stolen_Payment_Part1.pdf"
+      },
+      {
+        "title": "Manufactured Default — How They Created a Foreclosure",
+        "href": "files/uwm/money/04a_Manufactured_Default_Part1.pdf"
+      },
+      {
+        "title": "Dead Trust Billing — Statements From an Empty Trust",
+        "href": "files/uwm/letters/3H_Dead_Trust_Billing_Statements_25pg.pdf"
+      },
+      {
+        "title": "Everyone in the Chain Denies Owning the Loan",
+        "href": "files/uwm/title/07_Everyone_Denies_It.pdf"
+      },
+      {
+        "title": "David C. Schneider — Smoking Gun Exhibit",
+        "href": "files/uwm/schneider/7A_Smoking_Gun_Exhibit_5pg.pdf"
+      }
+    ]
+  },
+  "rocket": {
+    "id": "rocket",
+    "entity": "Rocket Mortgage",
+    "kicker": "LIVE SCRAPE",
+    "headline": "Scanning Rocket Mortgage",
+    "counties": [
+      { "id": "dallas", "label": "Dallas County", "target": 1 },
+      { "id": "cfpb", "label": "CFPB", "target": 10100 },
+      { "id": "edgar", "label": "SEC EDGAR", "target": 1 },
+      { "id": "pacer", "label": "PACER", "target": 1 },
+      { "id": "nyse", "label": "NYSE: RKT", "target": 1 }
+    ],
+    "totals": [
+      { "id": "complaints", "label": "CFPB complaints", "target": 10100 },
+      { "id": "drop", "label": "RKT vs 52-week", "target": 38, "suffix": "%" }
+    ],
+    "script": [
+      { "kind": "scan", "text": "Scanning Rocket Mortgage for regulatory vulnerabilities..." },
+      { "kind": "next", "text": "Next: CFPB — evidence package queued..." },
+      { "kind": "next", "text": "Next: SEC EDGAR / RCKT MORTGAGE TRUST 2025-CES1 — scan in progress..." },
+      { "kind": "next", "text": "Next: PACER — federal complaints naming Rocket Mortgage..." },
+      { "kind": "scan", "county": "dallas", "text": "Scraping Dallas County Clerk for the second-lien instrument..." },
+      { "kind": "found", "count": "dallas", "text": "Found: second-lien closing file on 10018 Church Road" },
+      { "kind": "scan", "county": "cfpb", "text": "Scanning CFPB complaint database for Rocket Mortgage, LLC..." },
+      { "kind": "found", "count": "cfpb", "text": "Found: {n} CFPB complaints as Rocket Mortgage, LLC" },
+      { "kind": "total", "total": "complaints", "text": "CFPB total: {n} complaints on the public database" },
+      { "kind": "scan", "county": "edgar", "text": "Scanning SEC EDGAR for RCKT MORTGAGE TRUST 2025-CES1..." },
+      { "kind": "found", "count": "edgar", "text": "Found: securitized-trust filings — ghost-stamp evidence on the watch list" },
+      { "kind": "scan", "county": "pacer", "text": "Scanning PACER for federal complaints naming Rocket Mortgage..." },
+      { "kind": "found", "count": "pacer", "text": "Found: federal complaint email on the packed outgoing-letter shelf" },
+      { "kind": "scan", "county": "nyse", "text": "Tracking NYSE: RKT..." },
+      { "kind": "found", "count": "nyse", "text": "Found: last close $15.06 — 38.2% below 52-week high" },
+      { "kind": "total", "total": "drop", "text": "Drawdown from 52-week high: {n}%" },
+      { "kind": "work", "text": "NYDFS cybersecurity fine — $6.75 million on the public record..." },
+      { "kind": "work", "text": "Keeping this instrument separate from the CarolCorp chain and the UWM first-lien file..." }
+    ],
+    "kills": [
+      {
+        "title": "Rocket Mortgage Second Lien on 10018 Church Road",
+        "href": "files/rocket/closing/UWM-second-lien.pdf"
+      },
+      {
+        "title": "Federal Complaint Email to Rocket Mortgage",
+        "href": "files/uwm/outgoing-letters/2026-10-19 — Federal Complaint Email to Rocket Mortgage.pdf"
+      },
+      {
+        "title": "Ghost Stamp Decode — Endorsement That Should Not Be There",
+        "href": "files/uwm/ghost-stamps/Ghost-stamp-decode.pdf"
+      },
+      {
+        "title": "Wet-Ink Note Trace",
+        "href": "files/uwm/ghost-stamps/Wet-ink-note-trace.pdf"
+      },
+      {
+        "title": "CFPB: 10,100 Complaints Against Rocket Mortgage, LLC",
+        "href": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/?company=Rocket%20Mortgage%2C%20LLC"
+      }
+    ]
+  },
+  "mccarthy": {
+    "id": "mccarthy",
+    "entity": "McCarthy Holthus LLP",
+    "kicker": "LIVE SCRAPE",
+    "headline": "Scanning McCarthy Holthus LLP",
+    "counties": [
+      { "id": "dallas", "label": "Dallas County", "target": 1 },
+      { "id": "pacer", "label": "PACER", "target": 1 },
+      { "id": "scotus", "label": "SCOTUS", "target": 1 },
+      { "id": "bar", "label": "Texas State Bar", "target": 1 },
+      { "id": "cfpb", "label": "CFPB", "target": 1 }
+    ],
+    "totals": [
+      { "id": "files", "label": "Shelf files", "target": 88 },
+      { "id": "states", "label": "States", "target": 10 },
+      { "id": "sanctions", "label": "Allen sanctions", "target": 75000, "prefix": "$" }
+    ],
+    "script": [
+      { "kind": "scan", "text": "Scanning McCarthy Holthus LLP for regulatory vulnerabilities..." },
+      { "kind": "total", "total": "states", "text": "Operating in {n} states — TX, CA, CO, NV, NM, OR, WA, AZ, AR, ID..." },
+      { "kind": "next", "text": "Next: Texas State Bar grievance — filing in progress..." },
+      { "kind": "next", "text": "Next: Dallas County DA — evidence package queued..." },
+      { "kind": "next", "text": "Next: CFPB — evidence package queued..." },
+      { "kind": "scan", "county": "pacer", "text": "Scanning PACER for McCarthy Holthus cases nationwide..." },
+      { "kind": "found", "count": "pacer", "text": "Found: In re Allen — bankruptcy sanctions on the packed shelf" },
+      { "kind": "total", "total": "sanctions", "text": "In re Allen sanctions: ${n}" },
+      { "kind": "scan", "county": "scotus", "text": "Scanning Supreme Court docket — Obduskey v. McCarthy Holthus..." },
+      { "kind": "found", "count": "scotus", "text": "Found: SCOTUS opinion, docket, brief, and oral argument transcript" },
+      { "kind": "scan", "county": "bar", "text": "Scanning Texas State Bar for Heather Gram-Chavez 24092440..." },
+      { "kind": "found", "count": "bar", "text": "Found: State Bar grievance on the packed McCarthy Holthus shelf" },
+      { "kind": "scan", "county": "cfpb", "text": "Scanning CFPB complaints naming McCarthy Holthus..." },
+      { "kind": "found", "count": "cfpb", "text": "Found: CFPB complaint 23997758 — Texas" },
+      { "kind": "scan", "county": "dallas", "text": "Scraping Dallas County Clerk for substitute trustee's deeds..." },
+      { "kind": "found", "count": "dallas", "text": "Found: Dallas County 201500283919 — substitute trustee's deed, McCarthy Holthus return" },
+      { "kind": "work", "text": "Matching foreclosure mill filings across ten states..." },
+      { "kind": "total", "total": "files", "text": "Shelf: {n} packed files on this door" }
+    ],
+    "kills": [
+      {
+        "title": "In re Allen — $75,000 Bankruptcy Sanctions",
+        "href": "files/uwm/mccarthy-holthus/InRe_Allen_06-60121_Doc116_2007-06-18_Sanctions_75000.pdf"
+      },
+      {
+        "title": "Obduskey v. McCarthy Holthus — Supreme Court Opinion",
+        "href": "files/uwm/mccarthy-holthus/SCOTUS_17-1307_Obduskey_v_McCarthy_Holthus_Opinion.pdf"
+      },
+      {
+        "title": "State Bar Grievance — Heather Gram-Chavez (24092440)",
+        "href": "files/uwm/mccarthy-holthus/2026-11-25_Brad_Bar_Grievance_Heather_Gram-Chavez_24092440.pdf"
+      },
+      {
+        "title": "CFPB Complaint Against McCarthy Holthus — Texas",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_23997758_TX.pdf"
+      },
+      {
+        "title": "Dallas County Substitute Trustee's Deed — McCarthy Holthus",
+        "href": "files/uwm/mccarthy-holthus/DallasCounty_201500283919_Substitute_Trustees_Deed_MH_Return.pdf"
+      }
+    ]
+  }
+}

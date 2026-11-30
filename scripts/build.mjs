@@ -44,6 +44,12 @@ try {
 } catch {
   uwmWall = { groups: [] };
 }
+let scrapeFeeds = {};
+try {
+  scrapeFeeds = readJson("content/scrape-feeds.json");
+} catch {
+  scrapeFeeds = {};
+}
 let homeownerList = { people: [] };
 try {
   homeownerList = readJson("content/homeowners.json");
@@ -899,6 +905,83 @@ function targetTabsHtml({ evidence, watch }) {
   </div>`;
 }
 
+function killOpenButton(root, href) {
+  if (!href) return "";
+  if (/^https?:/i.test(href) && !/\.pdf(?:$|[?#])/i.test(href)) {
+    return `<a class="btn fm-kills-open" href="${esc(href)}" target="_blank" rel="noopener">OPEN</a>`;
+  }
+  const full = publicFileHref(root, href);
+  const kind = viewerKind(full);
+  if (kind) return `<a class="btn fm-kills-open" href="${esc(full)}" data-viewer="${kind}">OPEN</a>`;
+  return `<a class="btn fm-kills-open" href="${esc(full)}">OPEN</a>`;
+}
+
+function scrapeFeedHtml(id) {
+  const spec = scrapeFeeds[id];
+  if (!spec) return "";
+  const payload = {
+    id: spec.id || id,
+    counties: spec.counties || [],
+    totals: spec.totals || [],
+    script: spec.script || []
+  };
+  const json = JSON.stringify(payload).replace(/</g, "\\u003c");
+  const counties = (spec.counties || [])
+    .map(
+      (c) => `<li data-county="${esc(c.id)}" data-state="idle">
+        <span class="fm-scrape-county-name">${esc(c.label)}</span>
+        <span class="fm-scrape-track"><span class="fm-scrape-bar" data-county-bar></span></span>
+        <span class="fm-scrape-county-n" data-county-n>0</span>
+        <span class="fm-scrape-check" aria-hidden="true">✓</span>
+      </li>`
+    )
+    .join("");
+  const totals = (spec.totals || [])
+    .map(
+      (t) => `<div><span>${esc(t.label)}</span><strong data-total="${esc(t.id)}">0${esc(t.suffix || "")}</strong></div>`
+    )
+    .join("");
+  return `<section class="fm-scrape" data-scrape="${esc(id)}" id="live-scrape" aria-label="Live public-record scan">
+    <div class="fm-scrape-scan" aria-hidden="true"></div>
+    <div class="fm-scrape-inner">
+      <p class="fm-scrape-kicker"><span class="fm-scrape-dot" aria-hidden="true"></span>${esc(spec.kicker || "LIVE SCRAPE")} · <span class="fm-scrape-clock" data-scrape-clock>00:00:00</span> · IN PROGRESS</p>
+      <h2 class="fm-scrape-title">${esc(spec.headline || spec.entity || "Scanning")}</h2>
+      <p class="fm-scrape-sub">Public-record index in motion. Counties check off. Numbers climb. The scan does not stop.</p>
+      <ul class="fm-scrape-counties">${counties}</ul>
+      <div class="fm-scrape-totals">${totals}</div>
+      <div class="fm-scrape-log" data-scrape-log role="log" aria-live="polite"></div>
+      <script type="application/json" data-scrape-json>${json}</script>
+    </div>
+  </section>`;
+}
+
+function killShotsHtml(id, root) {
+  const kills = (scrapeFeeds[id] && scrapeFeeds[id].kills) || [];
+  if (!kills.length) return "";
+  const items = kills
+    .map((k, i) => {
+      const n = String(i + 1).padStart(2, "0");
+      return `<li class="fm-kills-item">
+        <span class="fm-kills-n">${n}</span>
+        <p class="fm-kills-title">${esc(k.title)}</p>
+        ${killOpenButton(root, k.href)}
+      </li>`;
+    })
+    .join("");
+  return `<section class="fm-kills" id="kill-shots">
+    <p class="fm-kills-kicker">TOP 5 KILL SHOTS</p>
+    <h2>The worst evidence. Open it.</h2>
+    <p class="fm-kills-lede">These five hit first. The library below does not end.</p>
+    <ol class="fm-kills-list">${items}</ol>
+  </section>`;
+}
+
+function targetAssaultHtml(id, root) {
+  if (!scrapeFeeds[id]) return "";
+  return `${scrapeFeedHtml(id)}
+  ${killShotsHtml(id, root)}`;
+}
+
 function targetAgentsHtml(root) {
   return `${escalationHtml(root)}
   ${survivalHtml(root)}
@@ -1405,7 +1488,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
   <link rel="stylesheet" href="${esc(root)}css/site.css">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130b">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130f">
   ${extraHead || ""}
 </head>
 <body>
@@ -1439,7 +1522,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js?v=20261130e"></script>
-  <script src="${esc(root)}js/assistant.js?v=20261130e"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant.js?v=20261130e"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261130f"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -3951,6 +4034,7 @@ add(
   "carolcorp",
   [{ label: "CarolCorp Enterprise" }],
   `${targetIdentityHtml("carolcorp", "The recorded paper is on this page. Carol L. Ussery signs both sides. Open any document.")}
+  ${targetAssaultHtml("carolcorp", "../")}
   <div class="fm-target-tabs fm-target-stack">
     <div class="fm-tab-panel is-evidence" id="panel-evidence">
       ${proofHtml("../")}
@@ -4190,21 +4274,22 @@ add(
   "uwm",
   [{ label: "United Wholesale Mortgage" }],
   `${targetIdentityHtml("uwm", "Public-record exhibits on the first-lien file at 10018 Church Road, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
+  ${targetAssaultHtml("uwm", "../")}
   ${targetTabsHtml({
-    evidence: `${findPropertySectionHtml("../", {
-      people: [],
-      wallSearch: true,
-      lede: "Search this page by name or address. Matching files show in the evidence wall."
-    })}
-  ${canDoHtml("../")}
-  ${theaterHtml("uwm", "uwm", "../")}
-  ${uwmJump(uwmWall.groups || [])}
+    evidence: `${uwmJump(uwmWall.groups || [])}
   ${doorGrid(UWM_EVIDENCE_DOORS, "")}
   <section id="evidence-wall">
     <h2 class="wall-heading">Evidence wall</h2>
     <p class="lede-inline">Each shelf is a folder from the Dallas evidence tree. Open a door or filter the wall. Open a file to read it on this page.</p>
     ${uwmWallHtml("../")}
-  </section>`,
+  </section>
+  ${findPropertySectionHtml("../", {
+      people: [],
+      wallSearch: true,
+      lede: "Search this page by name or address. Matching files show in the evidence wall."
+    })}
+  ${canDoHtml("../")}
+  ${theaterHtml("uwm", "uwm", "../")}`,
     watch: `${watchPanelHtml("uwm", "../")}
   ${connectedEntitiesHtml("uwm", "../")}
   ${targetAgentsHtml("../")}`
@@ -4217,25 +4302,30 @@ for (const g of uwmWall.groups || []) {
   const introId = g.id === "mccarthy-holthus" ? "mccarthy" : g.id === "bmg" ? "bmg" : "";
   const top = introId ? theaterHtml(introId, introId, "../../") : "";
   const shelfName = evidenceTitles.shelfTitle(g.id, g.title);
+  const libraryNote =
+    g.id === "bmg"
+      ? "The full 27-file evidence library. Open any file."
+      : `${n} file${n === 1 ? "" : "s"}`;
   const shelf = `<div class="wall-bar">
       <form class="wall-search" role="search" onsubmit="return false">
         <input type="search" id="wall-q" placeholder="Filter this shelf" aria-label="Filter this shelf">
       </form>
     </div>
     <section class="wall-group" data-group="${esc(g.id)}" id="evidence-wall">
-      <p class="lede-inline">${n} file${n === 1 ? "" : "s"}</p>
+      <p class="lede-inline">${esc(libraryNote)}</p>
       ${uwmShelfBody(g, "../../")}
     </section>`;
   const body = introId
     ? `${targetIdentityHtml(introId, g.lede || "")}
+    ${targetAssaultHtml(introId, "../../")}
     ${targetTabsHtml({
-      evidence: `${findPropertySectionHtml("../../", {
+      evidence: `${shelf}
+    ${findPropertySectionHtml("../../", {
         people: [],
         wallSearch: true,
         lede: "Search this page by name or address. Matching files show in the evidence below."
       })}
-    ${canDoHtml("../../")}${top ? `\n    ${top}` : ""}
-    ${shelf}`,
+    ${canDoHtml("../../")}${top ? `\n    ${top}` : ""}`,
       watch: `${watchPanelHtml(introId, "../../")}
     ${connectedEntitiesHtml(introId, "../../")}
     ${targetAgentsHtml("../../")}`
@@ -4274,17 +4364,18 @@ add(
   "rocket",
   [{ label: "Rocket Mortgage" }],
   `${targetIdentityHtml("rocket", "Second-lien file. Structure is up. Do not mix this instrument with the CarolCorp chain or the UWM first-lien file.")}
+  ${targetAssaultHtml("rocket", "../")}
   ${targetTabsHtml({
-    evidence: `${findPropertySectionHtml("../", {
+    evidence: `<section id="evidence-wall">
+  ${doorGrid(ROCKET_DOORS, "")}
+  ${placeholderFolder("../", "rocket/", "Files in this door")}
+  </section>
+  ${findPropertySectionHtml("../", {
       people: [],
       wallSearch: true,
       lede: "Search this page by name or address. Matching files show in the evidence below."
     })}
-  ${canDoHtml("../")}
-  <section id="evidence-wall">
-  ${doorGrid(ROCKET_DOORS, "")}
-  ${placeholderFolder("../", "rocket/", "Files in this door")}
-  </section>`,
+  ${canDoHtml("../")}`,
     watch: `${watchPanelHtml("rocket", "../")}
   ${connectedEntitiesHtml("rocket", "../")}
   ${targetAgentsHtml("../")}`

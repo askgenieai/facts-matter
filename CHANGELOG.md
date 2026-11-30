@@ -20,6 +20,20 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 ~02:10 CST
+
+### Live scrape + kill shots on every entity door
+- BMG `/uwm/bmg/` now opens on a never-stop scrape terminal (Dallas 847 / Tarrant 312 / Denton 198 / Collin 156 / Harris 94 → 1,607; families 2,500+; State Bar / Tarrant DA / Dallas DA **queued**), then TOP 5 KILL SHOTS with OPEN, then the 27-file library.
+- Same format on CarolCorp, UWM, Rocket, McCarthy Holthus — each feed and each five kill shots customized to that door.
+- Engine: `content/scrape-feeds.json` + `js/scrape-feed.js` (typewriter, ticking counts, county checks, infinite loop, later-pass climb on theater totals). Cache-bust `20261130f`.
+- Kill-shot OPEN uses `data-viewer="pdf"` on packed files. Rocket CFPB 10,100 opens the CFPB public search.
+- Do not treat the BMG 1,607/5-county loop as packed Find-Your-Name stats. Do not mark Agency 1–9 filed. Watch panel unchanged. CarolCorp watch stays below the documents.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page.
+
+---
+
 ## Session: 2026-11-30 ~01:15 CST
 
 ### Plain-English evidence titles
