@@ -125,12 +125,12 @@
     {
       "id": "dave-yost",
       "name": "Dave Yost",
-      "org": "Ohio Attorney General — Consumer Protection",
-      "role": "Packed 2025 press exhibit; live desk is the Ohio AG consumer portal",
+      "org": "Ohio Attorney General — Communications / Consumer Protection",
+      "role": "Published media desk (Communications Director Steve Irwin)",
       "agents": ["uwm"],
       "contact_id": "ohio-ag-consumer",
-      "channel": "portal",
-      "source_url": "https://www.ohioattorneygeneral.gov/Individuals-and-Families/Consumers/File-a-Complaint"
+      "channel": "email",
+      "source_url": "https://www.ohioattorneygeneral.gov/Media/Media-Contacts"
     },
     {
       "id": "levi-korsinsky",
@@ -139,7 +139,7 @@
       "role": "Shareholder litigation contact",
       "agents": ["uwm"],
       "contact_id": "levi-korsinsky",
-      "channel": "portal",
+      "channel": "email",
       "source_url": "https://www.zlk.com/contact"
     },
     {
@@ -159,8 +159,8 @@
       "role": "Shareholder litigation contact",
       "agents": ["uwm"],
       "contact_id": "kaplan-fox",
-      "channel": "portal",
-      "source_url": "https://www.kaplanfox.com/contact"
+      "channel": "email",
+      "source_url": "https://www.kaplanfox.com/contact-us/"
     },
     {
       "id": "bleichmar",
@@ -169,7 +169,7 @@
       "role": "Shareholder litigation contact",
       "agents": ["uwm"],
       "contact_id": "bleichmar",
-      "channel": "portal",
+      "channel": "email",
       "source_url": "https://www.bfalaw.com/contact"
     },
     {

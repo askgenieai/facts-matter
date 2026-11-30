@@ -25,7 +25,7 @@
     ],
     "script": [
       { "kind": "send", "desk": "fine", "text": "Sending evidence to Jason Fine, White Collar Crime Division Chief, Dallas County DA...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "sorrells", "text": "Sending evidence to Phil Sorrells, Criminal District Attorney, Tarrant County...", "status": "DELIVERED" },
+      { "kind": "send", "desk": "sorrells", "text": "Sending evidence to Phil Sorrells, Criminal District Attorney, Tarrant County...", "status": "QUEUED" },
       { "kind": "send", "desk": "willing", "text": "Filing grievance — Seana Willing, Texas State Bar...", "status": "DELIVERED" },
       { "kind": "found", "count": "dallas", "text": "Scraping Dallas County Clerk for BMG instruments... {n} found" },
       { "kind": "found", "count": "tarrant", "text": "Scraping Tarrant County Clerk... {n} found" },
@@ -92,8 +92,8 @@
     ],
     "script": [
       { "kind": "send", "desk": "fine", "text": "Sending evidence to Jason Fine, White Collar Crime Division Chief, Dallas County DA...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "txag", "text": "Sending self-dealing assignments to Texas Attorney General Consumer Protection...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "woodcock", "text": "Sending Form D $0-sold proof to David Woodcock, Director SEC Enforcement, Fort Worth...", "status": "SENDING" },
+      { "kind": "send", "desk": "txag", "text": "Sending self-dealing assignments to Texas Attorney General Consumer Protection...", "status": "QUEUED" },
+      { "kind": "send", "desk": "woodcock", "text": "Sending Form D $0-sold proof to David Woodcock, Director SEC Enforcement, Fort Worth...", "status": "DELIVERED" },
       { "kind": "send", "desk": "nmls", "text": "Sending NMLS #244917 packet to the Ombudsman desk...", "status": "QUEUED" },
       { "kind": "send", "desk": "dmn", "text": "Tip submitted — Dallas Morning News: Carol Ussery signs both sides of the assignment...", "status": "QUEUED" },
       { "kind": "found", "count": "dallas", "text": "Scraping Dallas County Clerk for PMG LLC → PMG Fund 1... {n} self-deals found" },
@@ -158,10 +158,10 @@
     "script": [
       { "kind": "send", "desk": "woodcock", "text": "Sending ghost stamp pipeline evidence to David Woodcock, Director SEC Enforcement...", "status": "DELIVERED" },
       { "kind": "send", "desk": "yost", "text": "Sending manufactured default proof to Dave Yost, Ohio Attorney General...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "levi", "text": "Sending bifurcated trust evidence to Levi & Korsinsky LLP (shareholder suit)...", "status": "SENDING" },
-      { "kind": "send", "desk": "robbins", "text": "Sending evidence to Robbins LLP (shareholder suit)...", "status": "SENDING" },
-      { "kind": "send", "desk": "kaplan", "text": "Sending evidence to Kaplan Fox & Kilsheimer LLP (shareholder suit)...", "status": "QUEUED" },
-      { "kind": "send", "desk": "bleichmar", "text": "Sending evidence to Bleichmar Fonti & Auld LLP...", "status": "QUEUED" },
+      { "kind": "send", "desk": "levi", "text": "Sending bifurcated trust evidence to Levi & Korsinsky LLP (shareholder suit)...", "status": "DELIVERED" },
+      { "kind": "send", "desk": "robbins", "text": "Sending evidence to Robbins LLP (shareholder suit)...", "status": "QUEUED" },
+      { "kind": "send", "desk": "kaplan", "text": "Sending evidence to Kaplan Fox & Kilsheimer LLP (shareholder suit)...", "status": "DELIVERED" },
+      { "kind": "send", "desk": "bleichmar", "text": "Sending evidence to Bleichmar Fonti & Auld LLP...", "status": "DELIVERED" },
       { "kind": "send", "text": "Alerting Oaktree Capital / Kirkland & Ellis — undisclosed trust bifurcation...", "status": "QUEUED" },
       { "kind": "send", "desk": "cfpb", "text": "Sending OCC consent order timing analysis to CFPB Enforcement...", "status": "QUEUED" },
       { "kind": "send", "text": "Sending Schneider SOX certification fraud to SEC EDGAR division...", "status": "QUEUED" },
@@ -290,7 +290,7 @@
     ],
     "script": [
       { "kind": "send", "desk": "willing", "text": "Sending evidence to Seana Willing, Chief Disciplinary Counsel, Texas State Bar...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "england", "text": "Sending evidence to Joel F. England, Executive Director, Arizona State Bar...", "status": "DELIVERED" },
+      { "kind": "send", "desk": "england", "text": "Sending evidence to Joel F. England, Executive Director, Arizona State Bar...", "status": "QUEUED" },
       { "kind": "send", "desk": "colorado", "text": "Filing grievance — Colorado Office of Attorney Regulation Counsel...", "status": "SENDING" },
       { "kind": "send", "desk": "nevada", "text": "Filing grievance — Nevada State Bar...", "status": "QUEUED" },
       { "kind": "send", "desk": "newmexico", "text": "Filing grievance — New Mexico State Bar...", "status": "QUEUED" },

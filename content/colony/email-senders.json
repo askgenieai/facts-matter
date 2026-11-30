@@ -39,8 +39,8 @@
     {
       "id": "evidence_org",
       "email": "evidence@factsmatterproject.org",
-      "status": "pending_domain",
-      "label": "Org evidence"
+      "status": "verified",
+      "label": "Live Twilio Email From — apex evidence desk (accepted 2026-11-30)"}
     }
   ]
 }

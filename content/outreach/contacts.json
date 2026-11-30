@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T05:32:35+00:00",
+  "updated": "2026-11-30T05:50:00+00:00",
   "note": "Published press offices, complaint desks, and newsroom tips lines. Role inboxes only. No LinkedIn harvest. Dedup is by email across every agent, 30 days. Portal-only rows have an empty email so compose skips them.",
   "contacts": [
     {
@@ -455,12 +455,12 @@
         "uwm"
       ],
       "name": "Dave Yost",
-      "org": "Ohio Attorney General — Consumer Protection",
-      "role": "Consumer complaint portal (packed 2025 Yost press exhibit)",
-      "email": "",
+      "org": "Ohio Attorney General — Communications / Consumer Protection",
+      "role": "Published media desk (Communications Director Steve Irwin)",
+      "email": "steve.irwin@ohioattorneygeneral.gov",
       "jurisdiction": "Ohio",
       "beat": "consumer protection, mortgage servicing",
-      "source_url": "https://www.ohioattorneygeneral.gov/Individuals-and-Families/Consumers/File-a-Complaint",
+      "source_url": "https://www.ohioattorneygeneral.gov/Media/Media-Contacts",
       "priority": 2
     },
     {
@@ -602,7 +602,7 @@
       ],
       "org": "Levi & Korsinsky LLP",
       "role": "Shareholder litigation contact",
-      "email": "",
+      "email": "Info@ZLK.com",
       "jurisdiction": "United States",
       "beat": "securities class action, public-company records",
       "source_url": "https://www.zlk.com/contact",
@@ -628,10 +628,10 @@
       ],
       "org": "Kaplan Fox & Kilsheimer LLP",
       "role": "Shareholder litigation contact",
-      "email": "",
+      "email": "mail@kaplanfox.com",
       "jurisdiction": "United States",
       "beat": "securities class action, public-company records",
-      "source_url": "https://www.kaplanfox.com/contact",
+      "source_url": "https://www.kaplanfox.com/contact-us/",
       "priority": 3
     },
     {
@@ -641,7 +641,7 @@
       ],
       "org": "Bleichmar Fonti & Auld LLP",
       "role": "Shareholder litigation contact",
-      "email": "",
+      "email": "inquiries@bfalaw.com",
       "jurisdiction": "United States",
       "beat": "securities class action, public-company records",
       "source_url": "https://www.bfalaw.com/contact",

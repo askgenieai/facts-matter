@@ -20,6 +20,21 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 ~23:50 CST
+
+### Tonight named-desk evidence emails
+- User GO: fire tonight, do not wait until Monday. CarolCorp people stay on the Monday 8AM blitz. Household 296 stays gated.
+- From **evidence@factsmatterproject.org** (Twilio accepted the apex From). Body is the public-records notice with office/case/coverage filled, postal, unsubscribe, replies to factsmatter.tips@gmail.com.
+- **8 DELIVERED:** David Woodcock (`dfw@sec.gov`); Dave Yost via Ohio AG press (`steve.irwin@ohioattorneygeneral.gov`, published on the Media Contacts page); Levi & Korsinsky (`Info@ZLK.com`); Kaplan Fox (`mail@kaplanfox.com`); Bleichmar Fonti & Auld (`inquiries@bfalaw.com`); Jason Fine via Dallas DA media (`Claire.Crouch@DallasCounty.org`) and press (`dallasdapress@dallascounty.org`); Seana Willing (`CDCPublicAffairs@Texasbar.com`).
+- **1 UNDELIVERED:** user-provided `lk@lk-law.com` (lk-law.com currently resolves to jklawpc.com). Levi still reached at the published ZLK inbox.
+- **3 skipped, no published mailbox:** Robbins LLP (form + 800-350-6003); HousingWire (Send-a-tip form; only membersupport decoded); National Mortgage Professional (/contact 404).
+- Live dispatch badges on the five doors now follow those packed results. Cache `20261130h`. Outreach log SENT stays **0**. Ticker OUTREACH SENT **515** unchanged. Entity day-1 19 + tonight 9 accepted.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Send the Monday CarolCorp blitz early. Invent personal emails.
+
+---
+
 ## Session: 2026-11-30 ~02:45 CST
 
 ### Master target list on every entity door
