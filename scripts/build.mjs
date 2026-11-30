@@ -1672,14 +1672,21 @@ function assistantDockHtml() {
 }
 
 function layout({ root, title, description, current, crumb, body, extraHead, extraScript, lead = "" }) {
-  const nav = site.nav
-    .map((n) => {
-      if (n.locked) return `<span class="nav-locked">${esc(n.label)}</span>`;
-      const href = root + n.href;
-      const cur = current === n.id || (n.id === "uwm" && current === "cenlar") ? ' aria-current="page"' : "";
-      return `<a href="${esc(href)}"${cur}>${esc(n.label)}</a>`;
-    })
-    .join("\n      ");
+  const NAV_LABEL = {
+    carolcorp: "CarolCorp / Carol Ussery",
+    uwm: "United Wholesale Mortgage / Cenlar",
+    rocket: "Rocket Mortgage",
+    bmg: "Black Mann & Graham"
+  };
+  const COMPANY_NAV = new Set(["carolcorp", "uwm", "rocket", "bmg", "mccarthy"]);
+  const navLink = (n) => {
+    if (n.locked) return `<span class="nav-locked">${esc(NAV_LABEL[n.id] || n.label)}</span>`;
+    const href = root + n.href;
+    const cur = current === n.id || (n.id === "uwm" && current === "cenlar") ? ' aria-current="page"' : "";
+    return `<a href="${esc(href)}"${cur}>${esc(NAV_LABEL[n.id] || n.label)}</a>`;
+  };
+  const companyNav = site.nav.filter((n) => COMPANY_NAV.has(n.id)).map(navLink).join("\n        ");
+  const toolNav = site.nav.filter((n) => !COMPANY_NAV.has(n.id)).map(navLink).join("\n        ");
   const banner = `    ${sourceBanner()}\n`;
   const homeClass = current === "home" ? " is-home" : "";
   return `<!DOCTYPE html>
@@ -1691,8 +1698,8 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <meta name="description" content="${esc(description || site.description)}">
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
-  <link rel="stylesheet" href="${esc(root)}css/site.css">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130o">
+  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261130q">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130q">
   ${extraHead || ""}
 </head>
 <body>
@@ -1701,11 +1708,16 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
     <a class="wordmark" href="${esc(root)}">FACTS MATTER</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav">
-      ${nav}
-      <form class="search-form" action="${esc(root)}search/" method="get" role="search">
-        <input type="search" name="q" placeholder="Search" aria-label="Search the archive">
-        <button type="submit">Search</button>
-      </form>
+      <div class="nav-companies">
+        ${companyNav}
+      </div>
+      <div class="nav-tools">
+        ${toolNav}
+        <form class="search-form" action="${esc(root)}search/" method="get" role="search">
+          <input type="search" name="q" placeholder="Search" aria-label="Search the archive">
+          <button type="submit">Search</button>
+        </form>
+      </div>
     </nav>
   </header>
   <main id="main">

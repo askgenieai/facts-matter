@@ -20,6 +20,18 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 nav company row
+
+### Nav on every page
+- Company row is its own line: **CarolCorp / Carol Ussery**, **United Wholesale Mortgage / Cenlar**, **Rocket Mortgage**, **Black Mann & Graham**, McCarthy Holthus.
+- Layout hard-labels UWM and BMG so Hunt cannot put the short names back. Cache `20261130q`.
+- Wall entity chips print the same long names.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Send the Monday CarolCorp people early. Invent personal emails. Invent CFPB 803+. Put vendor names back on the ticker, ops floor, or chatbot. Restore the 11rem nav clip. Dump DallasCounty_Foreclosure_April_* other-homeowner names. Mix Rocket second-lien into CarolCorp or dump UWM first-lien ghost-stamp onto Rocket. Rename `opencode/big-pickle`.
+
+---
+
 ## Session: 2026-11-30 strip Big Pickle from public JS
 
 ### FACTS MATTER AI on every public page

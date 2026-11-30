@@ -553,7 +553,7 @@
     {
       "id": "uwm",
       "name": "United Wholesale Mortgage, LLC / United Shore Financial Services, LLC",
-      "chip": "UWM",
+      "chip": "United Wholesale Mortgage / Cenlar",
       "kind": "entity",
       "group": "uwm",
       "targets": ["uwm", "cenlar"],
@@ -713,7 +713,7 @@
     {
       "id": "bmg",
       "name": "Black Mann & Graham LLP",
-      "chip": "BMG",
+      "chip": "Black Mann & Graham",
       "kind": "entity",
       "group": "foreclosure",
       "targets": ["bmg", "uwm"],

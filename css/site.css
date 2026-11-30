@@ -880,6 +880,14 @@ textarea { min-height: 150px; resize: vertical; }
     padding-top: 0.6rem;
     border-top: 1px solid var(--line);
   }
+  .nav-companies,
+  .nav-tools {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 0.55rem;
+  }
   .mast.nav-open {
     flex-wrap: wrap;
   }
