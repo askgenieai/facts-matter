@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T08:47:04+00:00",
-  "active_id": "uwm",
+  "updated": "2026-11-30T23:30:18+00:00",
+  "active_id": "mccarthy",
   "smtp_ready": false,
   "cadence_hours": 8,
   "agents": [
@@ -39,7 +39,7 @@
       "name": "UWM Agent",
       "short": "UWM",
       "url": "uwm/",
-      "status": "composing",
+      "status": "idle",
       "target": {
         "org": "Consumer Financial Protection Bureau — Press"
       },
@@ -69,7 +69,7 @@
       "name": "McCarthy Holthus Agent",
       "short": "McCarthy",
       "url": "uwm/mccarthy-holthus/",
-      "status": "idle",
+      "status": "composing",
       "target": {
         "org": "California Attorney General — Press Office"
       },
@@ -186,9 +186,13 @@
     }
   ],
   "last_scan": {
-    "at": "2026-11-30T08:47:04+00:00",
+    "at": "2026-11-30T23:30:17+00:00",
     "added": 0,
     "errors": [
+      {
+        "url": "https://www.sos.texas.gov/contact.shtml",
+        "error": "405 Client Error: Not Allowed for url: https://www.sos.texas.gov/contact.shtml"
+      },
       {
         "url": "https://www.texasbar.com/media",
         "error": "503 Server Error: Service Unavailable for url: https://www.texasbar.com/media"
