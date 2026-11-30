@@ -646,16 +646,23 @@
       return "Dallas County foreclosure listing — " + s.replace(/^DallasCounty Foreclosure\s+/i, "");
     }
     if (/^Alexander\b/i.test(s)) {
-      return "Federal court — Alexander v. McCarthy Holthus (" + s.replace(/^Alexander\s+/i, "") + ")";
+      var rest = s.replace(/^Alexander\s+/i, "")
+        .replace(/Doc(\d+)/i, "Doc $1")
+        .replace(/\bMR\b/g, "magistrate report")
+        .replace(/\bMTD\b/g, "motion to dismiss")
+        .replace(/\bMH\b/g, "McCarthy Holthus")
+        .replace(/GovInfo \d+/g, "GovInfo docket")
+        .replace(/5thCir/g, "Fifth Circuit");
+      return "Federal court — Alexander v. McCarthy Holthus (" + rest + ")";
     }
     if (/^Bookman\b/i.test(s)) {
-      return "Federal court docket — Bookman (" + s.replace(/^Bookman\s+/i, "") + ")";
+      return "Federal court docket — Bookman v. McCarthy Holthus";
     }
     if (/^InRe Porcheddu/i.test(s)) return "Bankruptcy case — In re Porcheddu (GovInfo docket)";
     if (/^Perkins v Barrett Daffin/i.test(s)) return "Federal court — Perkins v. Barrett Daffin";
     if (/^Proske v Barrett Daffin/i.test(s)) return "Federal court — Proske v. Barrett Daffin";
     if (/^Sanchez\b/i.test(s)) return "Federal court — Sanchez (McCarthy Holthus dismissed)";
-    if (/^Faucett\b/i.test(s)) return "Federal court docket — Faucett";
+    if (/^Faucett\b/i.test(s)) return "Federal court docket — Faucett v. McCarthy Holthus";
     if (/^Pierre 08-25-00202-CV Judgment/i.test(s)) return "Texas court judgment — Pierre v. McCarthy Holthus";
     if (/^Pierre 08-25-00202-CV Memorandum/i.test(s)) return "Texas court opinion — Pierre v. McCarthy Holthus";
     if (/^TX 13thCOA/i.test(s)) return "Texas 13th Court of Appeals — Harrison v. U.S. Bank";
@@ -804,7 +811,19 @@
     if (!source && extra.filename) source = String(extra.filename).replace(/\.[a-z0-9]+$/i, "");
     var hit = lookup(source, extra);
     if (hit) return hit;
-    if (alreadyEnglish(source) && !/^\d{6,15}\s+[—–-]/.test(source) && !/^\d{5,}$/.test(source)) {
+    var mh = mccarthyTitle(source);
+    if (mh) return mh;
+    var cc = cenlarCaseTitle(source);
+    if (cc) return cc;
+    if (
+      /^\d{5,}$/.test(source) ||
+      /^([\d][\d-]{3,30})\s+p0*\d+$/i.test(source) ||
+      /^(Dallas|Collin|Denton)\s+\S+/i.test(source) ||
+      /^\d{6,15}\s+[—–-]/.test(source)
+    ) {
+      return humanizeGeneric(source, extra) || source;
+    }
+    if (alreadyEnglish(source) && !/^\d{5,}$/.test(source)) {
       return source.replace(/[_]+/g, " ").replace(/\s+/g, " ").trim();
     }
     return humanizeGeneric(source, extra) || source;

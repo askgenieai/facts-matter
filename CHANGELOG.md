@@ -26,6 +26,7 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 - Visitors no longer see file codes. `5C BMG Section 66pg` reads **Deeds of Trust Prepared by Black Mann & Graham (66 pages)**. Same treatment on every shelf (UWM, CarolCorp, Rocket, McCarthy Holthus, BMG sisters).
 - Display titles only. PDF filenames, hrefs, and court-exhibit names are unchanged. Mapper: `js/evidence-title.js` (`title()` + `shelfTitle()`), wired through `publicLabel` / `wallList` / dump pins / search-index. Cache-bust `20261130e`.
 - UWM shelf chips now speak English too (`Black Mann & Graham`, `CFPB Complaints Against UWM`, `Stolen Payments and Escrow Fraud`).
+- McCarthy court files speak too (`Alexander v. McCarthy Holthus`, Dallas County foreclosure listings, In re Allen $75,000).
 - Do not run `load-wall.py`. Do not rename the PDFs.
 
 ### Do not
