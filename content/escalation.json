@@ -6,14 +6,14 @@
   "week_ms": 604800000,
   "footer": "The operation does not stop. The operation does not slow down. The operation grows.",
   "pressure": "Week 2 is federal agencies. The clock is the schedule.",
-  "disclaimer": "Week status is the published calendar. Recruiter is ARMED and SENDING on TEXT (Quo). Email and voice wait on SendGrid and Twilio. Agency packets on this site are prepared, not filed. Not legal advice.",
+  "disclaimer": "Week status is the published calendar. Recruiter is ARMED and SENDING on TEXT (Quo). EMAIL is wired on Twilio Email; live household send stays gated. Voice waits on Twilio AUTH_TOKEN. Agency packets on this site are prepared, not filed. Not legal advice.",
   "weeks": [
     {
       "id": "week-1",
       "week": 1,
       "label": "Week 1: Homeowners (35 families)",
       "blurb": "Direct contact with every affected homeowner. Email, text, voice call. Personalized messages with links to their specific instruments. Fight Back Kits delivered.",
-      "current": "35 households identified on the recorded PMG LLC → PMG Fund 1 assignments. Fight Back kits live. Recruiter ARMED and SENDING. 515 Quo texts sent. HOMEOWNERS CONTACTED 31 / 35. NOT REACHED 4. TEXT (Quo) active. EMAIL (SendGrid not wired) and VOICE (Twilio not wired) pending.",
+      "current": "35 households identified on the recorded PMG LLC → PMG Fund 1 assignments. Fight Back kits live. Recruiter ARMED and SENDING. 515 Quo texts sent. HOMEOWNERS CONTACTED 31 / 35. NOT REACHED 4. TEXT (Quo) active. EMAIL (Twilio Email wired — live send gated) and VOICE (Twilio not wired) pending.",
       "targets": [
         { "name": "35 recorded households — Dallas 33, Denton 2", "href": "carolcorp/#find-your-name" },
         { "name": "Fight Back kits on the wall", "href": "carolcorp/#fight-back" },
@@ -22,7 +22,7 @@
         { "name": "Collin / Tarrant / Rockwall clerks — watching (packed PDFs are Dallas + Denton)", "href": "carolcorp/" }
       ],
       "channels": [
-        { "name": "Email", "state": "PENDING — SendGrid not wired" },
+        { "name": "Email", "state": "WIRED — Twilio Email, live send gated" },
         { "name": "Text", "state": "ACTIVE — Quo, 515 sent" },
         { "name": "Voice call", "state": "PENDING — Twilio not wired" },
         { "name": "Physical mail", "state": "35 letters generated, not mailed" }

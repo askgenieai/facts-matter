@@ -20,6 +20,21 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-29 ~20:25 CST
+
+### Twilio Email wired on the existing Salis Roofing account
+- No new Twilio. No new Gmail. Classic SendGrid dashboard is a separate login; the send path is Twilio Email API `comms.twilio.com/v1/Emails` with the FactsMatterEmail Main API key.
+- `content.html` is required. Text-only payloads 400. Gmail From 400. Apex `tips@factsmatterproject.org` From 400 until Twilio authorizes that domain string.
+- Namecheap DNS for factsmatterproject.org: CNAME `em7892` / `s1._domainkey` / `s2._domainkey` + TXT `_dmarc`. Domain auth **Verified**. GitHub Pages apex A records untouched. Leftover Namecheap cart $8.68 not confirmed.
+- Smoke to patrickbradspam@gmail.com from `tips@em7892.factsmatterproject.org` — HTTP 202, operation COMPLETED, Gmail delivered.
+- Recruiter/drip can fire email when armed. Live household/lead send is gated on `FACTS_MATTER_COLONY_EMAIL=1`. SMS stays on `FACTS_MATTER_COLONY_SEND=1`. Drip no longer auto-arms from the presence of `TWILIO_API_KEY`.
+- Six templates in `content/colony/email-templates/`. Mailer `scripts/colony/mailer.py`.
+
+### Do not
+- Live-blast 296 household emails. Fake SENT. Create Gmail accounts. Create a new Twilio. Auto-pay Quo A2P $19.50. Buy SendGrid Essentials $19.95. Commit `mirrors.yml`, `.env`, or private household JSON. Confirm the leftover Namecheap cart.
+
+---
+
 ## Session: 2026-11-29 ~19:56 CST
 
 ### INCOMING TRAFFIC on

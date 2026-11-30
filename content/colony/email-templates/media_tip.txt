@@ -1,0 +1,21 @@
+SUBJECT: Tip — recorded title defects, DFW homeowners, {{entity}}
+
+{{name}},
+
+Facts Matter publishes recorded instruments, court filings, and government database entries. No interviews required to see the paper.
+
+What is on the record:
+- Dallas / Denton homeowners sitting on a title chain that names {{entity}}
+- Assignments, deeds of trust, and related filings you can download
+- A public wall and a Find Your Property search
+
+Start here: {{folder}}
+
+Press desk: {{unsub}}
+Canonical: {{site}}
+
+This is a public-records tip. It is not legal advice. It is not a settlement communication.
+
+Facts Matter / B&N Digital Holdings Trust
+10018 Church Road
+Dallas, TX 75238

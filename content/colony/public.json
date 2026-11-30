@@ -55,8 +55,10 @@
     "channels_active": [
       "TEXT (Quo)"
     ],
+    "email_wired": true,
+    "email_live": false,
     "channels_pending": [
-      "EMAIL (SendGrid not wired)",
+      "EMAIL (Twilio Email wired — live send gated)",
       "VOICE (Twilio not wired)"
     ]
   },

@@ -2,10 +2,11 @@
 """Facts Matter War Room drip.
 
 Picks the next public-record notice for the current escalation week,
-CCs a random operation participant, sends through SendGrid or SMTP
+CCs a random operation participant, sends through Twilio Email or SMTP
 when keys exist, and writes a public log with no recipient emails.
 
 Does not send unless FACTS_MATTER_DRIP_SEND=1 and a transport is ready.
+Twilio API keys alone do not arm drip send.
 """
 from __future__ import annotations
 
@@ -88,6 +89,15 @@ def body_for(org: str, tier: str) -> str:
     )
 
 
+def colony_mailer():
+    sys.path.insert(0, str(ROOT / "scripts" / "colony"))
+    from common import load_colony_env
+    import mailer as module
+
+    load_colony_env()
+    return module
+
+
 def send_sendgrid(to_email: str, cc: str | None, subject: str, body: str, from_email: str) -> None:
     key = os.environ.get("SENDGRID_API_KEY") or ""
     payload = {
@@ -138,9 +148,10 @@ def send_smtp(to_email: str, cc: str | None, subject: str, body: str) -> None:
 
 
 def transport_ready() -> tuple[bool, bool]:
-    return bool(os.environ.get("SENDGRID_API_KEY")), bool(
-        os.environ.get("SMTP_HOST") and os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASS")
-    )
+    mail = colony_mailer()
+    sg = mail.email_ready()
+    smtp = bool(os.environ.get("SMTP_HOST") and os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASS"))
+    return sg, smtp
 
 
 def pick_target(book: dict, tier: str, sent_ids: set[str]) -> dict | None:
@@ -190,7 +201,14 @@ def main() -> int:
         cc_email = cc["email"] if cc else None
         try:
             if sg:
-                send_sendgrid(to_email, cc_email, subject, body, os.environ.get("SENDGRID_FROM") or "factsmatter.tips@gmail.com")
+                colony_mailer().send_notice(
+                    to_email,
+                    subject,
+                    body,
+                    os.environ.get("TWILIO_EMAIL_FROM")
+                    or os.environ.get("SENDGRID_FROM")
+                    or "factsmatter.tips@gmail.com",
+                )
             else:
                 send_smtp(to_email, cc_email, subject, body)
             events.append(

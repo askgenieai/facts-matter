@@ -1,0 +1,45 @@
+{
+  "from_name": "Facts Matter / B&N Digital Holdings Trust",
+  "reply_to": "factsmatter.tips@gmail.com",
+  "unsub": "factsmatter.tips@gmail.com",
+  "site": "https://factsmatterproject.org/",
+  "note": "Verify these inside Twilio Email (existing Salis Roofing account). Domain auth on factsmatterproject.org unlocks the @org addresses. Do not create Gmail accounts for rotation.",
+  "identities": [
+    {
+      "id": "tips_em7892",
+      "email": "tips@em7892.factsmatterproject.org",
+      "status": "verified",
+      "label": "Live Twilio Email From — authenticated return-path host"
+    },
+    {
+      "id": "tips_gmail",
+      "email": "factsmatter.tips@gmail.com",
+      "status": "pending_verify",
+      "label": "Existing tips mailbox — Gmail From is blocked on Twilio Email"
+    },
+    {
+      "id": "tips_org",
+      "email": "tips@factsmatterproject.org",
+      "status": "pending_apex",
+      "label": "Apex From — DNS authenticated, API still rejects factsmatterproject.org as from.address domain"
+    },
+    {
+      "id": "alert_org",
+      "email": "alert@factsmatterproject.org",
+      "status": "pending_domain",
+      "label": "Org alert"
+    },
+    {
+      "id": "info_org",
+      "email": "info@factsmatterproject.org",
+      "status": "pending_domain",
+      "label": "Org info"
+    },
+    {
+      "id": "evidence_org",
+      "email": "evidence@factsmatterproject.org",
+      "status": "pending_domain",
+      "label": "Org evidence"
+    }
+  ]
+}

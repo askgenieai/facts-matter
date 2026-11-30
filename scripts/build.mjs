@@ -1739,7 +1739,7 @@ function tickerPayload() {
     household_queued: queued,
     not_reached: notReached,
     channels_active: rec.channels_active || (rec.channels && rec.channels.text ? ["TEXT (Quo)"] : []),
-    channels_pending: rec.channels_pending || ["EMAIL (SendGrid not wired)", "VOICE (Twilio not wired)"],
+    channels_pending: rec.channels_pending || ["EMAIL (Twilio Email wired — live send gated)", "VOICE (Twilio not wired)"],
     war_status: war.status || warState.status || (rec.send_armed ? "ACTIVE" : "STANDBY"),
     incoming_traffic: !!(colonyPublic.traffic && colonyPublic.traffic.incoming),
     queue: tickerTargets()
@@ -1858,7 +1858,7 @@ function recruiterStatusLabel(rec) {
 function recruiterChannelSpan(key, rec) {
   const ch = rec.channels || {};
   if (key === "text") return ch.text ? "ACTIVE (Quo)" : "PENDING";
-  if (key === "email") return ch.email ? "ARMED" : "PENDING (SendGrid not wired)";
+  if (key === "email") return ch.email ? "ARMED" : "WIRED (live send gated)";
   if (key === "voice") return ch.voice ? "ARMED" : "PENDING (Twilio not wired)";
   return ch[key] ? "ARMED" : "STANDBY";
 }
@@ -1874,7 +1874,7 @@ function recruiterChannelsHtml(rec) {
   const queued = Number(rec.household_queued || 35);
   const notReached = Math.max(0, queued - contacted);
   const holdLine = rec.send_armed
-    ? `Mailbox ARMED and SENDING. Outreach sent ${esc(String(sms))}. Homeowners contacted ${esc(String(contacted))} / ${esc(String(queued))}. Not reached ${esc(String(notReached))}. EMAIL (SendGrid not wired). VOICE (Twilio not wired).`
+    ? `Mailbox ARMED and SENDING. Outreach sent ${esc(String(sms))}. Homeowners contacted ${esc(String(contacted))} / ${esc(String(queued))}. Not reached ${esc(String(notReached))}. EMAIL (Twilio Email wired — live send gated). VOICE (Twilio not wired).`
     : `Mailbox STANDBY. Operator arms send. Sent ${esc(String(sms || contacted))}. No voice drop without TCPA consent.`;
   return `<ul class="ops-channels" data-ops-channels aria-label="Recruiter channels">${row("email", "EMAIL")}${row("text", "TEXT")}${row("voice", "VOICE")}</ul>
   <p class="ops-send-hold" data-ops-send-hold>${holdLine}</p>`;

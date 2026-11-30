@@ -1,0 +1,16 @@
+SUBJECT: Still no response. The {{entity}} evidence is public.
+
+{{name}},
+
+We sent a public-records notice about {{entity}}. There has been no response.
+
+The instruments are still public. Homeowners can search their own names. Reporters and agencies can too.
+
+{{folder}}
+
+This is the follow-up. Public records only. Not legal advice. Not a Rule 408 communication.
+
+Unsubscribe: {{unsub}} with subject UNSUBSCRIBE.
+
+Facts Matter / B&N Digital Holdings Trust
+{{site}}

@@ -1,0 +1,18 @@
+SUBJECT: Did you see the title records we sent for {{address}}?
+
+{{name}},
+
+We sent a public-records notice about the title on {{address}}. This is the one follow-up.
+
+The recorded instruments are still on the site. Search the address or your name:
+
+{{folder}}
+
+If you already saw it, you can ignore this. If you want no further mail, email {{unsub}} with the subject UNSUBSCRIBE.
+
+This is an automated notice from Facts Matter / B&N Digital Holdings Trust. Public records only. Not legal advice.
+
+Facts Matter / B&N Digital Holdings Trust
+10018 Church Road
+Dallas, TX 75238
+{{site}}

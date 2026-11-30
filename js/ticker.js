@@ -13,7 +13,7 @@
     householdQueued: 35,
     notReached: 0,
     channelsActive: "TEXT (Quo)",
-    channelsPending: "EMAIL (SendGrid not wired) · VOICE (Twilio not wired)",
+    channelsPending: "EMAIL (Twilio Email wired — live send gated) · VOICE (Twilio not wired)",
     queue: []
   };
 
@@ -172,7 +172,7 @@
     if (conEl) conEl.textContent = (state.householdSent || 0) + " / " + (state.householdQueued || 35);
     if (nrEl) nrEl.textContent = String(state.notReached || 0);
     if (actEl) actEl.textContent = state.channelsActive || "TEXT (Quo)";
-    if (pendEl) pendEl.textContent = state.channelsPending || "EMAIL (SendGrid not wired) · VOICE (Twilio not wired)";
+    if (pendEl) pendEl.textContent = state.channelsPending || "EMAIL (Twilio Email wired — live send gated) · VOICE (Twilio not wired)";
   }
 
   function setMuteUI() {

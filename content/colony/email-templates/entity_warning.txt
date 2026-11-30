@@ -1,0 +1,16 @@
+SUBJECT: Public records on {{entity}} are posted — come look
+
+{{name}},
+
+Facts Matter published recorded instruments, assignments, and court filings that name {{entity}}.
+
+The file is public. The chain is on the wall. Come look.
+
+{{folder}}
+
+This notice exists because a name on a public record sits on a defective title chain. It is not a settlement communication. It is not legal advice.
+
+Unsubscribe: {{unsub}} with subject UNSUBSCRIBE.
+
+Facts Matter / B&N Digital Holdings Trust
+{{site}}

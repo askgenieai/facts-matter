@@ -1,0 +1,18 @@
+SUBJECT: We found a problem with the title on {{address}}
+
+{{name}},
+
+Public records show a problem with the title on the property at {{address}}.
+
+Recorded instruments involving {{entity}} sit on that chain. You can open the documents, search your name or street, and download the file yourself.
+
+{{folder}}
+
+This is a public-records notice from Facts Matter, operated by B&N Digital Holdings Trust. It is not legal advice. It is not a collection call.
+
+If this is not your property, or you want no further mail, email {{unsub}} with the subject UNSUBSCRIBE.
+
+Facts Matter / B&N Digital Holdings Trust
+10018 Church Road
+Dallas, TX 75238
+{{site}}

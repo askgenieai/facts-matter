@@ -814,7 +814,7 @@
         var span = items[ci].querySelector("span");
         if (span) {
           if (key === "text") span.textContent = ready ? "ACTIVE (Quo)" : "PENDING";
-          else if (key === "email") span.textContent = ready ? "ARMED" : "PENDING (SendGrid not wired)";
+          else if (key === "email") span.textContent = ready ? "ARMED" : "WIRED (live send gated)";
           else if (key === "voice") span.textContent = ready ? "ARMED" : "PENDING (Twilio not wired)";
           else span.textContent = ready ? "ARMED" : "STANDBY";
         }
@@ -831,7 +831,7 @@
           queued +
           ". Not reached " +
           notReached +
-          ". EMAIL (SendGrid not wired). VOICE (Twilio not wired)."
+          ". EMAIL (Twilio Email wired — live send gated). VOICE (Twilio not wired)."
         : "Mailbox STANDBY. Operator arms send. Sent " + sent + ". No voice drop without TCPA consent.";
     }
     var warStatus =

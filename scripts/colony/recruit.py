@@ -378,8 +378,16 @@ def twilio_voice(to_phone: str, script: str) -> None:
         resp.read()
 
 
+def email_live_armed() -> bool:
+    import mailer as colony_mailer
+
+    return colony_mailer.email_ready() and colony_mailer.email_live_armed()
+
+
 def transport_ready() -> tuple[bool, bool, bool, bool, bool]:
-    sg = bool((os.environ.get("SENDGRID_API_KEY") or "").strip())
+    import mailer as colony_mailer
+
+    sg = email_live_armed()
     smtp = bool(os.environ.get("SMTP_HOST") and os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASS"))
     twilio = bool(
         (os.environ.get("TWILIO_ACCOUNT_SID") or "").strip()
@@ -525,13 +533,20 @@ def recruit_households(send_flag: bool, suppression: dict, events: list, sg: boo
             skipped += 1
             continue
         draft = household_body(h, person, False)
+        subject, bank_body = composed_notice(
+            "homeowner_first_contact",
+            name=str(person.get("name") or ""),
+            address=str(h.get("address") or ""),
+            entity=str(h.get("entity") or ""),
+            folder=str(h.get("folder") or ""),
+        )
         attempt = {"channel": ch, "at": iso(), "status": "composed", "to": person.get("name")}
         consume = False
         if ch.endswith("_email") and person.get("emails"):
             if send_flag and (sg or smtp):
                 attempt["to"] = person["emails"][0]["email"]
                 try:
-                    send_email(person["emails"][0]["email"], "Public records — Facts Matter", draft)
+                    send_email(person["emails"][0]["email"], subject, bank_body)
                     attempt["status"] = "sent"
                     h["status"] = bump_status(h.get("status"), "CONTACTED")
                     sent += 1
@@ -613,12 +628,25 @@ def recruit_households(send_flag: bool, suppression: dict, events: list, sg: boo
     return {"sent": sent, "queued": queued, "skipped": skipped, "summary": summary}
 
 
+def composed_notice(kind: str, *, name: str = "", address: str = "", entity: str = "", folder: str = "") -> tuple[str, str]:
+    import mailer as colony_mailer
+
+    return colony_mailer.render(
+        kind,
+        name=name or "there",
+        address=address,
+        entity=entity,
+        folder=folder or (CANONICAL + "carolcorp/#find-your-name"),
+    )
+
+
 def send_email(to_email: str, subject: str, body: str) -> str:
+    import mailer as colony_mailer
+
     sg, smtp, _, _, _ = transport_ready()
     if sg:
         try:
-            send_sendgrid(to_email, subject, body, os.environ.get("SENDGRID_FROM") or UNSUB)
-            return "sendgrid"
+            return colony_mailer.send_notice(to_email, subject, body)
         except budget.BudgetBlocked:
             if not smtp:
                 raise
@@ -675,7 +703,14 @@ def main() -> int:
                         send_sms(str(lead["phone"]), sms_body(lead))
                         channel = "sms"
                     else:
-                        send_email(str(lead["email"]), "Public records follow-up — Facts Matter", notice_body(lead, True))
+                        subj, body = composed_notice(
+                            "homeowner_followup",
+                            name=str(lead.get("name") or ""),
+                            address=str(lead.get("address") or ""),
+                            entity=str(lead.get("entity") or ""),
+                            folder=str(lead.get("url") or lead.get("folder") or ""),
+                        )
+                        send_email(str(lead["email"]), subj, body)
                     lead["followed_up_at"] = iso()
                     lead["status"] = "followed_up"
                     lead["followup_channel"] = channel
@@ -699,11 +734,14 @@ def main() -> int:
             if send_flag:
                 try:
                     if email_ok and (sg or smtp):
-                        send_email(
-                            email,
-                            "Public records — Facts Matter",
-                            notice_body(lead, False),
+                        subj, body = composed_notice(
+                            "homeowner_first_contact",
+                            name=str(lead.get("name") or ""),
+                            address=str(lead.get("address") or ""),
+                            entity=str(lead.get("entity") or ""),
+                            folder=str(lead.get("url") or lead.get("folder") or ""),
                         )
+                        send_email(email, subj, body)
                         lead["emailed_at"] = iso()
                         lead["status"] = "emailed"
                         lead["channel"] = "email"
@@ -731,6 +769,8 @@ def main() -> int:
     state["updated"] = iso()
     save_state(state)
 
+    import mailer as colony_mailer
+
     public = load_public()
     rec = public.get("recruiter") or {}
     rec["sent"] = rec.get("sent", 0) + sent
@@ -742,6 +782,8 @@ def main() -> int:
     rec["telnyx_ready"] = telnyx
     rec["quo_ready"] = quo
     rec["send_armed"] = send_flag
+    rec["email_wired"] = colony_mailer.email_ready()
+    rec["email_live"] = bool(sg)
     rec["channels"] = {
         "email": bool(sg or smtp),
         "text": bool(quo or telnyx or (twilio and (os.environ.get("TWILIO_FROM") or "").strip())),
@@ -756,6 +798,17 @@ def main() -> int:
     }
     rec["household_queued"] = hh.get("queued") or 0
     rec["household_sent"] = rec.get("household_sent", 0) + (hh.get("sent") or 0)
+    rec["channels_active"] = ["TEXT (Quo)"] if rec["channels"].get("text") else []
+    pending = []
+    if rec["channels"].get("email"):
+        rec["channels_active"].append("EMAIL (Twilio Email)")
+    elif rec.get("email_wired"):
+        pending.append("EMAIL (Twilio Email wired — live send gated)")
+    else:
+        pending.append("EMAIL (not wired)")
+    if not rec["channels"].get("voice"):
+        pending.append("VOICE (Twilio not wired)")
+    rec["channels_pending"] = pending
     public["recruiter"] = rec
     public["households"] = hh.get("summary") or public.get("households") or {}
     public["updated"] = iso()

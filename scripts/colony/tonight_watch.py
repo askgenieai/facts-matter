@@ -664,7 +664,9 @@ def persist_overlay(tally: dict, traffic: dict, inbound: dict) -> None:
     rec["status"] = "ARMED and SENDING"
     rec["channels"] = {"email": False, "text": True, "voice": False}
     rec["channels_active"] = ["TEXT (Quo)"]
-    rec["channels_pending"] = ["EMAIL (SendGrid not wired)", "VOICE (Twilio not wired)"]
+    rec["channels_pending"] = ["EMAIL (Twilio Email wired — live send gated)", "VOICE (Twilio not wired)"]
+    rec["email_wired"] = True
+    rec["email_live"] = False
     rec["smtp_ready"] = False
     rec["twilio_ready"] = False
     public["recruiter"] = rec

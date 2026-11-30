@@ -7,5 +7,5 @@
       "label": "Facts Matter Tips"
     }
   ],
-  "note": "Rotate only among configured Facts Matter mailboxes. Do not invent or auto-register accounts. Add more identities here, then put SMTP host/user/password in .outreach-secrets.json or GitHub secrets SMTP_<ID>_HOST / USER / PASS / PORT."
+  "note": "Rotate among Facts Matter mailboxes. Recruiter email uses Twilio Email on the existing Salis Roofing account (see content/colony/email-senders.json). Do not create Gmail accounts for rotation. Verify @factsmatterproject.org senders after domain auth."
 }

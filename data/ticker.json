@@ -13,7 +13,7 @@
     "TEXT (Quo)"
   ],
   "channels_pending": [
-    "EMAIL (SendGrid not wired)",
+    "EMAIL (Twilio Email wired — live send gated)",
     "VOICE (Twilio not wired)"
   ],
   "war_status": "ACTIVE",
