@@ -20,6 +20,18 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-29 ~23:45 CST
+
+### Chatbot entities + homeowner name off public pages
+- `data/assistant-kb.json` now copies every registry entity with aliases, chip, address, and people. BMG = Black Mann & Graham LLP (closing counsel, substitute trustee, 2905 Corporate Cir, Flower Mound TX). CarolCorp = Carol L. Ussery / PMG LLC / PMG Fund 1 / Private Mortgage Group. UWM = United Wholesale Mortgage, UWM Holdings Corp, NYSE: UWMC. McCarthy Holthus LLP = foreclosure counsel. SN Servicing = SN Servicing Corporation. Full 47-card roster is in the KB.
+- Keyword engine matches chip / id / aliases, including short names (BMG, UWM, SN, PMG). “Who is BMG?” and “Who is [any named company]” route to an entity answer. Big Pickle proxy gets the same glossary plus a compact roster on who/what-is questions.
+- Public captions, lawsuits titles, press contact, wall labels, dump pins, and search-index strip the homeowner personal name and the two account numbers. Operator is B&N Digital Holdings Trust. Built by JobGenie AI. Press / tips: factsmatter.tips@gmail.com. Exhibit PDF filenames and hrefs are unchanged.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome.
+
+---
+
 ## Session: 2026-11-29 ~22:30 CST
 
 ### CarolCorp evidence first

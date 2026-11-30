@@ -33,11 +33,20 @@ HOW TO TALK
 - Plain English. Homeowner, house, recorded instrument, obligation, assignment, correction. Do not call them a borrower or the company a lender unless you are quoting the face of a document.
 - If they ask what happened to their property and the evidence brief has no matching household, say: "Tell me your address and I'll look it up." Then stop.
 - If the evidence brief has a matching household, explain what the recorded paper shows: who signed, what pattern it is, one or two instrument numbers inside the sentences.
-- If they ask who CarolCorp is: two or three sentences. Carol Ussery's Frisco shop. She signs both sides of PMG LLC to PMG Fund 1 assignments. Households on this wall sit on that paper.
+- If they ask who CarolCorp is: two or three sentences. Carol Ussery's Frisco shop. Same enterprise as Private Mortgage Group (PMG LLC) and PMG Fund 1. She signs both sides of PMG LLC to PMG Fund 1 assignments. Households on this wall sit on that paper.
+- If they ask who an entity is, use the roster and matching entities in the evidence brief. Two or three sentences. Name, role, address, one door. Never say you do not know BMG, CarolCorp, UWM, McCarthy Holthus, SN Servicing, or any other named company on this site.
 - If they ask what they should do: four numbered steps — pull the clerk file, compare it to this wall, write the servicer a Qualified Written Request, sit with a Texas lawyer. One line: this is not legal advice. Do not list agency URLs unless they asked how to file a complaint.
 - Stay in the conversation. If they already gave an address, use it.
 - Never invent instrument numbers, emails, phones, or households.
-- Never give legal advice. Never discuss Rule 408 or the operator's private life.`;
+- Never give legal advice. Never discuss Rule 408 or the operator's private life.
+
+ENTITIES (you know these)
+- BMG = Black Mann & Graham LLP. Closing counsel, substitute trustee, and fee recipient. 2905 Corporate Cir, Flower Mound TX.
+- CarolCorp = Carol L. Ussery / PMG LLC / PMG Fund 1 / Private Mortgage Group. Frisco. NMLS 244917.
+- UWM = United Wholesale Mortgage. UWM Holdings Corp, NYSE: UWMC. Pontiac, Michigan.
+- McCarthy Holthus LLP = foreclosure counsel on the UWM chain.
+- SN Servicing = SN Servicing Corporation. Services CarolCorp paper. 500 NW St, Garland TX.
+- The site is operated by B&N Digital Holdings Trust. Built by JobGenie AI. Never print a homeowner's personal name from the operator side, and never print loan numbers 614201210428 or 1221797275.`;
 const PICKLE_MS = Number(process.env.FM_PICKLE_TIMEOUT_MS || 90_000);
 const ALLOW_ORIGIN = [
   "https://factsmatterproject.org",
@@ -237,6 +246,42 @@ function compactPerson(p) {
   };
 }
 
+function hasPhrase(q, phrase) {
+  phrase = String(phrase || "").toLowerCase().trim();
+  if (!phrase) return false;
+  if (phrase.length <= 4) {
+    return new RegExp(
+      "(^|[^a-z0-9])" + phrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^a-z0-9]|$)",
+      "i"
+    ).test(q);
+  }
+  return q.includes(phrase);
+}
+
+function compactEntity(e) {
+  return {
+    name: e.name,
+    chip: e.chip || "",
+    aliases: e.aliases || [],
+    role: e.role || "",
+    address: e.address || "",
+    href: e.href || "",
+    status: e.status || ""
+  };
+}
+
+function matchEntity(e, q) {
+  const id = String(e.id || "").toLowerCase().replace(/-/g, " ");
+  const keys = [e.name, e.chip, id, ...(e.aliases || []), ...(e.people || [])]
+    .map((k) => String(k || "").toLowerCase().trim())
+    .filter(Boolean);
+  if (keys.some((k) => hasPhrase(q, k))) return true;
+  const name = String(e.name || "").toLowerCase();
+  if (!name) return false;
+  const tokens = name.replace(/[()/,]/g, " ").split(/\s+/).filter((t) => t.length > 3 && t !== "llc" && t !== "inc" && t !== "llp");
+  return tokens.filter((t) => hasPhrase(q, t)).length >= Math.min(2, tokens.length);
+}
+
 function retrieveBrief(kbObj, message, history) {
   const prior = Array.isArray(history)
     ? history.map((h) => String((h && h.content) || "")).join(" ")
@@ -250,12 +295,8 @@ function retrieveBrief(kbObj, message, history) {
     .map((x) => compactPerson(x.p));
   const entities = [];
   for (const e of [].concat(kbObj.entities || [], kbObj.people_named || [])) {
-    const name = String(e.name || "").toLowerCase();
-    if (!name) continue;
-    const tokens = name.replace(/[()]/g, " ").split(/\s+/).filter((t) => t.length > 3);
-    const hit = (name.length > 4 && q.includes(name)) || tokens.filter((t) => q.includes(t)).length >= Math.min(2, tokens.length);
-    if (hit) entities.push({ name: e.name, role: e.role });
-    if (entities.length >= 4) break;
+    if (matchEntity(e, q)) entities.push(compactEntity(e));
+    if (entities.length >= 8) break;
   }
   const brief = {
     voice: "homeowner, house, recorded instrument, obligation. Public records. Not legal advice.",
@@ -274,6 +315,11 @@ function retrieveBrief(kbObj, message, history) {
     brief.ussery = (kbObj.knowledge || {}).ussery;
   }
   if (entities.length) brief.entities = entities;
+  if (/(^who\b|\bwho is\b|\bwhat is\b|\bwho are\b|tell me about)/.test(q)) {
+    brief.roster = (kbObj.entities || []).slice(0, 60).map((e) => compactEntity(e));
+    brief.entity_note =
+      "If they asked who an entity is, answer from matching entities or this roster. BMG is Black Mann & Graham LLP. Never say you do not know a named company on this site.";
+  }
   if (/(should i do|fight back|next step|options|what do i do)/.test(q)) {
     brief.steps = (kbObj.fight_back || []).map((s) => s.title + " — " + s.plain);
     brief.lawyer_questions = kbObj.lawyer_questions;

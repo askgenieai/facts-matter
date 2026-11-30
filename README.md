@@ -30,7 +30,8 @@ git add -A && git commit -m "Add evidence" && git push origin main
 
 See `docs/HOW_TO_UPDATE.md`.
 
-Press / law enforcement: Brad@salisroofing.com  
+Operated by B&N Digital Holdings Trust. Built by JobGenie AI.  
+Press / law enforcement: factsmatter.tips@gmail.com  
 Tips inbox (submit form): factsmatter.tips@gmail.com  
 Donate: https://factsmatterproject.org/donate/
 

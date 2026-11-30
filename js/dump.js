@@ -18,6 +18,22 @@
     return root + href;
   }
 
+  function publicLabel(s) {
+    return String(s || "")
+      .replace(/\bBradley Patrick Sykes\b/gi, "")
+      .replace(/\bSykes,\s*Bradley(?:\s+Patrick)?\b/gi, "")
+      .replace(/\bSykes Bradley(?:\s+Patrick)?\b/gi, "")
+      .replace(/\bBradley Sykes\b/gi, "")
+      .replace(/Sykes[_-]?v[_-]?/gi, "")
+      .replace(/\bSykes v\.?\s*/gi, "")
+      .replace(/614201210428/g, "")
+      .replace(/1221797275/g, "")
+      .replace(/[_\s]+Loan[_\s]*$/i, "")
+      .replace(/\s{2,}/g, " ")
+      .replace(/^[-–—:_\s]+|[-–—:_\s]+$/g, "")
+      .trim();
+  }
+
   function selectedGroup() {
     var on = wallEl.querySelector(".chip.is-on[data-wall]");
     return on ? on.getAttribute("data-wall") : "all";
@@ -98,7 +114,7 @@
       a.setAttribute("data-dump-id", it.id);
       a.style.setProperty("--rot", rotFor(i) + "deg");
       a.style.setProperty("--delay", (i % 12) * 20 + "ms");
-      var call = (it.callout || []).map(function (c) { return "<em>" + c.replace(/</g, "") + "</em>"; }).join("");
+      var call = (it.callout || []).map(function (c) { return "<em>" + publicLabel(c).replace(/</g, "") + "</em>"; }).join("");
       a.innerHTML =
         '<img src="' +
         root +
@@ -108,7 +124,7 @@
         '" width="210" height="272">' +
         '<span class="dump-pin" aria-hidden="true"></span>' +
         '<span class="dump-callout"><strong>' +
-        (it.number || it.label || "").replace(/</g, "") +
+        publicLabel(it.number || it.label || "").replace(/</g, "") +
         "</strong>" +
         call +
         "</span>";

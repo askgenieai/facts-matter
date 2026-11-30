@@ -238,7 +238,7 @@
     });
   }
 
-  fetch(root + "data/assistant-kb.json")
+  fetch(root + "data/assistant-kb.json?v=20261130c")
     .then(function (r) {
       return r.json();
     })

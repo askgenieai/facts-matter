@@ -2,7 +2,7 @@
   "cases": [
     {
       "id": "ndtx-03913",
-      "title": "Sykes v. United Wholesale Mortgage, LLC, et al.",
+      "title": "United Wholesale Mortgage, LLC, et al.",
       "number": "3:26-cv-03913-S",
       "court": "U.S. District Court, Northern District of Texas, Dallas Division",
       "judge": "Judge Karen Gren Scholer",
@@ -14,7 +14,7 @@
     },
     {
       "id": "dc-26-22025",
-      "title": "Sykes v. United Wholesale Mortgage, LLC, Cenlar FSB, and Black, Mann & Graham, L.L.P.",
+      "title": "United Wholesale Mortgage, LLC, Cenlar FSB, and Black, Mann & Graham, L.L.P.",
       "number": "DC-26-22025",
       "court": "191st Judicial District Court, Dallas County, Texas",
       "judge": "Judge Gena Slaughter",
@@ -26,7 +26,7 @@
     },
     {
       "id": "adversary-uwm",
-      "title": "Sykes v. United Wholesale Mortgage (adversary)",
+      "title": "United Wholesale Mortgage adversary",
       "number": "26-03117-swe",
       "court": "U.S. Bankruptcy Court, Northern District of Texas, Dallas",
       "judge": "Judge Scott W. Everett",
@@ -38,7 +38,7 @@
     },
     {
       "id": "adversary-carolcorp",
-      "title": "Sykes v. CarolCorp, Inc., et al. (adversary)",
+      "title": "CarolCorp, Inc., et al. adversary",
       "number": "26-03120-swe",
       "court": "U.S. Bankruptcy Court, Northern District of Texas, Dallas",
       "judge": "Judge Scott W. Everett",
@@ -50,7 +50,7 @@
     },
     {
       "id": "chapter-13",
-      "title": "In re Bradley Patrick Sykes",
+      "title": "Chapter 13 — 26-35398-mvl13",
       "number": "26-35398-mvl13",
       "court": "U.S. Bankruptcy Court, Northern District of Texas, Dallas",
       "judge": "Judge Michelle V. Larson",
@@ -62,7 +62,7 @@
     },
     {
       "id": "rocket",
-      "title": "Sykes v. Rocket Mortgage",
+      "title": "Rocket Mortgage — second-lien file",
       "number": "To be posted when the clerk assigns a number",
       "court": "To be posted",
       "judge": "To be posted",

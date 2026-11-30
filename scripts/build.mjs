@@ -206,6 +206,22 @@ function esc(s) {
     .replace(/"/g, "&quot;");
 }
 
+function publicLabel(s) {
+  return String(s ?? "")
+    .replace(/\bBradley Patrick Sykes\b/gi, "")
+    .replace(/\bSykes,\s*Bradley(?:\s+Patrick)?\b/gi, "")
+    .replace(/\bSykes Bradley(?:\s+Patrick)?\b/gi, "")
+    .replace(/\bBradley Sykes\b/gi, "")
+    .replace(/Sykes[_-]?v[_-]?/gi, "")
+    .replace(/\bSykes v\.?\s*/gi, "")
+    .replace(/614201210428/g, "")
+    .replace(/1221797275/g, "")
+    .replace(/[_\s]+Loan[_\s]*$/i, "")
+    .replace(/\s{2,}/g, " ")
+    .replace(/^[-–—:_\s]+|[-–—:_\s]+$/g, "")
+    .trim();
+}
+
 function entityItemHay(it) {
   return [it.label, it.filename, it.grantor, it.grantee, it.legal, it.number, it.subdir]
     .filter(Boolean)
@@ -267,7 +283,8 @@ function docsFor(prefix) {
     .map((d) => {
       const m = d.filename && d.filename.match(/(20\d{2}-\d{4,6}|20\d{10,15})/);
       const hit = wallByKey[d.filename] || (m && wallByKey[m[1]]);
-      return hit ? { ...d, label: hit.label } : d;
+      const row = hit ? { ...d, label: hit.label } : d;
+      return { ...row, label: publicLabel(row.label) };
     });
 }
 
@@ -305,7 +322,7 @@ function proofHtml(root) {
       href: "files/carolcorp/case-exhibits/6J_Promissory_Note_3pg.pdf",
       kicker: "6J — Promissory Note",
       title: "The note — $652,000 to CarolCorp",
-      cap: "February 8, 2021. 10018 Church Rd. CarolCorp, Inc. on the face. Number 614201210428."
+      cap: "February 8, 2021. 10018 Church Rd. CarolCorp, Inc. on the face."
     },
     {
       src: "img/proof/carolcorp/04-note-signature.jpg",
@@ -319,14 +336,14 @@ function proofHtml(root) {
       href: "files/carolcorp/case-exhibits/1A_Title_Chain_Defects_SHORT_2pg.pdf",
       kicker: "1A — Title chain defects",
       title: "Wrong number on the release",
-      cap: "Release of lien 202100293843 prints 0000315790. The deed of trust and the note print 614201210428."
+      cap: "Release of lien 202100293843 prints 0000315790. The deed of trust and the note print a different number."
     },
     {
       src: "img/proof/carolcorp/06-title-chain-2.jpg",
       href: "files/carolcorp/case-exhibits/1A_Title_Chain_Defects_SHORT_2pg.pdf",
       kicker: "1A — page 2",
       title: "Renewal rider vs the note",
-      cap: "Rider for UWM 1221797275. Original note to the Zakys dated February 11. The note on this file is February 8."
+      cap: "Rider names a UWM account. Original note to the Zakys dated February 11. The note on this file is February 8."
     },
     {
       src: "img/proof/carolcorp/07-assignment-chain.jpg",
@@ -361,14 +378,14 @@ function proofHtml(root) {
       href: "files/carolcorp/case-exhibits/6P_Warranty_Deed_3pg.pdf",
       kicker: "6P — Warranty deed",
       title: "Warranty Deed with Vendor's Lien",
-      cap: "Jean-Francois Zaky and Lydia Zaky to Bradley Sykes, 10018 Church Road. $652,000 payable to CarolCorp, Inc."
+      cap: "Jean-Francois Zaky and Lydia Zaky. $652,000 payable to CarolCorp, Inc. 10018 Church Road."
     },
     {
       src: "img/proof/carolcorp/09-deed-of-trust.jpg",
       href: "files/carolcorp/case-exhibits/6Q_Deed_of_Trust_16pg.pdf",
       kicker: "6Q — Deed of Trust",
       title: "Deed of Trust — CarolCorp, Inc.",
-      cap: "February 8, 2021. After recording return to 8404 Fisher Drive, Frisco. Number 614201210428."
+      cap: "February 8, 2021. After recording return to 8404 Fisher Drive, Frisco."
     }
   ];
   const figs = cards
@@ -431,7 +448,7 @@ function docList(items, emptyText) {
     .map((d) => {
       const href = publicFileHref(d.root || "", d.href);
       return `<li>
-      <div><strong>${esc(d.label)}</strong><span class="meta">${esc(d.type || d.meta || "")}${d.filename ? " · " + esc(d.filename) : ""}</span></div>
+      <div><strong>${esc(publicLabel(d.label))}</strong><span class="meta">${esc(d.type || d.meta || "")}</span></div>
       ${d.href ? fileButton(href) : `<span class="status">${esc(d.status || "PDF forthcoming")}</span>`}
     </li>`;
     })
@@ -442,10 +459,12 @@ function wallList(items, root) {
   if (!items.length) return `<p class="empty">No files in this shelf.</p>`;
   return `<ul class="docs wall-docs">${items
     .map((d) => {
-      const hay = [d.label, d.number, d.filename, d.grantor, d.grantee, d.legal, d.county, d.subdir]
-        .filter(Boolean)
-        .join(" ")
-        .toLowerCase();
+      const shown = publicLabel(d.label);
+      const hay = publicLabel(
+        [d.label, d.number, d.filename, d.grantor, d.grantee, d.legal, d.county, d.subdir]
+          .filter(Boolean)
+          .join(" ")
+      ).toLowerCase();
       const href = publicFileHref(root, d.href);
       const kind = viewerKind(href);
       const btn = d.href
@@ -454,8 +473,8 @@ function wallList(items, root) {
       const meta = [d.county, d.number].filter(Boolean).join(" · ");
       const title =
         d.href && kind
-          ? `<a class="doc-title" href="${esc(href)}" data-viewer="${kind}"><strong>${esc(d.label)}</strong></a>`
-          : `<strong>${esc(d.label)}</strong>`;
+          ? `<a class="doc-title" href="${esc(href)}" data-viewer="${kind}"><strong>${esc(shown)}</strong></a>`
+          : `<strong>${esc(shown)}</strong>`;
       return `<li data-hay="${esc(hay)}">
       <div>${title}${meta ? `<span class="meta">${esc(meta)}</span>` : ""}</div>
       ${btn}
@@ -1399,8 +1418,8 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/site.js"></script>${body.includes("data-headlines") ? `\n  <script src="${esc(root)}js/headlines.js"></script>` : ""}
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
-  <script src="${esc(root)}js/assistant-engine.js"></script>
-  <script src="${esc(root)}js/assistant.js?v=20261130b"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/dump.js"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant-engine.js?v=20261130c"></script>
+  <script src="${esc(root)}js/assistant.js?v=20261130c"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/dump.js?v=20261130c"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -2741,7 +2760,7 @@ function writeAssistantKb() {
     docs: (p.docs || []).map((d) => ({
       number: d.number,
       kind: d.kind,
-      label: d.label,
+      label: publicLabel(d.label),
       href: d.href
     }))
   }));
@@ -2768,7 +2787,7 @@ function writeAssistantKb() {
       href: `carolcorp/${g.id === "self-dealing" ? "assignments" : g.id}/`,
       items: (g.items || []).map((i) => ({
         number: i.number || "",
-        label: i.label,
+        label: publicLabel(i.label),
         href: i.href,
         county: i.county || ""
       }))
@@ -2779,7 +2798,11 @@ function writeAssistantKb() {
     on_wall: !!(e.counts && e.counts.total),
     href: e.href || "entities/",
     status: e.status || "",
-    id: e.id
+    id: e.id,
+    aliases: e.aliases || [],
+    chip: e.chip || "",
+    address: e.address || "",
+    people: e.people || []
   }));
   const playerEntities = (players.people || []).map((p) => ({
     name: p.name,
@@ -4372,7 +4395,8 @@ add(
   <section class="panel">
     <h2>Contact</h2>
     <div class="prose">
-      <p>Bradley Patrick Sykes<br>10018 Church Road, Dallas, Texas 75238<br><a href="mailto:${esc(site.contact)}">${esc(site.contact)}</a></p>
+      <p>Facts Matter is operated by B&amp;N Digital Holdings Trust. Built by JobGenie AI.</p>
+      <p>Press / law enforcement: <a href="mailto:${esc(site.tips)}">${esc(site.tips)}</a></p>
       <p>Evidence packets are produced on request. Name the door (CarolCorp, UWM, Rocket, or a case number).</p>
     </div>
   </section>
@@ -4612,7 +4636,7 @@ add(
     <textarea id="message" name="message" required></textarea>
     <button class="btn" type="submit">Send</button>
   </form>
-  <p class="empty">Press and law enforcement: ${esc(site.contact)}</p>`,
+  <p class="empty">Press and law enforcement: ${esc(site.tips)}</p>`,
   "Submit a public record."
 );
 
@@ -4661,11 +4685,14 @@ for (const [slug, title, to] of redirects) {
 
 const searchIndex = [];
 function pushIdx(title, href, blurb, extra) {
+  const t = publicLabel(title);
+  const b = publicLabel(blurb || "");
+  const x = publicLabel(extra || "");
   searchIndex.push({
-    title,
+    title: t,
     href,
-    blurb,
-    hay: [title, blurb, extra].filter(Boolean).join(" ").toLowerCase()
+    blurb: b,
+    hay: [t, b, x].filter(Boolean).join(" ").toLowerCase()
   });
 }
 
@@ -4712,7 +4739,7 @@ for (const d of HOME_DOORS) {
   if (d.href === "find-your-name/") continue;
   pushIdx(d.title, "./homeowners/" + d.href, d.summary, "homeowner title assignment");
 }
-pushIdx("Press / Law Enforcement", "./press/", "One-page summaries.", site.contact);
+pushIdx("Press / Law Enforcement", "./press/", "One-page summaries.", site.tips);
 pushIdx("Investigators", "./investigators/", "If you're an investigator, start here. Nine agency panels.", "fbi ic3 sec tcr hud oig cfpb occ texas ag collin da dallas da state bar bmg mccarthy");
 pushIdx("Black Mann & Graham LLP", "./uwm/bmg/", "Closing counsel, named trustee, fee recipient. 2,500+ families.", "bmg black mann graham triple-role state bar");
 pushIdx("McCarthy Holthus LLP", "./uwm/mccarthy-holthus/", "The foreclosure mill behind the machine.", "mccarthy holthus foreclosure mill obduskey cfpb sanctions");

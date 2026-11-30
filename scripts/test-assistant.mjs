@@ -16,7 +16,11 @@ const tests = [
   "Who is Carol Ussery?",
   "How do I file a complaint?",
   "What is triple-stacking?",
-  "What is a correction instrument?"
+  "What is a correction instrument?",
+  "Who is BMG?",
+  "Who is UWM?",
+  "Who is McCarthy Holthus?",
+  "Who is SN Servicing?"
 ];
 
 let failed = 0;
@@ -51,6 +55,26 @@ for (const q of tests) {
     checks.push(["Find Your Name", /carolcorp\/#find-your-name/.test(out.html)]);
     checks.push(["corrections shelf", /carolcorp\/corrections/.test(out.html)]);
     checks.push(["Fight Back", /carolcorp\/#fight-back/.test(out.html)]);
+  } else if (q.includes("BMG")) {
+    checks.push(["entity route", out.id === "entity"]);
+    checks.push(["Black Mann", /black mann/i.test(text)]);
+    checks.push(["Flower Mound or 2905", /flower mound|2905/i.test(text)]);
+    checks.push(["closing or trustee", /closing counsel|substitute trustee/i.test(text)]);
+    checks.push(["not address ask", !/tell me your address/i.test(text)]);
+  } else if (q.includes("UWM")) {
+    checks.push(["entity route", out.id === "entity"]);
+    checks.push(["United Wholesale", /united wholesale/i.test(text)]);
+    checks.push(["Holdings or UWMC", /holdings|uwmc/i.test(text)]);
+    checks.push(["not address ask", !/tell me your address/i.test(text)]);
+  } else if (q.includes("McCarthy")) {
+    checks.push(["entity route", out.id === "entity"]);
+    checks.push(["foreclosure", /foreclosure/i.test(text)]);
+    checks.push(["not address ask", !/tell me your address/i.test(text)]);
+  } else if (q.includes("SN Servicing")) {
+    checks.push(["entity route", out.id === "entity"]);
+    checks.push(["SN Servicing", /sn servicing/i.test(text)]);
+    checks.push(["CarolCorp paper or FBLIC", /carolcorp|fblic|august rei/i.test(text)]);
+    checks.push(["not address ask", !/tell me your address/i.test(text)]);
   }
   const miss = checks.filter((c) => !c[1]).map((c) => c[0]);
   if (miss.length) {
@@ -78,6 +102,15 @@ const talk = [
       ["both sides", /both sides/i.test(text)],
       ["Frisco or NMLS", /frisco|244917/i.test(text)],
       ["few links", links <= 2]
+    ];
+  }],
+  ["Who is BMG?", (html, text) => {
+    const links = (html.match(/<a /g) || []).length;
+    return [
+      ["Black Mann", /black mann/i.test(text)],
+      ["Flower Mound", /flower mound|2905/i.test(text)],
+      ["few links", links <= 2],
+      ["not address ask", !/tell me your address/i.test(text)]
     ];
   }],
   ["What should I do?", (html, text) => {

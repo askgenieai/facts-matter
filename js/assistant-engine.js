@@ -136,22 +136,81 @@
         });
     }
 
-    function findEntity(q) {
-      var pool = [].concat(kb.entities || [], kb.people_named || []);
-      var hits = [];
-      pool.forEach(function (e) {
-        var name = String(e.name || "").toLowerCase();
-        if (!name) return;
-        var tokens = name.replace(/[()]/g, " ").split(/\s+/).filter(function (t) {
-          return t.length > 3 && t !== "llc" && t !== "inc." && t !== "inc";
+    function escapeRe(s) {
+      return String(s || "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    }
+
+    function hasPhrase(q, phrase) {
+      phrase = String(phrase || "").toLowerCase().trim();
+      if (!phrase) return false;
+      if (phrase.length <= 4) {
+        return new RegExp("(^|[^a-z0-9])" + escapeRe(phrase) + "([^a-z0-9]|$)", "i").test(q);
+      }
+      return q.indexOf(phrase) !== -1;
+    }
+
+    function entityKeys(e) {
+      var id = String(e.id || "").toLowerCase().replace(/-/g, " ");
+      return [e.name, e.chip, id]
+        .concat(e.aliases || [])
+        .concat(e.people || [])
+        .map(function (k) {
+          return String(k || "").toLowerCase().trim();
+        })
+        .filter(Boolean);
+    }
+
+    function matchEntity(e, q, looseOneToken) {
+      var keys = entityKeys(e);
+      var i;
+      for (i = 0; i < keys.length; i++) {
+        if (hasPhrase(q, keys[i])) return true;
+      }
+      var name = String(e.name || "").toLowerCase();
+      if (!name) return false;
+      var tokens = name.replace(/[()/,]/g, " ").split(/\s+/).filter(function (t) {
+        return t.length > 3 && t !== "llc" && t !== "inc." && t !== "inc" && t !== "llp";
+      });
+      if (
+        tokens.filter(function (t) {
+          return hasPhrase(q, t);
+        }).length >= Math.min(2, tokens.length)
+      ) {
+        return true;
+      }
+      if (looseOneToken) {
+        return tokens.some(function (t) {
+          return t.length >= 5 && hasPhrase(q, t);
         });
-        var hit = name.length > 4 && q.indexOf(name) !== -1;
-        if (!hit) {
-          hit = tokens.filter(function (t) {
-            return q.indexOf(t) !== -1;
-          }).length >= Math.min(2, tokens.length);
-        }
-        if (hit) hits.push(e);
+      }
+      return false;
+    }
+
+    function scoreEntity(e, q) {
+      var s = 0;
+      var chip = String(e.chip || "").toLowerCase();
+      var id = String(e.id || "").toLowerCase().replace(/-/g, " ");
+      var name = String(e.name || "").toLowerCase();
+      if (chip && hasPhrase(q, chip)) s += chip.length <= 4 ? 25 : 12;
+      if (id && hasPhrase(q, id)) s += 15;
+      (e.aliases || []).forEach(function (a) {
+        var al = String(a).toLowerCase();
+        if (hasPhrase(q, al)) s += al.length <= 4 ? 22 : 10 + Math.min(al.length, 12);
+      });
+      if (name && hasPhrase(q, name)) s += 14;
+      return s;
+    }
+
+    function findEntity(q) {
+      var hits = [];
+      (kb.entities || []).forEach(function (e) {
+        if (matchEntity(e, q, false)) hits.push(e);
+      });
+      (kb.people_named || []).forEach(function (e) {
+        if (matchEntity(e, q, true)) hits.push(e);
+      });
+      hits.sort(function (a, b) {
+        return scoreEntity(b, q) - scoreEntity(a, q);
       });
       return hits;
     }
@@ -232,20 +291,66 @@
       return html;
     }
 
+    function dumpEntity(e) {
+      var html = "<p><strong>" + esc(e.name || "Named entity") + "</strong>";
+      if (e.chip && String(e.chip).toLowerCase() !== String(e.name).toLowerCase()) {
+        html += " (" + esc(e.chip) + ")";
+      }
+      html += " — " + esc(e.role || "Named on this archive.") + "</p>";
+      var also = (e.aliases || []).filter(function (a) {
+        var al = String(a || "").trim();
+        return al && al.toLowerCase() !== String(e.name || "").toLowerCase();
+      });
+      if (also.length) {
+        html += "<p>Also named: " + esc(also.slice(0, 8).join(", ")) + ".</p>";
+      }
+      if (e.address) html += "<p>" + esc(e.address) + "</p>";
+      if (e.href) html += "<p>" + link(e.href, "Open the " + (e.chip || e.name) + " door", false) + ".</p>";
+      return html;
+    }
+
     function entityAnswer(hits, q) {
       var ent = kb.enterprise || {};
       var html = "";
-      if (/(carolcorp|ussery|who is carol|nmls\s*244917)/.test(q)) {
+      if (/(carolcorp|ussery|who is carol|nmls\s*244917|private mortgage group|\bpmg\b)/.test(q)) {
         html +=
-          "<p>CarolCorp is Carol L. Ussery's shop in Frisco (NMLS 244917). She originates the paper, then signs both sides of the PMG LLC → PMG Fund 1 assignments — officer of the company giving the deed of trust and the company taking it.</p>";
+          "<p>CarolCorp is Carol L. Ussery's shop in Frisco (NMLS 244917). Same enterprise as Private Mortgage Group (PMG LLC) and PMG Fund 1. She originates the paper, then signs both sides of the PMG LLC → PMG Fund 1 assignments — officer of the company giving the deed of trust and the company taking it.</p>";
         html +=
           "<p>Thirty-five Dallas–Fort Worth households on this wall sit on that recorded chain. Homeowners were told to pay August REI; the paper routes money to SN Servicing / Family Benefit Life Insurance Company.</p>";
         html += disclaimer("homeowner");
         return html;
       }
+      if (/\bbmg\b|black mann|black, mann/.test(q)) {
+        html +=
+          "<p>BMG is <strong>Black Mann &amp; Graham LLP</strong>. Closing counsel, substitute trustee, and fee recipient — a triple-role conflict. Office: 2905 Corporate Cir, Flower Mound TX. The national-pattern shelf on the BMG door lists 2,500+ families.</p>";
+        html += "<p>" + link("uwm/bmg/", "Open the BMG door", false) + ".</p>";
+        html += disclaimer("homeowner");
+        return html;
+      }
+      if (/\buwmc?\b|united wholesale|nyse:\s*uwmc|uwm holdings/.test(q)) {
+        html +=
+          "<p><strong>UWM</strong> is United Wholesale Mortgage. The public company is UWM Holdings Corp, NYSE: UWMC. Pontiac, Michigan. First-lien file on this wall.</p>";
+        html += "<p>" + link("uwm/", "Open the UWM door", false) + ".</p>";
+        html += disclaimer("homeowner");
+        return html;
+      }
+      if (/mccarthy|holthus/.test(q)) {
+        html +=
+          "<p><strong>McCarthy Holthus LLP</strong> is foreclosure counsel on the UWM chain — the foreclosure mill. In re Allen $75k sanctions sit on the packed shelf.</p>";
+        html += "<p>" + link("uwm/mccarthy-holthus/", "Open the McCarthy Holthus door", false) + ".</p>";
+        html += disclaimer("homeowner");
+        return html;
+      }
+      if (/\bsn servicing\b|\bsn\b/.test(q)) {
+        html +=
+          "<p><strong>SN Servicing</strong> is SN Servicing Corporation. It services CarolCorp paper. Homeowners were told to pay August REI; the recorded routing runs to SN Servicing / Family Benefit Life Insurance Company. 500 NW St, Garland TX.</p>";
+        html += "<p>" + link("carolcorp/sn-self-dealing/", "Open the SN self-dealing shelf", false) + ".</p>";
+        html += disclaimer("homeowner");
+        return html;
+      }
       if (hits.length) {
-        hits.slice(0, 2).forEach(function (e) {
-          html += "<p><strong>" + esc(e.name) + "</strong> — " + esc(e.role || "") + "</p>";
+        hits.slice(0, 3).forEach(function (e) {
+          html += dumpEntity(e);
         });
       } else {
         html =
@@ -579,6 +684,12 @@
       if (/(who is carol|carol ussery|carol l\.? ussery|carolcorp|who is pmg|enterprise|jennington|gold coast|sn servicing|fblic|hoinvest|amy sayre|shasteen|shastain|zaky|zuetel)/.test(q)) {
         return "entity";
       }
+      if (
+        findEntity(q).length &&
+        /(^who\b|\bwho is\b|\bwho are\b|\bwho['’]s\b|^what (is|are)\b|\bwhat is\b|\bwhat are\b|tell me about)/.test(q)
+      ) {
+        return "entity";
+      }
       if (/(what happened|my property|my (house|title|deed)|look up)/.test(q)) return "property";
       return "analyst";
     }
@@ -617,7 +728,7 @@
       else if (id === "property" || people.length) html = propertyAnswer(people, q);
       else {
         html =
-          "<p>Tell me your address, a name on the deed of trust, or what you want to know — who CarolCorp is, what a correction is, or what to do next. I will look it up on the recorded file and explain it in plain English.</p>";
+          "<p>Tell me your address, a name on the deed of trust, or what you want to know — who BMG, CarolCorp, UWM, McCarthy Holthus, or SN Servicing is, what a correction is, or what to do next. I will look it up on the recorded file and explain it in plain English.</p>";
         html += disclaimer("homeowner");
       }
       return { id: id, html: html, people: people };

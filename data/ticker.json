@@ -17,7 +17,7 @@
     "VOICE (Twilio not wired)"
   ],
   "war_status": "ACTIVE",
-  "incoming_traffic": false,
+  "incoming_traffic": true,
   "queue": [
     {
       "name": "Jose Luis Vallejo-Canar",
