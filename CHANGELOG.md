@@ -20,6 +20,19 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 ~01:15 CST
+
+### Plain-English evidence titles
+- Visitors no longer see file codes. `5C BMG Section 66pg` reads **Deeds of Trust Prepared by Black Mann & Graham (66 pages)**. Same treatment on every shelf (UWM, CarolCorp, Rocket, McCarthy Holthus, BMG sisters).
+- Display titles only. PDF filenames, hrefs, and court-exhibit names are unchanged. Mapper: `js/evidence-title.js` (`title()` + `shelfTitle()`), wired through `publicLabel` / `wallList` / dump pins / search-index. Cache-bust `20261130e`.
+- UWM shelf chips now speak English too (`Black Mann & Graham`, `CFPB Complaints Against UWM`, `Stolen Payments and Escrow Fraud`).
+- Do not run `load-wall.py`. Do not rename the PDFs.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome.
+
+---
+
 ## Session: 2026-11-30 ~00:30 CST
 
 ### Conversational chatbot KB

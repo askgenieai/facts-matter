@@ -18,8 +18,16 @@
     return root + href;
   }
 
-  function publicLabel(s) {
-    return String(s || "")
+  function publicLabel(s, extra) {
+    extra = extra || {};
+    extra.evidence = true;
+    var mapped = window.FactsMatterEvidenceTitle
+      ? window.FactsMatterEvidenceTitle.title(s, extra)
+      : String(s || "");
+    if (window.FactsMatterEvidenceTitle && window.FactsMatterEvidenceTitle.stripPii) {
+      return window.FactsMatterEvidenceTitle.stripPii(mapped);
+    }
+    return String(mapped || "")
       .replace(/\bBradley Patrick Sykes\b/gi, "")
       .replace(/\bSykes,\s*Bradley(?:\s+Patrick)?\b/gi, "")
       .replace(/\bSykes Bradley(?:\s+Patrick)?\b/gi, "")
@@ -66,7 +74,13 @@
 
   function matches(item, q) {
     if (!q) return true;
-    var hay = [item.label, item.number, item.county, item.legal, item.grantor, item.grantee, (item.callout || []).join(" ")]
+    var english = publicLabel(item.label || item.number || "", {
+      filename: item.filename,
+      href: item.href,
+      group: selectedGroup(),
+      number: item.number
+    });
+    var hay = [english, item.label, item.number, item.county, item.legal, item.grantor, item.grantee, (item.callout || []).join(" ")]
       .join(" ")
       .toLowerCase();
     return hay.indexOf(q) !== -1;
@@ -124,7 +138,12 @@
         '" width="210" height="272">' +
         '<span class="dump-pin" aria-hidden="true"></span>' +
         '<span class="dump-callout"><strong>' +
-        publicLabel(it.number || it.label || "").replace(/</g, "") +
+        publicLabel(it.label || it.number || "", {
+          filename: it.filename,
+          href: it.href,
+          group: g && g.id,
+          number: it.number
+        }).replace(/</g, "") +
         "</strong>" +
         call +
         "</span>";

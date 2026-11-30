@@ -1,9 +1,12 @@
 #!/usr/bin/env node
 import fs from "node:fs";
 import path from "node:path";
+import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const require = createRequire(import.meta.url);
+const evidenceTitles = require("../js/evidence-title.js");
 const readJson = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
 
 const site = readJson("content/site.json");
@@ -212,20 +215,21 @@ function esc(s) {
     .replace(/"/g, "&quot;");
 }
 
-function publicLabel(s) {
-  return String(s ?? "")
-    .replace(/\bBradley Patrick Sykes\b/gi, "")
-    .replace(/\bSykes,\s*Bradley(?:\s+Patrick)?\b/gi, "")
-    .replace(/\bSykes Bradley(?:\s+Patrick)?\b/gi, "")
-    .replace(/\bBradley Sykes\b/gi, "")
-    .replace(/Sykes[_-]?v[_-]?/gi, "")
-    .replace(/\bSykes v\.?\s*/gi, "")
-    .replace(/614201210428/g, "")
-    .replace(/1221797275/g, "")
-    .replace(/[_\s]+Loan[_\s]*$/i, "")
-    .replace(/\s{2,}/g, " ")
-    .replace(/^[-–—:_\s]+|[-–—:_\s]+$/g, "")
-    .trim();
+function publicLabel(s, extra) {
+  extra = extra || {};
+  let t = String(s ?? "");
+  if (extra.evidence) t = evidenceTitles.title(t, extra);
+  return evidenceTitles.stripPii(t);
+}
+
+function evidenceLabel(item, groupId) {
+  return publicLabel(item && item.label, {
+    evidence: true,
+    filename: item && item.filename,
+    href: item && item.href,
+    group: groupId || (item && item.group) || "",
+    number: item && item.number
+  });
 }
 
 function entityItemHay(it) {
@@ -290,7 +294,14 @@ function docsFor(prefix) {
       const m = d.filename && d.filename.match(/(20\d{2}-\d{4,6}|20\d{10,15})/);
       const hit = wallByKey[d.filename] || (m && wallByKey[m[1]]);
       const row = hit ? { ...d, label: hit.label } : d;
-      return { ...row, label: publicLabel(row.label) };
+      return {
+        ...row,
+        label: publicLabel(row.label, {
+          evidence: true,
+          filename: row.filename,
+          href: row.href
+        })
+      };
     });
 }
 
@@ -453,24 +464,27 @@ function docList(items, emptyText) {
   return `<ul class="docs">${items
     .map((d) => {
       const href = publicFileHref(d.root || "", d.href);
+      const shown = publicLabel(d.label, { evidence: true, filename: d.filename, href: d.href });
       return `<li>
-      <div><strong>${esc(publicLabel(d.label))}</strong><span class="meta">${esc(d.type || d.meta || "")}</span></div>
+      <div><strong>${esc(shown)}</strong><span class="meta">${esc(d.type || d.meta || "")}</span></div>
       ${d.href ? fileButton(href) : `<span class="status">${esc(d.status || "PDF forthcoming")}</span>`}
     </li>`;
     })
     .join("")}</ul>`;
 }
 
-function wallList(items, root) {
+function wallList(items, root, groupId) {
   if (!items.length) return `<p class="empty">No files in this shelf.</p>`;
   return `<ul class="docs wall-docs">${items
     .map((d) => {
-      const shown = publicLabel(d.label);
-      const hay = publicLabel(
-        [d.label, d.number, d.filename, d.grantor, d.grantee, d.legal, d.county, d.subdir]
-          .filter(Boolean)
-          .join(" ")
-      ).toLowerCase();
+      const shown = evidenceLabel(d, groupId);
+      const hay = evidenceTitles
+        .stripPii(
+          [shown, d.label, d.number, d.filename, d.grantor, d.grantee, d.legal, d.county, d.subdir]
+            .filter(Boolean)
+            .join(" ")
+        )
+        .toLowerCase();
       const href = publicFileHref(root, d.href);
       const kind = viewerKind(href);
       const btn = d.href
@@ -575,7 +589,7 @@ function wallHtml(root) {
       (g) => `<section class="wall-group" id="${esc(g.id)}" data-group="${esc(g.id)}">
       <h2>${esc(g.title)} <span class="count">${g.items.length}</span></h2>
       <p class="lede-inline">${esc(g.lede)}</p>
-      ${wallList(g.items, root)}
+      ${wallList(g.items, root, g.id)}
     </section>`
     )
     .join("");
@@ -657,7 +671,7 @@ function uwmWallHtml(root) {
       ${groups
         .map(
           (g) =>
-            `<button type="button" class="chip" data-wall="${esc(g.id)}">${esc(g.title)} <span class="n">${(g.items || []).length}</span></button>`
+            `<button type="button" class="chip" data-wall="${esc(g.id)}">${esc(evidenceTitles.shelfTitle(g.id, g.title))} <span class="n">${(g.items || []).length}</span></button>`
         )
         .join("")}
     </div>
@@ -669,7 +683,7 @@ function uwmWallHtml(root) {
   const body = groups
     .map(
       (g) => `<section class="wall-group" id="${esc(g.id)}" data-group="${esc(g.id)}">
-      <h2>${esc(g.title)} <span class="count">${(g.items || []).length}</span></h2>
+      <h2>${esc(evidenceTitles.shelfTitle(g.id, g.title))} <span class="count">${(g.items || []).length}</span></h2>
       <p class="lede-inline">${esc(g.lede || "")}</p>
       ${uwmShelfBody(g, root)}
     </section>`
@@ -687,14 +701,14 @@ function uwmShelfBody(group, root) {
     buckets.get(k).push(it);
   }
   const keys = [...buckets.keys()].sort((a, b) => a.localeCompare(b));
-  if (keys.length <= 1) return wallList(items, root);
+  if (keys.length <= 1) return wallList(items, root, group.id);
   return keys
     .map((k) => {
       const arr = buckets.get(k);
       const title = k || "Root";
       return `<div class="folder-group">
       <h3>${esc(title)} <span class="count">${arr.length}</span></h3>
-      ${wallList(arr, root)}
+      ${wallList(arr, root, group.id)}
     </div>`;
     })
     .join("");
@@ -703,7 +717,7 @@ function uwmShelfBody(group, root) {
 function uwmJump(groups) {
   if (!groups.length) return "";
   return `<p class="section-jump">${groups
-    .map((g) => `<a href="${esc(g.id)}/">${esc(g.title)}</a>`)
+    .map((g) => `<a href="${esc(g.id)}/">${esc(evidenceTitles.shelfTitle(g.id, g.title))}</a>`)
     .join(" · ")}</p>`;
 }
 
@@ -1424,8 +1438,8 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/site.js"></script>${body.includes("data-headlines") ? `\n  <script src="${esc(root)}js/headlines.js"></script>` : ""}
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
-  <script src="${esc(root)}js/assistant-engine.js?v=20261130d"></script>
-  <script src="${esc(root)}js/assistant.js?v=20261130d"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/dump.js?v=20261130d"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant-engine.js?v=20261130e"></script>
+  <script src="${esc(root)}js/assistant.js?v=20261130e"></script>${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -1471,7 +1485,7 @@ const UWM_LEGACY_DOORS = [
 
 const UWM_EVIDENCE_DOORS = (uwmWall.groups || []).map((g) => ({
   href: g.id + "/",
-  title: g.title,
+  title: evidenceTitles.shelfTitle(g.id, g.title),
   summary: g.lede || ""
 }));
 
@@ -2766,7 +2780,7 @@ function writeAssistantKb() {
     docs: (p.docs || []).map((d) => ({
       number: d.number,
       kind: d.kind,
-      label: publicLabel(d.label),
+      label: publicLabel(d.label, { evidence: true, filename: d.filename, href: d.href, number: d.number }),
       href: d.href
     }))
   }));
@@ -2793,7 +2807,7 @@ function writeAssistantKb() {
       href: `carolcorp/${g.id === "self-dealing" ? "assignments" : g.id}/`,
       items: (g.items || []).map((i) => ({
         number: i.number || "",
-        label: publicLabel(i.label),
+        label: publicLabel(i.label, { evidence: true, filename: i.filename, href: i.href, group: g.id, number: i.number }),
         href: i.href,
         county: i.county || ""
       }))
@@ -4112,7 +4126,7 @@ function patternPage(slug, spec, folder) {
         .map((it) => {
           const href = hrefForNumber(it.number);
           const file = href
-            ? fileTextLink(publicFileHref("../../", href), it.label)
+            ? fileTextLink(publicFileHref("../../", href), publicLabel(it.label, { evidence: true, number: it.number }))
             : `<span class="status">PDF forthcoming</span>`;
           return `<tr><td>${esc(it.number)}</td><td>${file}</td></tr>`;
         })
@@ -4202,6 +4216,7 @@ for (const g of uwmWall.groups || []) {
   const n = (g.items || []).length;
   const introId = g.id === "mccarthy-holthus" ? "mccarthy" : g.id === "bmg" ? "bmg" : "";
   const top = introId ? theaterHtml(introId, introId, "../../") : "";
+  const shelfName = evidenceTitles.shelfTitle(g.id, g.title);
   const shelf = `<div class="wall-bar">
       <form class="wall-search" role="search" onsubmit="return false">
         <input type="search" id="wall-q" placeholder="Filter this shelf" aria-label="Filter this shelf">
@@ -4225,16 +4240,16 @@ for (const g of uwmWall.groups || []) {
     ${connectedEntitiesHtml(introId, "../../")}
     ${targetAgentsHtml("../../")}`
     })}`
-    : `${pageHeader("UWM", g.title, g.lede || "")}${top ? `\n    ${top}` : ""}
+    : `${pageHeader("UWM", shelfName, g.lede || "")}${top ? `\n    ${top}` : ""}
     ${shelf}`;
   add(
     `uwm/${g.id}/index.html`,
     "../../",
-    g.title,
+    shelfName,
     introId || "uwm",
-    [{ href: "uwm/", label: "UWM" }, { label: g.title }],
+    [{ href: "uwm/", label: "UWM" }, { label: shelfName }],
     body,
-    g.title
+    shelfName
   );
 }
 
@@ -4755,6 +4770,28 @@ function pushIdx(title, href, blurb, extra) {
 pushIdx("CarolCorp Enterprise", "./carolcorp/", "Evidence wall: self-deals, ICM, FBLIC, HOInvest400, Form D.", "ussery pmg fund duffy icm fblic hoinvest400");
 for (const g of wall.groups || []) {
   pushIdx(g.title, "./carolcorp/#" + g.id, g.lede, (g.items || []).map((i) => i.number).filter(Boolean).join(" "));
+  for (const it of g.items || []) {
+    if (!it.href && !it.label) continue;
+    pushIdx(
+      evidenceLabel(it, g.id),
+      publicFileHref("./", it.href),
+      g.title,
+      [it.label, it.number, it.filename].filter(Boolean).join(" ")
+    );
+  }
+}
+for (const g of uwmWall.groups || []) {
+  const shelfName = evidenceTitles.shelfTitle(g.id, g.title);
+  pushIdx(shelfName, "./uwm/#" + g.id, g.lede || "", g.id);
+  for (const it of g.items || []) {
+    if (!it.href && !it.label) continue;
+    pushIdx(
+      evidenceLabel(it, g.id),
+      publicFileHref("./", it.href),
+      shelfName,
+      [it.label, it.filename, it.number].filter(Boolean).join(" ")
+    );
+  }
 }
 for (const d of CAROL_DOORS) {
   const extra =
@@ -4826,7 +4863,12 @@ for (const c of cases.cases) {
 }
 for (const d of documents.docs || []) {
   const href = publicFileHref("./", d.href);
-  pushIdx(d.label, href, d.section + " / " + d.type, d.filename);
+  pushIdx(
+    publicLabel(d.label, { evidence: true, filename: d.filename, href: d.href }),
+    href,
+    d.section + " / " + d.type,
+    d.filename
+  );
 }
 
 fs.writeFileSync(path.join(ROOT, "search-index.json"), JSON.stringify(searchIndex, null, 2));
