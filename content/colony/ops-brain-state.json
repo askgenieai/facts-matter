@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:57:04Z",
+  "updated": "2026-11-30T03:15:52Z",
   "gemini_model": "",
   "household": {
     "queued": [],
@@ -343,12 +343,12 @@
     }
   ],
   "last": {
-    "scrape": "2026-11-30T02:48:29Z",
-    "entity": "2026-11-30T02:48:44Z",
-    "household": "2026-11-30T02:48:44Z"
+    "scrape": "2026-11-30T03:15:39Z",
+    "entity": "2026-11-30T03:15:52Z",
+    "household": "2026-11-30T03:15:52Z"
   },
   "scrape": {
-    "at": "2026-11-30T02:48:29Z",
+    "at": "2026-11-30T03:15:39Z",
     "hits": 0,
     "ran": [
       "courtlistener",
@@ -359,9 +359,9 @@
     ],
     "notes": {
       "courtlistener": "skipped \u2014 CourtListener v4 needs COURTLISTENER_TOKEN; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
-      "county_clerks": "Dallas: index loaded, no target names on landing page; Collin: index loaded, no target names on landing page; Denton: index loaded, no target names on landing page; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page; engine Crawl4AI",
+      "county_clerks": "Dallas: index loaded, no target names on landing page; Collin: Blocked by anti-bot protection: Cloudflare JS challenge; Denton: index loaded, no target names on landing page; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page; engine Crawl4AI",
       "pmg_site": "engine urllib; ONLINE www; apex TLS infra (not a takedown); wayback 20261129153000; no content change",
-      "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=5; pinged",
+      "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=5; ntfy skipped \u2014 no COLONY_NTFY_TOPIC",
       "pacer": "skipped \u2014 PACER is a paid login system; CourtListener is the public docket path",
       "tinyfish": "backup idle \u2014 set TINYFISH_API_KEY (free at agent.tinyfish.ai)"
     },
