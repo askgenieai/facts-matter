@@ -3,7 +3,7 @@
   "status": "ACTIVE",
   "cadence_hours": 7,
   "pace_label": "One notice every 6\u20138 hours",
-  "next_send": "2026-11-29T22:38:26Z",
+  "next_send": "2026-11-30T15:32:01Z",
   "week": 1,
   "smtp_ready": false,
   "tiers": [
@@ -53,5 +53,6 @@
       "org": "Household #5 of 35 \u2014 recorded PMG \u2192 Fund 1 assignment",
       "tier": "homeowners"
     }
-  ]
+  ],
+  "sendgrid_ready": true
 }
