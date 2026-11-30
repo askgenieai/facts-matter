@@ -10,6 +10,7 @@ What is on the record:
 - A public wall and a Find Your Property search
 
 Start here: {{folder}}
+Judge Scott W. Everett receipts: https://factsmatterproject.org/everett/
 
 Press desk: {{unsub}}
 Canonical: {{site}}

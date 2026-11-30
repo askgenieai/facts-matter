@@ -20,6 +20,33 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 12:43 PM CST — homeowner evidence-update follow-up SENT
+
+### 31 CONTACTED households
+- Exact operator copy from **(972) 218-0138**: site updated, search by name or address at factsmatterproject.org, new evidence daily.
+- **31/31 Quo accepted**, 0 failed, 0 skipped. Same 31 CONTACTED households as the 12:37 PM official-site text. 4 NOT REACHED not texted.
+- Ticker **OUTREACH SENT 577** (515 + 31 official-site + 31 evidence-update). Households still **31 / 35 CONTACTED**. Household email 296 still gated.
+- Spend $0.31. Remaining **$35.63** of $100.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Fake SENT/ENGAGED. Invent personal emails. Count this follow-up as email. Resend the Monday CarolCorp five inboxes.
+
+---
+
+## Session: 2026-11-30 — Everett door LIVE
+
+### `/everett/` — packed receipts, no rewrite
+- Copy-not-move of public-safe PDFs, transcripts, emails, JEFS, and Plaud MP3s into `files/everett/` (80 files, ~215 MB). Typeset 33-page vacate ships; 8 MB scan skipped. SAME_JUDGE one-pager ships as the hook. Clips + full recordings Nov 6, 9, 10, 12, 17 playable. Nov 20 Plaud is not on disk.
+- Same target-page stack as CarolCorp: LIVE DISPATCH → identity → KILL SHOTS → evidence sections 1–10 → WE'RE WATCHING below. Homepage sixth door. Nav company row includes **Judge Scott W. Everett**. `pride-over-people` and `how-to-check-your-judge` redirect here.
+- Colony: entities Everett / Haynes and Boone / Jernigan / Bergreen / Powers (52 cards). Watch sources JEFS, PACER 26-34868, State Bar TX #00796522, haynesboone.com. Hunt CourtListener + `pacer_34868` every 6h. Media tip points at `https://factsmatterproject.org/everett/`. Dkt 214 / 215 / 219 labeled as related NDTX 3:26-cv-03913-S (Scholer / McKay).
+- Missing on disk: Nov 20 Plaud; standalone SF-95; courthouse stack photos; official PACER PDF of TSG Dkt 372; Stanford Adv. 25-4034; Jones recusal precedent; inbound Bergreen Nov 20 “all documents forwarded” file (Nov 9 packed email already recites papers forwarded to Judge Everett).
+- Cache `command.css` `20261130r`. Rebuild `npm run build` only.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Invent personal emails. Invent CFPB 803+. Put vendor names back on the ticker, ops floor, or chatbot. Restore the 11rem nav clip. Dump DallasCounty_Foreclosure_April_* other-homeowner names. Mix Rocket second-lien into CarolCorp or dump UWM first-lien ghost-stamp onto Rocket. Rename `opencode/big-pickle`. Put skip-traced personal emails or Amy's Rockwall home on Pages. Resend `lk@lk-law.com`. Mark OCC delivered. Resend the Monday CarolCorp five inboxes. Attribute Dkt 214 / 219 to Judge Everett. Invent Stanford Adv. 25-4034.
+
+---
+
 ## Session: 2026-11-30 12:37 PM CST — homeowner official-site follow-up SENT
 
 ### 31 CONTACTED households

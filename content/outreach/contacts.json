@@ -352,7 +352,8 @@
       "id": "dmn-tips",
       "agents": [
         "carolcorp",
-        "bmg"
+        "bmg",
+        "everett"
       ],
       "org": "The Dallas Morning News — Tips",
       "role": "Newsroom tips",

@@ -4193,3 +4193,104 @@ a.btn.fm-ecarousel-open:hover {
   .fm-ecarousel-slide { transition: none; }
   .fm-ecarousel-bar.is-run { animation: none; width: 0; }
 }
+
+/* Everett door — hook, timeline, audio, JEFS */
+.fm-hook { margin: 0 0 2rem; }
+.fm-hook-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 0.8rem 0 1rem;
+}
+.fm-hook-col {
+  padding: 1rem 1.1rem 1.15rem;
+  background: #0a0e0b;
+  border: 1px solid var(--hold);
+}
+.fm-hook-col h3 {
+  margin: 0 0 0.7rem;
+  font-family: var(--mono);
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  color: #fff;
+}
+.fm-hook-col.is-hb { border-color: var(--hold); }
+.fm-hook-col.is-sykes { border-color: var(--alert); box-shadow: 0 0 18px rgba(230, 80, 80, 0.12); }
+.fm-hook-col ul { margin: 0; padding: 0 0 0 1.1rem; }
+.fm-hook-col li { margin: 0 0 0.55rem; color: #d8e0d8; line-height: 1.45; }
+.fm-hook-col blockquote {
+  margin: 0 0 0.75rem;
+  padding: 0.55rem 0.75rem;
+  border-left: 3px solid var(--hold);
+  color: #fff;
+  background: #070907;
+}
+.fm-hook-col.is-sykes blockquote { border-left-color: var(--alert); }
+.fm-hook-open { margin: 0.4rem 0 0; }
+.fm-career { margin: 0.6rem 0 1rem; padding: 0 0 0 1.15rem; }
+.fm-career li { margin: 0 0 0.45rem; color: #d8e0d8; }
+.fm-timeline {
+  list-style: none;
+  margin: 0.6rem 0 1.4rem;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+.fm-timeline > li {
+  display: grid;
+  grid-template-columns: 6.2rem minmax(0, 1fr);
+  gap: 0.85rem;
+  padding: 0.85rem 0.95rem;
+  background: #0a0e0b;
+  border: 1px solid var(--hold);
+}
+.fm-timeline time {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--alert);
+}
+.fm-timeline h3 { margin: 0 0 0.3rem; color: #fff; font-size: 1.02rem; }
+.fm-timeline p { margin: 0 0 0.55rem; color: #c8d0c8; }
+.fm-audio {
+  margin: 0 0 1.1rem;
+  padding: 0.9rem 1rem;
+  background: #0a0e0b;
+  border: 1px solid var(--hold);
+}
+.fm-audio figcaption {
+  margin: 0 0 0.4rem;
+  font-family: var(--mono);
+  font-size: 0.86rem;
+  color: #fff;
+}
+.fm-audio blockquote {
+  margin: 0 0 0.65rem;
+  padding: 0.45rem 0.7rem;
+  border-left: 3px solid var(--alert);
+  color: #e8ece8;
+}
+.fm-audio audio { width: 100%; margin: 0.2rem 0 0.5rem; }
+.fm-audio-dl { margin: 0; }
+.fm-jefs { width: 100%; border-collapse: collapse; }
+.fm-jefs th, .fm-jefs td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.55rem 0.65rem;
+  border-bottom: 1px solid var(--hold);
+  color: #d8e0d8;
+  font-size: 0.88rem;
+}
+.fm-jefs th { color: #fff; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.fm-missing {
+  margin: 1rem 0 0;
+  padding: 0.7rem 0.85rem;
+  border: 1px dashed var(--hold);
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+@media (max-width: 720px) {
+  .fm-hook-grid { grid-template-columns: 1fr; }
+  .fm-timeline > li { grid-template-columns: 1fr; }
+}

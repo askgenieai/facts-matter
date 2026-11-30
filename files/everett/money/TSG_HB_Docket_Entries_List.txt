@@ -1,0 +1,144 @@
+TSG2CIT, LP fka Tubular Synergy Group, LP
+U.S. Bankruptcy Court, Northern District of Texas (Mega Docket DAL)
+Case No. 24-80056-swe7 (originally 24-80056-swe11)
+Judge Scott W. Everett
+PACER case id 517984
+CourtListener docket: https://www.courtlistener.com/docket/68928163/tsg2cit-lp/
+Source: CourtListener RECAP docket text (last updated Sept. 21, 2026). Official PDFs of Dkt 306, 372, and 314 are not in RECAP. PACER session was not live; PDFs were not downloaded.
+
+================================================================
+H&B FEE APPLICATION AND APPROVAL
+================================================================
+Dkt 306  Filed 11/20/2024  7:07 p.m. CST  Filer: Haynes and Boone, LLP (Staab, David)
+  Application for compensation — Expedited First and Final Application of Haynes and Boone, LLP,
+  Counsel for the Official Committee of Unsecured Creditors, for Allowance and Payment of
+  Compensation and Reimbursement of Expenses for the Period July 30, 2024, Through and Including
+  December 6, 2024.
+  Period: 7/30/2024 to 12/6/2024
+  REQUESTED FEES:      $487,099.03
+  REQUESTED EXPENSES:  $1,138.69
+  REQUESTED TOTAL:     $488,237.72
+
+Dkt 347  Filed 12/11/2024  7:21 p.m. CST  Filer: Haynes and Boone, LLP (Staab, David)
+  Supplement to Expedited First and Final Application of Haynes and Boone, LLP (related to Dkt 306).
+  Docket text does not state a supplemental dollar amount.
+
+Dkt 364  Filed 12/17/2024  Filer: Official Committee of Unsecured Creditors (Staab, David)
+  Notice of Filing of Revised Proposed Order Granting First and Final Application of Haynes and Boone, LLP
+  (related to Dkt 306).
+
+Dkt 371  Entered 12/18/2024  Clerk: Dugan, Sue
+  DUPLICATE ENTRY OF DOCUMENT 372.
+  Order granting first and final application for compensation (related document 306) granting for
+  Haynes and Boone, LLP, fees awarded: $483,894.52, expenses awarded: $1,138.69.
+  Marked duplicate / text modified 12/18/2024 and 12/19/2024.
+
+Dkt 372  Entered 12/18/2024  8:16 p.m. CST  Clerk: Dugan, Sue
+  Order granting first and final application for compensation (related document 306) granting for
+  Haynes and Boone, LLP.
+  APPROVED FEES:      $676,066.86
+  APPROVED EXPENSES:  $6,844.51
+  APPROVED TOTAL:     $682,911.37
+  Entered on 12/18/2024. Text modified on 12/18/2024 (Dugan, Sue).
+  Hearing minute Dkt 377: application GRANTED AS MODIFIED ON THE RECORD (12/18/2024 hearing).
+  Signature date on the face of the order PDF was not retrieved (PDF not in RECAP).
+
+================================================================
+CONVERSION (Dkt 314 AND ORDERS)
+================================================================
+Dkt 314  Filed 11/21/2024  5:45 p.m. CST  Filer: Debtor (O'Neil, Holland)
+  Debtors Emergency Motion for Entry of an Order (I) Converting the Chapter 11 Cases to Chapter 7,
+  (II) Authorizing Conditions Precedent to Conversion, and (III) Granting Related Relief. Fee $15.
+  Attachment: Exhibit A — Proposed Order.
+
+Dkt 377  Hearing held 12/18/2024 (entered 12/19/2024)
+  Dkt 314 MOTION GRANTED, AS MODIFIED ON THE RECORD.
+
+Dkt 383  Entered 12/23/2024  Clerk: Dugan, Sue
+  Order authorizing conditions precedent to conversion and granting related relief (related document 314).
+  Directs conversion from chapter 11 to chapter 7. Clerk to amend names: 24-80056 Tubular Synergy Group, LP
+  to TSG2CIT, LP; 24-80057 OCTG Connections, LLC to OCTG2CIT, LLC.
+
+Dkt 391  Entered 1/23/2025  Clerk: Dugan, Sue
+  Order granting motion to convert case from chapter 11 to 7, effective January 13, 2025
+  (related document 314).
+
+Case header: Date converted 01/13/2025. Chapter 7 trustee Scott M. Seidel. Claims deadline 06/02/2025.
+
+================================================================
+EVERY DOCKET ENTRY MENTIONING HAYNES / HAYNES AND BOONE
+CourtListener search (Haynes) AND docket_id:68928163 = 29 entries
+================================================================
+Count of Haynes hits: 29
+Of those, filings by Haynes and Boone, LLP (Staab, David): 10
+  165, 167, 195, 196, 306, 307, 309, 347, 350, 364
+
+--- H&B as filer ---
+165  08/29/2024  Application to employ Haynes and Boone, LLP as Attorney for the Official Committee
+                 of Unsecured Creditors Effective as of July 30, 2024. (Staab, David)
+167  08/29/2024  Notice of hearing on Dkt 165 and 166 (B. Riley). Hearing 9/18/2024 9:30 AM. (Staab)
+195  09/16/2024  First Supplemental Declaration of Ian T. Peck in Support of the Application to employ
+                 Haynes and Boone, LLP. (Staab, David)
+196  09/16/2024  Witness and Exhibit List for September 18, 2024 Hearing (re Dkt 165, 166). (Staab)
+306  11/20/2024  Expedited First and Final Application for compensation. Fees $487,099.03,
+                 Expenses $1,138.69. Period 7/30/2024–12/6/2024. (Staab, David)
+307  11/20/2024  Motion for expedited hearing (related documents 306). (Staab, David)
+309  11/21/2024  Expedited Notice of hearing on Dkt 306. Hearing 12/5/2024 1:30 PM. (Staab)
+347  12/11/2024  Supplement to Expedited First and Final Application (related to Dkt 306). (Staab)
+350  12/16/2024  Witness and Exhibit List for December 18, 2024 Hearing (re Dkt 306 and 327). (Staab)
+364  12/17/2024  Notice of Filing of Revised Proposed Order Granting First and Final Application of
+                 Haynes and Boone, LLP. (Staab)
+
+--- Court orders / minutes on H&B ---
+MIN  11/21/2024  NOTICE OF APPROVAL OF MOTION FOR EXPEDITED HEARING. Motion GRANTED.
+                 DE #306 SET FOR HEARING ON 12/5/2024 AT 1:30 PM. (Ferrufino, Sara)
+207  09/18/2024  Hearing held. Dkt 165 Application to employ Haynes and Boone, LLP APPLICATION GRANTED.
+                 Dkt 166 B. Riley APPLICATION GRANTED. (entered 09/19/2024)
+215  09/24/2024  Order granting application to employ Haynes and Boone, LLP for Official Committee of
+                 Unsecured Creditors as Attorney (related document 165). (Dugan, Sue)
+220  09/25/2024  Transcript of 9/18/2024 hearing RE: 170 sale motion; application to employ Haynes & Boone.
+283  09/18/2024  Court admitted exhibits (entered 11/01/2024) including Committee exhibits on Dkt 165.
+371  12/18/2024  DUPLICATE of 372. Fees awarded $483,894.52, expenses $1,138.69. Later marked duplicate.
+372  12/18/2024  Order granting first and final application (related 306). Fees $676,066.86,
+                 expenses $6,844.51. Entered 12/18/2024.
+377  12/18/2024  Hearing held (entered 12/19/2024). Dkt 306 APPLICATION GRANTED AS MODIFIED ON RECORD.
+380  12/18/2024  Court admitted exhibits (entered 12/20/2024) including Committee exhibits on Dkt 306.
+
+--- Referenced in debtor / claims-agent papers ---
+202  09/17/2024  Debtor agenda for 9/18/2024 hearing listing Dkt 165 Haynes and Boone employment.
+205  09/18/2024  Stretto COS of agenda (related 202 / 165).
+322  11/26/2024  Debtor notice of continuance/hearing listing Dkt 306 and Dkt 314. Hearing 12/18/2024.
+337  12/02/2024  Stretto COS of notices listing Dkt 306.
+344  12/05/2024  Debtor amended notice of hearing listing Dkt 306 and Dkt 314. Hearing 12/18/2024.
+346  12/06/2024  Stretto COS of amended notice listing Dkt 306.
+359  12/17/2024  Debtor agenda for 12/18/2024 hearing listing Dkt 306.
+362  12/17/2024  Stretto COS of 12/18/2024 agenda listing Dkt 306.
+367  Agenda for Complex Chapter 11 (Haynes hit; related 12/18/2024 hearing papers).
+378  12/20/2024  Stretto COS of orders including Order Granting Expedited First and Final Application of
+                 Haynes and Boone, LLP (Dkt 371/372).
+
+================================================================
+CLAIMS / MORTGAGE-RELATED ENTITIES
+================================================================
+Claims register: not retrieved. PACER Claims Register and Stretto claims portal were not accessible
+without a live PACER login. CourtListener parties page lists only Debtor, Trustee, and U.S. Trustee.
+
+Docket-text search for Goldman, Goldman Sachs, UWM, United Wholesale, Cenlar, Shellpoint,
+Wilmington, GSMBS, mortgage-backed, securitization: no named Goldman Sachs entity, no UWM entity,
+no Cenlar entity, and no mortgage-backed securities trust as a creditor or party.
+
+Secured lender appearing on the docket: CIT Northbridge Credit LLC (conversion motion Dkt 142,
+cash collateral, stay relief). Other appearing creditors include tax appraisal districts
+(Taylor, Grimes, Midland, Brazos, Fort Bend, Highland Park ISD, Midland County), Optima Steel
+International, LLC, and William Webster.
+
+================================================================
+SOURCE NOTE
+================================================================
+Figures above are from PACER docket text republished on CourtListener. They are the clerk's
+entered amounts, not a substitute for the signed PDF of Dkt 372. To pull the PDFs named
+TSG_Dkt306_HB_Fee_Application.pdf, TSG_Order_Approving_HB_Fees.pdf, and TSG_Dkt314_Convert_Ch7.pdf
+requires a live PACER login at ecf.txnb.uscourts.gov (caseid 517984):
+  Dkt 306  https://ecf.txnb.uscourts.gov/doc1/176049765223?caseid=517984
+  Dkt 372  https://ecf.txnb.uscourts.gov/doc1/176049881567?caseid=517984
+  Dkt 314  https://ecf.txnb.uscourts.gov/doc1/176049772419?caseid=517984

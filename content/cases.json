@@ -20,7 +20,7 @@
       "judge": "Judge Gena Slaughter",
       "filed": "October 19, 2026",
       "status": "Open. All three defendants have answered. Contested.",
-      "next": "Non-jury trial February 15, 2027, 9:30 a.m. Verified response to BMG’s Tex. Prop. Code § 51.007(b) denial due December 16, 2026.",
+      "next": "Non-jury trial February 15, 2027, 9:30 a.m. Verified response to BMG\u2019s Tex. Prop. Code \u00a7 51.007(b) denial due December 16, 2026.",
       "folder": "dc-26-22025",
       "summary": "Dallas County contract action. Citations served October 2026. Petition PDF loads next."
     },
@@ -49,8 +49,20 @@
       "summary": "Quiet-title / void-lien adversary on the CarolCorp instrument at 10018 Church Road. Filed complaint is 27 pages. PDF loads next."
     },
     {
+      "id": "chapter-13-34868",
+      "title": "Chapter 13 \u2014 26-34868-swe13",
+      "number": "26-34868-swe13",
+      "court": "U.S. Bankruptcy Court, Northern District of Texas, Dallas",
+      "judge": "Judge Scott W. Everett",
+      "filed": "October 22, 2026",
+      "status": "Dismissed November 19, 2026 on form BTXN 060. Recusal motion and \u00a7 1307(b) notice packed. See /everett/.",
+      "next": "Open /everett/",
+      "folder": "everett",
+      "summary": "Chapter 13 assigned to Judge Scott W. Everett. Packed receipts: November 2 EDS confirmation, November 6\u201317 courthouse audio, November 9 Bergreen email, November 19 form dismissal, recusal, Fifth Circuit complaint, JEFS disclosures."
+    },
+    {
       "id": "chapter-13",
-      "title": "Chapter 13 — 26-35398-mvl13",
+      "title": "Chapter 13 \u2014 26-35398-mvl13",
       "number": "26-35398-mvl13",
       "court": "U.S. Bankruptcy Court, Northern District of Texas, Dallas",
       "judge": "Judge Michelle V. Larson",
@@ -62,12 +74,12 @@
     },
     {
       "id": "rocket",
-      "title": "Rocket Mortgage — second-lien file",
+      "title": "Rocket Mortgage \u2014 second-lien file",
       "number": "To be posted when the clerk assigns a number",
       "court": "To be posted",
       "judge": "To be posted",
       "filed": "Submitted",
-      "status": "Placeholder — docket details load with the complaint PDF.",
+      "status": "Placeholder \u2014 docket details load with the complaint PDF.",
       "next": "To be posted",
       "folder": "rocket",
       "summary": "Second-lien file. Closing-document, constitutional, and securitization-without-notice evidence belongs in the Rocket door. Do not mix this file with the CarolCorp instrument."

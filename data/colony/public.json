@@ -28,7 +28,7 @@
   },
   "recruiter": {
     "sent": 31,
-    "followups": 31,
+    "followups": 62,
     "suppressed": 0,
     "cold": 0,
     "smtp_ready": false,
@@ -40,7 +40,7 @@
     },
     "household_queued": 35,
     "household_sent": 31,
-    "sms_sent": 546,
+    "sms_sent": 577,
     "sms_failed": 1,
     "status": "ARMED and SENDING",
     "channels_active": [
@@ -525,7 +525,7 @@
     "direct_email": 28,
     "unique_phones": 516,
     "unique_emails": 296,
-    "sms_sent": 546,
+    "sms_sent": 577,
     "sms_failed": 1
   },
   "war_room": {

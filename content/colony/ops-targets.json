@@ -4,15 +4,40 @@
   "canonical": "https://factsmatterproject.org/",
   "household_daily_cap": 100,
   "household_warmup": [
-    {"from_day": 1, "cap": 10},
-    {"from_day": 2, "cap": 20},
-    {"from_day": 4, "cap": 40},
-    {"from_day": 6, "cap": 80},
-    {"from_day": 8, "cap": 100}
+    {
+      "from_day": 1,
+      "cap": 10
+    },
+    {
+      "from_day": 2,
+      "cap": 20
+    },
+    {
+      "from_day": 4,
+      "cap": 40
+    },
+    {
+      "from_day": 6,
+      "cap": 80
+    },
+    {
+      "from_day": 8,
+      "cap": 100
+    }
   ],
   "household_followup_hours": 48,
-  "entity_days": [1, 7, 14],
-  "scrape_sources": ["pmg_site", "pmg_domain", "courtlistener", "pacer", "county_clerks"],
+  "entity_days": [
+    1,
+    7,
+    14
+  ],
+  "scrape_sources": [
+    "pmg_site",
+    "pmg_domain",
+    "courtlistener",
+    "pacer",
+    "county_clerks"
+  ],
   "entities": [
     {
       "id": "carolcorp",
@@ -22,17 +47,20 @@
         "https://www.privatemortgagegroup.com/",
         "https://www.privatemortgagegroup.com/contact"
       ],
-      "email_domains": ["privatemortgagegroup.com", "carolcorp.com"],
+      "email_domains": [
+        "privatemortgagegroup.com",
+        "carolcorp.com"
+      ],
       "regulators": [
         {
           "id": "tx-ag",
-          "org": "Texas Attorney General — Communications",
+          "org": "Texas Attorney General \u2014 Communications",
           "email": "communications@oag.texas.gov",
           "source_url": "https://www.texasattorneygeneral.gov/newsroom"
         },
         {
           "id": "dallas-da",
-          "org": "Dallas County District Attorney — Press",
+          "org": "Dallas County District Attorney \u2014 Press",
           "email": "dallasdapress@dallascounty.org",
           "source_url": "https://www.dallascounty.org/government/district-attorney/contact-us.php"
         },
@@ -52,17 +80,20 @@
         "https://www.uwm.com/contact",
         "https://www.uwm.com/"
       ],
-      "email_domains": ["uwm.com", "uwm.com"],
+      "email_domains": [
+        "uwm.com",
+        "uwm.com"
+      ],
       "regulators": [
         {
           "id": "cfpb",
-          "org": "Consumer Financial Protection Bureau — Press",
+          "org": "Consumer Financial Protection Bureau \u2014 Press",
           "email": "press@cfpb.gov",
           "source_url": "https://www.consumerfinance.gov/about-us/contact-us/"
         },
         {
           "id": "occ",
-          "org": "Office of the Comptroller of the Currency — Media Relations",
+          "org": "Office of the Comptroller of the Currency \u2014 Media Relations",
           "email": "PublicAffairs3@occ.treas.gov",
           "source_url": "https://occ.gov/about/policies/social-media-community-guidelines.html"
         },
@@ -74,13 +105,13 @@
         },
         {
           "id": "tx-ag",
-          "org": "Texas Attorney General — Communications",
+          "org": "Texas Attorney General \u2014 Communications",
           "email": "communications@oag.texas.gov",
           "source_url": "https://www.texasattorneygeneral.gov/newsroom"
         },
         {
           "id": "sec",
-          "org": "U.S. Securities and Exchange Commission — Fort Worth",
+          "org": "U.S. Securities and Exchange Commission \u2014 Fort Worth",
           "email": "dfw@sec.gov",
           "source_url": "https://www.sec.gov/about/regional-offices/fort-worth-regional-office"
         }
@@ -94,17 +125,19 @@
         "https://www.bmgattorneys.com/contact",
         "https://www.bmgattorneys.com/"
       ],
-      "email_domains": ["bmgattorneys.com"],
+      "email_domains": [
+        "bmgattorneys.com"
+      ],
       "regulators": [
         {
           "id": "tx-bar",
-          "org": "State Bar of Texas — Chief Disciplinary Counsel Public Affairs",
+          "org": "State Bar of Texas \u2014 Chief Disciplinary Counsel Public Affairs",
           "email": "CDCPublicAffairs@Texasbar.com",
           "source_url": "https://www.texasbar.com/media"
         },
         {
           "id": "dallas-da",
-          "org": "Dallas County District Attorney — Press",
+          "org": "Dallas County District Attorney \u2014 Press",
           "email": "dallasdapress@dallascounty.org",
           "source_url": "https://www.dallascounty.org/government/district-attorney/contact-us.php"
         }
@@ -118,11 +151,13 @@
         "https://www.mccarthyholthus.com/contact",
         "https://www.mccarthyholthus.com/"
       ],
-      "email_domains": ["mccarthyholthus.com"],
+      "email_domains": [
+        "mccarthyholthus.com"
+      ],
       "regulators": [
         {
           "id": "tx-bar",
-          "org": "State Bar of Texas — Chief Disciplinary Counsel Public Affairs",
+          "org": "State Bar of Texas \u2014 Chief Disciplinary Counsel Public Affairs",
           "email": "CDCPublicAffairs@Texasbar.com",
           "source_url": "https://www.texasbar.com/media"
         }
@@ -136,11 +171,14 @@
         "https://www.rocketmortgage.com/contact",
         "https://www.rocketmortgage.com/"
       ],
-      "email_domains": ["rocketmortgage.com", "rockethq.com"],
+      "email_domains": [
+        "rocketmortgage.com",
+        "rockethq.com"
+      ],
       "regulators": [
         {
           "id": "cfpb",
-          "org": "Consumer Financial Protection Bureau — Press",
+          "org": "Consumer Financial Protection Bureau \u2014 Press",
           "email": "press@cfpb.gov",
           "source_url": "https://www.consumerfinance.gov/about-us/contact-us/"
         },
@@ -152,7 +190,7 @@
         },
         {
           "id": "tx-ag",
-          "org": "Texas Attorney General — Communications",
+          "org": "Texas Attorney General \u2014 Communications",
           "email": "communications@oag.texas.gov",
           "source_url": "https://www.texasattorneygeneral.gov/newsroom"
         }
@@ -166,17 +204,19 @@
         "https://www.snsc.com/Contact.aspx",
         "https://www.snsc.com/"
       ],
-      "email_domains": ["snsc.com"],
+      "email_domains": [
+        "snsc.com"
+      ],
       "regulators": [
         {
           "id": "tx-sml",
-          "org": "Texas Department of Savings and Mortgage Lending — Complaints",
+          "org": "Texas Department of Savings and Mortgage Lending \u2014 Complaints",
           "email": "complaintsubmission@sml.texas.gov",
           "source_url": "https://www.sml.texas.gov/consumers/complaints/"
         },
         {
           "id": "cfpb",
-          "org": "Consumer Financial Protection Bureau — Press",
+          "org": "Consumer Financial Protection Bureau \u2014 Press",
           "email": "press@cfpb.gov",
           "source_url": "https://www.consumerfinance.gov/about-us/contact-us/"
         },
@@ -188,9 +228,37 @@
         },
         {
           "id": "ca-ag",
-          "org": "California Attorney General — Housing Strike Force",
+          "org": "California Attorney General \u2014 Housing Strike Force",
           "email": "housing@doj.ca.gov",
           "source_url": "https://oag.ca.gov/housing"
+        }
+      ]
+    },
+    {
+      "id": "everett",
+      "name": "Judge Scott W. Everett",
+      "folder": "https://factsmatterproject.org/everett/",
+      "site_urls": [
+        "https://www.txnb.uscourts.gov/",
+        "https://pub.jefs.uscourts.gov/",
+        "https://www.haynesboone.com/"
+      ],
+      "email_domains": [
+        "txnb.uscourts.gov",
+        "haynesboone.com"
+      ],
+      "regulators": [
+        {
+          "id": "tx-bar",
+          "org": "State Bar of Texas \u2014 Chief Disciplinary Counsel Public Affairs",
+          "email": "CDCPublicAffairs@Texasbar.com",
+          "source_url": "https://www.texasbar.com/media"
+        },
+        {
+          "id": "dmn",
+          "org": "The Dallas Morning News \u2014 Tips",
+          "email": "tips@dallasnews.com",
+          "source_url": "https://www.dallasnews.com/tips/"
         }
       ]
     }

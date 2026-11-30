@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
+import { everettEvidenceHtml as everettEvidenceHtmlInner } from "./everett-html.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const require = createRequire(import.meta.url);
@@ -421,7 +422,7 @@ function computeEntityCounts() {
 
 function entityHref(ent, root) {
   const href = ent.href || "";
-  if (href.startsWith("rocket/")) return `${root}${href}`;
+  if (href.startsWith("rocket/") || href.startsWith("everett/")) return `${root}${href}`;
   const cc = (ent.counts && ent.counts.carolcorp) || 0;
   const uw = (ent.counts && ent.counts.uwm) || 0;
   if (uw > cc && uw > 0) return `${root}uwm/?entity=${encodeURIComponent(ent.id)}#evidence-wall`;
@@ -1186,6 +1187,10 @@ function targetAssaultHtml(id, root) {
   ${killShotsHtml(id, root)}`;
 }
 
+function everettEvidenceHtml(root) {
+  return everettEvidenceHtmlInner(root, { esc, killOpenButton, publicFileHref, docList });
+}
+
 function targetAgentsHtml(root) {
   return `${escalationHtml(root)}
   ${survivalHtml(root)}
@@ -1603,7 +1608,7 @@ function schemeSvg(root) {
   </div>`;
 }
 
-const DOOR_IDS = new Set(["home", "carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights", "colony", "ops", "donate", "investigators", "bmg", "mccarthy", "cenlar", "entities", "search", "fight-back"]);
+const DOOR_IDS = new Set(["home", "carolcorp", "uwm", "rocket", "lawsuits", "press", "homeowners", "legal", "war-room", "intelligence", "challenge", "rights", "colony", "ops", "donate", "investigators", "bmg", "mccarthy", "cenlar", "entities", "search", "fight-back", "everett"]);
 
 function sourceBanner() {
   return `<p class="source-banner">All content is sourced from public records. <span class="source-banner-rest">See something wrong? <a href="mailto:${esc(site.tips)}">Let us know</a>.</span></p>`;
@@ -1676,9 +1681,10 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
     carolcorp: "CarolCorp / Carol Ussery",
     uwm: "United Wholesale Mortgage / Cenlar",
     rocket: "Rocket Mortgage",
-    bmg: "Black Mann & Graham"
+    bmg: "Black Mann & Graham",
+    everett: "Judge Scott W. Everett"
   };
-  const COMPANY_NAV = new Set(["carolcorp", "uwm", "rocket", "bmg", "mccarthy"]);
+  const COMPANY_NAV = new Set(["carolcorp", "uwm", "rocket", "bmg", "mccarthy", "everett"]);
   const navLink = (n) => {
     if (n.locked) return `<span class="nav-locked">${esc(NAV_LABEL[n.id] || n.label)}</span>`;
     const href = root + n.href;
@@ -1698,8 +1704,8 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <meta name="description" content="${esc(description || site.description)}">
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
-  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261130q">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130q">
+  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261130r">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130r">
   ${extraHead || ""}
 </head>
 <body>
@@ -4095,8 +4101,8 @@ function targetDoorsHtml(root) {
   const uwmStock = stockLine(((watchSpec.targets || {}).uwm || {}).stock, "UWMC");
   const rktStock = stockLine(((watchSpec.targets || {}).rocket || {}).stock, "RKT");
   return `<section class="fm-doors" aria-label="Target doors">
-    <p class="fm-doors-kicker">The companies</p>
-    <h2>Five named companies. Click a door.</h2>
+    <p class="fm-doors-kicker">The companies and the named judge</p>
+    <h2>Named companies and the named judge. Click a door.</h2>
     ${doorGrid(
       [
         {
@@ -4165,6 +4171,20 @@ function targetDoorsHtml(root) {
             "$75,000 bankruptcy sanctions — In re Allen (2007)",
             "Obduskey v. McCarthy Holthus — SCOTUS",
             "10 states: TX CA CO NV NM OR WA AZ AR ID"
+          ]
+        },
+        {
+          href: "everett/",
+          target: true,
+          featured: true,
+          title: "Judge Scott W. Everett",
+          summary: "Same judge. Same courthouse. Haynes and Boone $682,911.37. This family got one sentence.",
+          badge: "AGENTS ACTIVE",
+          status: "AGENTS ACTIVE",
+          stats: [
+            "$682,911.37 Haynes and Boone Dkt 372",
+            "32-page Merit Street opinion",
+            "one-sentence denial · form dismissal"
           ]
         }
       ],
@@ -4745,6 +4765,30 @@ add(
   "Rocket Mortgage evidence hub."
 );
 
+add(
+  "everett/index.html",
+  "../",
+  "Judge Scott W. Everett",
+  "everett",
+  [{ label: "Judge Scott W. Everett" }],
+  `${scrapeFeedHtml("everett")}
+  ${targetIdentityHtml("everett", "Same judge. Same courthouse. Haynes and Boone received $682,911.37. This family received one sentence. Every beat has a receipt.")}
+  ${killShotsHtml("everett", "../")}
+  <div class="fm-target-tabs fm-target-stack">
+    <div class="fm-tab-panel is-evidence" id="panel-evidence">
+      ${everettEvidenceHtml("../")}
+      ${canDoHtml("../")}
+    </div>
+    <div class="fm-tab-panel is-watch" id="watch">
+      ${watchPanelHtml("everett", "../")}
+      ${connectedEntitiesHtml("everett", "../")}
+      ${targetAgentsHtml("../")}
+      ${tickerHtml()}
+    </div>
+  </div>`,
+  "Judge Scott W. Everett. Public-record receipts from Case 26-34868-swe13, Merit Street Media 25-80156-swe, and Tubular Synergy 24-80056-swe7."
+);
+
 for (const d of ROCKET_DOORS) {
   const folder = "rocket/" + d.href.replace(/\/$/, "") + "/";
   add(
@@ -5188,11 +5232,11 @@ add(
 );
 
 const redirects = [
-  ["pride-over-people", "Pride Over People", "../carolcorp/"],
+  ["pride-over-people", "Pride Over People", "../everett/"],
   ["the-machine", "The Machine", "../uwm/"],
   ["the-chain", "The Chain", "../carolcorp/scheme/"],
   ["the-receipts", "The Receipts", "../carolcorp/assignments/"],
-  ["how-to-check-your-judge", "How to Check Your Judge", "../carolcorp/#find-your-name"]
+  ["how-to-check-your-judge", "How to Check Your Judge", "../everett/"]
 ];
 for (const [slug, title, to] of redirects) {
   add(

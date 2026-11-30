@@ -41,7 +41,7 @@
       "id": "courtlistener",
       "every": "6h",
       "handoff": "legal",
-      "terms": ["United Wholesale Mortgage", "Cenlar FSB", "Black Mann Graham"]
+      "terms": ["United Wholesale Mortgage", "Cenlar FSB", "Black Mann Graham", "26-34868-swe13", "Scott W. Everett", "26-34868"]
     },
     {
       "id": "news",
@@ -96,6 +96,13 @@
       "every": "24h",
       "handoff": "legal",
       "note": "PACER is a paid login. CourtListener is the public docket path."
+    },
+    {
+      "id": "pacer_34868",
+      "every": "6h",
+      "handoff": "legal",
+      "terms": ["26-34868-swe13", "26-03117-swe", "26-03119-swe", "26-03120-swe", "Scott W. Everett"],
+      "note": "Intelligence watch on PACER / CourtListener for new docket activity in 26-34868-swe13 and the related Everett adversaries. PACER is a paid login. CourtListener is the public path."
     }
   ]
 }

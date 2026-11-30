@@ -3,7 +3,7 @@
     "id": "bmg",
     "entity": "Black Mann & Graham LLP",
     "kicker": "LIVE DISPATCH",
-    "headline": "Sending evidence — Black Mann & Graham LLP",
+    "headline": "Sending evidence \u2014 Black Mann & Graham LLP",
     "counties": [
       {
         "id": "dallas",
@@ -92,7 +92,7 @@
       {
         "kind": "send",
         "desk": "willing",
-        "text": "Filing grievance — Seana Willing, Texas State Bar...",
+        "text": "Filing grievance \u2014 Seana Willing, Texas State Bar...",
         "status": "DELIVERED"
       },
       {
@@ -124,13 +124,13 @@
       {
         "kind": "send",
         "desk": "dmn",
-        "text": "Tip submitted — Dallas Morning News: foreclosure counsel acting as both trustee and counsel...",
+        "text": "Tip submitted \u2014 Dallas Morning News: foreclosure counsel acting as both trustee and counsel...",
         "status": "QUEUED"
       },
       {
         "kind": "send",
         "desk": "observer",
-        "text": "Tip submitted — Texas Observer: Lise Olsen investigative desk...",
+        "text": "Tip submitted \u2014 Texas Observer: Lise Olsen investigative desk...",
         "status": "QUEUED"
       },
       {
@@ -171,7 +171,7 @@
         "status": "SCANNING"
       }
     ],
-    "kills_kicker": "Black Mann & Graham — Kill Shots",
+    "kills_kicker": "Black Mann & Graham \u2014 Kill Shots",
     "kills": [
       {
         "title": "Acting as Both Trustee AND Foreclosure Counsel on Same Deed",
@@ -190,7 +190,7 @@
         "href": "files/uwm/bmg/5A_BMG_Master_302pg_Part1.pdf"
       },
       {
-        "title": "Hegar v. Black Mann & Graham — They Already Got Caught",
+        "title": "Hegar v. Black Mann & Graham \u2014 They Already Got Caught",
         "href": "files/uwm/bmg/Hegar_v_Black_Mann_Graham_03-20-00391-CV_Opinion.pdf"
       },
       {
@@ -206,19 +206,19 @@
         "href": "files/uwm/bmg/5D_Trustees_Section_29pg.pdf"
       },
       {
-        "title": "Correction Instruments — Covering Their Tracks",
+        "title": "Correction Instruments \u2014 Covering Their Tracks",
         "href": "files/uwm/bmg/5E_Corrections_Section_19pg.pdf"
       },
       {
-        "title": "Goldome Title — BMG's California Operation",
+        "title": "Goldome Title \u2014 BMG's California Operation",
         "href": "files/uwm/bmg/5F_Goldome_Section_17pg.pdf"
       },
       {
-        "title": "State Bar Profiles — Black Mann & Graham Attorneys",
+        "title": "State Bar Profiles \u2014 Black Mann & Graham Attorneys",
         "href": "files/uwm/bmg/5K_State_Bar_Supplement_8pg.pdf"
       },
       {
-        "title": "SEC Tip — Schneider Certifications and This Trust",
+        "title": "SEC Tip \u2014 Schneider Certifications and This Trust",
         "href": "files/uwm/bmg/5M_SEC_Complaint_13pg.pdf"
       },
       {
@@ -226,63 +226,63 @@
         "href": "files/uwm/bmg/5N_10018_Church_Rd_7pg.pdf"
       },
       {
-        "title": "Deed of Trust Red Flags — Highlighted",
+        "title": "Deed of Trust Red Flags \u2014 Highlighted",
         "href": "files/uwm/bmg/5S_DOT_Highlights_Root_7pg.pdf"
       },
       {
-        "title": "Correction Agreements — Covering Their Tracks",
+        "title": "Correction Agreements \u2014 Covering Their Tracks",
         "href": "files/uwm/bmg/5R_Correction_Agreement_Root_3pg.pdf"
       },
       {
-        "title": "BMG Foreclosure — Rosales Family",
+        "title": "BMG Foreclosure \u2014 Rosales Family",
         "href": "files/uwm/bmg-foreclosure-pattern/12A_Rosales_201100047210_5pg.pdf"
       },
       {
-        "title": "BMG Foreclosure — Sousa Family",
+        "title": "BMG Foreclosure \u2014 Sousa Family",
         "href": "files/uwm/bmg-foreclosure-pattern/12B_Sousa_201500283919_3pg.pdf"
       },
       {
-        "title": "BMG Foreclosure — Mergerson Family",
+        "title": "BMG Foreclosure \u2014 Mergerson Family",
         "href": "files/uwm/bmg-foreclosure-pattern/12C_Mergerson_201600321046_3pg.pdf"
       },
       {
-        "title": "CFPB Complaints — California Mortgages Involving BMG (478)",
+        "title": "CFPB Complaints \u2014 California Mortgages Involving BMG (478)",
         "href": "files/uwm/bmg-california-goldome/14A_CFPB_CA_Mortgage_478_3pg.pdf"
       },
       {
-        "title": "CFPB Complaints — California Payment Processing (259)",
+        "title": "CFPB Complaints \u2014 California Payment Processing (259)",
         "href": "files/uwm/bmg-california-goldome/14B_CFPB_CA_Payment_Process_259_3pg.pdf"
       },
       {
-        "title": "California Goldome Title — Public Record Search",
+        "title": "California Goldome Title \u2014 Public Record Search",
         "href": "files/uwm/bmg-california-goldome/14C_California_Goldome_Search.pdf"
       },
       {
         "title": "Fraud Notice Email to Black Mann & Graham",
-        "href": "files/uwm/outgoing-letters/2026-10-21 — Fraud Notice Email to BMG.pdf"
+        "href": "files/uwm/outgoing-letters/2026-10-21 \u2014 Fraud Notice Email to BMG.pdf"
       },
       {
         "title": "Bankruptcy Stand-Down Email to Black Mann & Graham",
-        "href": "files/uwm/outgoing-letters/2026-10-21 — Bankruptcy Stand-Down Email to BMG.pdf"
+        "href": "files/uwm/outgoing-letters/2026-10-21 \u2014 Bankruptcy Stand-Down Email to BMG.pdf"
       },
       {
-        "title": "Deed of Trust — BMG Trustee for United Shore / UWM",
+        "title": "Deed of Trust \u2014 BMG Trustee for United Shore / UWM",
         "href": "files/uwm/bmg-national-pattern/BMG_Black_Mann_Graham/UWM_CONNECTION/Dallas_201800182648_Zitoun_DOT_BMG_trustee_UnitedShore_UWM.pdf"
       },
       {
-        "title": "Sale Deed — BMG Original Trustee, UWM Signed",
+        "title": "Sale Deed \u2014 BMG Original Trustee, UWM Signed",
         "href": "files/uwm/bmg-national-pattern/BMG_Black_Mann_Graham/UWM_CONNECTION/Dallas_202500129209_Woodall_SALE_DEED_BMG_original_trustee_UWM_Ortolani_signed.pdf"
       },
       {
-        "title": "Correction Instrument — BMG Trustee for UWM",
+        "title": "Correction Instrument \u2014 BMG Trustee for UWM",
         "href": "files/uwm/bmg-national-pattern/BMG_Black_Mann_Graham/UWM_CONNECTION/Collin_20210715001431430_Gastin_CORRECTION_BMG_trustee_UWM.pdf"
       },
       {
-        "title": "Assignment — BMG Original Trustee, UWM",
+        "title": "Assignment \u2014 BMG Original Trustee, UWM",
         "href": "files/uwm/bmg-national-pattern/BMG_Black_Mann_Graham/UWM_CONNECTION/Dallas_202600161499_ASSIGNMENT_BMG_original_trustee_UWM.pdf"
       },
       {
-        "title": "Seven Felonies at Closing — BMG Checklist on the Letterhead",
+        "title": "Seven Felonies at Closing \u2014 BMG Checklist on the Letterhead",
         "href": "files/uwm/title/08_Seven_Closing_Felonies.pdf"
       }
     ],
@@ -292,7 +292,7 @@
     "id": "carolcorp",
     "entity": "CarolCorp / PMG Fund 1",
     "kicker": "LIVE DISPATCH",
-    "headline": "Sending evidence — CarolCorp / PMG Fund 1",
+    "headline": "Sending evidence \u2014 CarolCorp / PMG Fund 1",
     "counties": [
       {
         "id": "dallas",
@@ -425,13 +425,13 @@
       {
         "kind": "send",
         "desk": "dmn",
-        "text": "Tip submitted — Dallas Morning News: Carol Ussery signs both sides of the assignment...",
+        "text": "Tip submitted \u2014 Dallas Morning News: Carol Ussery signs both sides of the assignment...",
         "status": "QUEUED"
       },
       {
         "kind": "found",
         "count": "dallas",
-        "text": "Scraping Dallas County Clerk for PMG LLC → PMG Fund 1... {n} self-deals found"
+        "text": "Scraping Dallas County Clerk for PMG LLC \u2192 PMG Fund 1... {n} self-deals found"
       },
       {
         "kind": "found",
@@ -446,7 +446,7 @@
       {
         "kind": "total",
         "total": "selfdeals",
-        "text": "Total: {n} PMG LLC → PMG Fund 1 self-deals on the recorded chain"
+        "text": "Total: {n} PMG LLC \u2192 PMG Fund 1 self-deals on the recorded chain"
       },
       {
         "kind": "found",
@@ -460,12 +460,12 @@
       },
       {
         "kind": "scan",
-        "text": "Scanning Texas SOS for PMG Fund 1 LLC — Hunt list: no filing found...",
+        "text": "Scanning Texas SOS for PMG Fund 1 LLC \u2014 Hunt list: no filing found...",
         "status": "SCANNING"
       },
       {
         "kind": "scan",
-        "text": "Watching privatemortgagegroup.com — ONLINE, last snapshot packed...",
+        "text": "Watching privatemortgagegroup.com \u2014 ONLINE, last snapshot packed...",
         "status": "SCANNING"
       },
       {
@@ -476,15 +476,15 @@
     ],
     "kills": [
       {
-        "title": "Carol Ussery Signs Both Sides — Self-Dealing Assignment",
+        "title": "Carol Ussery Signs Both Sides \u2014 Self-Dealing Assignment",
         "href": "files/carolcorp/assignments/Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf"
       },
       {
-        "title": "Triple-Stacking — Vallejo First Assignment into Fund 1",
+        "title": "Triple-Stacking \u2014 Vallejo First Assignment into Fund 1",
         "href": "files/carolcorp/triple-stacking/Dallas-202400223442-Vallejo-first-PMG-to-Fund-1-assignment.pdf"
       },
       {
-        "title": "Double-Selling — Angon Family Assignment",
+        "title": "Double-Selling \u2014 Angon Family Assignment",
         "href": "files/carolcorp/double-selling/Dallas-202500093123-Angon-PMG-to-Fund-1-assignment.pdf"
       },
       {
@@ -492,7 +492,7 @@
         "href": "files/carolcorp/corrections/39-times-they-tried-to-fix-their-own-paperwork.pdf"
       },
       {
-        "title": "SEC Form D — $0 Sold, 0 Investors, $30 Million Offering",
+        "title": "SEC Form D \u2014 $0 Sold, 0 Investors, $30 Million Offering",
         "href": "files/carolcorp/sec/2023-05-08_SEC_PMG_Fund_I_Form_D.pdf"
       }
     ]
@@ -501,7 +501,7 @@
     "id": "uwm",
     "entity": "United Wholesale Mortgage / United Shore Financial Services",
     "kicker": "LIVE DISPATCH",
-    "headline": "Sending evidence — United Wholesale Mortgage, LLC / United Shore Financial Services, LLC",
+    "headline": "Sending evidence \u2014 United Wholesale Mortgage, LLC / United Shore Financial Services, LLC",
     "counties": [
       {
         "id": "dallas",
@@ -625,7 +625,7 @@
       {
         "kind": "send",
         "desk": "robbins",
-        "text": "Robbins LLP — contact form only, no published mailbox...",
+        "text": "Robbins LLP \u2014 contact form only, no published mailbox...",
         "status": "QUEUED"
       },
       {
@@ -655,7 +655,7 @@
       {
         "kind": "send",
         "desk": "occ",
-        "text": "OCC PublicAffairs3 and Congressional Affairs bounced — no packed OCC inbox accepted the file...",
+        "text": "OCC PublicAffairs3 and Congressional Affairs bounced \u2014 no packed OCC inbox accepted the file...",
         "status": "QUEUED"
       },
       {
@@ -673,7 +673,7 @@
       {
         "kind": "send",
         "desk": "bloomberg",
-        "text": "Bloomberg Tax / HousingWire / National Mortgage Professional — portal only...",
+        "text": "Bloomberg Tax / HousingWire / National Mortgage Professional \u2014 portal only...",
         "status": "QUEUED"
       },
       {
@@ -699,7 +699,7 @@
       {
         "kind": "found",
         "count": "nyse",
-        "text": "Tracking NYSE: UWMC... last close $1.18 — 91.8% below all-time high"
+        "text": "Tracking NYSE: UWMC... last close $1.18 \u2014 91.8% below all-time high"
       },
       {
         "kind": "total",
@@ -707,18 +707,18 @@
         "text": "{n} public-record files packed on this wall..."
       }
     ],
-    "kills_kicker": "United Wholesale Mortgage / Cenlar — Kill Shots",
+    "kills_kicker": "United Wholesale Mortgage / Cenlar \u2014 Kill Shots",
     "kills": [
       {
-        "title": "Ghost Stamp Pipeline — Payments Routed to Dead Trust WW7",
+        "title": "Ghost Stamp Pipeline \u2014 Payments Routed to Dead Trust WW7",
         "href": "files/uwm/ghost-stamps/Ghost-stamp-decode.pdf"
       },
       {
-        "title": "Manufactured Default — They Created the Delinquency to Foreclose",
+        "title": "Manufactured Default \u2014 They Created the Delinquency to Foreclose",
         "href": "files/uwm/money/04a_Manufactured_Default_Part1.pdf"
       },
       {
-        "title": "Stolen Payment Check 504422 — Labeled Escrow Refund, Applied as P&I",
+        "title": "Stolen Payment Check 504422 \u2014 Labeled Escrow Refund, Applied as P&I",
         "href": "files/uwm/money/01a_Stolen_Payment_Part1.pdf"
       },
       {
@@ -726,19 +726,19 @@
         "href": "files/uwm/occ-complaint/OCC_Exhibit_RetaliationLetter.pdf"
       },
       {
-        "title": "Three Investor Codes on One Loan — WW6/WW7/WW8 Trust Bifurcation",
+        "title": "Three Investor Codes on One Loan \u2014 WW6/WW7/WW8 Trust Bifurcation",
         "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/Investor_Code_Money_Map_Loan0168805869.pdf"
       },
       {
-        "title": "Title Chain Defects — 10018 Church Road",
+        "title": "Title Chain Defects \u2014 10018 Church Road",
         "href": "files/uwm/ghost-stamps/Million-dollar-exhibit.pdf"
       },
       {
-        "title": "Wet-Ink Note Trace — They Ordered the Note Destroyed Before the Ink Was Dry",
+        "title": "Wet-Ink Note Trace \u2014 They Ordered the Note Destroyed Before the Ink Was Dry",
         "href": "files/uwm/ghost-stamps/Wet-ink-note-trace.pdf"
       },
       {
-        "title": "Note Destruction Order — They Ordered the Original Destroyed",
+        "title": "Note Destruction Order \u2014 They Ordered the Original Destroyed",
         "href": "files/uwm/money/16_Note_Destruction_Order.pdf"
       },
       {
@@ -746,55 +746,55 @@
         "href": "files/uwm/money/17_Four_Forged_Notes.pdf"
       },
       {
-        "title": "Escrow Fraud — Money Taken From the Wrong Account",
+        "title": "Escrow Fraud \u2014 Money Taken From the Wrong Account",
         "href": "files/uwm/money/03_Escrow_Fraud.pdf"
       },
       {
-        "title": "Twelve Families — Same Payment Theft Pattern",
+        "title": "Twelve Families \u2014 Same Payment Theft Pattern",
         "href": "files/uwm/money/02a_Twelve_Families_Part1.pdf"
       },
       {
-        "title": "Color-Coded Transaction Ledger — Every Dollar Traced",
+        "title": "Color-Coded Transaction Ledger \u2014 Every Dollar Traced",
         "href": "files/uwm/money/06_Color_Coded_Transaction_Ledger.pdf"
       },
       {
-        "title": "Endorsement Fraud — Forged Signatures on the Note",
+        "title": "Endorsement Fraud \u2014 Forged Signatures on the Note",
         "href": "files/uwm/money/07_Endorsement_Fraud.pdf"
       },
       {
-        "title": "Payment Trace Book — Where the Money Went",
+        "title": "Payment Trace Book \u2014 Where the Money Went",
         "href": "files/uwm/money/08a_Payment_Trace_Book_Part1.pdf"
       },
       {
-        "title": "Note Fraud — Forged Instrument",
+        "title": "Note Fraud \u2014 Forged Instrument",
         "href": "files/uwm/money/09_Note_Fraud_Forged_Instrument.pdf"
       },
       {
-        "title": "MERS Transfer Chain — Who Claimed to Own the Loan",
+        "title": "MERS Transfer Chain \u2014 Who Claimed to Own the Loan",
         "href": "files/uwm/money/12_MERS_Transfer_Chain.pdf"
       },
       {
-        "title": "October 2026 Escrow Statement — The Numbers Do Not Match",
+        "title": "October 2026 Escrow Statement \u2014 The Numbers Do Not Match",
         "href": "files/uwm/money/18_October_2026_Escrow_Statement.pdf"
       },
       {
-        "title": "Insurance Escrow Trace — Premiums Taken, Policy Unpaid",
+        "title": "Insurance Escrow Trace \u2014 Premiums Taken, Policy Unpaid",
         "href": "files/uwm/money/15_Insurance_Escrow_Trace.pdf"
       },
       {
-        "title": "Amortization Comparison — What Was Owed vs What They Claimed",
+        "title": "Amortization Comparison \u2014 What Was Owed vs What They Claimed",
         "href": "files/uwm/money/05_Amortization_Comparison.pdf"
       },
       {
-        "title": "Note Origination Trace — Who Created the Loan Paper",
+        "title": "Note Origination Trace \u2014 Who Created the Loan Paper",
         "href": "files/uwm/money/10_Note_Origination_Trace.pdf"
       },
       {
-        "title": "Money Trace — Full Payment Path",
+        "title": "Money Trace \u2014 Full Payment Path",
         "href": "files/uwm/money/11_Money_Trace.pdf"
       },
       {
-        "title": "Portal Payment History — What UWM Showed the Homeowner",
+        "title": "Portal Payment History \u2014 What UWM Showed the Homeowner",
         "href": "files/uwm/money/13_Portal_Payment_History.pdf"
       },
       {
@@ -806,19 +806,19 @@
         "href": "files/uwm/title/08_Seven_Closing_Felonies.pdf"
       },
       {
-        "title": "PennyMac Buys Cenlar — The Servicer Changed Hands",
+        "title": "PennyMac Buys Cenlar \u2014 The Servicer Changed Hands",
         "href": "files/uwm/title/05_PennyMac_Cenlar_Acquisition.pdf"
       },
       {
-        "title": "Three Loans, Zero Consideration — They Sold What They Did Not Own",
+        "title": "Three Loans, Zero Consideration \u2014 They Sold What They Did Not Own",
         "href": "files/uwm/title/12_Three_Loans_Failure_of_Consideration.pdf"
       },
       {
-        "title": "Deadly Exhibit — The Paper That Breaks Their Case",
+        "title": "Deadly Exhibit \u2014 The Paper That Breaks Their Case",
         "href": "files/uwm/title/09_Deadly_Exhibit.pdf"
       },
       {
-        "title": "Assignment Chain — Every Transfer of the Deed of Trust",
+        "title": "Assignment Chain \u2014 Every Transfer of the Deed of Trust",
         "href": "files/uwm/title/04_Assignment_Chain.pdf"
       },
       {
@@ -826,15 +826,15 @@
         "href": "files/uwm/title/06_Ownership_Void_Transfer_Texas_Prop.pdf"
       },
       {
-        "title": "Failure of Consideration — The Loan Was Never Funded as Claimed",
+        "title": "Failure of Consideration \u2014 The Loan Was Never Funded as Claimed",
         "href": "files/uwm/title/11_Failure_of_Consideration_Chain.pdf"
       },
       {
-        "title": "UWM Closed Into an Encumbered Title — They Are Second Lien",
+        "title": "UWM Closed Into an Encumbered Title \u2014 They Are Second Lien",
         "href": "files/rocket/closing/UWM-second-lien.pdf"
       },
       {
-        "title": "Loaded Gun — The Checks That Prove the Crime",
+        "title": "Loaded Gun \u2014 The Checks That Prove the Crime",
         "href": "files/uwm/loaded-gun/LOADED_GUN.pdf"
       },
       {
@@ -842,19 +842,19 @@
         "href": "files/uwm/loaded-gun/01_W8_Check_Tornquist_CEO.pdf"
       },
       {
-        "title": "WW7 Payoff Letter — UWM",
+        "title": "WW7 Payoff Letter \u2014 UWM",
         "href": "files/uwm/loaded-gun/06_W7_Payoff_Letter_UWM.pdf"
       },
       {
-        "title": "Dead Trust Billing — Statements From an Empty Trust",
+        "title": "Dead Trust Billing \u2014 Statements From an Empty Trust",
         "href": "files/uwm/letters/3H_Dead_Trust_Billing_Statements_25pg.pdf"
       },
       {
-        "title": "Ownership Contradiction Letters — They Claimed Two Different Owners",
+        "title": "Ownership Contradiction Letters \u2014 They Claimed Two Different Owners",
         "href": "files/uwm/letters/3J_Ownership_Contradiction_Letters_17pg.pdf"
       },
       {
-        "title": "Blow-Off Letters — UWM Ignoring the Homeowner",
+        "title": "Blow-Off Letters \u2014 UWM Ignoring the Homeowner",
         "href": "files/uwm/letters/3E_Blowoff_Letters_13pg.pdf"
       },
       {
@@ -862,35 +862,35 @@
         "href": "files/uwm/letters/3I_Mail_Fraud_Statements_6pg.pdf"
       },
       {
-        "title": "Correspondence Crimes — The Letters That Prove Intent",
+        "title": "Correspondence Crimes \u2014 The Letters That Prove Intent",
         "href": "files/uwm/letters/01_Correspondence_Crimes.pdf"
       },
       {
-        "title": "Escrow Letters — They Kept Billing After Taking the Money",
+        "title": "Escrow Letters \u2014 They Kept Billing After Taking the Money",
         "href": "files/uwm/letters/02_Escrow_Letters.pdf"
       },
       {
-        "title": "UWM Response Letters — Official Answers That Contradict the File",
+        "title": "UWM Response Letters \u2014 Official Answers That Contradict the File",
         "href": "files/uwm/letters/03_UWM_Response_Letters.pdf"
       },
       {
-        "title": "Debt Collector Letters — Exhibit 35",
+        "title": "Debt Collector Letters \u2014 Exhibit 35",
         "href": "files/uwm/letters/3G_Debt_Collector_EX35_18pg.pdf"
       },
       {
-        "title": "Exhibit K — Annotated UWM October 2026 Packet",
+        "title": "Exhibit K \u2014 Annotated UWM October 2026 Packet",
         "href": "files/uwm/letters/Exhibit_K_UWM_October2026_Packet_ANNOTATED.pdf"
       },
       {
-        "title": "Two Sets of Books — One CEO's Signature",
+        "title": "Two Sets of Books \u2014 One CEO's Signature",
         "href": "files/uwm/schneider/7A_Smoking_Gun_Exhibit_5pg.pdf"
       },
       {
-        "title": "Schneider WW6 Code — Smoking Gun",
+        "title": "Schneider WW6 Code \u2014 Smoking Gun",
         "href": "files/uwm/schneider/7B_WW6_Smoking_Gun.pdf"
       },
       {
-        "title": "Surgical Checks — Schneider Payment Codes Decoded",
+        "title": "Surgical Checks \u2014 Schneider Payment Codes Decoded",
         "href": "files/uwm/schneider/7C_Surgical_Checks_15pg.pdf"
       },
       {
@@ -898,7 +898,7 @@
         "href": "files/uwm/schneider/7D_Schneider_Conflict_9pg.pdf"
       },
       {
-        "title": "Financial Crime Probation File — Schneider",
+        "title": "Financial Crime Probation File \u2014 Schneider",
         "href": "files/uwm/schneider/7E_Financial_Crime_Probation_32pg.pdf"
       },
       {
@@ -906,7 +906,7 @@
         "href": "files/uwm/schneider/7H_OCC_Consent_and_Violation_Dossier.pdf"
       },
       {
-        "title": "WW Investor Codes — One-Page Decoder",
+        "title": "WW Investor Codes \u2014 One-Page Decoder",
         "href": "files/uwm/schneider/7G_WW_Codes_1pg.pdf"
       },
       {
@@ -918,31 +918,31 @@
         "href": "files/uwm/regulatory-actions/AA-ENF-2026-20_Cenlar_FSB_Order_Terminating_Consent_Order.pdf"
       },
       {
-        "title": "OCC Interpretive Letter 1180 — Cenlar Heightened Standards",
+        "title": "OCC Interpretive Letter 1180 \u2014 Cenlar Heightened Standards",
         "href": "files/uwm/regulatory-actions/OCC_Interpretive_Letter_1180_Cenlar_Heightened_Standards_2022-02-11.pdf"
       },
       {
-        "title": "OCC Complaint Exhibit — Check Images",
+        "title": "OCC Complaint Exhibit \u2014 Check Images",
         "href": "files/uwm/occ-complaint/OCC_Exhibit_CheckImages.pdf"
       },
       {
-        "title": "OCC Complaint Exhibit — Investor Code Fraud",
+        "title": "OCC Complaint Exhibit \u2014 Investor Code Fraud",
         "href": "files/uwm/occ-complaint/OCC_Exhibit_InvestorCodeFraud.pdf"
       },
       {
-        "title": "OCC Complaint Exhibit — Payment Misapplication",
+        "title": "OCC Complaint Exhibit \u2014 Payment Misapplication",
         "href": "files/uwm/occ-complaint/OCC_Exhibit_PaymentMisapplication.pdf"
       },
       {
-        "title": "OCC Complaint Exhibit — TILA Ownership",
+        "title": "OCC Complaint Exhibit \u2014 TILA Ownership",
         "href": "files/uwm/occ-complaint/OCC_Exhibit_TILAOwnership.pdf"
       },
       {
-        "title": "OCC Complaint Exhibit — Consent Order Timeline",
+        "title": "OCC Complaint Exhibit \u2014 Consent Order Timeline",
         "href": "files/uwm/occ-complaint/OCC_Exhibit_ConsentOrderTimeline.pdf"
       },
       {
-        "title": "UWM Held in Contempt — Judge Ordered Ishbia Deposition",
+        "title": "UWM Held in Contempt \u2014 Judge Ordered Ishbia Deposition",
         "href": "files/uwm/public-record/10E_Ishbia_Contempt_12pg.pdf"
       },
       {
@@ -950,7 +950,7 @@
         "href": "files/uwm/public-record/10H_Press_Ohio_AG_7pg.pdf"
       },
       {
-        "title": "Bond v. UWM — Class Action",
+        "title": "Bond v. UWM \u2014 Class Action",
         "href": "files/uwm/public-record/10ZA_Bond_v_UWM_Class_Action_4pg.pdf"
       },
       {
@@ -958,27 +958,27 @@
         "href": "files/uwm/public-record/10V_CFPB_United_Shore_10pg.pdf"
       },
       {
-        "title": "CFPB Complaints Against UWM — Unfiltered",
+        "title": "CFPB Complaints Against UWM \u2014 Unfiltered",
         "href": "files/uwm/public-record/10T_CFPB_UWM_Unfiltered_10pg.pdf"
       },
       {
-        "title": "Smith v. UWM — Court Opinion",
+        "title": "Smith v. UWM \u2014 Court Opinion",
         "href": "files/uwm/public-record/10L_Smith_v_UWM_Opinion_4pg.pdf"
       },
       {
-        "title": "HousingWire — OCC Sanctions Cenlar",
+        "title": "HousingWire \u2014 OCC Sanctions Cenlar",
         "href": "files/uwm/cenlar-fsb/NEWS_HousingWire_OCC_Sanctions_Cenlar_2021-10-27.pdf"
       },
       {
-        "title": "Cenlar Victims Book — 314 Pages of Families They Hurt",
+        "title": "Cenlar Victims Book \u2014 314 Pages of Families They Hurt",
         "href": "files/uwm/family-crimes/8A_Cenlar_Victims_Book_314pg.pdf"
       },
       {
-        "title": "Cenlar Highlight Reel — Pattern in 18 Pages",
+        "title": "Cenlar Highlight Reel \u2014 Pattern in 18 Pages",
         "href": "files/uwm/family-crimes/8C_Highlight_Reel_18pg.pdf"
       },
       {
-        "title": "Twelve Families — Same Cenlar Pattern",
+        "title": "Twelve Families \u2014 Same Cenlar Pattern",
         "href": "files/uwm/family-crimes/8D_Twelve_Families_5pg.pdf"
       },
       {
@@ -986,51 +986,51 @@
         "href": "files/uwm/family-crimes/8E_Cenlar_Pattern_of_Conduct_6pg.pdf"
       },
       {
-        "title": "O'Keeffe v. Cenlar — Court Awarded Damages",
+        "title": "O'Keeffe v. Cenlar \u2014 Court Awarded Damages",
         "href": "files/uwm/cenlar-fsb/OH_OKeeffe_v_Cenlar_Damages_2025-09-09.pdf"
       },
       {
-        "title": "Kitelinger v. Cenlar — Motion to Dismiss Denied in Part",
+        "title": "Kitelinger v. Cenlar \u2014 Motion to Dismiss Denied in Part",
         "href": "files/uwm/cenlar-fsb/AL_Kitelinger_v_Cenlar_Opinion_2025-08-29.pdf"
       },
       {
-        "title": "Lenchitz v. Cenlar — Motion to Dismiss Denied",
+        "title": "Lenchitz v. Cenlar \u2014 Motion to Dismiss Denied",
         "href": "files/uwm/cenlar-fsb/NJ_Lenchitz_v_Cenlar_MTD_Denied_3-22-cv-07216.pdf"
       },
       {
-        "title": "Lucero v. Cenlar — Memorandum of Decision",
+        "title": "Lucero v. Cenlar \u2014 Memorandum of Decision",
         "href": "files/uwm/cenlar-fsb/WA_Lucero_v_Cenlar_Memorandum_of_Decision_2016-01-28.pdf"
       },
       {
-        "title": "PennyMac 8-K — Cenlar Acquisition",
+        "title": "PennyMac 8-K \u2014 Cenlar Acquisition",
         "href": "files/uwm/cenlar-fsb/FED_PFSI_8-K_2026-02-11.pdf"
       },
       {
-        "title": "PennyMac Exhibit 99.1 — Cenlar Acquisition",
+        "title": "PennyMac Exhibit 99.1 \u2014 Cenlar Acquisition",
         "href": "files/uwm/cenlar-fsb/FED_PFSI_EX99-1_Cenlar_acquisition_2026-02-11.pdf"
       },
       {
         "title": "Stolen Funds Notice Email to UWM",
-        "href": "files/uwm/outgoing-letters/2026-10-23 — Stolen Funds Notice Email to UWM.pdf"
+        "href": "files/uwm/outgoing-letters/2026-10-23 \u2014 Stolen Funds Notice Email to UWM.pdf"
       },
       {
         "title": "FDCPA Debt Validation to UWM",
-        "href": "files/uwm/outgoing-letters/2026-06-14 — FDCPA Debt Validation to UWM.pdf"
+        "href": "files/uwm/outgoing-letters/2026-06-14 \u2014 FDCPA Debt Validation to UWM.pdf"
       },
       {
         "title": "Ownership QWR to UWM",
-        "href": "files/uwm/outgoing-letters/2026-06-14 — Ownership QWR to UWM.pdf"
+        "href": "files/uwm/outgoing-letters/2026-06-14 \u2014 Ownership QWR to UWM.pdf"
       },
       {
         "title": "Four Errors Notice to UWM",
-        "href": "files/uwm/outgoing-letters/2026-05-10 — Four Errors Notice to UWM.pdf"
+        "href": "files/uwm/outgoing-letters/2026-05-10 \u2014 Four Errors Notice to UWM.pdf"
       },
       {
-        "title": "Affidavit — Paid in Full",
+        "title": "Affidavit \u2014 Paid in Full",
         "href": "files/uwm/affidavits/11I_Full_Payment_Affidavit_6pg.pdf"
       },
       {
-        "title": "Dallas Clerk — Eight Refusals to Record",
+        "title": "Dallas Clerk \u2014 Eight Refusals to Record",
         "href": "files/uwm/affidavits/11ZL_Dallas_Clerk_Eight_Refusals_8pg.pdf"
       },
       {
@@ -1038,19 +1038,19 @@
         "href": "files/uwm/securitization/Batch-crimes.pdf"
       },
       {
-        "title": "SEC Exhibit 33.3 — Cenlar WW8 Certification",
+        "title": "SEC Exhibit 33.3 \u2014 Cenlar WW8 Certification",
         "href": "files/uwm/securitization/EX33-3-SEMT2013-3-Cenlar-WW8.pdf"
       },
       {
-        "title": "Cenlar Appendix B — Investor Codes",
+        "title": "Cenlar Appendix B \u2014 Investor Codes",
         "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/Cenlar_Appendix_B_Investor_Codes.pdf"
       },
       {
-        "title": "Goldman Sachs Trust GSMBS 2021-PJ8 — Securities Research",
-        "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/POOL_29_GSMBS2021PJ8_Securities_ResearchReport — Research.pdf"
+        "title": "Goldman Sachs Trust GSMBS 2021-PJ8 \u2014 Securities Research",
+        "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/POOL_29_GSMBS2021PJ8_Securities_ResearchReport \u2014 Research.pdf"
       },
       {
-        "title": "Fitch — GSMBS 2021-PJ8 Rating",
+        "title": "Fitch \u2014 GSMBS 2021-PJ8 Rating",
         "href": "files/uwm/public-record/10Z_Fitch_GSMBS_2021PJ8_2pg.pdf"
       },
       {
@@ -1064,7 +1064,7 @@
     "id": "cenlar",
     "entity": "Cenlar FSB (Federal Savings Bank)",
     "kicker": "LIVE DISPATCH",
-    "headline": "Sending evidence — Cenlar FSB (Federal Savings Bank)",
+    "headline": "Sending evidence \u2014 Cenlar FSB (Federal Savings Bank)",
     "counties": [
       {
         "id": "dallas",
@@ -1130,7 +1130,7 @@
       {
         "kind": "send",
         "desk": "occ",
-        "text": "OCC PublicAffairs3 and Congressional Affairs bounced — Cenlar FSB consent AA-ENF-2021-45 still queued at OCC...",
+        "text": "OCC PublicAffairs3 and Congressional Affairs bounced \u2014 Cenlar FSB consent AA-ENF-2021-45 still queued at OCC...",
         "status": "QUEUED"
       },
       {
@@ -1187,18 +1187,18 @@
         "text": "{n} public-record files packed on the Cenlar FSB shelf..."
       }
     ],
-    "kills_kicker": "United Wholesale Mortgage / Cenlar — Kill Shots",
+    "kills_kicker": "United Wholesale Mortgage / Cenlar \u2014 Kill Shots",
     "kills": [
       {
-        "title": "Ghost Stamp Pipeline — Payments Routed to Dead Trust WW7",
+        "title": "Ghost Stamp Pipeline \u2014 Payments Routed to Dead Trust WW7",
         "href": "files/uwm/ghost-stamps/Ghost-stamp-decode.pdf"
       },
       {
-        "title": "Manufactured Default — They Created the Delinquency to Foreclose",
+        "title": "Manufactured Default \u2014 They Created the Delinquency to Foreclose",
         "href": "files/uwm/money/04a_Manufactured_Default_Part1.pdf"
       },
       {
-        "title": "Stolen Payment Check 504422 — Labeled Escrow Refund, Applied as P&I",
+        "title": "Stolen Payment Check 504422 \u2014 Labeled Escrow Refund, Applied as P&I",
         "href": "files/uwm/money/01a_Stolen_Payment_Part1.pdf"
       },
       {
@@ -1206,19 +1206,19 @@
         "href": "files/uwm/occ-complaint/OCC_Exhibit_RetaliationLetter.pdf"
       },
       {
-        "title": "Three Investor Codes on One Loan — WW6/WW7/WW8 Trust Bifurcation",
+        "title": "Three Investor Codes on One Loan \u2014 WW6/WW7/WW8 Trust Bifurcation",
         "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/Investor_Code_Money_Map_Loan0168805869.pdf"
       },
       {
-        "title": "Title Chain Defects — 10018 Church Road",
+        "title": "Title Chain Defects \u2014 10018 Church Road",
         "href": "files/uwm/ghost-stamps/Million-dollar-exhibit.pdf"
       },
       {
-        "title": "Wet-Ink Note Trace — They Ordered the Note Destroyed Before the Ink Was Dry",
+        "title": "Wet-Ink Note Trace \u2014 They Ordered the Note Destroyed Before the Ink Was Dry",
         "href": "files/uwm/ghost-stamps/Wet-ink-note-trace.pdf"
       },
       {
-        "title": "Note Destruction Order — They Ordered the Original Destroyed",
+        "title": "Note Destruction Order \u2014 They Ordered the Original Destroyed",
         "href": "files/uwm/money/16_Note_Destruction_Order.pdf"
       },
       {
@@ -1226,55 +1226,55 @@
         "href": "files/uwm/money/17_Four_Forged_Notes.pdf"
       },
       {
-        "title": "Escrow Fraud — Money Taken From the Wrong Account",
+        "title": "Escrow Fraud \u2014 Money Taken From the Wrong Account",
         "href": "files/uwm/money/03_Escrow_Fraud.pdf"
       },
       {
-        "title": "Twelve Families — Same Payment Theft Pattern",
+        "title": "Twelve Families \u2014 Same Payment Theft Pattern",
         "href": "files/uwm/money/02a_Twelve_Families_Part1.pdf"
       },
       {
-        "title": "Color-Coded Transaction Ledger — Every Dollar Traced",
+        "title": "Color-Coded Transaction Ledger \u2014 Every Dollar Traced",
         "href": "files/uwm/money/06_Color_Coded_Transaction_Ledger.pdf"
       },
       {
-        "title": "Endorsement Fraud — Forged Signatures on the Note",
+        "title": "Endorsement Fraud \u2014 Forged Signatures on the Note",
         "href": "files/uwm/money/07_Endorsement_Fraud.pdf"
       },
       {
-        "title": "Payment Trace Book — Where the Money Went",
+        "title": "Payment Trace Book \u2014 Where the Money Went",
         "href": "files/uwm/money/08a_Payment_Trace_Book_Part1.pdf"
       },
       {
-        "title": "Note Fraud — Forged Instrument",
+        "title": "Note Fraud \u2014 Forged Instrument",
         "href": "files/uwm/money/09_Note_Fraud_Forged_Instrument.pdf"
       },
       {
-        "title": "MERS Transfer Chain — Who Claimed to Own the Loan",
+        "title": "MERS Transfer Chain \u2014 Who Claimed to Own the Loan",
         "href": "files/uwm/money/12_MERS_Transfer_Chain.pdf"
       },
       {
-        "title": "October 2026 Escrow Statement — The Numbers Do Not Match",
+        "title": "October 2026 Escrow Statement \u2014 The Numbers Do Not Match",
         "href": "files/uwm/money/18_October_2026_Escrow_Statement.pdf"
       },
       {
-        "title": "Insurance Escrow Trace — Premiums Taken, Policy Unpaid",
+        "title": "Insurance Escrow Trace \u2014 Premiums Taken, Policy Unpaid",
         "href": "files/uwm/money/15_Insurance_Escrow_Trace.pdf"
       },
       {
-        "title": "Amortization Comparison — What Was Owed vs What They Claimed",
+        "title": "Amortization Comparison \u2014 What Was Owed vs What They Claimed",
         "href": "files/uwm/money/05_Amortization_Comparison.pdf"
       },
       {
-        "title": "Note Origination Trace — Who Created the Loan Paper",
+        "title": "Note Origination Trace \u2014 Who Created the Loan Paper",
         "href": "files/uwm/money/10_Note_Origination_Trace.pdf"
       },
       {
-        "title": "Money Trace — Full Payment Path",
+        "title": "Money Trace \u2014 Full Payment Path",
         "href": "files/uwm/money/11_Money_Trace.pdf"
       },
       {
-        "title": "Portal Payment History — What UWM Showed the Homeowner",
+        "title": "Portal Payment History \u2014 What UWM Showed the Homeowner",
         "href": "files/uwm/money/13_Portal_Payment_History.pdf"
       },
       {
@@ -1286,19 +1286,19 @@
         "href": "files/uwm/title/08_Seven_Closing_Felonies.pdf"
       },
       {
-        "title": "PennyMac Buys Cenlar — The Servicer Changed Hands",
+        "title": "PennyMac Buys Cenlar \u2014 The Servicer Changed Hands",
         "href": "files/uwm/title/05_PennyMac_Cenlar_Acquisition.pdf"
       },
       {
-        "title": "Three Loans, Zero Consideration — They Sold What They Did Not Own",
+        "title": "Three Loans, Zero Consideration \u2014 They Sold What They Did Not Own",
         "href": "files/uwm/title/12_Three_Loans_Failure_of_Consideration.pdf"
       },
       {
-        "title": "Deadly Exhibit — The Paper That Breaks Their Case",
+        "title": "Deadly Exhibit \u2014 The Paper That Breaks Their Case",
         "href": "files/uwm/title/09_Deadly_Exhibit.pdf"
       },
       {
-        "title": "Assignment Chain — Every Transfer of the Deed of Trust",
+        "title": "Assignment Chain \u2014 Every Transfer of the Deed of Trust",
         "href": "files/uwm/title/04_Assignment_Chain.pdf"
       },
       {
@@ -1306,15 +1306,15 @@
         "href": "files/uwm/title/06_Ownership_Void_Transfer_Texas_Prop.pdf"
       },
       {
-        "title": "Failure of Consideration — The Loan Was Never Funded as Claimed",
+        "title": "Failure of Consideration \u2014 The Loan Was Never Funded as Claimed",
         "href": "files/uwm/title/11_Failure_of_Consideration_Chain.pdf"
       },
       {
-        "title": "UWM Closed Into an Encumbered Title — They Are Second Lien",
+        "title": "UWM Closed Into an Encumbered Title \u2014 They Are Second Lien",
         "href": "files/rocket/closing/UWM-second-lien.pdf"
       },
       {
-        "title": "Loaded Gun — The Checks That Prove the Crime",
+        "title": "Loaded Gun \u2014 The Checks That Prove the Crime",
         "href": "files/uwm/loaded-gun/LOADED_GUN.pdf"
       },
       {
@@ -1322,19 +1322,19 @@
         "href": "files/uwm/loaded-gun/01_W8_Check_Tornquist_CEO.pdf"
       },
       {
-        "title": "WW7 Payoff Letter — UWM",
+        "title": "WW7 Payoff Letter \u2014 UWM",
         "href": "files/uwm/loaded-gun/06_W7_Payoff_Letter_UWM.pdf"
       },
       {
-        "title": "Dead Trust Billing — Statements From an Empty Trust",
+        "title": "Dead Trust Billing \u2014 Statements From an Empty Trust",
         "href": "files/uwm/letters/3H_Dead_Trust_Billing_Statements_25pg.pdf"
       },
       {
-        "title": "Ownership Contradiction Letters — They Claimed Two Different Owners",
+        "title": "Ownership Contradiction Letters \u2014 They Claimed Two Different Owners",
         "href": "files/uwm/letters/3J_Ownership_Contradiction_Letters_17pg.pdf"
       },
       {
-        "title": "Blow-Off Letters — UWM Ignoring the Homeowner",
+        "title": "Blow-Off Letters \u2014 UWM Ignoring the Homeowner",
         "href": "files/uwm/letters/3E_Blowoff_Letters_13pg.pdf"
       },
       {
@@ -1342,35 +1342,35 @@
         "href": "files/uwm/letters/3I_Mail_Fraud_Statements_6pg.pdf"
       },
       {
-        "title": "Correspondence Crimes — The Letters That Prove Intent",
+        "title": "Correspondence Crimes \u2014 The Letters That Prove Intent",
         "href": "files/uwm/letters/01_Correspondence_Crimes.pdf"
       },
       {
-        "title": "Escrow Letters — They Kept Billing After Taking the Money",
+        "title": "Escrow Letters \u2014 They Kept Billing After Taking the Money",
         "href": "files/uwm/letters/02_Escrow_Letters.pdf"
       },
       {
-        "title": "UWM Response Letters — Official Answers That Contradict the File",
+        "title": "UWM Response Letters \u2014 Official Answers That Contradict the File",
         "href": "files/uwm/letters/03_UWM_Response_Letters.pdf"
       },
       {
-        "title": "Debt Collector Letters — Exhibit 35",
+        "title": "Debt Collector Letters \u2014 Exhibit 35",
         "href": "files/uwm/letters/3G_Debt_Collector_EX35_18pg.pdf"
       },
       {
-        "title": "Exhibit K — Annotated UWM October 2026 Packet",
+        "title": "Exhibit K \u2014 Annotated UWM October 2026 Packet",
         "href": "files/uwm/letters/Exhibit_K_UWM_October2026_Packet_ANNOTATED.pdf"
       },
       {
-        "title": "Two Sets of Books — One CEO's Signature",
+        "title": "Two Sets of Books \u2014 One CEO's Signature",
         "href": "files/uwm/schneider/7A_Smoking_Gun_Exhibit_5pg.pdf"
       },
       {
-        "title": "Schneider WW6 Code — Smoking Gun",
+        "title": "Schneider WW6 Code \u2014 Smoking Gun",
         "href": "files/uwm/schneider/7B_WW6_Smoking_Gun.pdf"
       },
       {
-        "title": "Surgical Checks — Schneider Payment Codes Decoded",
+        "title": "Surgical Checks \u2014 Schneider Payment Codes Decoded",
         "href": "files/uwm/schneider/7C_Surgical_Checks_15pg.pdf"
       },
       {
@@ -1378,7 +1378,7 @@
         "href": "files/uwm/schneider/7D_Schneider_Conflict_9pg.pdf"
       },
       {
-        "title": "Financial Crime Probation File — Schneider",
+        "title": "Financial Crime Probation File \u2014 Schneider",
         "href": "files/uwm/schneider/7E_Financial_Crime_Probation_32pg.pdf"
       },
       {
@@ -1386,7 +1386,7 @@
         "href": "files/uwm/schneider/7H_OCC_Consent_and_Violation_Dossier.pdf"
       },
       {
-        "title": "WW Investor Codes — One-Page Decoder",
+        "title": "WW Investor Codes \u2014 One-Page Decoder",
         "href": "files/uwm/schneider/7G_WW_Codes_1pg.pdf"
       },
       {
@@ -1398,31 +1398,31 @@
         "href": "files/uwm/regulatory-actions/AA-ENF-2026-20_Cenlar_FSB_Order_Terminating_Consent_Order.pdf"
       },
       {
-        "title": "OCC Interpretive Letter 1180 — Cenlar Heightened Standards",
+        "title": "OCC Interpretive Letter 1180 \u2014 Cenlar Heightened Standards",
         "href": "files/uwm/regulatory-actions/OCC_Interpretive_Letter_1180_Cenlar_Heightened_Standards_2022-02-11.pdf"
       },
       {
-        "title": "OCC Complaint Exhibit — Check Images",
+        "title": "OCC Complaint Exhibit \u2014 Check Images",
         "href": "files/uwm/occ-complaint/OCC_Exhibit_CheckImages.pdf"
       },
       {
-        "title": "OCC Complaint Exhibit — Investor Code Fraud",
+        "title": "OCC Complaint Exhibit \u2014 Investor Code Fraud",
         "href": "files/uwm/occ-complaint/OCC_Exhibit_InvestorCodeFraud.pdf"
       },
       {
-        "title": "OCC Complaint Exhibit — Payment Misapplication",
+        "title": "OCC Complaint Exhibit \u2014 Payment Misapplication",
         "href": "files/uwm/occ-complaint/OCC_Exhibit_PaymentMisapplication.pdf"
       },
       {
-        "title": "OCC Complaint Exhibit — TILA Ownership",
+        "title": "OCC Complaint Exhibit \u2014 TILA Ownership",
         "href": "files/uwm/occ-complaint/OCC_Exhibit_TILAOwnership.pdf"
       },
       {
-        "title": "OCC Complaint Exhibit — Consent Order Timeline",
+        "title": "OCC Complaint Exhibit \u2014 Consent Order Timeline",
         "href": "files/uwm/occ-complaint/OCC_Exhibit_ConsentOrderTimeline.pdf"
       },
       {
-        "title": "UWM Held in Contempt — Judge Ordered Ishbia Deposition",
+        "title": "UWM Held in Contempt \u2014 Judge Ordered Ishbia Deposition",
         "href": "files/uwm/public-record/10E_Ishbia_Contempt_12pg.pdf"
       },
       {
@@ -1430,7 +1430,7 @@
         "href": "files/uwm/public-record/10H_Press_Ohio_AG_7pg.pdf"
       },
       {
-        "title": "Bond v. UWM — Class Action",
+        "title": "Bond v. UWM \u2014 Class Action",
         "href": "files/uwm/public-record/10ZA_Bond_v_UWM_Class_Action_4pg.pdf"
       },
       {
@@ -1438,27 +1438,27 @@
         "href": "files/uwm/public-record/10V_CFPB_United_Shore_10pg.pdf"
       },
       {
-        "title": "CFPB Complaints Against UWM — Unfiltered",
+        "title": "CFPB Complaints Against UWM \u2014 Unfiltered",
         "href": "files/uwm/public-record/10T_CFPB_UWM_Unfiltered_10pg.pdf"
       },
       {
-        "title": "Smith v. UWM — Court Opinion",
+        "title": "Smith v. UWM \u2014 Court Opinion",
         "href": "files/uwm/public-record/10L_Smith_v_UWM_Opinion_4pg.pdf"
       },
       {
-        "title": "HousingWire — OCC Sanctions Cenlar",
+        "title": "HousingWire \u2014 OCC Sanctions Cenlar",
         "href": "files/uwm/cenlar-fsb/NEWS_HousingWire_OCC_Sanctions_Cenlar_2021-10-27.pdf"
       },
       {
-        "title": "Cenlar Victims Book — 314 Pages of Families They Hurt",
+        "title": "Cenlar Victims Book \u2014 314 Pages of Families They Hurt",
         "href": "files/uwm/family-crimes/8A_Cenlar_Victims_Book_314pg.pdf"
       },
       {
-        "title": "Cenlar Highlight Reel — Pattern in 18 Pages",
+        "title": "Cenlar Highlight Reel \u2014 Pattern in 18 Pages",
         "href": "files/uwm/family-crimes/8C_Highlight_Reel_18pg.pdf"
       },
       {
-        "title": "Twelve Families — Same Cenlar Pattern",
+        "title": "Twelve Families \u2014 Same Cenlar Pattern",
         "href": "files/uwm/family-crimes/8D_Twelve_Families_5pg.pdf"
       },
       {
@@ -1466,51 +1466,51 @@
         "href": "files/uwm/family-crimes/8E_Cenlar_Pattern_of_Conduct_6pg.pdf"
       },
       {
-        "title": "O'Keeffe v. Cenlar — Court Awarded Damages",
+        "title": "O'Keeffe v. Cenlar \u2014 Court Awarded Damages",
         "href": "files/uwm/cenlar-fsb/OH_OKeeffe_v_Cenlar_Damages_2025-09-09.pdf"
       },
       {
-        "title": "Kitelinger v. Cenlar — Motion to Dismiss Denied in Part",
+        "title": "Kitelinger v. Cenlar \u2014 Motion to Dismiss Denied in Part",
         "href": "files/uwm/cenlar-fsb/AL_Kitelinger_v_Cenlar_Opinion_2025-08-29.pdf"
       },
       {
-        "title": "Lenchitz v. Cenlar — Motion to Dismiss Denied",
+        "title": "Lenchitz v. Cenlar \u2014 Motion to Dismiss Denied",
         "href": "files/uwm/cenlar-fsb/NJ_Lenchitz_v_Cenlar_MTD_Denied_3-22-cv-07216.pdf"
       },
       {
-        "title": "Lucero v. Cenlar — Memorandum of Decision",
+        "title": "Lucero v. Cenlar \u2014 Memorandum of Decision",
         "href": "files/uwm/cenlar-fsb/WA_Lucero_v_Cenlar_Memorandum_of_Decision_2016-01-28.pdf"
       },
       {
-        "title": "PennyMac 8-K — Cenlar Acquisition",
+        "title": "PennyMac 8-K \u2014 Cenlar Acquisition",
         "href": "files/uwm/cenlar-fsb/FED_PFSI_8-K_2026-02-11.pdf"
       },
       {
-        "title": "PennyMac Exhibit 99.1 — Cenlar Acquisition",
+        "title": "PennyMac Exhibit 99.1 \u2014 Cenlar Acquisition",
         "href": "files/uwm/cenlar-fsb/FED_PFSI_EX99-1_Cenlar_acquisition_2026-02-11.pdf"
       },
       {
         "title": "Stolen Funds Notice Email to UWM",
-        "href": "files/uwm/outgoing-letters/2026-10-23 — Stolen Funds Notice Email to UWM.pdf"
+        "href": "files/uwm/outgoing-letters/2026-10-23 \u2014 Stolen Funds Notice Email to UWM.pdf"
       },
       {
         "title": "FDCPA Debt Validation to UWM",
-        "href": "files/uwm/outgoing-letters/2026-06-14 — FDCPA Debt Validation to UWM.pdf"
+        "href": "files/uwm/outgoing-letters/2026-06-14 \u2014 FDCPA Debt Validation to UWM.pdf"
       },
       {
         "title": "Ownership QWR to UWM",
-        "href": "files/uwm/outgoing-letters/2026-06-14 — Ownership QWR to UWM.pdf"
+        "href": "files/uwm/outgoing-letters/2026-06-14 \u2014 Ownership QWR to UWM.pdf"
       },
       {
         "title": "Four Errors Notice to UWM",
-        "href": "files/uwm/outgoing-letters/2026-05-10 — Four Errors Notice to UWM.pdf"
+        "href": "files/uwm/outgoing-letters/2026-05-10 \u2014 Four Errors Notice to UWM.pdf"
       },
       {
-        "title": "Affidavit — Paid in Full",
+        "title": "Affidavit \u2014 Paid in Full",
         "href": "files/uwm/affidavits/11I_Full_Payment_Affidavit_6pg.pdf"
       },
       {
-        "title": "Dallas Clerk — Eight Refusals to Record",
+        "title": "Dallas Clerk \u2014 Eight Refusals to Record",
         "href": "files/uwm/affidavits/11ZL_Dallas_Clerk_Eight_Refusals_8pg.pdf"
       },
       {
@@ -1518,19 +1518,19 @@
         "href": "files/uwm/securitization/Batch-crimes.pdf"
       },
       {
-        "title": "SEC Exhibit 33.3 — Cenlar WW8 Certification",
+        "title": "SEC Exhibit 33.3 \u2014 Cenlar WW8 Certification",
         "href": "files/uwm/securitization/EX33-3-SEMT2013-3-Cenlar-WW8.pdf"
       },
       {
-        "title": "Cenlar Appendix B — Investor Codes",
+        "title": "Cenlar Appendix B \u2014 Investor Codes",
         "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/Cenlar_Appendix_B_Investor_Codes.pdf"
       },
       {
-        "title": "Goldman Sachs Trust GSMBS 2021-PJ8 — Securities Research",
-        "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/POOL_29_GSMBS2021PJ8_Securities_ResearchReport — Research.pdf"
+        "title": "Goldman Sachs Trust GSMBS 2021-PJ8 \u2014 Securities Research",
+        "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/POOL_29_GSMBS2021PJ8_Securities_ResearchReport \u2014 Research.pdf"
       },
       {
-        "title": "Fitch — GSMBS 2021-PJ8 Rating",
+        "title": "Fitch \u2014 GSMBS 2021-PJ8 Rating",
         "href": "files/uwm/public-record/10Z_Fitch_GSMBS_2021PJ8_2pg.pdf"
       },
       {
@@ -1544,7 +1544,7 @@
     "id": "rocket",
     "entity": "Rocket Mortgage",
     "kicker": "LIVE DISPATCH",
-    "headline": "Sending evidence — Rocket Mortgage",
+    "headline": "Sending evidence \u2014 Rocket Mortgage",
     "counties": [
       {
         "id": "dallas",
@@ -1640,7 +1640,7 @@
       {
         "kind": "send",
         "desk": "housingwire",
-        "text": "Tip submitted — HousingWire: second-lien ghost stamp on 10018 Church Road...",
+        "text": "Tip submitted \u2014 HousingWire: second-lien ghost stamp on 10018 Church Road...",
         "status": "QUEUED"
       },
       {
@@ -1671,7 +1671,7 @@
       {
         "kind": "found",
         "count": "nyse",
-        "text": "Tracking NYSE: RKT... last close $15.06 — 38.2% below 52-week high"
+        "text": "Tracking NYSE: RKT... last close $15.06 \u2014 38.2% below 52-week high"
       },
       {
         "kind": "scan",
@@ -1679,27 +1679,27 @@
         "status": "SCANNING"
       }
     ],
-    "kills_kicker": "Rocket Mortgage — Kill Shots",
+    "kills_kicker": "Rocket Mortgage \u2014 Kill Shots",
     "kills": [
       {
         "title": "10,100 CFPB Complaints on File",
         "href": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/?company=Rocket%20Mortgage%2C%20LLC"
       },
       {
-        "title": "NYDFS Consent Order — Rocket Mortgage Failed to Report Seven Cybersecurity Events",
+        "title": "NYDFS Consent Order \u2014 Rocket Mortgage Failed to Report Seven Cybersecurity Events",
         "href": "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20261119-order-rocket-mortgage"
       },
       {
-        "title": "NYDFS Consent Order — Rocket as Successor to Mr. Cooper ($4.75 Million)",
+        "title": "NYDFS Consent Order \u2014 Rocket as Successor to Mr. Cooper ($4.75 Million)",
         "href": "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20261119-mrcooper"
       },
       {
-        "title": "NYDFS Press Release — $6.75 Million Cybersecurity Penalties",
+        "title": "NYDFS Press Release \u2014 $6.75 Million Cybersecurity Penalties",
         "href": "https://www.dfs.ny.gov/PR20261119"
       },
       {
         "title": "Federal Complaint Email to Rocket Mortgage Officers",
-        "href": "files/uwm/outgoing-letters/2026-10-19 — Federal Complaint Email to Rocket Mortgage.pdf"
+        "href": "files/uwm/outgoing-letters/2026-10-19 \u2014 Federal Complaint Email to Rocket Mortgage.pdf"
       }
     ],
     "kills_lede": "These hit first. The library below does not end."
@@ -1708,7 +1708,7 @@
     "id": "mccarthy",
     "entity": "McCarthy Holthus LLP",
     "kicker": "LIVE DISPATCH",
-    "headline": "Sending evidence — McCarthy Holthus LLP",
+    "headline": "Sending evidence \u2014 McCarthy Holthus LLP",
     "counties": [
       {
         "id": "dallas",
@@ -1827,43 +1827,43 @@
       {
         "kind": "send",
         "desk": "colorado",
-        "text": "Filing grievance — Colorado Office of Attorney Regulation Counsel...",
+        "text": "Filing grievance \u2014 Colorado Office of Attorney Regulation Counsel...",
         "status": "SENDING"
       },
       {
         "kind": "send",
         "desk": "nevada",
-        "text": "Filing grievance — Nevada State Bar...",
+        "text": "Filing grievance \u2014 Nevada State Bar...",
         "status": "QUEUED"
       },
       {
         "kind": "send",
         "desk": "newmexico",
-        "text": "Filing grievance — New Mexico State Bar...",
+        "text": "Filing grievance \u2014 New Mexico State Bar...",
         "status": "QUEUED"
       },
       {
         "kind": "send",
         "desk": "oregon",
-        "text": "Filing grievance — Oregon State Bar...",
+        "text": "Filing grievance \u2014 Oregon State Bar...",
         "status": "QUEUED"
       },
       {
         "kind": "send",
         "desk": "idaho",
-        "text": "Filing grievance — Idaho State Bar...",
+        "text": "Filing grievance \u2014 Idaho State Bar...",
         "status": "QUEUED"
       },
       {
         "kind": "send",
         "desk": "arkansas",
-        "text": "Filing grievance — Arkansas State Bar...",
+        "text": "Filing grievance \u2014 Arkansas State Bar...",
         "status": "QUEUED"
       },
       {
         "kind": "send",
         "desk": "washington",
-        "text": "Filing grievance — Washington State Bar...",
+        "text": "Filing grievance \u2014 Washington State Bar...",
         "status": "QUEUED"
       },
       {
@@ -1874,13 +1874,13 @@
       },
       {
         "kind": "scan",
-        "text": "Alerting plaintiff bar — In re Allen $75,000 sanction pattern exposed...",
+        "text": "Alerting plaintiff bar \u2014 In re Allen $75,000 sanction pattern exposed...",
         "status": "SCANNING"
       },
       {
         "kind": "send",
         "desk": "housingwire",
-        "text": "Tip submitted — HousingWire: foreclosure mill with SCOTUS sanctions history...",
+        "text": "Tip submitted \u2014 HousingWire: foreclosure mill with SCOTUS sanctions history...",
         "status": "QUEUED"
       },
       {
@@ -1896,7 +1896,7 @@
       {
         "kind": "found",
         "count": "scotus",
-        "text": "Scanning Supreme Court docket — Obduskey v. McCarthy Holthus... opinion packed"
+        "text": "Scanning Supreme Court docket \u2014 Obduskey v. McCarthy Holthus... opinion packed"
       },
       {
         "kind": "found",
@@ -1919,14 +1919,14 @@
         "text": "Shelf: {n} packed files on this door"
       }
     ],
-    "kills_kicker": "McCarthy Holthus — Kill Shots",
+    "kills_kicker": "McCarthy Holthus \u2014 Kill Shots",
     "kills": [
       {
-        "title": "$75,000 Bankruptcy Sanction — In re Allen",
+        "title": "$75,000 Bankruptcy Sanction \u2014 In re Allen",
         "href": "files/uwm/mccarthy-holthus/InRe_Allen_06-60121_Doc116_2007-06-18_Sanctions_75000.pdf"
       },
       {
-        "title": "Supreme Court Named Defendant — Obduskey v. McCarthy & Holthus",
+        "title": "Supreme Court Named Defendant \u2014 Obduskey v. McCarthy & Holthus",
         "href": "files/uwm/mccarthy-holthus/SCOTUS_17-1307_Obduskey_v_McCarthy_Holthus_Opinion.pdf"
       },
       {
@@ -1934,7 +1934,7 @@
         "href": "files/uwm/money/04a_Manufactured_Default_Part1.pdf"
       },
       {
-        "title": "Computer-Generated Pleadings — No Attorney Review",
+        "title": "Computer-Generated Pleadings \u2014 No Attorney Review",
         "href": "files/uwm/mccarthy-holthus/InRe_Allen_06-60121_Doc62_2007-01-09_Grossly_Erroneous_Gibberish.pdf"
       },
       {
@@ -1942,27 +1942,27 @@
         "href": "files/uwm/mccarthy-holthus/McCarthyHolthus_Firm_Website.pdf"
       },
       {
-        "title": "In re Allen — Confirmation and Turnover Order",
+        "title": "In re Allen \u2014 Confirmation and Turnover Order",
         "href": "files/uwm/mccarthy-holthus/InRe_Allen_06-60121_Doc54_2006-12-20_Confirmation_Turnover.pdf"
       },
       {
-        "title": "Supreme Court Reports — Obduskey v. McCarthy Holthus, 586 U.S. 466",
+        "title": "Supreme Court Reports \u2014 Obduskey v. McCarthy Holthus, 586 U.S. 466",
         "href": "files/uwm/mccarthy-holthus/SCOTUS_586_US_466_Obduskey_v_McCarthy_Holthus_US_Reports.pdf"
       },
       {
-        "title": "Supreme Court Oral Argument — Obduskey v. McCarthy Holthus",
+        "title": "Supreme Court Oral Argument \u2014 Obduskey v. McCarthy Holthus",
         "href": "files/uwm/mccarthy-holthus/SCOTUS_17-1307_Obduskey_Oral_Argument_Transcript.pdf"
       },
       {
-        "title": "McCarthy Holthus Supreme Court Brief — Obduskey",
+        "title": "McCarthy Holthus Supreme Court Brief \u2014 Obduskey",
         "href": "files/uwm/mccarthy-holthus/SCOTUS_17-1307_Obduskey_Respondent_Brief_McCarthy_Holthus.pdf"
       },
       {
-        "title": "Supreme Court Question Presented — Obduskey",
+        "title": "Supreme Court Question Presented \u2014 Obduskey",
         "href": "files/uwm/mccarthy-holthus/SCOTUS_17-1307_Obduskey_Question_Presented.pdf"
       },
       {
-        "title": "Supreme Court Docket — Obduskey v. McCarthy Holthus",
+        "title": "Supreme Court Docket \u2014 Obduskey v. McCarthy Holthus",
         "href": "files/uwm/mccarthy-holthus/SCOTUS_17-1307_Obduskey_docket.pdf"
       },
       {
@@ -1970,43 +1970,43 @@
         "href": "files/uwm/mccarthy-holthus/DC-26-22025_UWM_Cenlar_Original_Answer_122867903_Gram-Chavez_MH.pdf"
       },
       {
-        "title": "State Bar Grievance — Heather Gram-Chavez (24092440)",
+        "title": "State Bar Grievance \u2014 Heather Gram-Chavez (24092440)",
         "href": "files/uwm/mccarthy-holthus/2026-11-25_Brad_Bar_Grievance_Heather_Gram-Chavez_24092440.pdf"
       },
       {
-        "title": "Dallas County Public Search — McCarthy Holthus (3,781 results)",
+        "title": "Dallas County Public Search \u2014 McCarthy Holthus (3,781 results)",
         "href": "files/uwm/mccarthy-holthus/Dallas_PublicSearch_McCarthy_Holthus_3781_results.pdf"
       },
       {
-        "title": "Collin County Public Search — McCarthy Holthus as Substitute Trustee",
+        "title": "Collin County Public Search \u2014 McCarthy Holthus as Substitute Trustee",
         "href": "files/uwm/mccarthy-holthus/Collin_PublicSearch_McCarthy_Holthus_results.pdf"
       },
       {
-        "title": "Denton County Public Search — McCarthy Holthus as Substitute Trustee",
+        "title": "Denton County Public Search \u2014 McCarthy Holthus as Substitute Trustee",
         "href": "files/uwm/mccarthy-holthus/Denton_PublicSearch_McCarthy_Holthus_results.pdf"
       },
       {
-        "title": "CFPB Complaint Search — McCarthy Holthus LLP",
+        "title": "CFPB Complaint Search \u2014 McCarthy Holthus LLP",
         "href": "files/uwm/mccarthy-holthus/CFPB_Search_McCarthy_Holthus_LLP.pdf"
       },
       {
-        "title": "CFPB Complaint 23997758 — Texas — False Statements on Mortgage Debt",
+        "title": "CFPB Complaint 23997758 \u2014 Texas \u2014 False Statements on Mortgage Debt",
         "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_23997758_TX.pdf"
       },
       {
-        "title": "CFPB Complaint 24189729 — Texas",
+        "title": "CFPB Complaint 24189729 \u2014 Texas",
         "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_24189729_TX.pdf"
       },
       {
-        "title": "CFPB Complaint 3541458 — Texas",
+        "title": "CFPB Complaint 3541458 \u2014 Texas",
         "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_3541458_TX.pdf"
       },
       {
-        "title": "CFPB Complaint 8363185 — Texas",
+        "title": "CFPB Complaint 8363185 \u2014 Texas",
         "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_8363185_TX.pdf"
       },
       {
-        "title": "CFPB Complaint 2953327 — Texas",
+        "title": "CFPB Complaint 2953327 \u2014 Texas",
         "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_2953327_TX.pdf"
       },
       {
@@ -2018,38 +2018,230 @@
         "href": "files/uwm/mccarthy-holthus/DallasCounty_201600321046_Substitute_Trustees_Deed_MH_Return.pdf"
       },
       {
-        "title": "CFPB Complaint 17986194 — California",
+        "title": "CFPB Complaint 17986194 \u2014 California",
         "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_17986194_CA.pdf"
       },
       {
-        "title": "CFPB Complaint 2217904 — Arizona",
+        "title": "CFPB Complaint 2217904 \u2014 Arizona",
         "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_2217904_AZ.pdf"
       },
       {
-        "title": "CFPB Complaint 23042469 — Colorado",
+        "title": "CFPB Complaint 23042469 \u2014 Colorado",
         "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_23042469_CO.pdf"
       },
       {
-        "title": "CFPB Complaint 7070990 — New Mexico",
+        "title": "CFPB Complaint 7070990 \u2014 New Mexico",
         "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_7070990_NM.pdf"
       },
       {
-        "title": "CFPB Complaint 24148804 — Oregon",
+        "title": "CFPB Complaint 24148804 \u2014 Oregon",
         "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_24148804_OR.pdf"
       },
       {
-        "title": "CFPB Complaint 13695698 — Washington",
+        "title": "CFPB Complaint 13695698 \u2014 Washington",
         "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_13695698_WA.pdf"
       },
       {
-        "title": "CFPB Complaint 3049224 — Nevada",
+        "title": "CFPB Complaint 3049224 \u2014 Nevada",
         "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_3049224_NV.pdf"
       },
       {
-        "title": "CFPB Complaint 19168040 — Arkansas",
+        "title": "CFPB Complaint 19168040 \u2014 Arkansas",
         "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_19168040_AR.pdf"
       }
     ],
     "kills_lede": "These hit first. The library below does not end."
+  },
+  "everett": {
+    "id": "everett",
+    "entity": "Judge Scott W. Everett",
+    "kicker": "LIVE DISPATCH",
+    "headline": "Sending evidence \u2014 Judge Scott W. Everett",
+    "kills_kicker": "KILL SHOTS",
+    "kills_lede": "These hit first. The library below does not end.",
+    "counties": [
+      {
+        "id": "visits",
+        "label": "Courthouse visits with audio",
+        "target": 5
+      },
+      {
+        "id": "recordings",
+        "label": "Recordings",
+        "target": 11
+      },
+      {
+        "id": "jefs",
+        "label": "JEFS reports",
+        "target": 5
+      },
+      {
+        "id": "packed",
+        "label": "Packed files",
+        "target": 80
+      }
+    ],
+    "totals": [
+      {
+        "id": "packed",
+        "label": "Packed files",
+        "target": 80
+      },
+      {
+        "id": "recordings",
+        "label": "Recordings",
+        "target": 11
+      },
+      {
+        "id": "jefs",
+        "label": "JEFS reports",
+        "target": 5
+      }
+    ],
+    "desks": [
+      {
+        "id": "fifth",
+        "name": "Fifth Circuit Clerk",
+        "org": "Judicial Conduct \u00a7 351"
+      },
+      {
+        "id": "pacer",
+        "name": "PACER 26-34868",
+        "org": "N.D. Tex. Bankruptcy"
+      },
+      {
+        "id": "jefs",
+        "name": "JEFS",
+        "org": "pub.jefs.uscourts.gov"
+      },
+      {
+        "id": "txbar",
+        "name": "State Bar of Texas",
+        "org": "#00796522"
+      },
+      {
+        "id": "hb",
+        "name": "Haynes and Boone",
+        "org": "haynesboone.com"
+      },
+      {
+        "id": "dmn",
+        "name": "Dallas Morning News",
+        "org": "Newsroom tips"
+      }
+    ],
+    "script": [
+      {
+        "kind": "send",
+        "desk": "fifth",
+        "text": "Monitoring Fifth Circuit judicial-conduct docket for the packed Everett complaint...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "pacer",
+        "text": "Watching PACER / CourtListener for new activity on 26-34868-swe13...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "jefs",
+        "text": "Watching pub.jefs.uscourts.gov for Scott W. Everett disclosure updates...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "txbar",
+        "text": "Watching State Bar of Texas #00796522...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "hb",
+        "text": "Watching haynesboone.com...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "dmn",
+        "text": "Media tip path points at factsmatterproject.org/everett/...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "found",
+        "count": "visits",
+        "text": "Courthouse visits with Plaud on disk: Nov 6, 9, 10, 12, 17 \u2014 {n} dates"
+      },
+      {
+        "kind": "found",
+        "count": "recordings",
+        "text": "Playable recordings packed: {n}"
+      },
+      {
+        "kind": "found",
+        "count": "jefs",
+        "text": "JEFS reports packed: {n}"
+      },
+      {
+        "kind": "found",
+        "count": "packed",
+        "text": "Packed Everett files on this door: {n}"
+      },
+      {
+        "kind": "total",
+        "total": "packed",
+        "text": "Total packed files on /everett/: {n}"
+      }
+    ],
+    "kills": [
+      {
+        "title": "Same judge. Same courthouse. Same time. \u2014 Haynes and Boone vs this family",
+        "href": "files/everett/hook/SAME_JUDGE_SAME_COURTHOUSE_SAME_TIME.pdf"
+      },
+      {
+        "title": "Pride Over People \u2014 A Bully With a Gavel (24 pages)",
+        "href": "files/everett/pride/Pride_Over_People_A_Bully_With_a_Gavel.pdf"
+      },
+      {
+        "title": "Dr. Phil got 32 pages. \u201cFacts matter.\u201d Merit Street Media Dkt 630",
+        "href": "files/everett/dr-phil/Merit_Street_Media_25-80156_Dkt630_Memorandum_Decision_32p.pdf"
+      },
+      {
+        "title": "Haynes and Boone $682,911.37 \u2014 Tubular Synergy Dkt 372",
+        "href": "files/everett/money/TSG_24-80056_Dkt372_CourtListener_docket_text.pdf"
+      },
+      {
+        "title": "\u201cPer the judge we will not be hearing this on an emergency basis.\u201d",
+        "href": "files/everett/emails/2026-11-09_Court_Email_Bergreen_No_Emergency_Hearing.pdf"
+      },
+      {
+        "title": "Motion to Vacate Dismissal \u2014 33 pages",
+        "href": "files/everett/motions/2026-11-19_Emergency_Motion_Vacate_Dismissal.pdf"
+      },
+      {
+        "title": "Recusal motion \u2014 28 U.S.C. \u00a7 455(a) and Rule 5004(a)",
+        "href": "files/everett/motions/2026-11-20_Brad_Motion_Recusal_and_Reassignment_Bankruptcy_Judge.pdf"
+      },
+      {
+        "title": "Fifth Circuit judicial-conduct complaint",
+        "href": "files/everett/dr-phil/Fifth_Circuit_Complaint_Judge_Everett_v2.pdf"
+      },
+      {
+        "title": "JEFS Initial 2021 \u2014 three Haynes and Boone retirement agreements",
+        "href": "files/everett/jefs/2026-11-20_JEFS_Everett_Scott_W_Initial_2021.pdf"
+      },
+      {
+        "title": "Form dismissal BTXN 060 \u2014 November 19, 2026",
+        "href": "files/everett/orders/2026-11-19_Order_Dismissing_Case_26-34868-swe13.pdf"
+      },
+      {
+        "title": "CLIP 1 \u2014 \u201cIt's not in here.\u201d November 6",
+        "href": "files/everett/audio/CLIP_1_Its_Not_In_Here_Nov6.mp3"
+      },
+      {
+        "title": "CLIP 2 \u2014 \u201cWe don't have that.\u201d November 10",
+        "href": "files/everett/audio/CLIP_2_We_Dont_Have_That_Nov10.mp3"
+      }
+    ]
   }
 }

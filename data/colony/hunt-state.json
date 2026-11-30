@@ -3,47 +3,47 @@
   "last": {
     "cfpb": "2026-11-29T22:42:06Z",
     "county_clerks": "2026-11-30T03:15:28Z",
-    "news": "2026-11-29T20:46:38Z",
-    "pmg_site": "2026-11-30T03:15:36Z",
-    "pmg_domain": "2026-11-30T03:15:39Z",
+    "news": "2026-11-30T08:06:34Z",
+    "pmg_site": "2026-11-30T08:07:05Z",
+    "pmg_domain": "2026-11-30T08:07:16Z",
     "sec_edgar": "2026-11-29T22:42:43Z",
     "nmls": "2026-11-29T20:46:49Z",
     "texas_sos": "2026-11-29T20:46:51Z",
-    "reddit": "2026-11-29T22:41:34Z",
+    "reddit": "2026-11-30T08:06:32Z",
     "courtlistener": "2026-11-30T03:15:18Z",
     "google_reviews": "2026-11-29T22:42:09Z",
     "facebook": "2026-11-29T22:42:09Z",
     "nextdoor": "2026-11-29T22:42:09Z",
     "bbb": "2026-11-29T22:42:20Z",
-    "industry_news": "2026-11-29T22:42:40Z",
+    "industry_news": "2026-11-30T08:06:45Z",
     "pacer": "2026-11-30T03:15:39Z"
   },
   "hashes": {
     "pmg_https": "up",
-    "pmg_wayback": "20261129153000",
-    "pmg_wayback_url": "https://web.archive.org/web/20261129153000/https://www.privatemortgagegroup.com/",
+    "pmg_wayback": "20261130080649",
+    "pmg_wayback_url": "https://web.archive.org/web/20261130080649/https://www.privatemortgagegroup.com/",
     "pmg_baseline_wayback": "20261127230230",
     "pmg_site": "0156357e4ceecea1dc77d03e",
     "pmg_apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)",
     "pmg_apex_logged": "1",
-    "pmg_domain": "ddc82bead68cd5c56d3e9477",
+    "pmg_domain": "34fddaecd32eeee6d29b65c5",
     "pmg_domain_snap": {
       "ips": [
-        "3.33.251.168",
-        "15.197.225.128"
+        "15.197.225.128",
+        "3.33.251.168"
       ],
       "ssl_not_after": "Jan 14 06:41:49 2027 GMT",
       "ssl_issuer": "SSL Corporation",
       "ssl_subject": "www.privatemortgagegroup.com",
       "subdomains": [
+        "www.privatemortgagegroup.com",
         "*.privatemortgagegroup.com",
         "privatemortgagegroup.com",
         "email.mail.privatemortgagegroup.com",
-        "www.privatemortgagegroup.com",
         "email.privatemortgagegroup.com"
       ],
       "apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
     }
   },
-  "updated": "2026-11-30T03:15:39Z"
+  "updated": "2026-11-30T08:07:16Z"
 }
