@@ -20,6 +20,20 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-29 ~22:30 CST
+
+### CarolCorp evidence first
+- `/carolcorp/` now opens on the documents. Compact identity, then a proof hero (Dallas 202400223442 assignment face, Carol signing both sides as PMG LLC Managing Member, clerk stamp Instrument 202400223442, 6J note $652,000 / 614201210428, note signature, title-chain defects 1A / 1N, warranty deed 6P, deed of trust 6Q, ICM 202100086404 + Carol wet ink). Proof is visible in the first screen.
+- 99 court exhibits copied from `WAR_ROOM/COURT_EXHIBITS/20_CAROLCORP/1_CASE_EXHIBITS` into `files/carolcorp/case-exhibits/` (233 MB). First wall shelf. Dump thumbs in `img/dump/case-exhibits/`. Wall 2,226 listings / 23 shelves.
+- Evidence links are site-relative `/files/...` (factsmatterproject.org/files/). No raw GitHub URLs in the HTML. County and UWM bytes stay off Pages (cap). `js/pdf-viewer.js` + new `sw.js` fetch those two trees from GitHub internally when Pages 404s.
+- WE'RE WATCHING, connected entities, agent panels, and the detonator ticker sit **below** the evidence on `/carolcorp/` (no Evidence / Watching tabs on this door). UWM and the other doors keep tabs.
+- Big Pickle dock restored in `layout()` (`assistantDockHtml`). `js/assistant.js` hydrates the existing `[data-fm-assist]` node. Label Big Pickle / Facts Matter AI.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Re-upload county or UWM onto Pages. Raster 6Y remaining-closing pages into the public proof strip. Publish Rule 408 letters. Name Sykes personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`.
+
+---
+
 ## Session: 2026-11-29 ~21:45 CST
 
 ### Gemini API key

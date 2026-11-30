@@ -187,7 +187,32 @@
       <p class="site-footer-legal">© 2026 B&amp;N Digital Holdings Trust. Built by JobGenie AI. This site publishes public records and lawfully obtained documents. It is not legal advice. It is not an offer to settle. All facts are independently verifiable through the county clerk offices and courts referenced.</p>
     </div>
   </footer>
+  <div class="fm-assist" data-fm-assist>
+    <section class="fm-assist-panel" id="fm-assist-panel" role="dialog" aria-label="Big Pickle chat">
+      <header class="fm-assist-head">
+        <span class="fm-assist-live"><span class="fm-assist-dot" aria-hidden="true"></span> LIVE</span>
+        <button type="button" class="fm-assist-title" aria-expanded="false" aria-controls="fm-assist-log">
+          <strong>Big Pickle</strong>
+          <span class="fm-assist-sub">Facts Matter AI — ask about these documents</span>
+        </button>
+        <button class="fm-assist-toggle" type="button" aria-label="Open chat">+</button>
+      </header>
+      <div class="fm-assist-log" id="fm-assist-log" role="log" aria-live="polite"></div>
+      <div class="fm-assist-prompts"></div>
+      <form class="fm-assist-form">
+        <label class="skip" for="fm-assist-q">Your question</label>
+        <input class="fm-assist-input" id="fm-assist-q" name="q" type="text" required autocomplete="off" enterkeyhint="send" placeholder="Ask an address or a question">
+        <button class="btn fm-assist-send" type="submit">Ask</button>
+      </form>
+      <p class="fm-assist-foot">Not legal advice. Public records only.</p>
+    </section>
+  </div>
   
+  <script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("../../sw.js").catch(function () {});
+  }
+  </script>
   <script src="../../js/site.js"></script>
   <script src="../../js/entities.js"></script>
   <script src="../../js/pdf-viewer.js"></script>

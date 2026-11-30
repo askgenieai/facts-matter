@@ -15,9 +15,6 @@
   function fileHref(href) {
     if (!href) return "";
     if (/^https?:/i.test(href)) return href;
-    if (href.indexOf("files/carolcorp/county/") === 0 || href.indexOf("files/uwm/") === 0) {
-      return "https://raw.githubusercontent.com/askgenieai/facts-matter/main/" + href.split("/").map(encodeURIComponent).join("/");
-    }
     return root + href;
   }
 

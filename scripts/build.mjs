@@ -273,11 +273,126 @@ function docsFor(prefix) {
 
 function publicFileHref(root, href) {
   if (!href) return "";
-  if (href.startsWith("files/carolcorp/county/") || href.startsWith("files/uwm/")) {
-    const encoded = href.split("/").map(encodeURIComponent).join("/");
-    return "https://raw.githubusercontent.com/askgenieai/facts-matter/main/" + encoded;
-  }
+  if (/^https?:/i.test(href)) return href;
   return `${root || ""}${href}`;
+}
+
+function proofHtml(root) {
+  const cards = [
+    {
+      src: "img/proof/carolcorp/01-assignment-face.jpg",
+      href: "files/carolcorp/assignments/Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+      kicker: "Dallas 202400223442",
+      title: "Assignment of Deed of Trust",
+      cap: "PMG LLC assigns to PMG Fund 1. Instrument 202400223442. Vallejo / Zavala, Hubbard Hill, Garland."
+    },
+    {
+      src: "img/proof/carolcorp/02-both-sides-sign.jpg",
+      href: "files/carolcorp/assignments/Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+      kicker: "Same instrument — page 2",
+      title: "Carol Ussery signs both sides",
+      cap: "Carol Ussery, Managing Member of Private Mortgage Group, LLC, transferring into PMG Fund 1, LLC — which she also controls."
+    },
+    {
+      src: "img/proof/carolcorp/02c-assignment-p4.jpg",
+      href: "files/carolcorp/assignments/Dallas-202400223442-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
+      kicker: "Dallas County clerk",
+      title: "Instrument Number 202400223442",
+      cap: "John F. Warren, Dallas County Clerk. Recorded November 4, 2024. Unofficial copy on the clerk stamp."
+    },
+    {
+      src: "img/proof/carolcorp/03-promissory-note.jpg",
+      href: "files/carolcorp/case-exhibits/6J_Promissory_Note_3pg.pdf",
+      kicker: "6J — Promissory Note",
+      title: "The note — $652,000 to CarolCorp",
+      cap: "February 8, 2021. 10018 Church Rd. CarolCorp, Inc. on the face. Number 614201210428."
+    },
+    {
+      src: "img/proof/carolcorp/04-note-signature.jpg",
+      href: "files/carolcorp/case-exhibits/6J_Promissory_Note_3pg.pdf",
+      kicker: "6J — page 3",
+      title: "Note signature page",
+      cap: "Originator Michael Shasteen, NMLS 1098861. Everett Financial dba Supreme. The face prints [Sign Original Only]."
+    },
+    {
+      src: "img/proof/carolcorp/05-title-chain.jpg",
+      href: "files/carolcorp/case-exhibits/1A_Title_Chain_Defects_SHORT_2pg.pdf",
+      kicker: "1A — Title chain defects",
+      title: "Wrong number on the release",
+      cap: "Release of lien 202100293843 prints 0000315790. The deed of trust and the note print 614201210428."
+    },
+    {
+      src: "img/proof/carolcorp/06-title-chain-2.jpg",
+      href: "files/carolcorp/case-exhibits/1A_Title_Chain_Defects_SHORT_2pg.pdf",
+      kicker: "1A — page 2",
+      title: "Renewal rider vs the note",
+      cap: "Rider for UWM 1221797275. Original note to the Zakys dated February 11. The note on this file is February 8."
+    },
+    {
+      src: "img/proof/carolcorp/07-assignment-chain.jpg",
+      href: "files/carolcorp/case-exhibits/1N_Assignment_Chain_7pg.pdf",
+      kicker: "1N — Assignment chain",
+      title: "Three assignments, each with a defect",
+      cap: "CarolCorp → ICM 202100086404. Security deed dated February 8; deed of trust recorded February 23."
+    },
+    {
+      src: "img/proof/carolcorp/07b-assignment-chain-p2.jpg",
+      href: "files/carolcorp/case-exhibits/1N_Assignment_Chain_7pg.pdf",
+      kicker: "1N — signature",
+      title: "Carol L. Ussery on Church Road",
+      cap: "Signed for CarolCorp, Inc. February 15, 2021. Notary Amy Sayre. Instrument 202100086404."
+    },
+    {
+      src: "img/proof/carolcorp/10-icm-church-rd.jpg",
+      href: "files/carolcorp/icm/Dallas-202100086404-CarolCorp-to-ICM-assignment.pdf",
+      kicker: "Dallas 202100086404",
+      title: "CarolCorp → ICM — 10018 Church Rd",
+      cap: "Corporation Assignment of Mortgage / Security Deed. 10018 Church Rd, Dallas, TX 75238."
+    },
+    {
+      src: "img/proof/carolcorp/10c-icm-p3.jpg",
+      href: "files/carolcorp/icm/Dallas-202100086404-CarolCorp-to-ICM-assignment.pdf",
+      kicker: "Same instrument — signature",
+      title: "Carol L. Ussery wet signature",
+      cap: "By: Carol L. Ussery for CarolCorp, Inc. Acknowledged February 15, 2021. Amy Sayre notary."
+    },
+    {
+      src: "img/proof/carolcorp/08-warranty-deed.jpg",
+      href: "files/carolcorp/case-exhibits/6P_Warranty_Deed_3pg.pdf",
+      kicker: "6P — Warranty deed",
+      title: "Warranty Deed with Vendor's Lien",
+      cap: "Jean-Francois Zaky and Lydia Zaky to Bradley Sykes, 10018 Church Road. $652,000 payable to CarolCorp, Inc."
+    },
+    {
+      src: "img/proof/carolcorp/09-deed-of-trust.jpg",
+      href: "files/carolcorp/case-exhibits/6Q_Deed_of_Trust_16pg.pdf",
+      kicker: "6Q — Deed of Trust",
+      title: "Deed of Trust — CarolCorp, Inc.",
+      cap: "February 8, 2021. After recording return to 8404 Fisher Drive, Frisco. Number 614201210428."
+    }
+  ];
+  const figs = cards
+    .map((c, i) => {
+      const href = publicFileHref(root, c.href);
+      const img = `${root}${c.src}`;
+      const eager = i < 4;
+      return `<figure class="proof-card">
+        <a class="proof-shot" href="${esc(href)}" data-viewer="pdf"><img src="${esc(img)}" alt="${esc(c.title)}" width="1600" height="2070" loading="${eager ? "eager" : "lazy"}"${eager ? ' fetchpriority="high"' : ""}></a>
+        <figcaption>
+          <p class="proof-kicker">${esc(c.kicker)}</p>
+          <strong>${esc(c.title)}</strong>
+          <p>${esc(c.cap)}</p>
+          <a class="btn" href="${esc(href)}" data-viewer="pdf">Open the PDF</a>
+        </figcaption>
+      </figure>`;
+    })
+    .join("");
+  return `<section class="proof-hero" id="proof">
+    <p class="kicker">The documents</p>
+    <h2>Proof. Recorded. Signed.</h2>
+    <p class="lede-inline">Carol L. Ussery signs both sides. The note. The title chain. The deeds. Instrument numbers on the clerk stamp. Open any page.</p>
+    <div class="proof-grid">${figs}</div>
+  </section>`;
 }
 
 function isPdfHref(href) {
@@ -350,6 +465,7 @@ function wallList(items, root) {
 }
 
 const WALL_CHIPS = {
+  "case-exhibits": "99 court exhibits",
   "self-dealing": "36 self-deals",
   "carolcorp-icm": "CarolCorp → ICM",
   "icm-fblic": "ICM → FBLIC",
@@ -1206,6 +1322,29 @@ function disclaimerFooter(root, current) {
   </footer>`;
 }
 
+function assistantDockHtml() {
+  return `<div class="fm-assist" data-fm-assist>
+    <section class="fm-assist-panel" id="fm-assist-panel" role="dialog" aria-label="Big Pickle chat">
+      <header class="fm-assist-head">
+        <span class="fm-assist-live"><span class="fm-assist-dot" aria-hidden="true"></span> LIVE</span>
+        <button type="button" class="fm-assist-title" aria-expanded="false" aria-controls="fm-assist-log">
+          <strong>Big Pickle</strong>
+          <span class="fm-assist-sub">Facts Matter AI — ask about these documents</span>
+        </button>
+        <button class="fm-assist-toggle" type="button" aria-label="Open chat">+</button>
+      </header>
+      <div class="fm-assist-log" id="fm-assist-log" role="log" aria-live="polite"></div>
+      <div class="fm-assist-prompts"></div>
+      <form class="fm-assist-form">
+        <label class="skip" for="fm-assist-q">Your question</label>
+        <input class="fm-assist-input" id="fm-assist-q" name="q" type="text" required autocomplete="off" enterkeyhint="send" placeholder="Ask an address or a question">
+        <button class="btn fm-assist-send" type="submit">Ask</button>
+      </form>
+      <p class="fm-assist-foot">Not legal advice. Public records only.</p>
+    </section>
+  </div>`;
+}
+
 function layout({ root, title, description, current, crumb, body, extraHead, extraScript, lead = "" }) {
   const nav = site.nav
     .map((n) => {
@@ -1250,7 +1389,13 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
     </div>
   </main>
   ${disclaimerFooter(root, current)}
+  ${assistantDockHtml()}
   ${extraScript || ""}
+  <script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("${esc(root)}sw.js").catch(function () {});
+  }
+  </script>
   <script src="${esc(root)}js/site.js"></script>${body.includes("data-headlines") ? `\n  <script src="${esc(root)}js/headlines.js"></script>` : ""}
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
@@ -3712,24 +3857,30 @@ add(
   "CarolCorp Enterprise",
   "carolcorp",
   [{ label: "CarolCorp Enterprise" }],
-  `${targetIdentityHtml("carolcorp", "Open the door. Find your name inside the recorded paper. Your folder is the instruments on your property. The wall below is the whole operation. Then fight back.")}
-  ${targetTabsHtml({
-    evidence: `<p class="section-jump"><a href="#find-your-name">Find your property</a> · <a href="#what-you-can-do">What you can do</a> · ${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="#evidence-wall">Evidence wall</a> · <a href="../entities/">Who's involved</a> · <a href="scheme/">Enterprise map</a> · <a href="#fight-back">How to fight back</a></p>
-  ${findPropertySectionHtml("../")}
-  ${canDoHtml("../", "#fight-back")}
-  ${theaterHtml("carolcorp", "carolcorp", "../")}
-  ${scamWalkHtml("../")}
-  <section id="evidence-wall">
-    <h2 class="wall-heading">Evidence wall</h2>
-    <p class="lede-inline">The same documents, organized by crime pattern. Open a file to read it on this page.</p>
-    <p class="empty">${esc(site.disclaimer_wall)}</p>
-    ${wallHtml("../")}
-  </section>
-  ${fightBackHtml("../")}`,
-    watch: `${watchPanelHtml("carolcorp", "../")}
-  ${connectedEntitiesHtml("carolcorp", "../")}
-  ${targetAgentsHtml("../")}`
-  })}`,
+  `${targetIdentityHtml("carolcorp", "The recorded paper is on this page. Carol L. Ussery signs both sides. Open any document.")}
+  <div class="fm-target-tabs fm-target-stack">
+    <div class="fm-tab-panel is-evidence" id="panel-evidence">
+      ${proofHtml("../")}
+      <p class="section-jump"><a href="#proof">The documents</a> · <a href="#evidence-wall">99 court exhibits</a> · <a href="#find-your-name">Find your property</a> · <a href="#what-you-can-do">What you can do</a> · ${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="../entities/">Who's involved</a> · <a href="scheme/">Enterprise map</a> · <a href="#fight-back">How to fight back</a> · <a href="#watch">We're watching</a></p>
+      <section id="evidence-wall">
+        <h2 class="wall-heading">Evidence wall</h2>
+        <p class="lede-inline">99 court exhibits first. Then the self-deals, the county index, and every other shelf. Open a file to read it on this page.</p>
+        <p class="empty">${esc(site.disclaimer_wall)}</p>
+        ${wallHtml("../")}
+      </section>
+      ${findPropertySectionHtml("../")}
+      ${canDoHtml("../", "#fight-back")}
+      ${scamWalkHtml("../")}
+      ${theaterHtml("carolcorp", "carolcorp", "../")}
+      ${fightBackHtml("../")}
+    </div>
+    <div class="fm-tab-panel is-watch" id="watch">
+      ${watchPanelHtml("carolcorp", "../")}
+      ${connectedEntitiesHtml("carolcorp", "../")}
+      ${targetAgentsHtml("../")}
+      ${tickerHtml()}
+    </div>
+  </div>`,
   "CarolCorp evidence wall, Find Your Name, and How to Fight Back."
 );
 
@@ -4603,6 +4754,23 @@ pages.push({
     root: "./",
     title: "Not found",
     current: "",
+    extraHead: `<base href="${esc(site.canonical)}">`,
+    extraScript: `<script>
+(function () {
+  var p = location.pathname || "";
+  if (!/\\.pdf$/i.test(p)) return;
+  document.addEventListener("DOMContentLoaded", function () {
+    var a = document.createElement("a");
+    a.href = p;
+    a.setAttribute("data-viewer", "pdf");
+    a.className = "btn";
+    a.textContent = "Open this document";
+    var wrap = document.querySelector("#main .wrap");
+    if (wrap) wrap.appendChild(a);
+    a.click();
+  });
+})();
+</script>`,
     body: `${pageHeader("404", "Page not found", "That door is not in this archive.")}
     <p><a class="btn" href="./">Back to the doors</a></p>`
   })

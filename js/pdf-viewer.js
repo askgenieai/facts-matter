@@ -28,6 +28,29 @@
     return /\.(png|jpe?g|gif|webp)(?:$|[?#])/i.test(href || "");
   }
 
+  function filesFallbackUrl(url) {
+    try {
+      var u = new URL(url, window.location.href);
+      var path = u.pathname || "";
+      var idx = path.indexOf("/files/");
+      if (idx === -1) return "";
+      var rel = path.slice(idx + 1);
+      if (rel.indexOf("files/carolcorp/county/") !== 0 && rel.indexOf("files/uwm/") !== 0) return "";
+      return "https://raw.githubusercontent.com/askgenieai/facts-matter/main/" + rel.split("/").map(encodeURIComponent).join("/");
+    } catch (err) {
+      return "";
+    }
+  }
+
+  function fetchFile(url) {
+    return fetch(url, { mode: "cors", credentials: "omit" }).then(function (r) {
+      if (!r.ok) throw new Error("missing");
+      var ct = (r.headers.get("content-type") || "").toLowerCase();
+      if (ct.indexOf("text/html") !== -1) throw new Error("html");
+      return r;
+    });
+  }
+
   function clamp(n, a, b) {
     return Math.min(b, Math.max(a, n));
   }
@@ -204,9 +227,13 @@
   }
 
   function forceDownload(url, name) {
-    fetch(url, { mode: "cors", credentials: "omit" })
+    fetchFile(url)
+      .catch(function () {
+        var raw = filesFallbackUrl(url);
+        if (!raw) throw new Error("download failed");
+        return fetchFile(raw);
+      })
       .then(function (r) {
-        if (!r.ok) throw new Error("download failed");
         return r.blob();
       })
       .then(function (blob) {
@@ -222,7 +249,8 @@
         }, 2500);
       })
       .catch(function () {
-        window.open(url, "_blank", "noopener");
+        var raw = filesFallbackUrl(url);
+        window.open(raw || url, "_blank", "noopener");
       });
   }
 
@@ -364,25 +392,32 @@
     loadPdfJs()
       .then(function (pdfjsLib) {
         if (gen !== state.renderGen) return null;
-        var task = pdfjsLib.getDocument({
-          url: state.url,
-          withCredentials: false,
-          disableRange: true,
-          disableStream: true,
-          disableAutoFetch: true,
-          isEvalSupported: false
+        function getDoc(url) {
+          var task = pdfjsLib.getDocument({
+            url: url,
+            withCredentials: false,
+            disableRange: true,
+            disableStream: true,
+            disableAutoFetch: true,
+            isEvalSupported: false
+          });
+          state.pdfTask = task;
+          task.onProgress = function (p) {
+            if (gen !== state.renderGen) return;
+            if (p && p.total) {
+              var pct = Math.min(99, Math.round((p.loaded / p.total) * 100));
+              setStatus("Loading " + pct + "%");
+              var msg = stage.querySelector(".pdfv-msg");
+              if (msg) msg.textContent = "Loading " + pct + "%";
+            }
+          };
+          return task.promise;
+        }
+        return getDoc(state.url).catch(function () {
+          var raw = filesFallbackUrl(state.url);
+          if (!raw) throw new Error("pdf missing");
+          return getDoc(raw);
         });
-        state.pdfTask = task;
-        task.onProgress = function (p) {
-          if (gen !== state.renderGen) return;
-          if (p && p.total) {
-            var pct = Math.min(99, Math.round((p.loaded / p.total) * 100));
-            setStatus("Loading " + pct + "%");
-            var msg = stage.querySelector(".pdfv-msg");
-            if (msg) msg.textContent = "Loading " + pct + "%";
-          }
-        };
-        return task.promise;
       })
       .then(function (pdf) {
         if (!pdf) return;

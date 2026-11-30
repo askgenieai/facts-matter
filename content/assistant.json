@@ -1,6 +1,8 @@
 {
   "identity": "Facts Matter AI",
-  "welcome": "I'm the Facts Matter AI. Tell me your address and I'll look up what's on the public record. You can also ask who these companies are or what to do next.",
+  "dock_title": "Big Pickle",
+  "dock_sub": "Facts Matter AI — ask about these documents",
+  "welcome": "I'm Big Pickle, the Facts Matter AI. Tell me your address and I'll look up what's on the public record. You can also ask who these companies are or what to do next.",
   "live_label": "LIVE",
   "placeholder": "Ask an address or a question",
   "disclaimer_short": "This is not legal advice. Consult a licensed attorney. All content is public records.",

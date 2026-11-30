@@ -790,6 +790,7 @@ html.pdfv-lock.command-center::after {
   width: min(26.5rem, calc(100vw - 1.2rem));
   font-family: var(--sans);
   pointer-events: auto;
+  display: block;
 }
 .fm-assist.is-open {
   width: min(40rem, calc(100vw - 1.2rem));
@@ -2749,11 +2750,19 @@ html.command-center .entity-filters .chip {
   padding: 0.55rem 0.9rem;
 }
 
+html.command-center .fm-target-id {
+  padding: 0.2rem 0 0.45rem;
+  margin: 0;
+}
 html.command-center .fm-target-id h1 {
   font-size: 2.05rem;
   line-height: 1.15;
   color: var(--ink);
   text-transform: none;
+}
+html.command-center .fm-target-id .lede {
+  margin: 0.35rem 0 0;
+  max-width: 46rem;
 }
 
 html.command-center .fm-target-addr {
@@ -3131,6 +3140,91 @@ html.command-center .fm-tab-panel.is-evidence {
   padding: 1.2rem 0 2.4rem;
 }
 
+html.command-center .fm-target-stack .fm-tab-panel.is-watch {
+  margin-top: 0.4rem;
+  padding-top: 1.4rem;
+  border-top: 2px solid var(--alert);
+}
+
+html.command-center .fm-tab-panel.is-evidence .proof-hero {
+  margin: 0 0 1.6rem;
+}
+html.command-center .fm-tab-panel.is-evidence .proof-hero > .kicker {
+  margin: 0 0 0.25rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  color: #444;
+}
+html.command-center .fm-tab-panel.is-evidence .proof-hero > h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.85rem, 4vw, 2.7rem);
+  line-height: 1.12;
+  color: #111;
+  margin: 0.15rem 0 0.45rem;
+  text-transform: none;
+  letter-spacing: 0;
+}
+html.command-center .fm-tab-panel.is-evidence .proof-hero > .lede-inline {
+  max-width: 46rem;
+  color: #222;
+}
+.proof-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.1rem;
+  margin: 1rem 0 0;
+}
+.proof-card {
+  margin: 0;
+  background: #f4f1ea;
+  border: 1px solid #111;
+  color: #111;
+}
+.proof-card .proof-shot {
+  display: block;
+  background: #fff;
+}
+.proof-card img {
+  display: block;
+  width: 100%;
+  height: min(72vh, 920px);
+  object-fit: contain;
+  object-position: top center;
+  background: #fff;
+}
+.proof-card figcaption {
+  padding: 0.7rem 0.85rem 0.9rem;
+  color: #111;
+}
+.proof-card .proof-kicker {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #444;
+  margin: 0 0 0.2rem;
+}
+.proof-card strong {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.08rem;
+  margin: 0 0 0.3rem;
+  color: #111;
+}
+.proof-card figcaption p {
+  margin: 0 0 0.6rem;
+  color: #222;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.proof-card .btn {
+  display: inline-block;
+}
+@media (max-width: 800px) {
+  .proof-grid { grid-template-columns: 1fr; }
+  .proof-card img { height: min(80vh, 720px); }
+}
+
 html.command-center .fm-tab-panel.is-evidence .section-jump,
 html.command-center .fm-tab-panel.is-evidence .section-jump a,
 html.command-center .fm-tab-panel.is-evidence .lede-inline,
@@ -3158,7 +3252,8 @@ html.command-center .fm-tab-panel.is-evidence .fm-can-do h2,
 html.command-center .fm-tab-panel.is-evidence .fight-back > h2,
 html.command-center .fm-tab-panel.is-evidence .fight-step h3,
 html.command-center .fm-tab-panel.is-evidence .wall-heading,
-html.command-center .fm-tab-panel.is-evidence .wall-group > h2 {
+html.command-center .fm-tab-panel.is-evidence .wall-group > h2,
+html.command-center .fm-tab-panel.is-evidence .proof-hero > h2 {
   font-family: var(--sans);
   text-transform: none;
   letter-spacing: 0.01em;

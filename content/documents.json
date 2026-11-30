@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T02:00:49.246Z",
+  "generated": "2026-11-30T04:05:59.430Z",
   "docs": [
     {
       "path": "carolcorp/assignments/Dallas-202400198093-PMG-LLC-to-PMG-Fund-1-self-dealing-assignment.pdf",
@@ -531,6 +531,897 @@
       "filename": "Denton-2024-65914-CarolCorp-to-PMG-Fund-1-assignment.pdf",
       "label": "Denton-2024-65914-CarolCorp-to-PMG-Fund-1-assignment",
       "bytes": 195664
+    },
+    {
+      "path": "carolcorp/case-exhibits/§XIII — The Origination.pdf",
+      "href": "files/carolcorp/case-exhibits/§XIII — The Origination.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "§XIII — The Origination.pdf",
+      "label": "§XIII — The Origination",
+      "bytes": 15947713
+    },
+    {
+      "path": "carolcorp/case-exhibits/00_Index.pdf",
+      "href": "files/carolcorp/case-exhibits/00_Index.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "00_Index.pdf",
+      "label": "00 Index",
+      "bytes": 4807
+    },
+    {
+      "path": "carolcorp/case-exhibits/01_B2500A_CarolCorp_Inc.pdf",
+      "href": "files/carolcorp/case-exhibits/01_B2500A_CarolCorp_Inc.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "01_B2500A_CarolCorp_Inc.pdf",
+      "label": "01 B2500A CarolCorp Inc",
+      "bytes": 1807995
+    },
+    {
+      "path": "carolcorp/case-exhibits/02_B2500A_ICM_Capital_Markets_Inc.pdf",
+      "href": "files/carolcorp/case-exhibits/02_B2500A_ICM_Capital_Markets_Inc.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "02_B2500A_ICM_Capital_Markets_Inc.pdf",
+      "label": "02 B2500A ICM Capital Markets Inc",
+      "bytes": 1808039
+    },
+    {
+      "path": "carolcorp/case-exhibits/03_B2500A_Family_Benefit_Life_Insurance_Company.pdf",
+      "href": "files/carolcorp/case-exhibits/03_B2500A_Family_Benefit_Life_Insurance_Company.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "03_B2500A_Family_Benefit_Life_Insurance_Company.pdf",
+      "label": "03 B2500A Family Benefit Life Insurance Company",
+      "bytes": 1808048
+    },
+    {
+      "path": "carolcorp/case-exhibits/04_B2500A_SN_Servicing_Corporation.pdf",
+      "href": "files/carolcorp/case-exhibits/04_B2500A_SN_Servicing_Corporation.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "04_B2500A_SN_Servicing_Corporation.pdf",
+      "label": "04 B2500A SN Servicing Corporation",
+      "bytes": 1808001
+    },
+    {
+      "path": "carolcorp/case-exhibits/05_B2500A_United_Wholesale_Mortgage_LLC.pdf",
+      "href": "files/carolcorp/case-exhibits/05_B2500A_United_Wholesale_Mortgage_LLC.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "05_B2500A_United_Wholesale_Mortgage_LLC.pdf",
+      "label": "05 B2500A United Wholesale Mortgage LLC",
+      "bytes": 1808025
+    },
+    {
+      "path": "carolcorp/case-exhibits/06_B2500A_Central_Loan_Administration_and_Reporting.pdf",
+      "href": "files/carolcorp/case-exhibits/06_B2500A_Central_Loan_Administration_and_Reporting.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "06_B2500A_Central_Loan_Administration_and_Reporting.pdf",
+      "label": "06 B2500A Central Loan Administration and Reporting",
+      "bytes": 1808035
+    },
+    {
+      "path": "carolcorp/case-exhibits/07_B2500A_BMG_Attorneys_at_Law_PLLC.pdf",
+      "href": "files/carolcorp/case-exhibits/07_B2500A_BMG_Attorneys_at_Law_PLLC.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "07_B2500A_BMG_Attorneys_at_Law_PLLC.pdf",
+      "label": "07 B2500A BMG Attorneys at Law PLLC",
+      "bytes": 1808027
+    },
+    {
+      "path": "carolcorp/case-exhibits/08_B2500A_Thomas_Black_Jr.pdf",
+      "href": "files/carolcorp/case-exhibits/08_B2500A_Thomas_Black_Jr.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "08_B2500A_Thomas_Black_Jr.pdf",
+      "label": "08 B2500A Thomas Black Jr",
+      "bytes": 1808048
+    },
+    {
+      "path": "carolcorp/case-exhibits/09_B2500A_Jean_Francois_Zaky.pdf",
+      "href": "files/carolcorp/case-exhibits/09_B2500A_Jean_Francois_Zaky.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "09_B2500A_Jean_Francois_Zaky.pdf",
+      "label": "09 B2500A Jean Francois Zaky",
+      "bytes": 1808011
+    },
+    {
+      "path": "carolcorp/case-exhibits/10_B2500A_Carol_L_Ussery.pdf",
+      "href": "files/carolcorp/case-exhibits/10_B2500A_Carol_L_Ussery.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "10_B2500A_Carol_L_Ussery.pdf",
+      "label": "10 B2500A Carol L Ussery",
+      "bytes": 1808023
+    },
+    {
+      "path": "carolcorp/case-exhibits/11_B2500A_Michael_Shasteen.pdf",
+      "href": "files/carolcorp/case-exhibits/11_B2500A_Michael_Shasteen.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "11_B2500A_Michael_Shasteen.pdf",
+      "label": "11 B2500A Michael Shasteen",
+      "bytes": 1808006
+    },
+    {
+      "path": "carolcorp/case-exhibits/12_B2500A_Jason_Ramsey.pdf",
+      "href": "files/carolcorp/case-exhibits/12_B2500A_Jason_Ramsey.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "12_B2500A_Jason_Ramsey.pdf",
+      "label": "12 B2500A Jason Ramsey",
+      "bytes": 1808026
+    },
+    {
+      "path": "carolcorp/case-exhibits/13_B2500A_Kelly_Berry.pdf",
+      "href": "files/carolcorp/case-exhibits/13_B2500A_Kelly_Berry.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "13_B2500A_Kelly_Berry.pdf",
+      "label": "13 B2500A Kelly Berry",
+      "bytes": 1808043
+    },
+    {
+      "path": "carolcorp/case-exhibits/14_B2500A_Ronnie_Wayne_Rushing.pdf",
+      "href": "files/carolcorp/case-exhibits/14_B2500A_Ronnie_Wayne_Rushing.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "14_B2500A_Ronnie_Wayne_Rushing.pdf",
+      "label": "14 B2500A Ronnie Wayne Rushing",
+      "bytes": 1808015
+    },
+    {
+      "path": "carolcorp/case-exhibits/15_B2500A_Amy_Sayre.pdf",
+      "href": "files/carolcorp/case-exhibits/15_B2500A_Amy_Sayre.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "15_B2500A_Amy_Sayre.pdf",
+      "label": "15 B2500A Amy Sayre",
+      "bytes": 1808018
+    },
+    {
+      "path": "carolcorp/case-exhibits/16_B2500A_Michael_McArthur.pdf",
+      "href": "files/carolcorp/case-exhibits/16_B2500A_Michael_McArthur.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "16_B2500A_Michael_McArthur.pdf",
+      "label": "16 B2500A Michael McArthur",
+      "bytes": 1808064
+    },
+    {
+      "path": "carolcorp/case-exhibits/1A_Title_Chain_Defects_SHORT_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/1A_Title_Chain_Defects_SHORT_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "1A_Title_Chain_Defects_SHORT_2pg.pdf",
+      "label": "1A Title Chain Defects SHORT 2pg",
+      "bytes": 742768
+    },
+    {
+      "path": "carolcorp/case-exhibits/1A_Title_Chain_Defects_TOP1_1pg.pdf",
+      "href": "files/carolcorp/case-exhibits/1A_Title_Chain_Defects_TOP1_1pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "1A_Title_Chain_Defects_TOP1_1pg.pdf",
+      "label": "1A Title Chain Defects TOP1 1pg",
+      "bytes": 328239
+    },
+    {
+      "path": "carolcorp/case-exhibits/1E_FBLIC_No_Knowledge_Letter_1pg.pdf",
+      "href": "files/carolcorp/case-exhibits/1E_FBLIC_No_Knowledge_Letter_1pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "1E_FBLIC_No_Knowledge_Letter_1pg.pdf",
+      "label": "1E FBLIC No Knowledge Letter 1pg",
+      "bytes": 433762
+    },
+    {
+      "path": "carolcorp/case-exhibits/1G_Previous_Owners_Three_Roles_1pg.pdf",
+      "href": "files/carolcorp/case-exhibits/1G_Previous_Owners_Three_Roles_1pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "1G_Previous_Owners_Three_Roles_1pg.pdf",
+      "label": "1G Previous Owners Three Roles 1pg",
+      "bytes": 378506
+    },
+    {
+      "path": "carolcorp/case-exhibits/1I_Fidelity_Denial_Second_Scan_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/1I_Fidelity_Denial_Second_Scan_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "1I_Fidelity_Denial_Second_Scan_2pg.pdf",
+      "label": "1I Fidelity Denial Second Scan 2pg",
+      "bytes": 301949
+    },
+    {
+      "path": "carolcorp/case-exhibits/1N_Assignment_Chain_7pg.pdf",
+      "href": "files/carolcorp/case-exhibits/1N_Assignment_Chain_7pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "1N_Assignment_Chain_7pg.pdf",
+      "label": "1N Assignment Chain 7pg",
+      "bytes": 681161
+    },
+    {
+      "path": "carolcorp/case-exhibits/1P_Three_Loans_Failure_of_Consideration_71pg.pdf",
+      "href": "files/carolcorp/case-exhibits/1P_Three_Loans_Failure_of_Consideration_71pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "1P_Three_Loans_Failure_of_Consideration_71pg.pdf",
+      "label": "1P Three Loans Failure of Consideration 71pg",
+      "bytes": 13184159
+    },
+    {
+      "path": "carolcorp/case-exhibits/1R_SN_Servicing_Letters_3pg.pdf",
+      "href": "files/carolcorp/case-exhibits/1R_SN_Servicing_Letters_3pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "1R_SN_Servicing_Letters_3pg.pdf",
+      "label": "1R SN Servicing Letters 3pg",
+      "bytes": 600176
+    },
+    {
+      "path": "carolcorp/case-exhibits/20260722_CarolClosingDocsReport10018ChurchRd.pdf",
+      "href": "files/carolcorp/case-exhibits/20260722_CarolClosingDocsReport10018ChurchRd.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "20260722_CarolClosingDocsReport10018ChurchRd.pdf",
+      "label": "20260722 CarolClosingDocsReport10018ChurchRd",
+      "bytes": 52300
+    },
+    {
+      "path": "carolcorp/case-exhibits/20260722_DocumentIntelligenceReportLoan1221797275Vol5.pdf",
+      "href": "files/carolcorp/case-exhibits/20260722_DocumentIntelligenceReportLoan1221797275Vol5.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "20260722_DocumentIntelligenceReportLoan1221797275Vol5.pdf",
+      "label": "20260722 DocumentIntelligenceReportLoan1221797275Vol5",
+      "bytes": 53066
+    },
+    {
+      "path": "carolcorp/case-exhibits/6B_Wire_Fraud_Section_19pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6B_Wire_Fraud_Section_19pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6B_Wire_Fraud_Section_19pg.pdf",
+      "label": "6B Wire Fraud Section 19pg",
+      "bytes": 14468350
+    },
+    {
+      "path": "carolcorp/case-exhibits/6C_Redbeard_Closing_7pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6C_Redbeard_Closing_7pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6C_Redbeard_Closing_7pg.pdf",
+      "label": "6C Redbeard Closing 7pg",
+      "bytes": 2106417
+    },
+    {
+      "path": "carolcorp/case-exhibits/6D_Jennington_Zaky_One_Man_1pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6D_Jennington_Zaky_One_Man_1pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6D_Jennington_Zaky_One_Man_1pg.pdf",
+      "label": "6D Jennington Zaky One Man 1pg",
+      "bytes": 132242
+    },
+    {
+      "path": "carolcorp/case-exhibits/6E_SN_Payments_1-6_7pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6E_SN_Payments_1-6_7pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6E_SN_Payments_1-6_7pg.pdf",
+      "label": "6E SN Payments 1-6 7pg",
+      "bytes": 6876496
+    },
+    {
+      "path": "carolcorp/case-exhibits/6F_SN_Payments_Forensic_Decode_12pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6F_SN_Payments_Forensic_Decode_12pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6F_SN_Payments_Forensic_Decode_12pg.pdf",
+      "label": "6F SN Payments Forensic Decode 12pg",
+      "bytes": 3618434
+    },
+    {
+      "path": "carolcorp/case-exhibits/6G_Mike_Shasteen_Messages_55pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6G_Mike_Shasteen_Messages_55pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6G_Mike_Shasteen_Messages_55pg.pdf",
+      "label": "6G Mike Shasteen Messages 55pg",
+      "bytes": 2919196
+    },
+    {
+      "path": "carolcorp/case-exhibits/6H_Wire_Instructions_5pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6H_Wire_Instructions_5pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6H_Wire_Instructions_5pg.pdf",
+      "label": "6H Wire Instructions 5pg",
+      "bytes": 888929
+    },
+    {
+      "path": "carolcorp/case-exhibits/6I_Delayed_Funding_Ack_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6I_Delayed_Funding_Ack_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6I_Delayed_Funding_Ack_2pg.pdf",
+      "label": "6I Delayed Funding Ack 2pg",
+      "bytes": 229549
+    },
+    {
+      "path": "carolcorp/case-exhibits/6J_Promissory_Note_3pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6J_Promissory_Note_3pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6J_Promissory_Note_3pg.pdf",
+      "label": "6J Promissory Note 3pg",
+      "bytes": 516923
+    },
+    {
+      "path": "carolcorp/case-exhibits/6K_Closing_Disclosure_5pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6K_Closing_Disclosure_5pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6K_Closing_Disclosure_5pg.pdf",
+      "label": "6K Closing Disclosure 5pg",
+      "bytes": 1727513
+    },
+    {
+      "path": "carolcorp/case-exhibits/6L_Escrow_Statement_1pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6L_Escrow_Statement_1pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6L_Escrow_Statement_1pg.pdf",
+      "label": "6L Escrow Statement 1pg",
+      "bytes": 138934
+    },
+    {
+      "path": "carolcorp/case-exhibits/6M_Payment_Letter_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6M_Payment_Letter_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6M_Payment_Letter_2pg.pdf",
+      "label": "6M Payment Letter 2pg",
+      "bytes": 126028
+    },
+    {
+      "path": "carolcorp/case-exhibits/6N_One_Borrower_Certificate_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6N_One_Borrower_Certificate_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6N_One_Borrower_Certificate_2pg.pdf",
+      "label": "6N One Borrower Certificate 2pg",
+      "bytes": 164393
+    },
+    {
+      "path": "carolcorp/case-exhibits/6O_Affiliated_Business_Disclosure_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6O_Affiliated_Business_Disclosure_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6O_Affiliated_Business_Disclosure_2pg.pdf",
+      "label": "6O Affiliated Business Disclosure 2pg",
+      "bytes": 372386
+    },
+    {
+      "path": "carolcorp/case-exhibits/6P_Warranty_Deed_3pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6P_Warranty_Deed_3pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6P_Warranty_Deed_3pg.pdf",
+      "label": "6P Warranty Deed 3pg",
+      "bytes": 616592
+    },
+    {
+      "path": "carolcorp/case-exhibits/6Q_Deed_of_Trust_16pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6Q_Deed_of_Trust_16pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6Q_Deed_of_Trust_16pg.pdf",
+      "label": "6Q Deed of Trust 16pg",
+      "bytes": 3463638
+    },
+    {
+      "path": "carolcorp/case-exhibits/6R_Texas_Disclosure_T64_6pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6R_Texas_Disclosure_T64_6pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6R_Texas_Disclosure_T64_6pg.pdf",
+      "label": "6R Texas Disclosure T64 6pg",
+      "bytes": 711312
+    },
+    {
+      "path": "carolcorp/case-exhibits/6S_Attorney_Statement_Unsigned_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6S_Attorney_Statement_Unsigned_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6S_Attorney_Statement_Unsigned_2pg.pdf",
+      "label": "6S Attorney Statement Unsigned 2pg",
+      "bytes": 368661
+    },
+    {
+      "path": "carolcorp/case-exhibits/6T_Owners_Policy_Transmittal_1pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6T_Owners_Policy_Transmittal_1pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6T_Owners_Policy_Transmittal_1pg.pdf",
+      "label": "6T Owners Policy Transmittal 1pg",
+      "bytes": 85439
+    },
+    {
+      "path": "carolcorp/case-exhibits/6U_Servicing_Transfer_Notice_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6U_Servicing_Transfer_Notice_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6U_Servicing_Transfer_Notice_2pg.pdf",
+      "label": "6U Servicing Transfer Notice 2pg",
+      "bytes": 163348
+    },
+    {
+      "path": "carolcorp/case-exhibits/6V_Compliance_Agreement_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6V_Compliance_Agreement_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6V_Compliance_Agreement_2pg.pdf",
+      "label": "6V Compliance Agreement 2pg",
+      "bytes": 173366
+    },
+    {
+      "path": "carolcorp/case-exhibits/6W_T47_Affidavit_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6W_T47_Affidavit_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6W_T47_Affidavit_2pg.pdf",
+      "label": "6W T47 Affidavit 2pg",
+      "bytes": 231210
+    },
+    {
+      "path": "carolcorp/case-exhibits/6X_Owners_Policy_T1R_9pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6X_Owners_Policy_T1R_9pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6X_Owners_Policy_T1R_9pg.pdf",
+      "label": "6X Owners Policy T1R 9pg",
+      "bytes": 1501466
+    },
+    {
+      "path": "carolcorp/case-exhibits/6Y_Remaining_Closing_Documents_53pg.pdf",
+      "href": "files/carolcorp/case-exhibits/6Y_Remaining_Closing_Documents_53pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "6Y_Remaining_Closing_Documents_53pg.pdf",
+      "label": "6Y Remaining Closing Documents 53pg",
+      "bytes": 10395391
+    },
+    {
+      "path": "carolcorp/case-exhibits/8A_Cenlar_Victims_Book_314pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8A_Cenlar_Victims_Book_314pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8A_Cenlar_Victims_Book_314pg.pdf",
+      "label": "8A Cenlar Victims Book 314pg",
+      "bytes": 13038503
+    },
+    {
+      "path": "carolcorp/case-exhibits/8B_Kill_Shots_Top20_20pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8B_Kill_Shots_Top20_20pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8B_Kill_Shots_Top20_20pg.pdf",
+      "label": "8B Kill Shots Top20 20pg",
+      "bytes": 15422481
+    },
+    {
+      "path": "carolcorp/case-exhibits/8C_Highlight_Reel_18pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8C_Highlight_Reel_18pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8C_Highlight_Reel_18pg.pdf",
+      "label": "8C Highlight Reel 18pg",
+      "bytes": 5521015
+    },
+    {
+      "path": "carolcorp/case-exhibits/8D_Twelve_Families_5pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8D_Twelve_Families_5pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8D_Twelve_Families_5pg.pdf",
+      "label": "8D Twelve Families 5pg",
+      "bytes": 793591
+    },
+    {
+      "path": "carolcorp/case-exhibits/8E_Cenlar_Pattern_of_Conduct_6pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8E_Cenlar_Pattern_of_Conduct_6pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8E_Cenlar_Pattern_of_Conduct_6pg.pdf",
+      "label": "8E Cenlar Pattern of Conduct 6pg",
+      "bytes": 1320955
+    },
+    {
+      "path": "carolcorp/case-exhibits/8F_Williams_65pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8F_Williams_65pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8F_Williams_65pg.pdf",
+      "label": "8F Williams 65pg",
+      "bytes": 865703
+    },
+    {
+      "path": "carolcorp/case-exhibits/8G_Champagne_66pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8G_Champagne_66pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8G_Champagne_66pg.pdf",
+      "label": "8G Champagne 66pg",
+      "bytes": 593318
+    },
+    {
+      "path": "carolcorp/case-exhibits/8H_Rainey_42pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8H_Rainey_42pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8H_Rainey_42pg.pdf",
+      "label": "8H Rainey 42pg",
+      "bytes": 2860857
+    },
+    {
+      "path": "carolcorp/case-exhibits/8I_Brady_36pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8I_Brady_36pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8I_Brady_36pg.pdf",
+      "label": "8I Brady 36pg",
+      "bytes": 777181
+    },
+    {
+      "path": "carolcorp/case-exhibits/8J_Crist_25pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8J_Crist_25pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8J_Crist_25pg.pdf",
+      "label": "8J Crist 25pg",
+      "bytes": 1687329
+    },
+    {
+      "path": "carolcorp/case-exhibits/8K_Lenchitz_25pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8K_Lenchitz_25pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8K_Lenchitz_25pg.pdf",
+      "label": "8K Lenchitz 25pg",
+      "bytes": 1869676
+    },
+    {
+      "path": "carolcorp/case-exhibits/8L_Asterbadi_15pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8L_Asterbadi_15pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8L_Asterbadi_15pg.pdf",
+      "label": "8L Asterbadi 15pg",
+      "bytes": 683667
+    },
+    {
+      "path": "carolcorp/case-exhibits/8M_Baker_10pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8M_Baker_10pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8M_Baker_10pg.pdf",
+      "label": "8M Baker 10pg",
+      "bytes": 801548
+    },
+    {
+      "path": "carolcorp/case-exhibits/8N_Kitelinger_10pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8N_Kitelinger_10pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8N_Kitelinger_10pg.pdf",
+      "label": "8N Kitelinger 10pg",
+      "bytes": 313988
+    },
+    {
+      "path": "carolcorp/case-exhibits/8O_Jennifer_Mlay_8pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8O_Jennifer_Mlay_8pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8O_Jennifer_Mlay_8pg.pdf",
+      "label": "8O Jennifer Mlay 8pg",
+      "bytes": 948244
+    },
+    {
+      "path": "carolcorp/case-exhibits/8P_Kym_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8P_Kym_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8P_Kym_2pg.pdf",
+      "label": "8P Kym 2pg",
+      "bytes": 552726
+    },
+    {
+      "path": "carolcorp/case-exhibits/8Q_Stephanie_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8Q_Stephanie_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8Q_Stephanie_2pg.pdf",
+      "label": "8Q Stephanie 2pg",
+      "bytes": 285403
+    },
+    {
+      "path": "carolcorp/case-exhibits/8R_Scott_Waco_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8R_Scott_Waco_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8R_Scott_Waco_2pg.pdf",
+      "label": "8R Scott Waco 2pg",
+      "bytes": 200738
+    },
+    {
+      "path": "carolcorp/case-exhibits/8S_Navy_Veteran_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8S_Navy_Veteran_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8S_Navy_Veteran_2pg.pdf",
+      "label": "8S Navy Veteran 2pg",
+      "bytes": 195907
+    },
+    {
+      "path": "carolcorp/case-exhibits/8T_David_2pg.pdf",
+      "href": "files/carolcorp/case-exhibits/8T_David_2pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "8T_David_2pg.pdf",
+      "label": "8T David 2pg",
+      "bytes": 180050
+    },
+    {
+      "path": "carolcorp/case-exhibits/9L_Rushing_Texts_22pg.pdf",
+      "href": "files/carolcorp/case-exhibits/9L_Rushing_Texts_22pg.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "9L_Rushing_Texts_22pg.pdf",
+      "label": "9L Rushing Texts 22pg",
+      "bytes": 3916408
+    },
+    {
+      "path": "carolcorp/case-exhibits/Carol_Ussery_PMG_Email_Oct13_2026.pdf",
+      "href": "files/carolcorp/case-exhibits/Carol_Ussery_PMG_Email_Oct13_2026.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Carol_Ussery_PMG_Email_Oct13_2026.pdf",
+      "label": "Carol Ussery PMG Email Oct13 2026",
+      "bytes": 114743
+    },
+    {
+      "path": "carolcorp/case-exhibits/CarolCorp_B1040.pdf",
+      "href": "files/carolcorp/case-exhibits/CarolCorp_B1040.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "CarolCorp_B1040.pdf",
+      "label": "CarolCorp B1040",
+      "bytes": 1935211
+    },
+    {
+      "path": "carolcorp/case-exhibits/CarolCorp_CrimeLabeled_Exhibits_2.pdf",
+      "href": "files/carolcorp/case-exhibits/CarolCorp_CrimeLabeled_Exhibits_2.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "CarolCorp_CrimeLabeled_Exhibits_2.pdf",
+      "label": "CarolCorp CrimeLabeled Exhibits 2",
+      "bytes": 24086474
+    },
+    {
+      "path": "carolcorp/case-exhibits/CarolCorp_CrimeLabeled_Exhibits.pdf",
+      "href": "files/carolcorp/case-exhibits/CarolCorp_CrimeLabeled_Exhibits.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "CarolCorp_CrimeLabeled_Exhibits.pdf",
+      "label": "CarolCorp CrimeLabeled Exhibits",
+      "bytes": 23741936
+    },
+    {
+      "path": "carolcorp/case-exhibits/CarolCorp_IFP.pdf",
+      "href": "files/carolcorp/case-exhibits/CarolCorp_IFP.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "CarolCorp_IFP.pdf",
+      "label": "CarolCorp IFP",
+      "bytes": 1114439
+    },
+    {
+      "path": "carolcorp/case-exhibits/CAROLCORP_UnreleasedLien_CloudedTitle_2026-005390.pdf",
+      "href": "files/carolcorp/case-exhibits/CAROLCORP_UnreleasedLien_CloudedTitle_2026-005390.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "CAROLCORP_UnreleasedLien_CloudedTitle_2026-005390.pdf",
+      "label": "CAROLCORP UnreleasedLien CloudedTitle 2026-005390",
+      "bytes": 2359611
+    },
+    {
+      "path": "carolcorp/case-exhibits/DALLAS_CLERK_EightRefusalsToRecord_2026-005396.pdf",
+      "href": "files/carolcorp/case-exhibits/DALLAS_CLERK_EightRefusalsToRecord_2026-005396.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "DALLAS_CLERK_EightRefusalsToRecord_2026-005396.pdf",
+      "label": "DALLAS CLERK EightRefusalsToRecord 2026-005396",
+      "bytes": 3710136
+    },
+    {
+      "path": "carolcorp/case-exhibits/DALLAS_CLERK_MerchantsBonding_RefusalToRecord_2026-005397.pdf",
+      "href": "files/carolcorp/case-exhibits/DALLAS_CLERK_MerchantsBonding_RefusalToRecord_2026-005397.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "DALLAS_CLERK_MerchantsBonding_RefusalToRecord_2026-005397.pdf",
+      "label": "DALLAS CLERK MerchantsBonding RefusalToRecord 2026-005397",
+      "bytes": 3297662
+    },
+    {
+      "path": "carolcorp/case-exhibits/Nail_in_the_Coffin_CarolCorp_Section.pdf",
+      "href": "files/carolcorp/case-exhibits/Nail_in_the_Coffin_CarolCorp_Section.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Nail_in_the_Coffin_CarolCorp_Section.pdf",
+      "label": "Nail in the Coffin CarolCorp Section",
+      "bytes": 914294
+    },
+    {
+      "path": "carolcorp/case-exhibits/RECORDED_INSTRUMENTS_ValidityAcrossJurisdictions_2026-005394.pdf",
+      "href": "files/carolcorp/case-exhibits/RECORDED_INSTRUMENTS_ValidityAcrossJurisdictions_2026-005394.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "RECORDED_INSTRUMENTS_ValidityAcrossJurisdictions_2026-005394.pdf",
+      "label": "RECORDED INSTRUMENTS ValidityAcrossJurisdictions 2026-005394",
+      "bytes": 2475742
+    },
+    {
+      "path": "carolcorp/case-exhibits/Renewal_and_Extension_Rider_UWM_Loan_1221797275.pdf",
+      "href": "files/carolcorp/case-exhibits/Renewal_and_Extension_Rider_UWM_Loan_1221797275.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Renewal_and_Extension_Rider_UWM_Loan_1221797275.pdf",
+      "label": "Renewal and Extension Rider UWM Loan 1221797275",
+      "bytes": 148430
+    },
+    {
+      "path": "carolcorp/case-exhibits/SOVEREIGN_CITIZEN_THEORY_PreemptiveDisclaimer_2026-005398.pdf",
+      "href": "files/carolcorp/case-exhibits/SOVEREIGN_CITIZEN_THEORY_PreemptiveDisclaimer_2026-005398.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "SOVEREIGN_CITIZEN_THEORY_PreemptiveDisclaimer_2026-005398.pdf",
+      "label": "SOVEREIGN CITIZEN THEORY PreemptiveDisclaimer 2026-005398",
+      "bytes": 1706024
+    },
+    {
+      "path": "carolcorp/case-exhibits/Sykes_v_CarolCorp_Adversary_Complaint_FILING_READY.pdf",
+      "href": "files/carolcorp/case-exhibits/Sykes_v_CarolCorp_Adversary_Complaint_FILING_READY.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Sykes_v_CarolCorp_Adversary_Complaint_FILING_READY.pdf",
+      "label": "Sykes v CarolCorp Adversary Complaint FILING READY",
+      "bytes": 169559
+    },
+    {
+      "path": "carolcorp/case-exhibits/Sykes_v_CarolCorp_Adversary_Complaint.pdf",
+      "href": "files/carolcorp/case-exhibits/Sykes_v_CarolCorp_Adversary_Complaint.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Sykes_v_CarolCorp_Adversary_Complaint.pdf",
+      "label": "Sykes v CarolCorp Adversary Complaint",
+      "bytes": 1055283
+    },
+    {
+      "path": "carolcorp/case-exhibits/Sykes_v_CarolCorp_B1040_Conference_PACKET.pdf",
+      "href": "files/carolcorp/case-exhibits/Sykes_v_CarolCorp_B1040_Conference_PACKET.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Sykes_v_CarolCorp_B1040_Conference_PACKET.pdf",
+      "label": "Sykes v CarolCorp B1040 Conference PACKET",
+      "bytes": 2027020
+    },
+    {
+      "path": "carolcorp/case-exhibits/Sykes_v_CarolCorp_B1040_Cover_Sheet.pdf",
+      "href": "files/carolcorp/case-exhibits/Sykes_v_CarolCorp_B1040_Cover_Sheet.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Sykes_v_CarolCorp_B1040_Cover_Sheet.pdf",
+      "label": "Sykes v CarolCorp B1040 Cover Sheet",
+      "bytes": 1201333
+    },
+    {
+      "path": "carolcorp/case-exhibits/Sykes_v_CarolCorp_B2500A_Summons.pdf",
+      "href": "files/carolcorp/case-exhibits/Sykes_v_CarolCorp_B2500A_Summons.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Sykes_v_CarolCorp_B2500A_Summons.pdf",
+      "label": "Sykes v CarolCorp B2500A Summons",
+      "bytes": 1808010
+    },
+    {
+      "path": "carolcorp/case-exhibits/Sykes_v_CarolCorp_BTXN146.pdf",
+      "href": "files/carolcorp/case-exhibits/Sykes_v_CarolCorp_BTXN146.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Sykes_v_CarolCorp_BTXN146.pdf",
+      "label": "Sykes v CarolCorp BTXN146",
+      "bytes": 2243633
+    },
+    {
+      "path": "carolcorp/case-exhibits/Sykes_v_CarolCorp_Certificate_of_Conference.pdf",
+      "href": "files/carolcorp/case-exhibits/Sykes_v_CarolCorp_Certificate_of_Conference.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Sykes_v_CarolCorp_Certificate_of_Conference.pdf",
+      "label": "Sykes v CarolCorp Certificate of Conference",
+      "bytes": 119039
+    },
+    {
+      "path": "carolcorp/case-exhibits/Sykes_v_CarolCorp_Certificate_of_Service_Motion.pdf",
+      "href": "files/carolcorp/case-exhibits/Sykes_v_CarolCorp_Certificate_of_Service_Motion.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Sykes_v_CarolCorp_Certificate_of_Service_Motion.pdf",
+      "label": "Sykes v CarolCorp Certificate of Service Motion",
+      "bytes": 120884
+    },
+    {
+      "path": "carolcorp/case-exhibits/Sykes_v_CarolCorp_Certificate_of_Service.pdf",
+      "href": "files/carolcorp/case-exhibits/Sykes_v_CarolCorp_Certificate_of_Service.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Sykes_v_CarolCorp_Certificate_of_Service.pdf",
+      "label": "Sykes v CarolCorp Certificate of Service",
+      "bytes": 120904
+    },
+    {
+      "path": "carolcorp/case-exhibits/Sykes_v_CarolCorp_Emergency_Motion_Quiet_Title.pdf",
+      "href": "files/carolcorp/case-exhibits/Sykes_v_CarolCorp_Emergency_Motion_Quiet_Title.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Sykes_v_CarolCorp_Emergency_Motion_Quiet_Title.pdf",
+      "label": "Sykes v CarolCorp Emergency Motion Quiet Title",
+      "bytes": 1033821
+    },
+    {
+      "path": "carolcorp/case-exhibits/Sykes_v_CarolCorp_Notice_of_Hearing.pdf",
+      "href": "files/carolcorp/case-exhibits/Sykes_v_CarolCorp_Notice_of_Hearing.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Sykes_v_CarolCorp_Notice_of_Hearing.pdf",
+      "label": "Sykes v CarolCorp Notice of Hearing",
+      "bytes": 119932
+    },
+    {
+      "path": "carolcorp/case-exhibits/Sykes_v_CarolCorp_Proposed_Order_Quiet_Title.pdf",
+      "href": "files/carolcorp/case-exhibits/Sykes_v_CarolCorp_Proposed_Order_Quiet_Title.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Sykes_v_CarolCorp_Proposed_Order_Quiet_Title.pdf",
+      "label": "Sykes v CarolCorp Proposed Order Quiet Title",
+      "bytes": 122304
+    },
+    {
+      "path": "carolcorp/case-exhibits/Sykes_v_CarolCorp_Proposed_Order.pdf",
+      "href": "files/carolcorp/case-exhibits/Sykes_v_CarolCorp_Proposed_Order.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "Sykes_v_CarolCorp_Proposed_Order.pdf",
+      "label": "Sykes v CarolCorp Proposed Order",
+      "bytes": 158297
+    },
+    {
+      "path": "carolcorp/case-exhibits/URLA_Echo_Home_Loans_UWM_Loan_1221797275.pdf",
+      "href": "files/carolcorp/case-exhibits/URLA_Echo_Home_Loans_UWM_Loan_1221797275.pdf",
+      "section": "carolcorp",
+      "type": "case-exhibits",
+      "filename": "URLA_Echo_Home_Loans_UWM_Loan_1221797275.pdf",
+      "label": "URLA Echo Home Loans UWM Loan 1221797275",
+      "bytes": 1710547
     },
     {
       "path": "carolcorp/corrections/39-times-they-tried-to-fix-their-own-paperwork.pdf",

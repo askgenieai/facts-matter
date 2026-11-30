@@ -50,17 +50,17 @@
     <section class="wall-group" data-group="bmg-foreclosure-pattern" id="evidence-wall">
       <p class="lede-inline">4 files</p>
       <ul class="docs wall-docs"><li data-hay="00 index 00_index.pdf">
-      <div><a class="doc-title" href="https://raw.githubusercontent.com/askgenieai/facts-matter/main/files/uwm/bmg-foreclosure-pattern/00_Index.pdf" data-viewer="pdf"><strong>00 Index</strong></a></div>
-      <a class="btn ghost" href="https://raw.githubusercontent.com/askgenieai/facts-matter/main/files/uwm/bmg-foreclosure-pattern/00_Index.pdf" data-viewer="pdf">Open</a>
+      <div><a class="doc-title" href="../../files/uwm/bmg-foreclosure-pattern/00_Index.pdf" data-viewer="pdf"><strong>00 Index</strong></a></div>
+      <a class="btn ghost" href="../../files/uwm/bmg-foreclosure-pattern/00_Index.pdf" data-viewer="pdf">Open</a>
     </li><li data-hay="12a rosales 201100047210 5pg 12a_rosales_201100047210_5pg.pdf">
-      <div><a class="doc-title" href="https://raw.githubusercontent.com/askgenieai/facts-matter/main/files/uwm/bmg-foreclosure-pattern/12A_Rosales_201100047210_5pg.pdf" data-viewer="pdf"><strong>12A Rosales 201100047210 5pg</strong></a></div>
-      <a class="btn ghost" href="https://raw.githubusercontent.com/askgenieai/facts-matter/main/files/uwm/bmg-foreclosure-pattern/12A_Rosales_201100047210_5pg.pdf" data-viewer="pdf">Open</a>
+      <div><a class="doc-title" href="../../files/uwm/bmg-foreclosure-pattern/12A_Rosales_201100047210_5pg.pdf" data-viewer="pdf"><strong>12A Rosales 201100047210 5pg</strong></a></div>
+      <a class="btn ghost" href="../../files/uwm/bmg-foreclosure-pattern/12A_Rosales_201100047210_5pg.pdf" data-viewer="pdf">Open</a>
     </li><li data-hay="12b sousa 201500283919 3pg 12b_sousa_201500283919_3pg.pdf">
-      <div><a class="doc-title" href="https://raw.githubusercontent.com/askgenieai/facts-matter/main/files/uwm/bmg-foreclosure-pattern/12B_Sousa_201500283919_3pg.pdf" data-viewer="pdf"><strong>12B Sousa 201500283919 3pg</strong></a></div>
-      <a class="btn ghost" href="https://raw.githubusercontent.com/askgenieai/facts-matter/main/files/uwm/bmg-foreclosure-pattern/12B_Sousa_201500283919_3pg.pdf" data-viewer="pdf">Open</a>
+      <div><a class="doc-title" href="../../files/uwm/bmg-foreclosure-pattern/12B_Sousa_201500283919_3pg.pdf" data-viewer="pdf"><strong>12B Sousa 201500283919 3pg</strong></a></div>
+      <a class="btn ghost" href="../../files/uwm/bmg-foreclosure-pattern/12B_Sousa_201500283919_3pg.pdf" data-viewer="pdf">Open</a>
     </li><li data-hay="12c mergerson 201600321046 3pg 12c_mergerson_201600321046_3pg.pdf">
-      <div><a class="doc-title" href="https://raw.githubusercontent.com/askgenieai/facts-matter/main/files/uwm/bmg-foreclosure-pattern/12C_Mergerson_201600321046_3pg.pdf" data-viewer="pdf"><strong>12C Mergerson 201600321046 3pg</strong></a></div>
-      <a class="btn ghost" href="https://raw.githubusercontent.com/askgenieai/facts-matter/main/files/uwm/bmg-foreclosure-pattern/12C_Mergerson_201600321046_3pg.pdf" data-viewer="pdf">Open</a>
+      <div><a class="doc-title" href="../../files/uwm/bmg-foreclosure-pattern/12C_Mergerson_201600321046_3pg.pdf" data-viewer="pdf"><strong>12C Mergerson 201600321046 3pg</strong></a></div>
+      <a class="btn ghost" href="../../files/uwm/bmg-foreclosure-pattern/12C_Mergerson_201600321046_3pg.pdf" data-viewer="pdf">Open</a>
     </li></ul>
     </section>
     </div>
@@ -84,7 +84,32 @@
       <p class="site-footer-legal">© 2026 B&amp;N Digital Holdings Trust. Built by JobGenie AI. This site publishes public records and lawfully obtained documents. It is not legal advice. It is not an offer to settle. All facts are independently verifiable through the county clerk offices and courts referenced.</p>
     </div>
   </footer>
+  <div class="fm-assist" data-fm-assist>
+    <section class="fm-assist-panel" id="fm-assist-panel" role="dialog" aria-label="Big Pickle chat">
+      <header class="fm-assist-head">
+        <span class="fm-assist-live"><span class="fm-assist-dot" aria-hidden="true"></span> LIVE</span>
+        <button type="button" class="fm-assist-title" aria-expanded="false" aria-controls="fm-assist-log">
+          <strong>Big Pickle</strong>
+          <span class="fm-assist-sub">Facts Matter AI — ask about these documents</span>
+        </button>
+        <button class="fm-assist-toggle" type="button" aria-label="Open chat">+</button>
+      </header>
+      <div class="fm-assist-log" id="fm-assist-log" role="log" aria-live="polite"></div>
+      <div class="fm-assist-prompts"></div>
+      <form class="fm-assist-form">
+        <label class="skip" for="fm-assist-q">Your question</label>
+        <input class="fm-assist-input" id="fm-assist-q" name="q" type="text" required autocomplete="off" enterkeyhint="send" placeholder="Ask an address or a question">
+        <button class="btn fm-assist-send" type="submit">Ask</button>
+      </form>
+      <p class="fm-assist-foot">Not legal advice. Public records only.</p>
+    </section>
+  </div>
   
+  <script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("../../sw.js").catch(function () {});
+  }
+  </script>
   <script src="../../js/site.js"></script>
   <script src="../../js/entities.js"></script>
   <script src="../../js/pdf-viewer.js"></script>
