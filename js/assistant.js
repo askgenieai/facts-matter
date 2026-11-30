@@ -18,12 +18,12 @@
     wrap = document.createElement("div");
     wrap.setAttribute("data-fm-assist", "");
     wrap.innerHTML =
-      '<section class="fm-assist-panel" id="fm-assist-panel" role="dialog" aria-label="Big Pickle chat">' +
+      '<section class="fm-assist-panel" id="fm-assist-panel" role="dialog" aria-label="Facts Matter AI">' +
       '<header class="fm-assist-head">' +
       '<span class="fm-assist-live"><span class="fm-assist-dot" aria-hidden="true"></span> LIVE</span>' +
       '<button type="button" class="fm-assist-title" aria-expanded="false" aria-controls="fm-assist-log">' +
-      "<strong>Big Pickle</strong>" +
-      '<span class="fm-assist-sub">Facts Matter AI — ask about these documents</span>' +
+      "<strong>FACTS MATTER AI</strong>" +
+      '<span class="fm-assist-sub">Ask about these documents.</span>' +
       "</button>" +
       '<button class="fm-assist-toggle" type="button" aria-label="Open chat">+</button>' +
       "</header>" +
@@ -80,7 +80,7 @@
   function addMsg(role, html, typing) {
     var art = document.createElement("article");
     art.className = "fm-assist-msg fm-assist-" + role + (typing ? " is-typing" : "");
-    var label = role === "user" ? "You" : (kb && (kb.dock_title || kb.identity)) || "Big Pickle";
+    var label = role === "user" ? "You" : (kb && (kb.dock_title || kb.identity)) || "FACTS MATTER AI";
     art.innerHTML = "<p class='fm-assist-role'>" + (Engine ? Engine.esc(label) : label) + "</p><div class='fm-assist-body'>" + html + "</div>";
     logEl.appendChild(art);
     logEl.scrollTop = logEl.scrollHeight;
@@ -254,7 +254,7 @@
     });
   }
 
-  fetch(root + "data/assistant-kb.json?v=20261130e")
+  fetch(root + "data/assistant-kb.json?v=20261130n")
     .then(function (r) {
       return r.json();
     })
@@ -265,8 +265,8 @@
       input.placeholder = kb.placeholder || input.placeholder;
       var strong = wrap.querySelector(".fm-assist-title strong");
       var sub = wrap.querySelector(".fm-assist-sub");
-      if (strong) strong.textContent = kb.dock_title || "Big Pickle";
-      if (sub) sub.textContent = kb.dock_sub || "Facts Matter AI — ask about these documents";
+      if (strong) strong.textContent = kb.dock_title || "FACTS MATTER AI";
+      if (sub) sub.textContent = kb.dock_sub || "Ask about these documents.";
       ready();
     })
     .catch(function () {

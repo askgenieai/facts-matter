@@ -7,7 +7,7 @@
   "disclaimer": "Published funding ladder. No settlement is on the record. Donations are gifts to B&N Digital Holdings Trust operating Facts Matter. PayPal Business is not created. Last recorded balance $0. Paid APIs refuse. Not legal advice.",
   "planned_burn_usd": 0.12,
   "runway_target_usd": 50,
-  "burn_note": "Planned daily burn if SMS, scraping, and domains go live. Actual spend $0 — GitHub Pages hosting, Crawl4AI, paid APIs refuse at $0.",
+  "burn_note": "Planned daily burn if SMS, scraping, and domains go live. Actual spend $0 — hosting and paid APIs refuse at $0.",
   "unlocks": {
     "carolcorp_settled": false,
     "uwm_settled": false,
@@ -18,9 +18,9 @@
       "id": "survival",
       "mode": "SURVIVAL MODE",
       "unlock": "current",
-      "blurb": "The colony is alive on the public record. Hunt, verify, defend. Recruiter ARMED and SENDING on TEXT (Quo). EMAIL and VOICE pending.",
+      "blurb": "The colony is alive on the public record. Hunt, verify, defend. Recruiter ARMED and SENDING on TEXT. EMAIL and VOICE pending.",
       "items": [
-        "Hunter scanning public records (Crawl4AI, no credits)",
+        "Hunter scanning public records",
         "Recruiter ARMED and SENDING — 515 texts, 31 of 35 contacted, 4 not reached",
         "Builder verifying the wall — 2,127 documents",
         "Guard Dog defending — 0 challenges",
@@ -84,9 +84,9 @@
       "Scanning public records... research this week 45... contactable 0... the funding event depends on finding people..."
     ],
     "recruiter": [
-      "ARMED and SENDING — queue 35, outreach sent 515 — TEXT (Quo) live — 31 of 35 contacted — 4 not reached",
-      "Physical-mail letter on desk — 35 generated, 0 mailed — EMAIL (SendGrid not wired) pending",
-      "VOICE (Twilio not wired) pending — TEXT channel active"
+      "ARMED and SENDING — queue 35, outreach sent 515 — TEXT live — 31 of 35 contacted — 4 not reached",
+      "Physical-mail letter on desk — 35 generated, 0 mailed — EMAIL pending",
+      "VOICE pending — TEXT channel active"
     ],
     "builder": [
       "Verifying 2,127 documents... credibility is survival... one bad file is a virus...",

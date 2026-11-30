@@ -227,6 +227,147 @@ function esc(s) {
     .replace(/"/g, "&quot;");
 }
 
+const PUBLIC_VENDOR_RE =
+  /\b(Twilio|Quo|SendGrid|Crawl4AI|crawl4ai|Big Pickle|OpenCode|Telnyx|Apify|TinyFish|tinyfish|Gemini|Elfsight|Groq|OpenPhone|Playwright)\b/gi;
+
+function dropPublicKey(k) {
+  return (
+    k === "tinyfish" ||
+    k === "tinyfish_keyed" ||
+    k === "crawl4ai_installed" ||
+    k === "backup" ||
+    k === "twilio_ready" ||
+    k === "telnyx_ready" ||
+    k === "quo_ready" ||
+    k === "sendgrid_ready" ||
+    k === "email_wired" ||
+    k === "email_live" ||
+    k === "household_email_gated" ||
+    k === "apify_ran" ||
+    k === "gemini_keyed" ||
+    k === "scrape_engine" ||
+    k === "stealth" ||
+    k === "async" ||
+    k === "credits"
+  );
+}
+
+function sanitizePublicText(s) {
+  if (typeof s !== "string") return s;
+  let out = s;
+  if (/_crawl_web|async_crawler_strategy|ACS-GOTO|\.venv-py312/i.test(out)) {
+    return "index loaded or scan error";
+  }
+  out = out
+    .replace(/I'm Big Pickle, the Facts Matter AI/gi, "I'm Facts Matter AI")
+    .replace(/\bBig Pickle\b/gi, "Facts Matter AI")
+    .replace(/TEXT \(Quo\)/gi, "TEXT")
+    .replace(/TEXT \/ Quo/gi, "TEXT")
+    .replace(/\(Quo\)/g, "")
+    .replace(/Quo TEXT/gi, "TEXT")
+    .replace(/515 Quo texts/gi, "515 texts")
+    .replace(/EMAIL \(Twilio Email wired[^)]*\)/gi, "EMAIL")
+    .replace(/EMAIL \(SendGrid not wired\)/gi, "EMAIL")
+    .replace(/VOICE \(Twilio not wired\)/gi, "VOICE")
+    .replace(/WIRED — Twilio Email, live send gated/gi, "PENDING")
+    .replace(/ACTIVE — Quo, 515 sent/gi, "ACTIVE")
+    .replace(/PENDING — Twilio not wired/gi, "PENDING")
+    .replace(/WIRED \(live send gated\)/gi, "PENDING")
+    .replace(/ACTIVE \(Quo\)/gi, "ACTIVE")
+    .replace(/PENDING \(Twilio not wired\)/gi, "PENDING")
+    .replace(/Twilio Email wired — live send gated/gi, "")
+    .replace(/live send gated/gi, "")
+    .replace(/SendGrid not wired/gi, "")
+    .replace(/Twilio not wired/gi, "")
+    .replace(/Twilio Email/gi, "")
+    .replace(/Twilio AUTH_TOKEN/gi, "")
+    .replace(/AUTH_TOKEN/g, "")
+    .replace(/OPENCODE_API_KEY/g, "")
+    .replace(/TINYFISH_API_KEY/g, "")
+    .replace(
+      /\b(COURTLISTENER_TOKEN|GEMINI_API_KEY|SENDGRID_API_KEY|QUO_API_KEY|TWILIO_AUTH_TOKEN|TWILIO_API_KEY|TWILIO_API_SECRET|APIFY_TOKEN|COLONY_NTFY_TOPIC|HUNTER_API_KEY|PDL_API_KEY|SERPAPI_KEY|REDDIT_CLIENT_ID|REDDIT_CLIENT_SECRET)\b/g,
+      "token"
+    )
+    .replace(/needs token/gi, "pending")
+    .replace(/Gemini 2\.5 Flash(?:-Lite)?/gi, "ops brain")
+    .replace(/Gemini 3\.5 Flash(?:-Lite)?/gi, "ops brain")
+    .replace(/engine Crawl4AI;?\s*/gi, "")
+    .replace(/engine urllib;?\s*/gi, "")
+    .replace(/backup idle[^;]*/gi, "backup idle")
+    .replace(/set TINYFISH_API_KEY[^;]*/gi, "")
+    .replace(/ntfy skipped[^;]*/gi, "")
+    .replace(/no COLONY_NTFY_TOPIC/gi, "")
+    .replace(/free at agent\.tinyfish\.ai/gi, "")
+    .replace(PUBLIC_VENDOR_RE, "")
+    .replace(/\(\s*\)/g, "")
+    .replace(/[ \t]{2,}/g, " ")
+    .replace(/[ \t]+([.,;])/g, "$1")
+    .replace(/\s+—\s+—/g, " —")
+    .replace(/\s{2,}/g, " ")
+    .replace(/^[\s;]+|[\s;]+$/g, "");
+  return out;
+}
+
+function publicChannelLists(rec) {
+  const ch = (rec && rec.channels) || {};
+  const active = [];
+  const pending = [];
+  const rows = [
+    ["text", "TEXT"],
+    ["email", "EMAIL"],
+    ["voice", "VOICE"]
+  ];
+  if (rec && rec.channels) {
+    for (const [key, label] of rows) {
+      if (ch[key]) active.push(label);
+      else pending.push(label);
+    }
+  } else {
+    active.push("TEXT");
+    pending.push("EMAIL", "VOICE");
+  }
+  return { active, pending };
+}
+
+function sanitizePublicValue(v, key) {
+  if (v == null) return v;
+  if (typeof v === "string") {
+    if (key === "engine" && /crawl4ai|tinyfish/i.test(v)) return "LIVE";
+    if (key === "mail" && /twilio|sendgrid/i.test(v)) return "email";
+    return sanitizePublicText(v);
+  }
+  if (Array.isArray(v)) return v.map((item) => sanitizePublicValue(item));
+  if (typeof v === "object") {
+    const out = {};
+    for (const [k, val] of Object.entries(v)) {
+      if (dropPublicKey(k)) continue;
+      const next = sanitizePublicValue(val, k);
+      if (next !== undefined) out[k] = next;
+    }
+    if (out.channels && typeof out.channels === "object") {
+      const lists = publicChannelLists(out);
+      out.channels_active = lists.active;
+      out.channels_pending = lists.pending;
+    }
+    return out;
+  }
+  return v;
+}
+
+colonyPublic = sanitizePublicValue(colonyPublic);
+colonyAgents = sanitizePublicValue(colonyAgents);
+opsConfig = sanitizePublicValue(opsConfig);
+escalationSpec = sanitizePublicValue(escalationSpec);
+survivalSpec = sanitizePublicValue(survivalSpec);
+incentiveSpec = sanitizePublicValue(incentiveSpec);
+watchSpec = sanitizePublicValue(watchSpec);
+sentLog = sanitizePublicValue(sentLog);
+intelFeed = sanitizePublicValue(intelFeed);
+assistantSpec = sanitizePublicValue(assistantSpec);
+legalTeam = sanitizePublicValue(legalTeam);
+if (site.disclaimer_ops) site.disclaimer_ops = sanitizePublicText(site.disclaimer_ops);
+if (site.disclaimer_ticker) site.disclaimer_ticker = sanitizePublicText(site.disclaimer_ticker);
+
 function publicLabel(s, extra) {
   extra = extra || {};
   let t = String(s ?? "");
@@ -1502,12 +1643,12 @@ function disclaimerFooter(root, current) {
 
 function assistantDockHtml() {
   return `<div class="fm-assist" data-fm-assist>
-    <section class="fm-assist-panel" id="fm-assist-panel" role="dialog" aria-label="Big Pickle chat">
+    <section class="fm-assist-panel" id="fm-assist-panel" role="dialog" aria-label="Facts Matter AI">
       <header class="fm-assist-head">
         <span class="fm-assist-live"><span class="fm-assist-dot" aria-hidden="true"></span> LIVE</span>
         <button type="button" class="fm-assist-title" aria-expanded="false" aria-controls="fm-assist-log">
-          <strong>Big Pickle</strong>
-          <span class="fm-assist-sub">Facts Matter AI — ask about these documents</span>
+          <strong>FACTS MATTER AI</strong>
+          <span class="fm-assist-sub">Ask about these documents.</span>
         </button>
         <button class="fm-assist-toggle" type="button" aria-label="Open chat">+</button>
       </header>
@@ -1544,7 +1685,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
   <link rel="stylesheet" href="${esc(root)}css/site.css">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130m">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130n">
   ${extraHead || ""}
 </head>
 <body>
@@ -1577,8 +1718,8 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/site.js"></script>${body.includes("data-headlines") ? `\n  <script src="${esc(root)}js/headlines.js"></script>` : ""}
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
-  <script src="${esc(root)}js/assistant-engine.js?v=20261130e"></script>
-  <script src="${esc(root)}js/assistant.js?v=20261130e"></script>${body.includes("data-evidence-carousel") ? `\n  <script src="${esc(root)}js/evidence-carousel.js?v=20261130j"></script>` : ""}${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261130m"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant-engine.js?v=20261130n"></script>
+  <script src="${esc(root)}js/assistant.js?v=20261130n"></script>${body.includes("data-evidence-carousel") ? `\n  <script src="${esc(root)}js/evidence-carousel.js?v=20261130j"></script>` : ""}${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261130n"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js?v=20261130n"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js?v=20261130n"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -1784,14 +1925,14 @@ function warRoomHtml(root) {
         )
         .join("")
     : (colonyPublic.recruiter || {}).send_armed
-      ? "<li>War Room ACTIVE. Quo TEXT live. Outreach sent " +
+      ? "<li>War Room ACTIVE. TEXT live. Outreach sent " +
         esc(String((colonyPublic.recruiter || {}).sms_sent || 0)) +
         ". " +
         esc(String((colonyPublic.recruiter || {}).household_sent || 0)) +
         " of " +
         esc(String((colonyPublic.recruiter || {}).household_queued || 35)) +
         " homeowners contacted.</li>"
-      : "<li>No notices have gone out yet. The clock is running. Send waits on a SendGrid or mailbox key.</li>";
+      : "<li>No notices have gone out yet. The clock is running. Send waits on EMAIL.</li>";
   const warStatus = (colonyPublic.war_room && colonyPublic.war_room.status) || warState.status || ((colonyPublic.recruiter || {}).send_armed ? "ACTIVE" : "STANDBY");
   return `<section data-war-room>
     <div class="war-clock">
@@ -2038,7 +2179,7 @@ function tickerTargets() {
 function armedPaceLabel() {
   const rec = colonyPublic.recruiter || {};
   const sms = Number(rec.sms_sent || 0);
-  if (rec.send_armed && sms > 0) return "War Room ACTIVE — TEXT (Quo) sending";
+  if (rec.send_armed && sms > 0) return "War Room ACTIVE — TEXT sending";
   return warState.pace_label || warState.status || "One notice every 6–8 hours";
 }
 
@@ -2062,8 +2203,8 @@ function tickerPayload() {
     household_sent: contacted,
     household_queued: queued,
     not_reached: notReached,
-    channels_active: rec.channels_active || (rec.channels && rec.channels.text ? ["TEXT (Quo)"] : []),
-    channels_pending: rec.channels_pending || ["EMAIL (Twilio Email wired — live send gated)", "VOICE (Twilio not wired)"],
+    channels_active: publicChannelLists(rec).active,
+    channels_pending: publicChannelLists(rec).pending,
     war_status: war.status || warState.status || (rec.send_armed ? "ACTIVE" : "STANDBY"),
     incoming_traffic: !!(colonyPublic.traffic && colonyPublic.traffic.incoming),
     queue: tickerTargets()
@@ -2094,8 +2235,8 @@ function tickerHtml() {
   const meta = [currentAddr, tickerChannel(current)].filter(Boolean).join(" · ");
   const nextLine = `UP NEXT: ${nxt.name}${nxt.address || tickerAddress(nxt) ? " — " + (nxt.address || tickerAddress(nxt)) : ""} — ${tickerChannel(nxt)}`;
   const json = JSON.stringify(payload).replace(/</g, "\\u003c");
-  const active = (payload.channels_active || []).join(" · ") || "TEXT (Quo)";
-  const pending = (payload.channels_pending || []).join(" · ") || "EMAIL (SendGrid not wired) · VOICE (Twilio not wired)";
+  const active = (payload.channels_active || []).join(" · ") || "TEXT";
+  const pending = (payload.channels_pending || []).join(" · ") || "EMAIL · VOICE";
   const armedLabel = armed ? (Number(payload.sms_sent || 0) > 0 ? "ARMED and SENDING" : "ARMED — LIVE SEND") : "STANDBY — MAILBOX NOT ARMED";
   return `<section class="detonator" data-outreach-ticker data-armed="${armed ? "true" : "false"}" data-cadence-hours="${esc(String(payload.cadence_hours))}" data-next-send="${esc(payload.next_send || "")}" aria-label="Live outreach ticker">
     <div class="detonator-scan" aria-hidden="true"></div>
@@ -2167,7 +2308,7 @@ function writeTickerData() {
   const payload = tickerPayload();
   const dir = path.join(ROOT, "data");
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "ticker.json"), JSON.stringify(payload, null, 2));
+  fs.writeFileSync(path.join(dir, "ticker.json"), JSON.stringify(sanitizePublicValue(payload), null, 2));
 }
 
 function recruiterStatusLabel(rec) {
@@ -2181,9 +2322,9 @@ function recruiterStatusLabel(rec) {
 
 function recruiterChannelSpan(key, rec) {
   const ch = rec.channels || {};
-  if (key === "text") return ch.text ? "ACTIVE (Quo)" : "PENDING";
-  if (key === "email") return ch.email ? "ARMED" : "WIRED (live send gated)";
-  if (key === "voice") return ch.voice ? "ARMED" : "PENDING (Twilio not wired)";
+  if (key === "text") return ch.text ? "ACTIVE" : "PENDING";
+  if (key === "email") return ch.email ? "ACTIVE" : "PENDING";
+  if (key === "voice") return ch.voice ? "ACTIVE" : "PENDING";
   return ch[key] ? "ARMED" : "STANDBY";
 }
 
@@ -2198,7 +2339,7 @@ function recruiterChannelsHtml(rec) {
   const queued = Number(rec.household_queued || 35);
   const notReached = Math.max(0, queued - contacted);
   const holdLine = rec.send_armed
-    ? `Mailbox ARMED and SENDING. Outreach sent ${esc(String(sms))}. Homeowners contacted ${esc(String(contacted))} / ${esc(String(queued))}. Not reached ${esc(String(notReached))}. EMAIL (Twilio Email wired — live send gated). VOICE (Twilio not wired).`
+    ? `Mailbox ARMED and SENDING. Outreach sent ${esc(String(sms))}. Homeowners contacted ${esc(String(contacted))} / ${esc(String(queued))}. Not reached ${esc(String(notReached))}. EMAIL PENDING. VOICE PENDING.`
     : `Mailbox STANDBY. Operator arms send. Sent ${esc(String(sms || contacted))}. No voice drop without TCPA consent.`;
   return `<ul class="ops-channels" data-ops-channels aria-label="Recruiter channels">${row("email", "EMAIL")}${row("text", "TEXT")}${row("voice", "VOICE")}</ul>
   <p class="ops-send-hold" data-ops-send-hold>${holdLine}</p>`;
@@ -2246,7 +2387,7 @@ function opsFloorHtml(root) {
         </g>
       </svg>
       <span class="ops-hunt-card" data-ops-card>CFPB</span>
-      <p class="ops-engine" data-ops-engine>ENGINE: ${esc(hunter.engine || "Crawl4AI")}</p>
+      <p class="ops-engine" data-ops-engine>ENGINE: LIVE</p>
     </div>`;
   const recruiterStage = `<div class="ops-stage ops-stage-recruiter" data-stage="recruiter">
       <svg viewBox="0 0 320 150" aria-hidden="true">
@@ -2801,8 +2942,8 @@ function writeOpsSeed() {
   };
   const dir = path.join(ROOT, "data", "ops");
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "seed.json"), JSON.stringify(seed));
-  fs.writeFileSync(path.join(dir, "config.json"), JSON.stringify(opsConfig));
+  fs.writeFileSync(path.join(dir, "seed.json"), JSON.stringify(sanitizePublicValue(seed)));
+  fs.writeFileSync(path.join(dir, "config.json"), JSON.stringify(sanitizePublicValue(opsConfig)));
   fs.writeFileSync(
     path.join(dir, "live.json"),
     JSON.stringify(
@@ -2864,7 +3005,7 @@ function writeLegalContext() {
   };
   const dir = path.join(ROOT, "data");
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "legal-context.json"), JSON.stringify(ctx));
+  fs.writeFileSync(path.join(dir, "legal-context.json"), JSON.stringify(sanitizePublicValue(ctx)));
 }
 
 function countyBucket(raw) {
@@ -3027,8 +3168,8 @@ function writeAssistantKb() {
   const kb = {
     canonical: site.canonical,
     identity: assistantSpec.identity || legalTeam.identity || "Facts Matter AI",
-    dock_title: assistantSpec.dock_title || "Big Pickle",
-    dock_sub: assistantSpec.dock_sub || "Facts Matter AI — ask about these documents",
+    dock_title: assistantSpec.dock_title || "FACTS MATTER AI",
+    dock_sub: assistantSpec.dock_sub || "Ask about these documents.",
     welcome: assistantSpec.welcome,
     live_label: assistantSpec.live_label || "LIVE",
     placeholder: assistantSpec.placeholder,
@@ -3063,7 +3204,7 @@ function writeAssistantKb() {
   };
   const dir = path.join(ROOT, "data");
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "assistant-kb.json"), JSON.stringify(kb));
+  fs.writeFileSync(path.join(dir, "assistant-kb.json"), JSON.stringify(sanitizePublicValue(kb)));
 }
 
 function pageHeader(kicker, title, lede) {
@@ -3386,20 +3527,20 @@ function writeEntitiesData() {
   spec.packed_at = new Date().toISOString();
   const dir = path.join(ROOT, "data");
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "entities.json"), JSON.stringify(spec));
+  fs.writeFileSync(path.join(dir, "entities.json"), JSON.stringify(sanitizePublicValue(spec)));
 }
 
 function writeWatchData() {
   const spec = JSON.parse(JSON.stringify(watchSpec));
   let hunt = {};
   try {
-    hunt = readJson("content/colony/hunt-state.json");
+    hunt = sanitizePublicValue(readJson("content/colony/hunt-state.json"));
   } catch {
     hunt = {};
   }
   let feed = { items: [] };
   try {
-    feed = readJson("content/intelligence/feed.json");
+    feed = sanitizePublicValue(readJson("content/intelligence/feed.json"));
   } catch {
     feed = { items: [] };
   }
@@ -3426,7 +3567,7 @@ function writeWatchData() {
   spec.packed_at = new Date().toISOString();
   const dir = path.join(ROOT, "data");
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "watch.json"), JSON.stringify(spec));
+  fs.writeFileSync(path.join(dir, "watch.json"), JSON.stringify(sanitizePublicValue(spec)));
 }
 
 function barBlocks(pct) {
@@ -3495,7 +3636,7 @@ function survivalHeartbeats() {
     hunter: {
       heartbeat: hunt.updated || hunter.last_scan || colonyPublic.updated || packed,
       verb: "scanning",
-      note: `engine ${hunter.engine || "Crawl4AI"} · contactable ${hunter.contactable_leads || 0}`
+      note: `scanning · contactable ${hunter.contactable_leads || 0}`
     },
     recruiter: {
       heartbeat: colonyPublic.updated || packed,
@@ -3757,7 +3898,7 @@ function writeIncentiveData() {
   spec.packed_at = spec.overlay.packed_at;
   const dir = path.join(ROOT, "data");
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "incentive.json"), JSON.stringify(spec));
+  fs.writeFileSync(path.join(dir, "incentive.json"), JSON.stringify(sanitizePublicValue(spec)));
 }
 
 function targetLeadHtml(id, root) {
@@ -3783,7 +3924,7 @@ function writeEscalationData() {
   spec.packed_at = spec.overlay.packed_at;
   const dir = path.join(ROOT, "data");
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "escalation.json"), JSON.stringify(spec));
+  fs.writeFileSync(path.join(dir, "escalation.json"), JSON.stringify(sanitizePublicValue(spec)));
 }
 
 function writeSurvivalData() {
@@ -3802,7 +3943,7 @@ function writeSurvivalData() {
   spec.packed_at = new Date().toISOString();
   const dir = path.join(ROOT, "data");
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "survival.json"), JSON.stringify(spec));
+  fs.writeFileSync(path.join(dir, "survival.json"), JSON.stringify(sanitizePublicValue(spec)));
 }
 
 function writeHeadlinesData() {
@@ -3810,7 +3951,7 @@ function writeHeadlinesData() {
   spec.packed_at = new Date().toISOString();
   const dir = path.join(ROOT, "data");
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "headlines.json"), JSON.stringify(spec));
+  fs.writeFileSync(path.join(dir, "headlines.json"), JSON.stringify(sanitizePublicValue(spec)));
 }
 
 function writeHomeChainsData() {
@@ -3818,7 +3959,7 @@ function writeHomeChainsData() {
   spec.packed_at = new Date().toISOString();
   const dir = path.join(ROOT, "data");
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "home-chains.json"), JSON.stringify(spec));
+  fs.writeFileSync(path.join(dir, "home-chains.json"), JSON.stringify(sanitizePublicValue(spec)));
 }
 
 function wallItemCount(w) {
@@ -3881,7 +4022,7 @@ function capabilitiesHtml() {
     {
       id: "recruiter",
       name: "RECRUITER",
-      cap: rec.send_armed ? "ARMED and SENDING (TEXT / Quo)" : "COMPOSING (EMAIL / TEXT / VOICE)"
+      cap: rec.send_armed ? "ARMED and SENDING (TEXT)" : "COMPOSING (EMAIL / TEXT / VOICE)"
     },
     { id: "builder", name: "BUILDER", cap: "VERIFYING" },
     { id: "guard", name: "GUARD DOG", cap: "DEFENDING" },
@@ -3908,7 +4049,7 @@ function capabilitiesHtml() {
       <p class="fm-surv-kicker">AI team</p>
       <h2 class="fm-surv-title">What the AI is doing</h2>
       <ul class="fm-surv-agents fm-caps-list">${rows}</ul>
-      <p class="fm-surv-disc">Heartbeats are packed timestamps from Hunt, wall snapshot, intel, and rebuild. Recruiter is ARMED and SENDING on TEXT (Quo). EMAIL and VOICE stay pending.</p>
+      <p class="fm-surv-disc">Heartbeats are packed timestamps from Hunt, wall snapshot, intel, and rebuild. Recruiter is ARMED and SENDING on TEXT. EMAIL and VOICE stay pending.</p>
     </div>
   </section>`;
 }
@@ -5211,7 +5352,18 @@ function copyData(relDir, names) {
   fs.mkdirSync(destDir, { recursive: true });
   for (const name of names) {
     const src = path.join(ROOT, "content", relDir, name);
-    if (fs.existsSync(src)) fs.copyFileSync(src, path.join(destDir, name));
+    if (!fs.existsSync(src)) continue;
+    const dest = path.join(destDir, name);
+    if (name.endsWith(".json")) {
+      try {
+        const obj = JSON.parse(fs.readFileSync(src, "utf8"));
+        fs.writeFileSync(dest, JSON.stringify(sanitizePublicValue(obj), null, 2));
+        continue;
+      } catch {
+        /* fall through to byte copy */
+      }
+    }
+    fs.copyFileSync(src, dest);
   }
 }
 copyData("outreach", ["state.json", "log.json"]);
@@ -5222,7 +5374,12 @@ copyData("intelligence", ["feed.json"]);
   if (fs.existsSync(src)) {
     const destDir = path.join(ROOT, "data/intelligence/pmg-site");
     fs.mkdirSync(destDir, { recursive: true });
-    fs.copyFileSync(src, path.join(destDir, "compare.json"));
+    try {
+      const obj = JSON.parse(fs.readFileSync(src, "utf8"));
+      fs.writeFileSync(path.join(destDir, "compare.json"), JSON.stringify(sanitizePublicValue(obj), null, 2));
+    } catch {
+      fs.copyFileSync(src, path.join(destDir, "compare.json"));
+    }
   }
 }
 copyData("challenges", ["log.json"]);

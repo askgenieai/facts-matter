@@ -20,7 +20,7 @@
       "id": "recruiter",
       "name": "The Recruiter",
       "job": "One automated public-records notice per channel per person. Email first. If it bounces, social. If social is silent, the next adult on the deed. Physical mail last. One follow-up after 72 hours. Then the cold list.",
-      "survival": "Every lead that walks away is a miss. Conversion is survival. Harassment is not. Settlement pressure increases with each contact. Recruiter is ARMED and SENDING on TEXT (Quo). The colony does not fake a send."
+      "survival": "Every lead that walks away is a miss. Conversion is survival. Harassment is not. Settlement pressure increases with each contact. Recruiter is ARMED and SENDING on TEXT. The colony does not fake a send."
     },
     {
       "id": "builder",
@@ -48,6 +48,6 @@
     "One follow-up maximum, then the cold list.",
     "Nothing reaches the public wall without all five intake steps.",
     "Rule 408 documents never go on the wall.",
-    "Every paid API call goes through budget.authorize() before spend. Approved categories only. Max $20 per transaction. Daily spend cannot exceed 50% of the recorded PayPal balance. Logs live off GitHub Pages."
+    "Every paid API call goes through budget.authorize before spend. Approved categories only. Max $20 per transaction. Daily spend cannot exceed 50% of the recorded PayPal balance. Logs live off GitHub Pages."
   ]
 }

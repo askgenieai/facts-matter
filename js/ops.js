@@ -618,7 +618,7 @@
               (recTel().household_sent || 0) +
               " of " +
               (recTel().household_queued || 35) +
-              " contacted — TEXT (Quo) live"
+              " contacted — TEXT live"
           ]
         : ["STANDBY — mailbox not armed — 2,127 documents on the wall — 35 homeowners queued — 0 sent — clock live"];
     }
@@ -781,7 +781,7 @@
     var contactable = hunterTel().contactable_leads || 0;
     setText("[data-ops-leads]", research);
     setText("[data-ops-contactable]", contactable);
-    setText("[data-ops-engine]", "ENGINE: " + (hunterTel().engine || "Crawl4AI"));
+    setText("[data-ops-engine]", "ENGINE: LIVE");
 
     var queued = recTel().household_queued != null ? recTel().household_queued : homes;
     var hhSent = recTel().household_sent || 0;
@@ -813,9 +813,9 @@
         items[ci].setAttribute("data-ready", ready ? "1" : "0");
         var span = items[ci].querySelector("span");
         if (span) {
-          if (key === "text") span.textContent = ready ? "ACTIVE (Quo)" : "PENDING";
-          else if (key === "email") span.textContent = ready ? "ARMED" : "WIRED (live send gated)";
-          else if (key === "voice") span.textContent = ready ? "ARMED" : "PENDING (Twilio not wired)";
+          if (key === "text") span.textContent = ready ? "ACTIVE" : "PENDING";
+          else if (key === "email") span.textContent = ready ? "ACTIVE" : "PENDING";
+          else if (key === "voice") span.textContent = ready ? "ACTIVE" : "PENDING";
           else span.textContent = ready ? "ARMED" : "STANDBY";
         }
       }
@@ -831,7 +831,7 @@
           queued +
           ". Not reached " +
           notReached +
-          ". EMAIL (Twilio Email wired — live send gated). VOICE (Twilio not wired)."
+          ". EMAIL PENDING. VOICE PENDING."
         : "Mailbox STANDBY. Operator arms send. Sent " + sent + ". No voice drop without TCPA consent.";
     }
     var warStatus =
@@ -862,7 +862,7 @@
     setText("[data-ops-tier]", tier ? String(tier.label || "").toUpperCase() : "WEEK 1: HOMEOWNERS");
     var cadence = tel.war.cadence_hours || 7;
     var pace = tel.war.pace_label || "Current rate: 1 notice every " + cadence + " hours";
-    if (sendArmed()) pace = "War Room ACTIVE — TEXT (Quo) sending — " + smsSent() + " texts";
+    if (sendArmed()) pace = "War Room ACTIVE — TEXT sending — " + smsSent() + " texts";
     else pace += " — mailbox not armed";
     setText("[data-ops-pace]", pace);
 
@@ -974,7 +974,7 @@
     if (!rows.length) {
       if (sendArmed() && smsSent() > 0) {
         ul.innerHTML =
-          '<li class="ops-live-line is-ok"><time>ACTIVE</time><span>Quo TEXT live. Outreach sent ' +
+          '<li class="ops-live-line is-ok"><time>ACTIVE</time><span>TEXT live. Outreach sent ' +
           smsSent() +
           ". " +
           (recTel().household_sent || 0) +
@@ -1124,7 +1124,7 @@
     if (week <= 1 && h) {
       if (sendArmed()) {
         return (
-          "War Room ACTIVE — TEXT (Quo) live — " +
+          "War Room ACTIVE — TEXT live — " +
           h.name +
           " — " +
           (recTel().household_sent || 0) +

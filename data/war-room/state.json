@@ -2,17 +2,16 @@
   "started_at": "2026-11-28T06:00:00Z",
   "status": "ACTIVE",
   "cadence_hours": 7,
-  "pace_label": "One notice every 6\u20138 hours",
+  "pace_label": "One notice every 6–8 hours",
   "next_send": "2026-11-29T22:38:26Z",
   "week": 1,
   "smtp_ready": false,
-  "sendgrid_ready": false,
   "tiers": [
     {
       "id": "homeowners",
       "week": 1,
       "label": "Week 1: Homeowners (35 families)",
-      "detail": "Households on the recorded PMG LLC \u2192 PMG Fund 1 assignments. Public log uses household numbers, not addresses."
+      "detail": "Households on the recorded PMG LLC → PMG Fund 1 assignments. Public log uses household numbers, not addresses."
     },
     {
       "id": "federal",
@@ -35,23 +34,23 @@
   ],
   "queue": [
     {
-      "org": "Household #1 of 35 \u2014 recorded PMG \u2192 Fund 1 assignment",
+      "org": "Household #1 of 35 — recorded PMG → Fund 1 assignment",
       "tier": "homeowners"
     },
     {
-      "org": "Household #2 of 35 \u2014 recorded PMG \u2192 Fund 1 assignment",
+      "org": "Household #2 of 35 — recorded PMG → Fund 1 assignment",
       "tier": "homeowners"
     },
     {
-      "org": "Household #3 of 35 \u2014 recorded PMG \u2192 Fund 1 assignment",
+      "org": "Household #3 of 35 — recorded PMG → Fund 1 assignment",
       "tier": "homeowners"
     },
     {
-      "org": "Household #4 of 35 \u2014 recorded PMG \u2192 Fund 1 assignment",
+      "org": "Household #4 of 35 — recorded PMG → Fund 1 assignment",
       "tier": "homeowners"
     },
     {
-      "org": "Household #5 of 35 \u2014 recorded PMG \u2192 Fund 1 assignment",
+      "org": "Household #5 of 35 — recorded PMG → Fund 1 assignment",
       "tier": "homeowners"
     }
   ]

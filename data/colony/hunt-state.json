@@ -1,6 +1,5 @@
 {
-  "engine": "Crawl4AI",
-  "backup": "TinyFish",
+  "engine": "LIVE",
   "last": {
     "cfpb": "2026-11-29T22:42:06Z",
     "county_clerks": "2026-11-30T03:15:28Z",
@@ -46,7 +45,5 @@
       "apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
     }
   },
-  "updated": "2026-11-30T03:15:39Z",
-  "crawl4ai_installed": true,
-  "tinyfish_keyed": false
+  "updated": "2026-11-30T03:15:39Z"
 }

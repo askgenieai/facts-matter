@@ -41,11 +41,19 @@ jobs:
             --exclude 'node_modules/' \
             --exclude 'scripts/' \
             --exclude 'content/' \
+            --exclude 'hosting/' \
+            --exclude 'docs/' \
+            --exclude 'templates/' \
             --exclude 'files/carolcorp/county/' \
             --exclude 'files/uwm/' \
             --exclude 'CHANGELOG.md' \
             --exclude 'STATUS.md' \
             --exclude 'SESSION_LOG.md' \
+            --exclude 'README.md' \
+            --exclude 'package.json' \
+            --exclude 'package-lock.json' \
+            --exclude 'vercel.json' \
+            --exclude 'outreach-secrets.example.json' \
             --exclude '_site/' \
             ./ _site/
           test -f _site/.nojekyll

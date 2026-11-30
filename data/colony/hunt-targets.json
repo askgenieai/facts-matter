@@ -1,10 +1,6 @@
 {
-  "engine": "Crawl4AI",
-  "backup": "TinyFish",
-  "stealth": true,
-  "async": true,
-  "credits": "none",
-  "note": "Crawl4AI is the Hunter scrape engine. TinyFish is the backup search/fetch layer when TINYFISH_API_KEY is set. No paid scrape API. Builder never writes wall.json. Recruiter stays unarmed until FACTS_MATTER_COLONY_SEND=1.",
+  "engine": "LIVE",
+  "note": "Hunter scrape of public-record sources. No paid scrape API. Builder never writes wall.json.",
   "sources": [
     {
       "id": "county_clerks",
@@ -17,44 +13,85 @@
         "https://tarrant.tx.publicsearch.us/",
         "https://www.rockwallcountytexas.com/113/Property-Records"
       ],
-      "names": ["CarolCorp", "PMG", "Jennington", "Gold Coast Equity", "BMG"]
+      "names": [
+        "CarolCorp",
+        "PMG",
+        "Jennington",
+        "Gold Coast Equity",
+        "BMG"
+      ]
     },
     {
       "id": "cfpb",
       "every": "24h",
       "handoff": "recruiter",
-      "terms": ["United Wholesale Mortgage", "Cenlar", "Rocket Mortgage", "CarolCorp", "Private Mortgage Group"]
+      "terms": [
+        "United Wholesale Mortgage",
+        "Cenlar",
+        "Rocket Mortgage",
+        "CarolCorp",
+        "Private Mortgage Group"
+      ]
     },
     {
       "id": "bbb",
       "every": "24h",
       "handoff": "intel",
-      "terms": ["United Wholesale Mortgage", "Cenlar", "Rocket Mortgage", "CarolCorp", "Private Mortgage Group"]
+      "terms": [
+        "United Wholesale Mortgage",
+        "Cenlar",
+        "Rocket Mortgage",
+        "CarolCorp",
+        "Private Mortgage Group"
+      ]
     },
     {
       "id": "reddit",
       "every": "6h",
       "handoff": "intel",
-      "subs": ["mortgage", "realestate", "legaladvice"],
-      "terms": ["UWM", "United Wholesale Mortgage", "Cenlar", "foreclosure fraud Texas"]
+      "subs": [
+        "mortgage",
+        "realestate",
+        "legaladvice"
+      ],
+      "terms": [
+        "UWM",
+        "United Wholesale Mortgage",
+        "Cenlar",
+        "foreclosure fraud Texas"
+      ]
     },
     {
       "id": "courtlistener",
       "every": "6h",
       "handoff": "legal",
-      "terms": ["United Wholesale Mortgage", "Cenlar FSB", "Black Mann Graham"]
+      "terms": [
+        "United Wholesale Mortgage",
+        "Cenlar FSB",
+        "Black Mann Graham"
+      ]
     },
     {
       "id": "news",
       "every": "4h",
       "handoff": "intel",
-      "terms": ["United Wholesale Mortgage", "Cenlar", "Rocket Mortgage", "CarolCorp", "Private Mortgage Group"]
+      "terms": [
+        "United Wholesale Mortgage",
+        "Cenlar",
+        "Rocket Mortgage",
+        "CarolCorp",
+        "Private Mortgage Group"
+      ]
     },
     {
       "id": "industry_news",
       "every": "4h",
       "handoff": "intel",
-      "sites": ["HousingWire", "National Mortgage News", "DS News"]
+      "sites": [
+        "HousingWire",
+        "National Mortgage News",
+        "DS News"
+      ]
     },
     {
       "id": "pmg_site",
@@ -71,13 +108,20 @@
       "every": "2h",
       "handoff": "intel",
       "host": "privatemortgagegroup.com",
-      "watch": ["dns", "ssl", "subdomains"]
+      "watch": [
+        "dns",
+        "ssl",
+        "subdomains"
+      ]
     },
     {
       "id": "sec_edgar",
       "every": "24h",
       "handoff": "intel",
-      "queries": ["GSMBS 2021-PJ8", "Schneider GSMBS"],
+      "queries": [
+        "GSMBS 2021-PJ8",
+        "Schneider GSMBS"
+      ],
       "cik": "0001974172"
     },
     {
@@ -90,7 +134,13 @@
       "id": "texas_sos",
       "every": "24h",
       "handoff": "intel",
-      "names": ["CarolCorp", "PMG Fund 1", "PMG Fund 2", "Jennington Group", "Gold Coast Equity LLC"]
+      "names": [
+        "CarolCorp",
+        "PMG Fund 1",
+        "PMG Fund 2",
+        "Jennington Group",
+        "Gold Coast Equity LLC"
+      ]
     },
     {
       "id": "pacer",

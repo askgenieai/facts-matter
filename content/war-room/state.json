@@ -6,7 +6,6 @@
   "next_send": "2026-11-29T22:38:26Z",
   "week": 1,
   "smtp_ready": false,
-  "sendgrid_ready": false,
   "tiers": [
     {
       "id": "homeowners",

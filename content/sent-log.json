@@ -1,7 +1,7 @@
 {
   "kicker": "SENT LOG",
   "lede": "Packed deliveries. The public-records file is already in these inboxes.",
-  "note": "Times are America/Chicago. Only Twilio DELIVERED rows. CarolCorp Monday blitz is upcoming. OCC media and Congressional Affairs bounced. lk@lk-law.com bounced. FBI Dallas is portal-only. DFPI consumer-complaint portal was not filed. Household email stays gated.",
+  "note": "Times are America/Chicago. Only DELIVERED rows. CarolCorp Monday blitz is upcoming. OCC media and Congressional Affairs bounced. lk@lk-law.com bounced. FBI Dallas is portal-only. DFPI consumer-complaint portal was not filed. Household email stays pending.",
   "sent": [
     {
       "id": "txag-day1",

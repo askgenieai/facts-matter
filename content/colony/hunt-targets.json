@@ -1,10 +1,9 @@
 {
-  "engine": "Crawl4AI",
-  "backup": "TinyFish",
+  "engine": "LIVE",
   "stealth": true,
   "async": true,
   "credits": "none",
-  "note": "Crawl4AI is the Hunter scrape engine. TinyFish is the backup search/fetch layer when TINYFISH_API_KEY is set. No paid scrape API. Builder never writes wall.json. Recruiter stays unarmed until FACTS_MATTER_COLONY_SEND=1.",
+  "note": "Hunter scrape of public-record sources. No paid scrape API. Builder never writes wall.json.",
   "sources": [
     {
       "id": "county_clerks",

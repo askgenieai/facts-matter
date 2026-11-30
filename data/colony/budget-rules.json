@@ -21,12 +21,12 @@
     "people_search_lookups": 0.1,
     "email_api_credits": 0.001,
     "sms_api_credits": 0.08,
-    "proxy_ips": 1.0,
-    "domain_registration": 12.0,
+    "proxy_ips": 1,
+    "domain_registration": 12,
     "hosting_costs": 0
   },
   "transaction_log": "transactions.json",
   "donation_log": "donations.json",
   "alert_email": "factsmatter.tips@gmail.com",
-  "notes": "Colony agents must call budget.authorize() before any paid API. Logs live in WAR_ROOM/FACTS_MATTER_SECURITY/budget/ — never on GitHub Pages. last_known_balance starts at 0 until Brad records a PayPal balance on the private desk."
+  "notes": "Colony agents must call budget.authorize before any paid API. Logs live in WAR_ROOM/FACTS_MATTER_SECURITY/budget/ — never on GitHub Pages. last_known_balance starts at 0 until Brad records a PayPal balance on the private desk."
 }

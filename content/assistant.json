@@ -1,12 +1,12 @@
 {
   "identity": "Facts Matter AI",
-  "dock_title": "Big Pickle",
-  "dock_sub": "Facts Matter AI — ask about these documents",
-  "welcome": "I'm Big Pickle, the Facts Matter AI. Tell me your address and I'll look up what's on the public record. You can also ask who these companies are or what to do next.",
+  "dock_title": "FACTS MATTER AI",
+  "dock_sub": "Ask about these documents.",
+  "welcome": "I'm Facts Matter AI. Tell me your address and I'll look up what's on the public record. You can also ask who these companies are or what to do next.",
   "live_label": "LIVE",
   "placeholder": "Ask an address or a question",
   "disclaimer_short": "This is not legal advice. Consult a licensed attorney. All content is public records.",
-  "api_note": "legal-team.json api.chat is the public Big Pickle /chat proxy. Never put OPENCODE_API_KEY, XAI_API_KEY, GROQ_API_KEY, or any secret in public JS. Keyword engine is the fallback when the Mac proxy is down.",
+  "api_note": "legal-team.json api.chat is the public Facts Matter AI /chat proxy. Never put API keys or any secret in public JS. Keyword engine is the fallback when the live AI is down.",
   "prompts": [
     ["What happened to my property?", "What happened to my property?"],
     ["What is a correction instrument?", "What is a correction instrument?"],

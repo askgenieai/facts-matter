@@ -20,6 +20,20 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 public channel copy
+
+### EMAIL / TEXT / VOICE / AI only
+- Public ticker: CHANNELS ACTIVE **TEXT**. CHANNELS PENDING **EMAIL · VOICE**. Channel status is ACTIVE or PENDING.
+- Chatbot on every page: **FACTS MATTER AI** / **Ask about these documents.**
+- Builder sanitizer strips vendor names from packed JSON and HTML even if Hunt rewrites engine strings into overlay files.
+- Pages artifact excludes `hosting/` and `docs/` so operator notes stay off the public tree.
+- Cache `20261130n`.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Send the Monday CarolCorp people early. Invent personal emails. Invent CFPB 803+. Put vendor names back on the ticker, ops floor, or chatbot.
+
+---
+
 ## Session: 2026-11-30 nav legal names
 
 ### Spell the names on every page

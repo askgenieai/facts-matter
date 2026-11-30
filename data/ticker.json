@@ -3,18 +3,18 @@
   "status": "ARMED and SENDING",
   "cadence_hours": 7,
   "next_send": "2026-11-29T22:38:26Z",
-  "pace_label": "War Room ACTIVE — TEXT (Quo) sending",
+  "pace_label": "War Room ACTIVE — TEXT sending",
   "smtp_ready": false,
   "sms_sent": 515,
   "household_sent": 31,
   "household_queued": 35,
   "not_reached": 4,
   "channels_active": [
-    "TEXT (Quo)"
+    "TEXT"
   ],
   "channels_pending": [
-    "EMAIL (Twilio Email wired — live send gated)",
-    "VOICE (Twilio not wired)"
+    "EMAIL",
+    "VOICE"
   ],
   "war_status": "ACTIVE",
   "incoming_traffic": true,

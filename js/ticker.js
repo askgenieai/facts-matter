@@ -12,8 +12,8 @@
     householdSent: 0,
     householdQueued: 35,
     notReached: 0,
-    channelsActive: "TEXT (Quo)",
-    channelsPending: "EMAIL (Twilio Email wired — live send gated) · VOICE (Twilio not wired)",
+    channelsActive: "TEXT",
+    channelsPending: "EMAIL · VOICE",
     queue: []
   };
 
@@ -29,10 +29,20 @@
       if (packed.household_queued != null) state.householdQueued = Number(packed.household_queued);
       if (packed.not_reached != null) state.notReached = Number(packed.not_reached);
       if (packed.channels_active && packed.channels_active.length) {
-        state.channelsActive = packed.channels_active.join(" · ");
+        state.channelsActive = packed.channels_active
+          .map(function (s) {
+            return String(s || "").replace(/\(.*?\)/g, "").replace(/\s+/g, " ").trim();
+          })
+          .filter(Boolean)
+          .join(" · ") || "TEXT";
       }
       if (packed.channels_pending && packed.channels_pending.length) {
-        state.channelsPending = packed.channels_pending.join(" · ");
+        state.channelsPending = packed.channels_pending
+          .map(function (s) {
+            return String(s || "").replace(/\(.*?\)/g, "").replace(/\s+/g, " ").trim();
+          })
+          .filter(Boolean)
+          .join(" · ") || "EMAIL · VOICE";
       }
     }
   } catch (e) {}
@@ -171,8 +181,8 @@
     if (sentEl) sentEl.textContent = String(state.smsSent || 0);
     if (conEl) conEl.textContent = (state.householdSent || 0) + " / " + (state.householdQueued || 35);
     if (nrEl) nrEl.textContent = String(state.notReached || 0);
-    if (actEl) actEl.textContent = state.channelsActive || "TEXT (Quo)";
-    if (pendEl) pendEl.textContent = state.channelsPending || "EMAIL (Twilio Email wired — live send gated) · VOICE (Twilio not wired)";
+    if (actEl) actEl.textContent = state.channelsActive || "TEXT";
+    if (pendEl) pendEl.textContent = state.channelsPending || "EMAIL · VOICE";
   }
 
   function setMuteUI() {
@@ -360,13 +370,20 @@
         state.householdSent = Number(rec.household_sent || 0);
         state.householdQueued = Number(rec.household_queued || hh.total || 35);
         state.notReached = Number((hh.status || {}).NOT_REACHED || Math.max(0, state.householdQueued - state.householdSent));
-        if (rec.channels_active && rec.channels_active.length) {
-          state.channelsActive = rec.channels_active.join(" · ");
-        } else if (rec.channels && rec.channels.text) {
-          state.channelsActive = "TEXT (Quo)";
-        }
-        if (rec.channels_pending && rec.channels_pending.length) {
-          state.channelsPending = rec.channels_pending.join(" · ");
+        if (rec.channels) {
+          var active = [];
+          var pending = [];
+          if (rec.channels.text) active.push("TEXT");
+          else pending.push("TEXT");
+          if (rec.channels.email) active.push("EMAIL");
+          else pending.push("EMAIL");
+          if (rec.channels.voice) active.push("VOICE");
+          else pending.push("VOICE");
+          state.channelsActive = active.join(" · ") || "TEXT";
+          state.channelsPending = pending.join(" · ") || "EMAIL · VOICE";
+        } else {
+          state.channelsActive = "TEXT";
+          state.channelsPending = "EMAIL · VOICE";
         }
         setArmedUI();
       }
