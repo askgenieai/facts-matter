@@ -20,6 +20,19 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 expand entity kill shots
+
+### Same CarolCorp layout, uncapped lists
+- Layout unchanged: **The worst evidence. Open it.** Numbered plain-English titles. Red OPEN. Actual packed documents.
+- CarolCorp stays five items, kicker **TOP 5 KILL SHOTS**, lede **These five hit first.**
+- UWM / Cenlar, Black Mann & Graham, McCarthy Holthus, Rocket Mortgage kickers drop **Top 5**. Lede **These hit first. The library below does not end.**
+- Agent-picked packed PDFs. UWM/Cenlar 87. BMG 28. McCarthy 32. Rocket 5 packed/public documents (CFPB 10,100, two NYDFS consent orders, NYDFS press, federal complaint email). Empty `rocket/securitization/` door removed from OPEN.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Send the Monday CarolCorp people early. Invent personal emails. Invent CFPB 803+. Put vendor names back on the ticker, ops floor, or chatbot. Restore the 11rem nav clip. Dump DallasCounty_Foreclosure_April_* other-homeowner names. Mix Rocket second-lien into CarolCorp or dump UWM first-lien ghost-stamp onto Rocket.
+
+---
+
 ## Session: 2026-11-30 entity TOP 5 KILL SHOTS
 
 ### Same CarolCorp format on every entity door

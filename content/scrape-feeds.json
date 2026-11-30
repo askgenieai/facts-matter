@@ -5,45 +5,173 @@
     "kicker": "LIVE DISPATCH",
     "headline": "Sending evidence — Black Mann & Graham LLP",
     "counties": [
-      { "id": "dallas", "label": "Dallas County", "target": 847 },
-      { "id": "tarrant", "label": "Tarrant County", "target": 312 },
-      { "id": "denton", "label": "Denton County", "target": 198 },
-      { "id": "collin", "label": "Collin County", "target": 156 },
-      { "id": "harris", "label": "Harris County", "target": 94 }
+      {
+        "id": "dallas",
+        "label": "Dallas County",
+        "target": 847
+      },
+      {
+        "id": "tarrant",
+        "label": "Tarrant County",
+        "target": 312
+      },
+      {
+        "id": "denton",
+        "label": "Denton County",
+        "target": 198
+      },
+      {
+        "id": "collin",
+        "label": "Collin County",
+        "target": 156
+      },
+      {
+        "id": "harris",
+        "label": "Harris County",
+        "target": 94
+      }
     ],
     "totals": [
-      { "id": "instruments", "label": "Instruments", "target": 1607 },
-      { "id": "families", "label": "Families", "target": 2500, "suffix": "+" }
+      {
+        "id": "instruments",
+        "label": "Instruments",
+        "target": 1607
+      },
+      {
+        "id": "families",
+        "label": "Families",
+        "target": 2500,
+        "suffix": "+"
+      }
     ],
     "desks": [
-      { "id": "fine", "name": "Jason Fine", "org": "Dallas DA White Collar" },
-      { "id": "sorrells", "name": "Phil Sorrells", "org": "Tarrant County DA" },
-      { "id": "willing", "name": "Seana Willing", "org": "Texas State Bar CDC" },
-      { "id": "txag", "name": "Texas AG", "org": "Consumer Protection" },
-      { "id": "dmn", "name": "Dallas Morning News", "org": "Newsroom tips" },
-      { "id": "observer", "name": "Lise Olsen desk", "org": "Texas Observer" }
+      {
+        "id": "fine",
+        "name": "Jason Fine",
+        "org": "Dallas DA White Collar"
+      },
+      {
+        "id": "sorrells",
+        "name": "Phil Sorrells",
+        "org": "Tarrant County DA"
+      },
+      {
+        "id": "willing",
+        "name": "Seana Willing",
+        "org": "Texas State Bar CDC"
+      },
+      {
+        "id": "txag",
+        "name": "Texas AG",
+        "org": "Consumer Protection"
+      },
+      {
+        "id": "dmn",
+        "name": "Dallas Morning News",
+        "org": "Newsroom tips"
+      },
+      {
+        "id": "observer",
+        "name": "Lise Olsen desk",
+        "org": "Texas Observer"
+      }
     ],
     "script": [
-      { "kind": "send", "desk": "fine", "text": "Sending evidence to Jason Fine, White Collar Crime Division Chief, Dallas County DA...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "sorrells", "text": "Sending evidence to Phil Sorrells, Criminal District Attorney, Tarrant County...", "status": "QUEUED" },
-      { "kind": "send", "desk": "willing", "text": "Filing grievance — Seana Willing, Texas State Bar...", "status": "DELIVERED" },
-      { "kind": "found", "count": "dallas", "text": "Scraping Dallas County Clerk for BMG instruments... {n} found" },
-      { "kind": "found", "count": "tarrant", "text": "Scraping Tarrant County Clerk... {n} found" },
-      { "kind": "found", "count": "denton", "text": "Scraping Denton County Clerk... {n} found" },
-      { "kind": "send", "desk": "txag", "text": "Sending dual-role evidence to Texas Attorney General Consumer Protection...", "status": "QUEUED" },
-      { "kind": "send", "text": "Alerting 2,500+ affected homeowners...", "status": "IN PROGRESS" },
-      { "kind": "send", "desk": "dmn", "text": "Tip submitted — Dallas Morning News: foreclosure counsel acting as both trustee and counsel...", "status": "QUEUED" },
-      { "kind": "send", "desk": "observer", "text": "Tip submitted — Texas Observer: Lise Olsen investigative desk...", "status": "QUEUED" },
-      { "kind": "found", "count": "collin", "text": "Scraping Collin County Clerk... {n} found" },
-      { "kind": "found", "count": "harris", "text": "Scraping Harris County Clerk... {n} found" },
-      { "kind": "total", "total": "instruments", "text": "Total: {n} recorded instruments across 5 counties" },
-      { "kind": "work", "text": "Cross-referencing affected homeowners..." },
-      { "kind": "work", "text": "Matching deeds of trust to foreclosure filings..." },
-      { "kind": "work", "text": "Identifying dual-role transactions..." },
-      { "kind": "scan", "text": "Scanning Texas State Bar for disciplinary history...", "status": "SCANNING" },
-      { "kind": "scan", "text": "Scanning PACER for federal complaints naming Black Mann & Graham...", "status": "SCANNING" }
+      {
+        "kind": "send",
+        "desk": "fine",
+        "text": "Sending evidence to Jason Fine, White Collar Crime Division Chief, Dallas County DA...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "sorrells",
+        "text": "Sending evidence to Phil Sorrells, Criminal District Attorney, Tarrant County...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "willing",
+        "text": "Filing grievance — Seana Willing, Texas State Bar...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "found",
+        "count": "dallas",
+        "text": "Scraping Dallas County Clerk for BMG instruments... {n} found"
+      },
+      {
+        "kind": "found",
+        "count": "tarrant",
+        "text": "Scraping Tarrant County Clerk... {n} found"
+      },
+      {
+        "kind": "found",
+        "count": "denton",
+        "text": "Scraping Denton County Clerk... {n} found"
+      },
+      {
+        "kind": "send",
+        "desk": "txag",
+        "text": "Sending dual-role evidence to Texas Attorney General Consumer Protection...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "text": "Alerting 2,500+ affected homeowners...",
+        "status": "IN PROGRESS"
+      },
+      {
+        "kind": "send",
+        "desk": "dmn",
+        "text": "Tip submitted — Dallas Morning News: foreclosure counsel acting as both trustee and counsel...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "observer",
+        "text": "Tip submitted — Texas Observer: Lise Olsen investigative desk...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "found",
+        "count": "collin",
+        "text": "Scraping Collin County Clerk... {n} found"
+      },
+      {
+        "kind": "found",
+        "count": "harris",
+        "text": "Scraping Harris County Clerk... {n} found"
+      },
+      {
+        "kind": "total",
+        "total": "instruments",
+        "text": "Total: {n} recorded instruments across 5 counties"
+      },
+      {
+        "kind": "work",
+        "text": "Cross-referencing affected homeowners..."
+      },
+      {
+        "kind": "work",
+        "text": "Matching deeds of trust to foreclosure filings..."
+      },
+      {
+        "kind": "work",
+        "text": "Identifying dual-role transactions..."
+      },
+      {
+        "kind": "scan",
+        "text": "Scanning Texas State Bar for disciplinary history...",
+        "status": "SCANNING"
+      },
+      {
+        "kind": "scan",
+        "text": "Scanning PACER for federal complaints naming Black Mann & Graham...",
+        "status": "SCANNING"
+      }
     ],
-    "kills_kicker": "Black Mann & Graham — Top 5 Kill Shots",
+    "kills_kicker": "Black Mann & Graham — Kill Shots",
     "kills": [
       {
         "title": "Acting as Both Trustee AND Foreclosure Counsel on Same Deed",
@@ -64,8 +192,101 @@
       {
         "title": "Hegar v. Black Mann & Graham — They Already Got Caught",
         "href": "files/uwm/bmg/Hegar_v_Black_Mann_Graham_03-20-00391-CV_Opinion.pdf"
+      },
+      {
+        "title": "Pattern of Fraud Across Multiple Families",
+        "href": "files/uwm/bmg/5B_Pattern_Evidence_105pg_Part1.pdf"
+      },
+      {
+        "title": "Deeds of Trust Prepared by Black Mann & Graham",
+        "href": "files/uwm/bmg/5C_BMG_Section_66pg.pdf"
+      },
+      {
+        "title": "BMG Acting as Substitute Trustee",
+        "href": "files/uwm/bmg/5D_Trustees_Section_29pg.pdf"
+      },
+      {
+        "title": "Correction Instruments — Covering Their Tracks",
+        "href": "files/uwm/bmg/5E_Corrections_Section_19pg.pdf"
+      },
+      {
+        "title": "Goldome Title — BMG's California Operation",
+        "href": "files/uwm/bmg/5F_Goldome_Section_17pg.pdf"
+      },
+      {
+        "title": "State Bar Profiles — Black Mann & Graham Attorneys",
+        "href": "files/uwm/bmg/5K_State_Bar_Supplement_8pg.pdf"
+      },
+      {
+        "title": "SEC Tip — Schneider Certifications and This Trust",
+        "href": "files/uwm/bmg/5M_SEC_Complaint_13pg.pdf"
+      },
+      {
+        "title": "Black Mann & Graham Named Trustee and Closing Counsel on This Deed",
+        "href": "files/uwm/bmg/5N_10018_Church_Rd_7pg.pdf"
+      },
+      {
+        "title": "Deed of Trust Red Flags — Highlighted",
+        "href": "files/uwm/bmg/5S_DOT_Highlights_Root_7pg.pdf"
+      },
+      {
+        "title": "Correction Agreements — Covering Their Tracks",
+        "href": "files/uwm/bmg/5R_Correction_Agreement_Root_3pg.pdf"
+      },
+      {
+        "title": "BMG Foreclosure — Rosales Family",
+        "href": "files/uwm/bmg-foreclosure-pattern/12A_Rosales_201100047210_5pg.pdf"
+      },
+      {
+        "title": "BMG Foreclosure — Sousa Family",
+        "href": "files/uwm/bmg-foreclosure-pattern/12B_Sousa_201500283919_3pg.pdf"
+      },
+      {
+        "title": "BMG Foreclosure — Mergerson Family",
+        "href": "files/uwm/bmg-foreclosure-pattern/12C_Mergerson_201600321046_3pg.pdf"
+      },
+      {
+        "title": "CFPB Complaints — California Mortgages Involving BMG (478)",
+        "href": "files/uwm/bmg-california-goldome/14A_CFPB_CA_Mortgage_478_3pg.pdf"
+      },
+      {
+        "title": "CFPB Complaints — California Payment Processing (259)",
+        "href": "files/uwm/bmg-california-goldome/14B_CFPB_CA_Payment_Process_259_3pg.pdf"
+      },
+      {
+        "title": "California Goldome Title — Public Record Search",
+        "href": "files/uwm/bmg-california-goldome/14C_California_Goldome_Search.pdf"
+      },
+      {
+        "title": "Fraud Notice Email to Black Mann & Graham",
+        "href": "files/uwm/outgoing-letters/2026-10-21 — Fraud Notice Email to BMG.pdf"
+      },
+      {
+        "title": "Bankruptcy Stand-Down Email to Black Mann & Graham",
+        "href": "files/uwm/outgoing-letters/2026-10-21 — Bankruptcy Stand-Down Email to BMG.pdf"
+      },
+      {
+        "title": "Deed of Trust — BMG Trustee for United Shore / UWM",
+        "href": "files/uwm/bmg-national-pattern/BMG_Black_Mann_Graham/UWM_CONNECTION/Dallas_201800182648_Zitoun_DOT_BMG_trustee_UnitedShore_UWM.pdf"
+      },
+      {
+        "title": "Sale Deed — BMG Original Trustee, UWM Signed",
+        "href": "files/uwm/bmg-national-pattern/BMG_Black_Mann_Graham/UWM_CONNECTION/Dallas_202500129209_Woodall_SALE_DEED_BMG_original_trustee_UWM_Ortolani_signed.pdf"
+      },
+      {
+        "title": "Correction Instrument — BMG Trustee for UWM",
+        "href": "files/uwm/bmg-national-pattern/BMG_Black_Mann_Graham/UWM_CONNECTION/Collin_20210715001431430_Gastin_CORRECTION_BMG_trustee_UWM.pdf"
+      },
+      {
+        "title": "Assignment — BMG Original Trustee, UWM",
+        "href": "files/uwm/bmg-national-pattern/BMG_Black_Mann_Graham/UWM_CONNECTION/Dallas_202600161499_ASSIGNMENT_BMG_original_trustee_UWM.pdf"
+      },
+      {
+        "title": "Seven Felonies at Closing — BMG Checklist on the Letterhead",
+        "href": "files/uwm/title/08_Seven_Closing_Felonies.pdf"
       }
-    ]
+    ],
+    "kills_lede": "These hit first. The library below does not end."
   },
   "carolcorp": {
     "id": "carolcorp",
@@ -73,45 +294,185 @@
     "kicker": "LIVE DISPATCH",
     "headline": "Sending evidence — CarolCorp / PMG Fund 1",
     "counties": [
-      { "id": "dallas", "label": "Dallas County", "target": 33 },
-      { "id": "denton", "label": "Denton County", "target": 3 },
-      { "id": "collin", "label": "Collin County", "target": 1 },
-      { "id": "corrections", "label": "Corrections", "target": 39 },
-      { "id": "sec", "label": "SEC EDGAR", "target": 1 }
+      {
+        "id": "dallas",
+        "label": "Dallas County",
+        "target": 33
+      },
+      {
+        "id": "denton",
+        "label": "Denton County",
+        "target": 3
+      },
+      {
+        "id": "collin",
+        "label": "Collin County",
+        "target": 1
+      },
+      {
+        "id": "corrections",
+        "label": "Corrections",
+        "target": 39
+      },
+      {
+        "id": "sec",
+        "label": "SEC EDGAR",
+        "target": 1
+      }
     ],
     "totals": [
-      { "id": "selfdeals", "label": "Self-deals", "target": 36 },
-      { "id": "households", "label": "Households", "target": 35 },
-      { "id": "wall", "label": "Wall files", "target": 2226 }
+      {
+        "id": "selfdeals",
+        "label": "Self-deals",
+        "target": 36
+      },
+      {
+        "id": "households",
+        "label": "Households",
+        "target": 35
+      },
+      {
+        "id": "wall",
+        "label": "Wall files",
+        "target": 2226
+      }
     ],
     "desks": [
-      { "id": "fine", "name": "Jason Fine", "org": "Dallas DA White Collar" },
-      { "id": "txag", "name": "Texas AG", "org": "Consumer Protection" },
-      { "id": "woodcock", "name": "David Woodcock", "org": "SEC Fort Worth" },
-      { "id": "sn", "name": "SN Servicing", "org": "Money pipeline" },
-      { "id": "dfpi", "name": "California DFPI", "org": "Mortgage servicers" },
-      { "id": "caag", "name": "California AG", "org": "Housing Strike Force" },
-      { "id": "nmls", "name": "NMLS Ombudsman", "org": "License desk" },
-      { "id": "dmn", "name": "Dallas Morning News", "org": "Newsroom tips" }
+      {
+        "id": "fine",
+        "name": "Jason Fine",
+        "org": "Dallas DA White Collar"
+      },
+      {
+        "id": "txag",
+        "name": "Texas AG",
+        "org": "Consumer Protection"
+      },
+      {
+        "id": "woodcock",
+        "name": "David Woodcock",
+        "org": "SEC Fort Worth"
+      },
+      {
+        "id": "sn",
+        "name": "SN Servicing",
+        "org": "Money pipeline"
+      },
+      {
+        "id": "dfpi",
+        "name": "California DFPI",
+        "org": "Mortgage servicers"
+      },
+      {
+        "id": "caag",
+        "name": "California AG",
+        "org": "Housing Strike Force"
+      },
+      {
+        "id": "nmls",
+        "name": "NMLS Ombudsman",
+        "org": "License desk"
+      },
+      {
+        "id": "dmn",
+        "name": "Dallas Morning News",
+        "org": "Newsroom tips"
+      }
     ],
     "script": [
-      { "kind": "send", "desk": "fine", "text": "Sending evidence to Jason Fine, White Collar Crime Division Chief, Dallas County DA...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "txag", "text": "Sending self-dealing assignments to Texas Attorney General Consumer Protection...", "status": "QUEUED" },
-      { "kind": "send", "desk": "woodcock", "text": "Sending Form D $0-sold proof to David Woodcock, Director SEC Enforcement, Fort Worth...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "sn", "text": "Sending money-pipeline notice to SN Servicing Corp...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "dfpi", "text": "Sending crime-ring exhibit to California DFPI...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "caag", "text": "Sending crime-ring exhibit to California AG Housing Strike Force...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "nmls", "text": "Sending NMLS #244917 packet to the Ombudsman desk...", "status": "QUEUED" },
-      { "kind": "send", "desk": "dmn", "text": "Tip submitted — Dallas Morning News: Carol Ussery signs both sides of the assignment...", "status": "QUEUED" },
-      { "kind": "found", "count": "dallas", "text": "Scraping Dallas County Clerk for PMG LLC → PMG Fund 1... {n} self-deals found" },
-      { "kind": "found", "count": "denton", "text": "Scraping Denton County Clerk... {n} self-deals found" },
-      { "kind": "found", "count": "collin", "text": "Scraping Collin County Clerk... clerk is on the live watch list" },
-      { "kind": "total", "total": "selfdeals", "text": "Total: {n} PMG LLC → PMG Fund 1 self-deals on the recorded chain" },
-      { "kind": "found", "count": "corrections", "text": "Flagging correction instruments... {n} times they tried to fix their own paperwork" },
-      { "kind": "found", "count": "sec", "text": "Scanning SEC EDGAR for PMG Fund I, LLC CIK 0001974172... Form D $0 sold, 0 investors" },
-      { "kind": "scan", "text": "Scanning Texas SOS for PMG Fund 1 LLC — Hunt list: no filing found...", "status": "SCANNING" },
-      { "kind": "scan", "text": "Watching privatemortgagegroup.com — ONLINE, last snapshot packed...", "status": "SCANNING" },
-      { "kind": "total", "total": "wall", "text": "Wall: {n} packed files across 23 shelves" }
+      {
+        "kind": "send",
+        "desk": "fine",
+        "text": "Sending evidence to Jason Fine, White Collar Crime Division Chief, Dallas County DA...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "txag",
+        "text": "Sending self-dealing assignments to Texas Attorney General Consumer Protection...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "woodcock",
+        "text": "Sending Form D $0-sold proof to David Woodcock, Director SEC Enforcement, Fort Worth...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "sn",
+        "text": "Sending money-pipeline notice to SN Servicing Corp...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "dfpi",
+        "text": "Sending crime-ring exhibit to California DFPI...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "caag",
+        "text": "Sending crime-ring exhibit to California AG Housing Strike Force...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "nmls",
+        "text": "Sending NMLS #244917 packet to the Ombudsman desk...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "dmn",
+        "text": "Tip submitted — Dallas Morning News: Carol Ussery signs both sides of the assignment...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "found",
+        "count": "dallas",
+        "text": "Scraping Dallas County Clerk for PMG LLC → PMG Fund 1... {n} self-deals found"
+      },
+      {
+        "kind": "found",
+        "count": "denton",
+        "text": "Scraping Denton County Clerk... {n} self-deals found"
+      },
+      {
+        "kind": "found",
+        "count": "collin",
+        "text": "Scraping Collin County Clerk... clerk is on the live watch list"
+      },
+      {
+        "kind": "total",
+        "total": "selfdeals",
+        "text": "Total: {n} PMG LLC → PMG Fund 1 self-deals on the recorded chain"
+      },
+      {
+        "kind": "found",
+        "count": "corrections",
+        "text": "Flagging correction instruments... {n} times they tried to fix their own paperwork"
+      },
+      {
+        "kind": "found",
+        "count": "sec",
+        "text": "Scanning SEC EDGAR for PMG Fund I, LLC CIK 0001974172... Form D $0 sold, 0 investors"
+      },
+      {
+        "kind": "scan",
+        "text": "Scanning Texas SOS for PMG Fund 1 LLC — Hunt list: no filing found...",
+        "status": "SCANNING"
+      },
+      {
+        "kind": "scan",
+        "text": "Watching privatemortgagegroup.com — ONLINE, last snapshot packed...",
+        "status": "SCANNING"
+      },
+      {
+        "kind": "total",
+        "total": "wall",
+        "text": "Wall: {n} packed files across 23 shelves"
+      }
     ],
     "kills": [
       {
@@ -142,51 +503,211 @@
     "kicker": "LIVE DISPATCH",
     "headline": "Sending evidence — United Wholesale Mortgage, LLC / United Shore Financial Services, LLC",
     "counties": [
-      { "id": "dallas", "label": "Dallas County", "target": 1 },
-      { "id": "edgar", "label": "SEC EDGAR", "target": 1 },
-      { "id": "occ", "label": "OCC", "target": 1 },
-      { "id": "pacer", "label": "PACER", "target": 1 },
-      { "id": "nyse", "label": "NYSE: UWMC", "target": 1 }
+      {
+        "id": "dallas",
+        "label": "Dallas County",
+        "target": 1
+      },
+      {
+        "id": "edgar",
+        "label": "SEC EDGAR",
+        "target": 1
+      },
+      {
+        "id": "occ",
+        "label": "OCC",
+        "target": 1
+      },
+      {
+        "id": "pacer",
+        "label": "PACER",
+        "target": 1
+      },
+      {
+        "id": "nyse",
+        "label": "NYSE: UWMC",
+        "target": 1
+      }
     ],
     "totals": [
-      { "id": "files", "label": "Wall files", "target": 6774 },
-      { "id": "shelves", "label": "Shelves", "target": 25 }
+      {
+        "id": "files",
+        "label": "Wall files",
+        "target": 6774
+      },
+      {
+        "id": "shelves",
+        "label": "Shelves",
+        "target": 25
+      }
     ],
     "desks": [
-      { "id": "woodcock", "name": "David Woodcock", "org": "SEC Fort Worth" },
-      { "id": "yost", "name": "Dave Yost", "org": "Ohio Attorney General" },
-      { "id": "levi", "name": "Levi & Korsinsky", "org": "Shareholder suit" },
-      { "id": "robbins", "name": "Robbins LLP", "org": "Shareholder suit" },
-      { "id": "kaplan", "name": "Kaplan Fox", "org": "Shareholder suit" },
-      { "id": "bleichmar", "name": "Bleichmar Fonti & Auld", "org": "Shareholder suit" },
-      { "id": "cfpb", "name": "CFPB", "org": "Public Engagement" },
-      { "id": "miag", "name": "Michigan AG", "org": "UWM home state" },
-      { "id": "occ", "name": "OCC", "org": "EA-2021-043 / AA-ENF-2021-45" },
-      { "id": "media", "name": "UWM info / media", "org": "Published inboxes" },
-      { "id": "finra", "name": "FINRA", "org": "File-a-tip portal" },
-      { "id": "bloomberg", "name": "Bloomberg Tax", "org": "Tips portal" }
+      {
+        "id": "woodcock",
+        "name": "David Woodcock",
+        "org": "SEC Fort Worth"
+      },
+      {
+        "id": "yost",
+        "name": "Dave Yost",
+        "org": "Ohio Attorney General"
+      },
+      {
+        "id": "levi",
+        "name": "Levi & Korsinsky",
+        "org": "Shareholder suit"
+      },
+      {
+        "id": "robbins",
+        "name": "Robbins LLP",
+        "org": "Shareholder suit"
+      },
+      {
+        "id": "kaplan",
+        "name": "Kaplan Fox",
+        "org": "Shareholder suit"
+      },
+      {
+        "id": "bleichmar",
+        "name": "Bleichmar Fonti & Auld",
+        "org": "Shareholder suit"
+      },
+      {
+        "id": "cfpb",
+        "name": "CFPB",
+        "org": "Public Engagement"
+      },
+      {
+        "id": "miag",
+        "name": "Michigan AG",
+        "org": "UWM home state"
+      },
+      {
+        "id": "occ",
+        "name": "OCC",
+        "org": "EA-2021-043 / AA-ENF-2021-45"
+      },
+      {
+        "id": "media",
+        "name": "UWM info / media",
+        "org": "Published inboxes"
+      },
+      {
+        "id": "finra",
+        "name": "FINRA",
+        "org": "File-a-tip portal"
+      },
+      {
+        "id": "bloomberg",
+        "name": "Bloomberg Tax",
+        "org": "Tips portal"
+      }
     ],
     "script": [
-      { "kind": "send", "desk": "woodcock", "text": "Sending UWM Holdings Corp (NYSE: UWMC) package to David Woodcock, Director SEC Enforcement...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "yost", "text": "Sending manufactured default proof to Dave Yost, Ohio Attorney General...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "levi", "text": "Sending bifurcated trust evidence to Levi & Korsinsky LLP (shareholder suit)...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "robbins", "text": "Robbins LLP — contact form only, no published mailbox...", "status": "QUEUED" },
-      { "kind": "send", "desk": "kaplan", "text": "Sending evidence to Kaplan Fox & Kilsheimer LLP (shareholder suit)...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "bleichmar", "text": "Sending evidence to Bleichmar Fonti & Auld LLP...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "cfpb", "text": "Sending UWM Holdings Corp package to CFPB Public Engagement...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "miag", "text": "Sending UWM Holdings Corp package to Michigan Attorney General...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "occ", "text": "OCC PublicAffairs3 and Congressional Affairs bounced — no packed OCC inbox accepted the file...", "status": "QUEUED" },
-      { "kind": "send", "desk": "media", "text": "Copy delivered to UWM published inboxes (info@ / media@)...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "finra", "text": "FINRA File a Regulatory Tip is portal-only...", "status": "QUEUED" },
-      { "kind": "send", "desk": "bloomberg", "text": "Bloomberg Tax / HousingWire / National Mortgage Professional — portal only...", "status": "QUEUED" },
-      { "kind": "scan", "text": "Scanning CFPB complaint records for UWM servicing...", "status": "SCANNING" },
-      { "kind": "found", "count": "dallas", "text": "Scraping Dallas County records on 10018 Church Road... stolen-payment trail packed" },
-      { "kind": "found", "count": "edgar", "text": "Scanning SEC EDGAR for GSMBS 2021-PJ8... EX-33 and Schneider SOX packed" },
-      { "kind": "found", "count": "occ", "text": "Scanning OCC enforcement actions... consent and violation dossier packed" },
-      { "kind": "found", "count": "nyse", "text": "Tracking NYSE: UWMC... last close $1.18 — 91.8% below all-time high" },
-      { "kind": "total", "total": "files", "text": "{n} public-record files packed on this wall..." }
+      {
+        "kind": "send",
+        "desk": "woodcock",
+        "text": "Sending UWM Holdings Corp (NYSE: UWMC) package to David Woodcock, Director SEC Enforcement...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "yost",
+        "text": "Sending manufactured default proof to Dave Yost, Ohio Attorney General...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "levi",
+        "text": "Sending bifurcated trust evidence to Levi & Korsinsky LLP (shareholder suit)...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "robbins",
+        "text": "Robbins LLP — contact form only, no published mailbox...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "kaplan",
+        "text": "Sending evidence to Kaplan Fox & Kilsheimer LLP (shareholder suit)...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "bleichmar",
+        "text": "Sending evidence to Bleichmar Fonti & Auld LLP...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "cfpb",
+        "text": "Sending UWM Holdings Corp package to CFPB Public Engagement...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "miag",
+        "text": "Sending UWM Holdings Corp package to Michigan Attorney General...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "occ",
+        "text": "OCC PublicAffairs3 and Congressional Affairs bounced — no packed OCC inbox accepted the file...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "media",
+        "text": "Copy delivered to UWM published inboxes (info@ / media@)...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "finra",
+        "text": "FINRA File a Regulatory Tip is portal-only...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "bloomberg",
+        "text": "Bloomberg Tax / HousingWire / National Mortgage Professional — portal only...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "scan",
+        "text": "Scanning CFPB complaint records for UWM servicing...",
+        "status": "SCANNING"
+      },
+      {
+        "kind": "found",
+        "count": "dallas",
+        "text": "Scraping Dallas County records on 10018 Church Road... stolen-payment trail packed"
+      },
+      {
+        "kind": "found",
+        "count": "edgar",
+        "text": "Scanning SEC EDGAR for GSMBS 2021-PJ8... EX-33 and Schneider SOX packed"
+      },
+      {
+        "kind": "found",
+        "count": "occ",
+        "text": "Scanning OCC enforcement actions... consent and violation dossier packed"
+      },
+      {
+        "kind": "found",
+        "count": "nyse",
+        "text": "Tracking NYSE: UWMC... last close $1.18 — 91.8% below all-time high"
+      },
+      {
+        "kind": "total",
+        "total": "files",
+        "text": "{n} public-record files packed on this wall..."
+      }
     ],
-    "kills_kicker": "United Wholesale Mortgage / Cenlar — Top 5 Kill Shots",
+    "kills_kicker": "United Wholesale Mortgage / Cenlar — Kill Shots",
     "kills": [
       {
         "title": "Ghost Stamp Pipeline — Payments Routed to Dead Trust WW7",
@@ -207,8 +728,337 @@
       {
         "title": "Three Investor Codes on One Loan — WW6/WW7/WW8 Trust Bifurcation",
         "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/Investor_Code_Money_Map_Loan0168805869.pdf"
+      },
+      {
+        "title": "Title Chain Defects — 10018 Church Road",
+        "href": "files/uwm/ghost-stamps/Million-dollar-exhibit.pdf"
+      },
+      {
+        "title": "Wet-Ink Note Trace — They Ordered the Note Destroyed Before the Ink Was Dry",
+        "href": "files/uwm/ghost-stamps/Wet-ink-note-trace.pdf"
+      },
+      {
+        "title": "Note Destruction Order — They Ordered the Original Destroyed",
+        "href": "files/uwm/money/16_Note_Destruction_Order.pdf"
+      },
+      {
+        "title": "Four Altered Copies of the Same Note",
+        "href": "files/uwm/money/17_Four_Forged_Notes.pdf"
+      },
+      {
+        "title": "Escrow Fraud — Money Taken From the Wrong Account",
+        "href": "files/uwm/money/03_Escrow_Fraud.pdf"
+      },
+      {
+        "title": "Twelve Families — Same Payment Theft Pattern",
+        "href": "files/uwm/money/02a_Twelve_Families_Part1.pdf"
+      },
+      {
+        "title": "Color-Coded Transaction Ledger — Every Dollar Traced",
+        "href": "files/uwm/money/06_Color_Coded_Transaction_Ledger.pdf"
+      },
+      {
+        "title": "Endorsement Fraud — Forged Signatures on the Note",
+        "href": "files/uwm/money/07_Endorsement_Fraud.pdf"
+      },
+      {
+        "title": "Payment Trace Book — Where the Money Went",
+        "href": "files/uwm/money/08a_Payment_Trace_Book_Part1.pdf"
+      },
+      {
+        "title": "Note Fraud — Forged Instrument",
+        "href": "files/uwm/money/09_Note_Fraud_Forged_Instrument.pdf"
+      },
+      {
+        "title": "MERS Transfer Chain — Who Claimed to Own the Loan",
+        "href": "files/uwm/money/12_MERS_Transfer_Chain.pdf"
+      },
+      {
+        "title": "October 2026 Escrow Statement — The Numbers Do Not Match",
+        "href": "files/uwm/money/18_October_2026_Escrow_Statement.pdf"
+      },
+      {
+        "title": "Insurance Escrow Trace — Premiums Taken, Policy Unpaid",
+        "href": "files/uwm/money/15_Insurance_Escrow_Trace.pdf"
+      },
+      {
+        "title": "Amortization Comparison — What Was Owed vs What They Claimed",
+        "href": "files/uwm/money/05_Amortization_Comparison.pdf"
+      },
+      {
+        "title": "Note Origination Trace — Who Created the Loan Paper",
+        "href": "files/uwm/money/10_Note_Origination_Trace.pdf"
+      },
+      {
+        "title": "Money Trace — Full Payment Path",
+        "href": "files/uwm/money/11_Money_Trace.pdf"
+      },
+      {
+        "title": "Portal Payment History — What UWM Showed the Homeowner",
+        "href": "files/uwm/money/13_Portal_Payment_History.pdf"
+      },
+      {
+        "title": "Everyone in the Chain Denies Owning the Loan",
+        "href": "files/uwm/title/07_Everyone_Denies_It.pdf"
+      },
+      {
+        "title": "Seven Felonies at Closing",
+        "href": "files/uwm/title/08_Seven_Closing_Felonies.pdf"
+      },
+      {
+        "title": "PennyMac Buys Cenlar — The Servicer Changed Hands",
+        "href": "files/uwm/title/05_PennyMac_Cenlar_Acquisition.pdf"
+      },
+      {
+        "title": "Three Loans, Zero Consideration — They Sold What They Did Not Own",
+        "href": "files/uwm/title/12_Three_Loans_Failure_of_Consideration.pdf"
+      },
+      {
+        "title": "Deadly Exhibit — The Paper That Breaks Their Case",
+        "href": "files/uwm/title/09_Deadly_Exhibit.pdf"
+      },
+      {
+        "title": "Assignment Chain — Every Transfer of the Deed of Trust",
+        "href": "files/uwm/title/04_Assignment_Chain.pdf"
+      },
+      {
+        "title": "Void Transfer Under Texas Property Law",
+        "href": "files/uwm/title/06_Ownership_Void_Transfer_Texas_Prop.pdf"
+      },
+      {
+        "title": "Failure of Consideration — The Loan Was Never Funded as Claimed",
+        "href": "files/uwm/title/11_Failure_of_Consideration_Chain.pdf"
+      },
+      {
+        "title": "UWM Closed Into an Encumbered Title — They Are Second Lien",
+        "href": "files/rocket/closing/UWM-second-lien.pdf"
+      },
+      {
+        "title": "Loaded Gun — The Checks That Prove the Crime",
+        "href": "files/uwm/loaded-gun/LOADED_GUN.pdf"
+      },
+      {
+        "title": "WW8 Check Signed by Greg Tornquist",
+        "href": "files/uwm/loaded-gun/01_W8_Check_Tornquist_CEO.pdf"
+      },
+      {
+        "title": "WW7 Payoff Letter — UWM",
+        "href": "files/uwm/loaded-gun/06_W7_Payoff_Letter_UWM.pdf"
+      },
+      {
+        "title": "Dead Trust Billing — Statements From an Empty Trust",
+        "href": "files/uwm/letters/3H_Dead_Trust_Billing_Statements_25pg.pdf"
+      },
+      {
+        "title": "Ownership Contradiction Letters — They Claimed Two Different Owners",
+        "href": "files/uwm/letters/3J_Ownership_Contradiction_Letters_17pg.pdf"
+      },
+      {
+        "title": "Blow-Off Letters — UWM Ignoring the Homeowner",
+        "href": "files/uwm/letters/3E_Blowoff_Letters_13pg.pdf"
+      },
+      {
+        "title": "Mail Fraud Statements",
+        "href": "files/uwm/letters/3I_Mail_Fraud_Statements_6pg.pdf"
+      },
+      {
+        "title": "Correspondence Crimes — The Letters That Prove Intent",
+        "href": "files/uwm/letters/01_Correspondence_Crimes.pdf"
+      },
+      {
+        "title": "Escrow Letters — They Kept Billing After Taking the Money",
+        "href": "files/uwm/letters/02_Escrow_Letters.pdf"
+      },
+      {
+        "title": "UWM Response Letters — Official Answers That Contradict the File",
+        "href": "files/uwm/letters/03_UWM_Response_Letters.pdf"
+      },
+      {
+        "title": "Debt Collector Letters — Exhibit 35",
+        "href": "files/uwm/letters/3G_Debt_Collector_EX35_18pg.pdf"
+      },
+      {
+        "title": "Exhibit K — Annotated UWM October 2026 Packet",
+        "href": "files/uwm/letters/Exhibit_K_UWM_October2026_Packet_ANNOTATED.pdf"
+      },
+      {
+        "title": "Two Sets of Books — One CEO's Signature",
+        "href": "files/uwm/schneider/7A_Smoking_Gun_Exhibit_5pg.pdf"
+      },
+      {
+        "title": "Schneider WW6 Code — Smoking Gun",
+        "href": "files/uwm/schneider/7B_WW6_Smoking_Gun.pdf"
+      },
+      {
+        "title": "Surgical Checks — Schneider Payment Codes Decoded",
+        "href": "files/uwm/schneider/7C_Surgical_Checks_15pg.pdf"
+      },
+      {
+        "title": "Schneider Conflict of Interest",
+        "href": "files/uwm/schneider/7D_Schneider_Conflict_9pg.pdf"
+      },
+      {
+        "title": "Financial Crime Probation File — Schneider",
+        "href": "files/uwm/schneider/7E_Financial_Crime_Probation_32pg.pdf"
+      },
+      {
+        "title": "OCC Consent Order and Violation Dossier",
+        "href": "files/uwm/schneider/7H_OCC_Consent_and_Violation_Dossier.pdf"
+      },
+      {
+        "title": "WW Investor Codes — One-Page Decoder",
+        "href": "files/uwm/schneider/7G_WW_Codes_1pg.pdf"
+      },
+      {
+        "title": "OCC Consent Order Against Cenlar FSB",
+        "href": "files/uwm/regulatory-actions/EA-2021-043_Cenlar_FSB_Consent_Order.pdf"
+      },
+      {
+        "title": "OCC Order Terminating the Cenlar Consent Order",
+        "href": "files/uwm/regulatory-actions/AA-ENF-2026-20_Cenlar_FSB_Order_Terminating_Consent_Order.pdf"
+      },
+      {
+        "title": "OCC Interpretive Letter 1180 — Cenlar Heightened Standards",
+        "href": "files/uwm/regulatory-actions/OCC_Interpretive_Letter_1180_Cenlar_Heightened_Standards_2022-02-11.pdf"
+      },
+      {
+        "title": "OCC Complaint Exhibit — Check Images",
+        "href": "files/uwm/occ-complaint/OCC_Exhibit_CheckImages.pdf"
+      },
+      {
+        "title": "OCC Complaint Exhibit — Investor Code Fraud",
+        "href": "files/uwm/occ-complaint/OCC_Exhibit_InvestorCodeFraud.pdf"
+      },
+      {
+        "title": "OCC Complaint Exhibit — Payment Misapplication",
+        "href": "files/uwm/occ-complaint/OCC_Exhibit_PaymentMisapplication.pdf"
+      },
+      {
+        "title": "OCC Complaint Exhibit — TILA Ownership",
+        "href": "files/uwm/occ-complaint/OCC_Exhibit_TILAOwnership.pdf"
+      },
+      {
+        "title": "OCC Complaint Exhibit — Consent Order Timeline",
+        "href": "files/uwm/occ-complaint/OCC_Exhibit_ConsentOrderTimeline.pdf"
+      },
+      {
+        "title": "UWM Held in Contempt — Judge Ordered Ishbia Deposition",
+        "href": "files/uwm/public-record/10E_Ishbia_Contempt_12pg.pdf"
+      },
+      {
+        "title": "Ohio Attorney General Sues UWM",
+        "href": "files/uwm/public-record/10H_Press_Ohio_AG_7pg.pdf"
+      },
+      {
+        "title": "Bond v. UWM — Class Action",
+        "href": "files/uwm/public-record/10ZA_Bond_v_UWM_Class_Action_4pg.pdf"
+      },
+      {
+        "title": "CFPB Complaints Against United Shore",
+        "href": "files/uwm/public-record/10V_CFPB_United_Shore_10pg.pdf"
+      },
+      {
+        "title": "CFPB Complaints Against UWM — Unfiltered",
+        "href": "files/uwm/public-record/10T_CFPB_UWM_Unfiltered_10pg.pdf"
+      },
+      {
+        "title": "Smith v. UWM — Court Opinion",
+        "href": "files/uwm/public-record/10L_Smith_v_UWM_Opinion_4pg.pdf"
+      },
+      {
+        "title": "HousingWire — OCC Sanctions Cenlar",
+        "href": "files/uwm/cenlar-fsb/NEWS_HousingWire_OCC_Sanctions_Cenlar_2021-10-27.pdf"
+      },
+      {
+        "title": "Cenlar Victims Book — 314 Pages of Families They Hurt",
+        "href": "files/uwm/family-crimes/8A_Cenlar_Victims_Book_314pg.pdf"
+      },
+      {
+        "title": "Cenlar Highlight Reel — Pattern in 18 Pages",
+        "href": "files/uwm/family-crimes/8C_Highlight_Reel_18pg.pdf"
+      },
+      {
+        "title": "Twelve Families — Same Cenlar Pattern",
+        "href": "files/uwm/family-crimes/8D_Twelve_Families_5pg.pdf"
+      },
+      {
+        "title": "Cenlar Pattern of Conduct",
+        "href": "files/uwm/family-crimes/8E_Cenlar_Pattern_of_Conduct_6pg.pdf"
+      },
+      {
+        "title": "O'Keeffe v. Cenlar — Court Awarded Damages",
+        "href": "files/uwm/cenlar-fsb/OH_OKeeffe_v_Cenlar_Damages_2025-09-09.pdf"
+      },
+      {
+        "title": "Kitelinger v. Cenlar — Motion to Dismiss Denied in Part",
+        "href": "files/uwm/cenlar-fsb/AL_Kitelinger_v_Cenlar_Opinion_2025-08-29.pdf"
+      },
+      {
+        "title": "Lenchitz v. Cenlar — Motion to Dismiss Denied",
+        "href": "files/uwm/cenlar-fsb/NJ_Lenchitz_v_Cenlar_MTD_Denied_3-22-cv-07216.pdf"
+      },
+      {
+        "title": "Lucero v. Cenlar — Memorandum of Decision",
+        "href": "files/uwm/cenlar-fsb/WA_Lucero_v_Cenlar_Memorandum_of_Decision_2016-01-28.pdf"
+      },
+      {
+        "title": "PennyMac 8-K — Cenlar Acquisition",
+        "href": "files/uwm/cenlar-fsb/FED_PFSI_8-K_2026-02-11.pdf"
+      },
+      {
+        "title": "PennyMac Exhibit 99.1 — Cenlar Acquisition",
+        "href": "files/uwm/cenlar-fsb/FED_PFSI_EX99-1_Cenlar_acquisition_2026-02-11.pdf"
+      },
+      {
+        "title": "Stolen Funds Notice Email to UWM",
+        "href": "files/uwm/outgoing-letters/2026-10-23 — Stolen Funds Notice Email to UWM.pdf"
+      },
+      {
+        "title": "FDCPA Debt Validation to UWM",
+        "href": "files/uwm/outgoing-letters/2026-06-14 — FDCPA Debt Validation to UWM.pdf"
+      },
+      {
+        "title": "Ownership QWR to UWM",
+        "href": "files/uwm/outgoing-letters/2026-06-14 — Ownership QWR to UWM.pdf"
+      },
+      {
+        "title": "Four Errors Notice to UWM",
+        "href": "files/uwm/outgoing-letters/2026-05-10 — Four Errors Notice to UWM.pdf"
+      },
+      {
+        "title": "Affidavit — Paid in Full",
+        "href": "files/uwm/affidavits/11I_Full_Payment_Affidavit_6pg.pdf"
+      },
+      {
+        "title": "Dallas Clerk — Eight Refusals to Record",
+        "href": "files/uwm/affidavits/11ZL_Dallas_Clerk_Eight_Refusals_8pg.pdf"
+      },
+      {
+        "title": "Batch Crimes",
+        "href": "files/uwm/securitization/Batch-crimes.pdf"
+      },
+      {
+        "title": "SEC Exhibit 33.3 — Cenlar WW8 Certification",
+        "href": "files/uwm/securitization/EX33-3-SEMT2013-3-Cenlar-WW8.pdf"
+      },
+      {
+        "title": "Cenlar Appendix B — Investor Codes",
+        "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/Cenlar_Appendix_B_Investor_Codes.pdf"
+      },
+      {
+        "title": "Goldman Sachs Trust GSMBS 2021-PJ8 — Securities Research",
+        "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/POOL_29_GSMBS2021PJ8_Securities_ResearchReport — Research.pdf"
+      },
+      {
+        "title": "Fitch — GSMBS 2021-PJ8 Rating",
+        "href": "files/uwm/public-record/10Z_Fitch_GSMBS_2021PJ8_2pg.pdf"
+      },
+      {
+        "title": "Pool 836 Letter Markup",
+        "href": "files/uwm/securitization/Pool-836-letter-markup.pdf"
       }
-    ]
+    ],
+    "kills_lede": "These hit first. The library below does not end."
   },
   "cenlar": {
     "id": "cenlar",
@@ -216,36 +1066,128 @@
     "kicker": "LIVE DISPATCH",
     "headline": "Sending evidence — Cenlar FSB (Federal Savings Bank)",
     "counties": [
-      { "id": "dallas", "label": "Dallas County", "target": 1 },
-      { "id": "occ", "label": "OCC", "target": 1 },
-      { "id": "edgar", "label": "SEC EDGAR", "target": 1 },
-      { "id": "pacer", "label": "PACER", "target": 1 },
-      { "id": "ewing", "label": "Ewing NJ", "target": 1 }
+      {
+        "id": "dallas",
+        "label": "Dallas County",
+        "target": 1
+      },
+      {
+        "id": "occ",
+        "label": "OCC",
+        "target": 1
+      },
+      {
+        "id": "edgar",
+        "label": "SEC EDGAR",
+        "target": 1
+      },
+      {
+        "id": "pacer",
+        "label": "PACER",
+        "target": 1
+      },
+      {
+        "id": "ewing",
+        "label": "Ewing NJ",
+        "target": 1
+      }
     ],
     "totals": [
-      { "id": "files", "label": "Cenlar shelf files", "target": 39 },
-      { "id": "orders", "label": "OCC orders on this shelf", "target": 2 }
+      {
+        "id": "files",
+        "label": "Cenlar shelf files",
+        "target": 39
+      },
+      {
+        "id": "orders",
+        "label": "OCC orders on this shelf",
+        "target": 2
+      }
     ],
     "desks": [
-      { "id": "occ", "name": "OCC", "org": "AA-ENF-2021-45 / AA-ENF-2026-20" },
-      { "id": "cfpb", "name": "CFPB", "org": "Public Engagement" },
-      { "id": "woodcock", "name": "David Woodcock", "org": "SEC Fort Worth" },
-      { "id": "media", "name": "UWM info / media", "org": "Published inboxes" }
+      {
+        "id": "occ",
+        "name": "OCC",
+        "org": "AA-ENF-2021-45 / AA-ENF-2026-20"
+      },
+      {
+        "id": "cfpb",
+        "name": "CFPB",
+        "org": "Public Engagement"
+      },
+      {
+        "id": "woodcock",
+        "name": "David Woodcock",
+        "org": "SEC Fort Worth"
+      },
+      {
+        "id": "media",
+        "name": "UWM info / media",
+        "org": "Published inboxes"
+      }
     ],
     "script": [
-      { "kind": "send", "desk": "occ", "text": "OCC PublicAffairs3 and Congressional Affairs bounced — Cenlar FSB consent AA-ENF-2021-45 still queued at OCC...", "status": "QUEUED" },
-      { "kind": "send", "desk": "cfpb", "text": "Sending Cenlar FSB (Federal Savings Bank) OCC file to CFPB Public Engagement...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "woodcock", "text": "Sending Cenlar FSB sub-servicer / WW7 ghost-stamp package to David Woodcock, SEC Fort Worth...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "media", "text": "Copy delivered to UWM published inboxes (info@ / media@) naming Cenlar FSB as sub-servicer...", "status": "DELIVERED" },
-      { "kind": "scan", "text": "Scanning packed Cenlar FSB complaints and Cenlar FSB fraud exhibits...", "status": "SCANNING" },
-      { "kind": "found", "count": "occ", "text": "OCC enforcement packed: consent AA-ENF-2021-45 (October 26, 2021) and termination AA-ENF-2026-20 (April 8, 2026)" },
-      { "kind": "found", "count": "dallas", "text": "Dallas County file 10018 Church Road... Cenlar FSB processed the payments" },
-      { "kind": "found", "count": "edgar", "text": "PennyMac Form 8-K February 11, 2026... Cenlar subservicing acquisition, charter surrender at close" },
-      { "kind": "found", "count": "ewing", "text": "Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618" },
-      { "kind": "found", "count": "pacer", "text": "Packed Cenlar FSB court opinions on this shelf... Kitelinger, Lenchitz, O'Keeffe, Lucero" },
-      { "kind": "total", "total": "files", "text": "{n} public-record files packed on the Cenlar FSB shelf..." }
+      {
+        "kind": "send",
+        "desk": "occ",
+        "text": "OCC PublicAffairs3 and Congressional Affairs bounced — Cenlar FSB consent AA-ENF-2021-45 still queued at OCC...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "cfpb",
+        "text": "Sending Cenlar FSB (Federal Savings Bank) OCC file to CFPB Public Engagement...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "woodcock",
+        "text": "Sending Cenlar FSB sub-servicer / WW7 ghost-stamp package to David Woodcock, SEC Fort Worth...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "media",
+        "text": "Copy delivered to UWM published inboxes (info@ / media@) naming Cenlar FSB as sub-servicer...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "scan",
+        "text": "Scanning packed Cenlar FSB complaints and Cenlar FSB fraud exhibits...",
+        "status": "SCANNING"
+      },
+      {
+        "kind": "found",
+        "count": "occ",
+        "text": "OCC enforcement packed: consent AA-ENF-2021-45 (October 26, 2021) and termination AA-ENF-2026-20 (April 8, 2026)"
+      },
+      {
+        "kind": "found",
+        "count": "dallas",
+        "text": "Dallas County file 10018 Church Road... Cenlar FSB processed the payments"
+      },
+      {
+        "kind": "found",
+        "count": "edgar",
+        "text": "PennyMac Form 8-K February 11, 2026... Cenlar subservicing acquisition, charter surrender at close"
+      },
+      {
+        "kind": "found",
+        "count": "ewing",
+        "text": "Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618"
+      },
+      {
+        "kind": "found",
+        "count": "pacer",
+        "text": "Packed Cenlar FSB court opinions on this shelf... Kitelinger, Lenchitz, O'Keeffe, Lucero"
+      },
+      {
+        "kind": "total",
+        "total": "files",
+        "text": "{n} public-record files packed on the Cenlar FSB shelf..."
+      }
     ],
-    "kills_kicker": "United Wholesale Mortgage / Cenlar — Top 5 Kill Shots",
+    "kills_kicker": "United Wholesale Mortgage / Cenlar — Kill Shots",
     "kills": [
       {
         "title": "Ghost Stamp Pipeline — Payments Routed to Dead Trust WW7",
@@ -266,8 +1208,337 @@
       {
         "title": "Three Investor Codes on One Loan — WW6/WW7/WW8 Trust Bifurcation",
         "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/Investor_Code_Money_Map_Loan0168805869.pdf"
+      },
+      {
+        "title": "Title Chain Defects — 10018 Church Road",
+        "href": "files/uwm/ghost-stamps/Million-dollar-exhibit.pdf"
+      },
+      {
+        "title": "Wet-Ink Note Trace — They Ordered the Note Destroyed Before the Ink Was Dry",
+        "href": "files/uwm/ghost-stamps/Wet-ink-note-trace.pdf"
+      },
+      {
+        "title": "Note Destruction Order — They Ordered the Original Destroyed",
+        "href": "files/uwm/money/16_Note_Destruction_Order.pdf"
+      },
+      {
+        "title": "Four Altered Copies of the Same Note",
+        "href": "files/uwm/money/17_Four_Forged_Notes.pdf"
+      },
+      {
+        "title": "Escrow Fraud — Money Taken From the Wrong Account",
+        "href": "files/uwm/money/03_Escrow_Fraud.pdf"
+      },
+      {
+        "title": "Twelve Families — Same Payment Theft Pattern",
+        "href": "files/uwm/money/02a_Twelve_Families_Part1.pdf"
+      },
+      {
+        "title": "Color-Coded Transaction Ledger — Every Dollar Traced",
+        "href": "files/uwm/money/06_Color_Coded_Transaction_Ledger.pdf"
+      },
+      {
+        "title": "Endorsement Fraud — Forged Signatures on the Note",
+        "href": "files/uwm/money/07_Endorsement_Fraud.pdf"
+      },
+      {
+        "title": "Payment Trace Book — Where the Money Went",
+        "href": "files/uwm/money/08a_Payment_Trace_Book_Part1.pdf"
+      },
+      {
+        "title": "Note Fraud — Forged Instrument",
+        "href": "files/uwm/money/09_Note_Fraud_Forged_Instrument.pdf"
+      },
+      {
+        "title": "MERS Transfer Chain — Who Claimed to Own the Loan",
+        "href": "files/uwm/money/12_MERS_Transfer_Chain.pdf"
+      },
+      {
+        "title": "October 2026 Escrow Statement — The Numbers Do Not Match",
+        "href": "files/uwm/money/18_October_2026_Escrow_Statement.pdf"
+      },
+      {
+        "title": "Insurance Escrow Trace — Premiums Taken, Policy Unpaid",
+        "href": "files/uwm/money/15_Insurance_Escrow_Trace.pdf"
+      },
+      {
+        "title": "Amortization Comparison — What Was Owed vs What They Claimed",
+        "href": "files/uwm/money/05_Amortization_Comparison.pdf"
+      },
+      {
+        "title": "Note Origination Trace — Who Created the Loan Paper",
+        "href": "files/uwm/money/10_Note_Origination_Trace.pdf"
+      },
+      {
+        "title": "Money Trace — Full Payment Path",
+        "href": "files/uwm/money/11_Money_Trace.pdf"
+      },
+      {
+        "title": "Portal Payment History — What UWM Showed the Homeowner",
+        "href": "files/uwm/money/13_Portal_Payment_History.pdf"
+      },
+      {
+        "title": "Everyone in the Chain Denies Owning the Loan",
+        "href": "files/uwm/title/07_Everyone_Denies_It.pdf"
+      },
+      {
+        "title": "Seven Felonies at Closing",
+        "href": "files/uwm/title/08_Seven_Closing_Felonies.pdf"
+      },
+      {
+        "title": "PennyMac Buys Cenlar — The Servicer Changed Hands",
+        "href": "files/uwm/title/05_PennyMac_Cenlar_Acquisition.pdf"
+      },
+      {
+        "title": "Three Loans, Zero Consideration — They Sold What They Did Not Own",
+        "href": "files/uwm/title/12_Three_Loans_Failure_of_Consideration.pdf"
+      },
+      {
+        "title": "Deadly Exhibit — The Paper That Breaks Their Case",
+        "href": "files/uwm/title/09_Deadly_Exhibit.pdf"
+      },
+      {
+        "title": "Assignment Chain — Every Transfer of the Deed of Trust",
+        "href": "files/uwm/title/04_Assignment_Chain.pdf"
+      },
+      {
+        "title": "Void Transfer Under Texas Property Law",
+        "href": "files/uwm/title/06_Ownership_Void_Transfer_Texas_Prop.pdf"
+      },
+      {
+        "title": "Failure of Consideration — The Loan Was Never Funded as Claimed",
+        "href": "files/uwm/title/11_Failure_of_Consideration_Chain.pdf"
+      },
+      {
+        "title": "UWM Closed Into an Encumbered Title — They Are Second Lien",
+        "href": "files/rocket/closing/UWM-second-lien.pdf"
+      },
+      {
+        "title": "Loaded Gun — The Checks That Prove the Crime",
+        "href": "files/uwm/loaded-gun/LOADED_GUN.pdf"
+      },
+      {
+        "title": "WW8 Check Signed by Greg Tornquist",
+        "href": "files/uwm/loaded-gun/01_W8_Check_Tornquist_CEO.pdf"
+      },
+      {
+        "title": "WW7 Payoff Letter — UWM",
+        "href": "files/uwm/loaded-gun/06_W7_Payoff_Letter_UWM.pdf"
+      },
+      {
+        "title": "Dead Trust Billing — Statements From an Empty Trust",
+        "href": "files/uwm/letters/3H_Dead_Trust_Billing_Statements_25pg.pdf"
+      },
+      {
+        "title": "Ownership Contradiction Letters — They Claimed Two Different Owners",
+        "href": "files/uwm/letters/3J_Ownership_Contradiction_Letters_17pg.pdf"
+      },
+      {
+        "title": "Blow-Off Letters — UWM Ignoring the Homeowner",
+        "href": "files/uwm/letters/3E_Blowoff_Letters_13pg.pdf"
+      },
+      {
+        "title": "Mail Fraud Statements",
+        "href": "files/uwm/letters/3I_Mail_Fraud_Statements_6pg.pdf"
+      },
+      {
+        "title": "Correspondence Crimes — The Letters That Prove Intent",
+        "href": "files/uwm/letters/01_Correspondence_Crimes.pdf"
+      },
+      {
+        "title": "Escrow Letters — They Kept Billing After Taking the Money",
+        "href": "files/uwm/letters/02_Escrow_Letters.pdf"
+      },
+      {
+        "title": "UWM Response Letters — Official Answers That Contradict the File",
+        "href": "files/uwm/letters/03_UWM_Response_Letters.pdf"
+      },
+      {
+        "title": "Debt Collector Letters — Exhibit 35",
+        "href": "files/uwm/letters/3G_Debt_Collector_EX35_18pg.pdf"
+      },
+      {
+        "title": "Exhibit K — Annotated UWM October 2026 Packet",
+        "href": "files/uwm/letters/Exhibit_K_UWM_October2026_Packet_ANNOTATED.pdf"
+      },
+      {
+        "title": "Two Sets of Books — One CEO's Signature",
+        "href": "files/uwm/schneider/7A_Smoking_Gun_Exhibit_5pg.pdf"
+      },
+      {
+        "title": "Schneider WW6 Code — Smoking Gun",
+        "href": "files/uwm/schneider/7B_WW6_Smoking_Gun.pdf"
+      },
+      {
+        "title": "Surgical Checks — Schneider Payment Codes Decoded",
+        "href": "files/uwm/schneider/7C_Surgical_Checks_15pg.pdf"
+      },
+      {
+        "title": "Schneider Conflict of Interest",
+        "href": "files/uwm/schneider/7D_Schneider_Conflict_9pg.pdf"
+      },
+      {
+        "title": "Financial Crime Probation File — Schneider",
+        "href": "files/uwm/schneider/7E_Financial_Crime_Probation_32pg.pdf"
+      },
+      {
+        "title": "OCC Consent Order and Violation Dossier",
+        "href": "files/uwm/schneider/7H_OCC_Consent_and_Violation_Dossier.pdf"
+      },
+      {
+        "title": "WW Investor Codes — One-Page Decoder",
+        "href": "files/uwm/schneider/7G_WW_Codes_1pg.pdf"
+      },
+      {
+        "title": "OCC Consent Order Against Cenlar FSB",
+        "href": "files/uwm/regulatory-actions/EA-2021-043_Cenlar_FSB_Consent_Order.pdf"
+      },
+      {
+        "title": "OCC Order Terminating the Cenlar Consent Order",
+        "href": "files/uwm/regulatory-actions/AA-ENF-2026-20_Cenlar_FSB_Order_Terminating_Consent_Order.pdf"
+      },
+      {
+        "title": "OCC Interpretive Letter 1180 — Cenlar Heightened Standards",
+        "href": "files/uwm/regulatory-actions/OCC_Interpretive_Letter_1180_Cenlar_Heightened_Standards_2022-02-11.pdf"
+      },
+      {
+        "title": "OCC Complaint Exhibit — Check Images",
+        "href": "files/uwm/occ-complaint/OCC_Exhibit_CheckImages.pdf"
+      },
+      {
+        "title": "OCC Complaint Exhibit — Investor Code Fraud",
+        "href": "files/uwm/occ-complaint/OCC_Exhibit_InvestorCodeFraud.pdf"
+      },
+      {
+        "title": "OCC Complaint Exhibit — Payment Misapplication",
+        "href": "files/uwm/occ-complaint/OCC_Exhibit_PaymentMisapplication.pdf"
+      },
+      {
+        "title": "OCC Complaint Exhibit — TILA Ownership",
+        "href": "files/uwm/occ-complaint/OCC_Exhibit_TILAOwnership.pdf"
+      },
+      {
+        "title": "OCC Complaint Exhibit — Consent Order Timeline",
+        "href": "files/uwm/occ-complaint/OCC_Exhibit_ConsentOrderTimeline.pdf"
+      },
+      {
+        "title": "UWM Held in Contempt — Judge Ordered Ishbia Deposition",
+        "href": "files/uwm/public-record/10E_Ishbia_Contempt_12pg.pdf"
+      },
+      {
+        "title": "Ohio Attorney General Sues UWM",
+        "href": "files/uwm/public-record/10H_Press_Ohio_AG_7pg.pdf"
+      },
+      {
+        "title": "Bond v. UWM — Class Action",
+        "href": "files/uwm/public-record/10ZA_Bond_v_UWM_Class_Action_4pg.pdf"
+      },
+      {
+        "title": "CFPB Complaints Against United Shore",
+        "href": "files/uwm/public-record/10V_CFPB_United_Shore_10pg.pdf"
+      },
+      {
+        "title": "CFPB Complaints Against UWM — Unfiltered",
+        "href": "files/uwm/public-record/10T_CFPB_UWM_Unfiltered_10pg.pdf"
+      },
+      {
+        "title": "Smith v. UWM — Court Opinion",
+        "href": "files/uwm/public-record/10L_Smith_v_UWM_Opinion_4pg.pdf"
+      },
+      {
+        "title": "HousingWire — OCC Sanctions Cenlar",
+        "href": "files/uwm/cenlar-fsb/NEWS_HousingWire_OCC_Sanctions_Cenlar_2021-10-27.pdf"
+      },
+      {
+        "title": "Cenlar Victims Book — 314 Pages of Families They Hurt",
+        "href": "files/uwm/family-crimes/8A_Cenlar_Victims_Book_314pg.pdf"
+      },
+      {
+        "title": "Cenlar Highlight Reel — Pattern in 18 Pages",
+        "href": "files/uwm/family-crimes/8C_Highlight_Reel_18pg.pdf"
+      },
+      {
+        "title": "Twelve Families — Same Cenlar Pattern",
+        "href": "files/uwm/family-crimes/8D_Twelve_Families_5pg.pdf"
+      },
+      {
+        "title": "Cenlar Pattern of Conduct",
+        "href": "files/uwm/family-crimes/8E_Cenlar_Pattern_of_Conduct_6pg.pdf"
+      },
+      {
+        "title": "O'Keeffe v. Cenlar — Court Awarded Damages",
+        "href": "files/uwm/cenlar-fsb/OH_OKeeffe_v_Cenlar_Damages_2025-09-09.pdf"
+      },
+      {
+        "title": "Kitelinger v. Cenlar — Motion to Dismiss Denied in Part",
+        "href": "files/uwm/cenlar-fsb/AL_Kitelinger_v_Cenlar_Opinion_2025-08-29.pdf"
+      },
+      {
+        "title": "Lenchitz v. Cenlar — Motion to Dismiss Denied",
+        "href": "files/uwm/cenlar-fsb/NJ_Lenchitz_v_Cenlar_MTD_Denied_3-22-cv-07216.pdf"
+      },
+      {
+        "title": "Lucero v. Cenlar — Memorandum of Decision",
+        "href": "files/uwm/cenlar-fsb/WA_Lucero_v_Cenlar_Memorandum_of_Decision_2016-01-28.pdf"
+      },
+      {
+        "title": "PennyMac 8-K — Cenlar Acquisition",
+        "href": "files/uwm/cenlar-fsb/FED_PFSI_8-K_2026-02-11.pdf"
+      },
+      {
+        "title": "PennyMac Exhibit 99.1 — Cenlar Acquisition",
+        "href": "files/uwm/cenlar-fsb/FED_PFSI_EX99-1_Cenlar_acquisition_2026-02-11.pdf"
+      },
+      {
+        "title": "Stolen Funds Notice Email to UWM",
+        "href": "files/uwm/outgoing-letters/2026-10-23 — Stolen Funds Notice Email to UWM.pdf"
+      },
+      {
+        "title": "FDCPA Debt Validation to UWM",
+        "href": "files/uwm/outgoing-letters/2026-06-14 — FDCPA Debt Validation to UWM.pdf"
+      },
+      {
+        "title": "Ownership QWR to UWM",
+        "href": "files/uwm/outgoing-letters/2026-06-14 — Ownership QWR to UWM.pdf"
+      },
+      {
+        "title": "Four Errors Notice to UWM",
+        "href": "files/uwm/outgoing-letters/2026-05-10 — Four Errors Notice to UWM.pdf"
+      },
+      {
+        "title": "Affidavit — Paid in Full",
+        "href": "files/uwm/affidavits/11I_Full_Payment_Affidavit_6pg.pdf"
+      },
+      {
+        "title": "Dallas Clerk — Eight Refusals to Record",
+        "href": "files/uwm/affidavits/11ZL_Dallas_Clerk_Eight_Refusals_8pg.pdf"
+      },
+      {
+        "title": "Batch Crimes",
+        "href": "files/uwm/securitization/Batch-crimes.pdf"
+      },
+      {
+        "title": "SEC Exhibit 33.3 — Cenlar WW8 Certification",
+        "href": "files/uwm/securitization/EX33-3-SEMT2013-3-Cenlar-WW8.pdf"
+      },
+      {
+        "title": "Cenlar Appendix B — Investor Codes",
+        "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/Cenlar_Appendix_B_Investor_Codes.pdf"
+      },
+      {
+        "title": "Goldman Sachs Trust GSMBS 2021-PJ8 — Securities Research",
+        "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/POOL_29_GSMBS2021PJ8_Securities_ResearchReport — Research.pdf"
+      },
+      {
+        "title": "Fitch — GSMBS 2021-PJ8 Rating",
+        "href": "files/uwm/public-record/10Z_Fitch_GSMBS_2021PJ8_2pg.pdf"
+      },
+      {
+        "title": "Pool 836 Letter Markup",
+        "href": "files/uwm/securitization/Pool-836-letter-markup.pdf"
       }
-    ]
+    ],
+    "kills_lede": "These hit first. The library below does not end."
   },
   "rocket": {
     "id": "rocket",
@@ -275,60 +1546,163 @@
     "kicker": "LIVE DISPATCH",
     "headline": "Sending evidence — Rocket Mortgage",
     "counties": [
-      { "id": "dallas", "label": "Dallas County", "target": 1 },
-      { "id": "cfpb", "label": "CFPB", "target": 10100 },
-      { "id": "edgar", "label": "SEC EDGAR", "target": 1 },
-      { "id": "pacer", "label": "PACER", "target": 1 },
-      { "id": "nyse", "label": "NYSE: RKT", "target": 1 }
+      {
+        "id": "dallas",
+        "label": "Dallas County",
+        "target": 1
+      },
+      {
+        "id": "cfpb",
+        "label": "CFPB",
+        "target": 10100
+      },
+      {
+        "id": "edgar",
+        "label": "SEC EDGAR",
+        "target": 1
+      },
+      {
+        "id": "pacer",
+        "label": "PACER",
+        "target": 1
+      },
+      {
+        "id": "nyse",
+        "label": "NYSE: RKT",
+        "target": 1
+      }
     ],
     "totals": [
-      { "id": "complaints", "label": "CFPB complaints", "target": 10100 },
-      { "id": "drop", "label": "RKT vs 52-week", "target": 38, "suffix": "%" }
+      {
+        "id": "complaints",
+        "label": "CFPB complaints",
+        "target": 10100
+      },
+      {
+        "id": "drop",
+        "label": "RKT vs 52-week",
+        "target": 38,
+        "suffix": "%"
+      }
     ],
     "desks": [
-      { "id": "cfpb", "name": "CFPB Enforcement", "org": "10,100 complaints" },
-      { "id": "sml", "name": "Texas SML", "org": "Mortgage lending" },
-      { "id": "edgar", "name": "SEC EDGAR", "org": "RCKT 2025-CES1" },
-      { "id": "nysdfs", "name": "NYDFS", "org": "$6.75M cyber fine" },
-      { "id": "housingwire", "name": "HousingWire", "org": "Newsroom tips" }
+      {
+        "id": "cfpb",
+        "name": "CFPB Enforcement",
+        "org": "10,100 complaints"
+      },
+      {
+        "id": "sml",
+        "name": "Texas SML",
+        "org": "Mortgage lending"
+      },
+      {
+        "id": "edgar",
+        "name": "SEC EDGAR",
+        "org": "RCKT 2025-CES1"
+      },
+      {
+        "id": "nysdfs",
+        "name": "NYDFS",
+        "org": "$6.75M cyber fine"
+      },
+      {
+        "id": "housingwire",
+        "name": "HousingWire",
+        "org": "Newsroom tips"
+      }
     ],
     "script": [
-      { "kind": "send", "desk": "cfpb", "text": "Sending the 10,100-complaint CFPB record to CFPB Enforcement...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "sml", "text": "Sending the second-lien closing file to Texas Department of Savings and Mortgage Lending...", "status": "SENDING" },
-      { "kind": "send", "desk": "edgar", "text": "Sending RCKT MORTGAGE TRUST 2025-CES1 ghost-stamp evidence to SEC EDGAR...", "status": "QUEUED" },
-      { "kind": "send", "desk": "nysdfs", "text": "Sending NYDFS $6.75 million cybersecurity fine packet...", "status": "QUEUED" },
-      { "kind": "send", "desk": "housingwire", "text": "Tip submitted — HousingWire: second-lien ghost stamp on 10018 Church Road...", "status": "QUEUED" },
-      { "kind": "found", "count": "dallas", "text": "Scraping Dallas County Clerk for the second-lien instrument... packed" },
-      { "kind": "found", "count": "cfpb", "text": "Scanning CFPB complaint database for Rocket Mortgage, LLC... {n} complaints" },
-      { "kind": "total", "total": "complaints", "text": "CFPB total: {n} complaints on the public database" },
-      { "kind": "found", "count": "edgar", "text": "Scanning SEC EDGAR for RCKT MORTGAGE TRUST 2025-CES1... ghost-stamp on the watch list" },
-      { "kind": "found", "count": "pacer", "text": "Scanning PACER for federal complaints naming Rocket Mortgage... packed outgoing letter" },
-      { "kind": "found", "count": "nyse", "text": "Tracking NYSE: RKT... last close $15.06 — 38.2% below 52-week high" },
-      { "kind": "scan", "text": "Keeping this instrument separate from the CarolCorp chain and the UWM first-lien file...", "status": "SCANNING" }
+      {
+        "kind": "send",
+        "desk": "cfpb",
+        "text": "Sending the 10,100-complaint CFPB record to CFPB Enforcement...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "sml",
+        "text": "Sending the second-lien closing file to Texas Department of Savings and Mortgage Lending...",
+        "status": "SENDING"
+      },
+      {
+        "kind": "send",
+        "desk": "edgar",
+        "text": "Sending RCKT MORTGAGE TRUST 2025-CES1 ghost-stamp evidence to SEC EDGAR...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "nysdfs",
+        "text": "Sending NYDFS $6.75 million cybersecurity fine packet...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "housingwire",
+        "text": "Tip submitted — HousingWire: second-lien ghost stamp on 10018 Church Road...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "found",
+        "count": "dallas",
+        "text": "Scraping Dallas County Clerk for the second-lien instrument... packed"
+      },
+      {
+        "kind": "found",
+        "count": "cfpb",
+        "text": "Scanning CFPB complaint database for Rocket Mortgage, LLC... {n} complaints"
+      },
+      {
+        "kind": "total",
+        "total": "complaints",
+        "text": "CFPB total: {n} complaints on the public database"
+      },
+      {
+        "kind": "found",
+        "count": "edgar",
+        "text": "Scanning SEC EDGAR for RCKT MORTGAGE TRUST 2025-CES1... ghost-stamp on the watch list"
+      },
+      {
+        "kind": "found",
+        "count": "pacer",
+        "text": "Scanning PACER for federal complaints naming Rocket Mortgage... packed outgoing letter"
+      },
+      {
+        "kind": "found",
+        "count": "nyse",
+        "text": "Tracking NYSE: RKT... last close $15.06 — 38.2% below 52-week high"
+      },
+      {
+        "kind": "scan",
+        "text": "Keeping this instrument separate from the CarolCorp chain and the UWM first-lien file...",
+        "status": "SCANNING"
+      }
     ],
-    "kills_kicker": "Rocket Mortgage — Top 5 Kill Shots",
+    "kills_kicker": "Rocket Mortgage — Kill Shots",
     "kills": [
       {
         "title": "10,100 CFPB Complaints on File",
         "href": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/?company=Rocket%20Mortgage%2C%20LLC"
       },
       {
-        "title": "Securitization Fraud",
-        "href": "rocket/securitization/"
+        "title": "NYDFS Consent Order — Rocket Mortgage Failed to Report Seven Cybersecurity Events",
+        "href": "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20261119-order-rocket-mortgage"
       },
       {
-        "title": "Escrow Wash",
-        "href": "files/rocket/closing/UWM-second-lien.pdf"
+        "title": "NYDFS Consent Order — Rocket as Successor to Mr. Cooper ($4.75 Million)",
+        "href": "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20261119-mrcooper"
       },
       {
-        "title": "Payment Theft",
+        "title": "NYDFS Press Release — $6.75 Million Cybersecurity Penalties",
+        "href": "https://www.dfs.ny.gov/PR20261119"
+      },
+      {
+        "title": "Federal Complaint Email to Rocket Mortgage Officers",
         "href": "files/uwm/outgoing-letters/2026-10-19 — Federal Complaint Email to Rocket Mortgage.pdf"
-      },
-      {
-        "title": "Closing Document Irregularities",
-        "href": "files/rocket/closing/UWM-second-lien.pdf"
       }
-    ]
+    ],
+    "kills_lede": "These hit first. The library below does not end."
   },
   "mccarthy": {
     "id": "mccarthy",
@@ -336,52 +1710,216 @@
     "kicker": "LIVE DISPATCH",
     "headline": "Sending evidence — McCarthy Holthus LLP",
     "counties": [
-      { "id": "dallas", "label": "Dallas County", "target": 1 },
-      { "id": "pacer", "label": "PACER", "target": 1 },
-      { "id": "scotus", "label": "SCOTUS", "target": 1 },
-      { "id": "bar", "label": "Texas State Bar", "target": 1 },
-      { "id": "cfpb", "label": "CFPB", "target": 1 }
+      {
+        "id": "dallas",
+        "label": "Dallas County",
+        "target": 1
+      },
+      {
+        "id": "pacer",
+        "label": "PACER",
+        "target": 1
+      },
+      {
+        "id": "scotus",
+        "label": "SCOTUS",
+        "target": 1
+      },
+      {
+        "id": "bar",
+        "label": "Texas State Bar",
+        "target": 1
+      },
+      {
+        "id": "cfpb",
+        "label": "CFPB",
+        "target": 1
+      }
     ],
     "totals": [
-      { "id": "files", "label": "Shelf files", "target": 88 },
-      { "id": "states", "label": "States", "target": 10 },
-      { "id": "sanctions", "label": "Allen sanctions", "target": 75000, "prefix": "$" }
+      {
+        "id": "files",
+        "label": "Shelf files",
+        "target": 88
+      },
+      {
+        "id": "states",
+        "label": "States",
+        "target": 10
+      },
+      {
+        "id": "sanctions",
+        "label": "Allen sanctions",
+        "target": 75000,
+        "prefix": "$"
+      }
     ],
     "desks": [
-      { "id": "willing", "name": "Seana Willing", "org": "Texas State Bar CDC" },
-      { "id": "england", "name": "Joel F. England", "org": "Arizona State Bar" },
-      { "id": "colorado", "name": "Colorado OARC", "org": "Attorney regulation" },
-      { "id": "nevada", "name": "Nevada State Bar", "org": "Lawyer discipline" },
-      { "id": "newmexico", "name": "New Mexico State Bar", "org": "Public complaint" },
-      { "id": "oregon", "name": "Oregon State Bar", "org": "Discipline" },
-      { "id": "idaho", "name": "Idaho State Bar", "org": "Consumer complaint" },
-      { "id": "arkansas", "name": "Arkansas State Bar", "org": "Professional conduct" },
-      { "id": "washington", "name": "Washington State Bar", "org": "Lawyer concern" },
-      { "id": "uwmgc", "name": "UWM General Counsel", "org": "Sanctions history" },
-      { "id": "housingwire", "name": "HousingWire", "org": "Newsroom tips" }
+      {
+        "id": "willing",
+        "name": "Seana Willing",
+        "org": "Texas State Bar CDC"
+      },
+      {
+        "id": "england",
+        "name": "Joel F. England",
+        "org": "Arizona State Bar"
+      },
+      {
+        "id": "colorado",
+        "name": "Colorado OARC",
+        "org": "Attorney regulation"
+      },
+      {
+        "id": "nevada",
+        "name": "Nevada State Bar",
+        "org": "Lawyer discipline"
+      },
+      {
+        "id": "newmexico",
+        "name": "New Mexico State Bar",
+        "org": "Public complaint"
+      },
+      {
+        "id": "oregon",
+        "name": "Oregon State Bar",
+        "org": "Discipline"
+      },
+      {
+        "id": "idaho",
+        "name": "Idaho State Bar",
+        "org": "Consumer complaint"
+      },
+      {
+        "id": "arkansas",
+        "name": "Arkansas State Bar",
+        "org": "Professional conduct"
+      },
+      {
+        "id": "washington",
+        "name": "Washington State Bar",
+        "org": "Lawyer concern"
+      },
+      {
+        "id": "uwmgc",
+        "name": "UWM General Counsel",
+        "org": "Sanctions history"
+      },
+      {
+        "id": "housingwire",
+        "name": "HousingWire",
+        "org": "Newsroom tips"
+      }
     ],
     "script": [
-      { "kind": "send", "desk": "willing", "text": "Sending evidence to Seana Willing, Chief Disciplinary Counsel, Texas State Bar...", "status": "DELIVERED" },
-      { "kind": "send", "desk": "england", "text": "Sending evidence to Joel F. England, Executive Director, Arizona State Bar...", "status": "QUEUED" },
-      { "kind": "send", "desk": "colorado", "text": "Filing grievance — Colorado Office of Attorney Regulation Counsel...", "status": "SENDING" },
-      { "kind": "send", "desk": "nevada", "text": "Filing grievance — Nevada State Bar...", "status": "QUEUED" },
-      { "kind": "send", "desk": "newmexico", "text": "Filing grievance — New Mexico State Bar...", "status": "QUEUED" },
-      { "kind": "send", "desk": "oregon", "text": "Filing grievance — Oregon State Bar...", "status": "QUEUED" },
-      { "kind": "send", "desk": "idaho", "text": "Filing grievance — Idaho State Bar...", "status": "QUEUED" },
-      { "kind": "send", "desk": "arkansas", "text": "Filing grievance — Arkansas State Bar...", "status": "QUEUED" },
-      { "kind": "send", "desk": "washington", "text": "Filing grievance — Washington State Bar...", "status": "QUEUED" },
-      { "kind": "send", "desk": "uwmgc", "text": "Sending sanctions history to UWM General Counsel...", "status": "QUEUED" },
-      { "kind": "scan", "text": "Alerting plaintiff bar — In re Allen $75,000 sanction pattern exposed...", "status": "SCANNING" },
-      { "kind": "send", "desk": "housingwire", "text": "Tip submitted — HousingWire: foreclosure mill with SCOTUS sanctions history...", "status": "QUEUED" },
-      { "kind": "found", "count": "pacer", "text": "Scanning PACER for McCarthy Holthus cases... In re Allen sanctions packed" },
-      { "kind": "total", "total": "sanctions", "text": "In re Allen sanctions: ${n}" },
-      { "kind": "found", "count": "scotus", "text": "Scanning Supreme Court docket — Obduskey v. McCarthy Holthus... opinion packed" },
-      { "kind": "found", "count": "bar", "text": "Scanning Texas State Bar for Heather Gram-Chavez 24092440... grievance packed" },
-      { "kind": "found", "count": "cfpb", "text": "Scanning CFPB complaints naming McCarthy Holthus... complaint 23997758 Texas packed" },
-      { "kind": "found", "count": "dallas", "text": "Scraping Dallas County Clerk... 201500283919 substitute trustee's deed packed" },
-      { "kind": "total", "total": "files", "text": "Shelf: {n} packed files on this door" }
+      {
+        "kind": "send",
+        "desk": "willing",
+        "text": "Sending evidence to Seana Willing, Chief Disciplinary Counsel, Texas State Bar...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "england",
+        "text": "Sending evidence to Joel F. England, Executive Director, Arizona State Bar...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "colorado",
+        "text": "Filing grievance — Colorado Office of Attorney Regulation Counsel...",
+        "status": "SENDING"
+      },
+      {
+        "kind": "send",
+        "desk": "nevada",
+        "text": "Filing grievance — Nevada State Bar...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "newmexico",
+        "text": "Filing grievance — New Mexico State Bar...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "oregon",
+        "text": "Filing grievance — Oregon State Bar...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "idaho",
+        "text": "Filing grievance — Idaho State Bar...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "arkansas",
+        "text": "Filing grievance — Arkansas State Bar...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "washington",
+        "text": "Filing grievance — Washington State Bar...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "uwmgc",
+        "text": "Sending sanctions history to UWM General Counsel...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "scan",
+        "text": "Alerting plaintiff bar — In re Allen $75,000 sanction pattern exposed...",
+        "status": "SCANNING"
+      },
+      {
+        "kind": "send",
+        "desk": "housingwire",
+        "text": "Tip submitted — HousingWire: foreclosure mill with SCOTUS sanctions history...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "found",
+        "count": "pacer",
+        "text": "Scanning PACER for McCarthy Holthus cases... In re Allen sanctions packed"
+      },
+      {
+        "kind": "total",
+        "total": "sanctions",
+        "text": "In re Allen sanctions: ${n}"
+      },
+      {
+        "kind": "found",
+        "count": "scotus",
+        "text": "Scanning Supreme Court docket — Obduskey v. McCarthy Holthus... opinion packed"
+      },
+      {
+        "kind": "found",
+        "count": "bar",
+        "text": "Scanning Texas State Bar for Heather Gram-Chavez 24092440... grievance packed"
+      },
+      {
+        "kind": "found",
+        "count": "cfpb",
+        "text": "Scanning CFPB complaints naming McCarthy Holthus... complaint 23997758 Texas packed"
+      },
+      {
+        "kind": "found",
+        "count": "dallas",
+        "text": "Scraping Dallas County Clerk... 201500283919 substitute trustee's deed packed"
+      },
+      {
+        "kind": "total",
+        "total": "files",
+        "text": "Shelf: {n} packed files on this door"
+      }
     ],
-    "kills_kicker": "McCarthy Holthus — Top 5 Kill Shots",
+    "kills_kicker": "McCarthy Holthus — Kill Shots",
     "kills": [
       {
         "title": "$75,000 Bankruptcy Sanction — In re Allen",
@@ -402,7 +1940,116 @@
       {
         "title": "Nine States, Nine Bar Licenses at Risk",
         "href": "files/uwm/mccarthy-holthus/McCarthyHolthus_Firm_Website.pdf"
+      },
+      {
+        "title": "In re Allen — Confirmation and Turnover Order",
+        "href": "files/uwm/mccarthy-holthus/InRe_Allen_06-60121_Doc54_2006-12-20_Confirmation_Turnover.pdf"
+      },
+      {
+        "title": "Supreme Court Reports — Obduskey v. McCarthy Holthus, 586 U.S. 466",
+        "href": "files/uwm/mccarthy-holthus/SCOTUS_586_US_466_Obduskey_v_McCarthy_Holthus_US_Reports.pdf"
+      },
+      {
+        "title": "Supreme Court Oral Argument — Obduskey v. McCarthy Holthus",
+        "href": "files/uwm/mccarthy-holthus/SCOTUS_17-1307_Obduskey_Oral_Argument_Transcript.pdf"
+      },
+      {
+        "title": "McCarthy Holthus Supreme Court Brief — Obduskey",
+        "href": "files/uwm/mccarthy-holthus/SCOTUS_17-1307_Obduskey_Respondent_Brief_McCarthy_Holthus.pdf"
+      },
+      {
+        "title": "Supreme Court Question Presented — Obduskey",
+        "href": "files/uwm/mccarthy-holthus/SCOTUS_17-1307_Obduskey_Question_Presented.pdf"
+      },
+      {
+        "title": "Supreme Court Docket — Obduskey v. McCarthy Holthus",
+        "href": "files/uwm/mccarthy-holthus/SCOTUS_17-1307_Obduskey_docket.pdf"
+      },
+      {
+        "title": "McCarthy Holthus Filed UWM and Cenlar's Answer in Dallas County",
+        "href": "files/uwm/mccarthy-holthus/DC-26-22025_UWM_Cenlar_Original_Answer_122867903_Gram-Chavez_MH.pdf"
+      },
+      {
+        "title": "State Bar Grievance — Heather Gram-Chavez (24092440)",
+        "href": "files/uwm/mccarthy-holthus/2026-11-25_Brad_Bar_Grievance_Heather_Gram-Chavez_24092440.pdf"
+      },
+      {
+        "title": "Dallas County Public Search — McCarthy Holthus (3,781 results)",
+        "href": "files/uwm/mccarthy-holthus/Dallas_PublicSearch_McCarthy_Holthus_3781_results.pdf"
+      },
+      {
+        "title": "Collin County Public Search — McCarthy Holthus as Substitute Trustee",
+        "href": "files/uwm/mccarthy-holthus/Collin_PublicSearch_McCarthy_Holthus_results.pdf"
+      },
+      {
+        "title": "Denton County Public Search — McCarthy Holthus as Substitute Trustee",
+        "href": "files/uwm/mccarthy-holthus/Denton_PublicSearch_McCarthy_Holthus_results.pdf"
+      },
+      {
+        "title": "CFPB Complaint Search — McCarthy Holthus LLP",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Search_McCarthy_Holthus_LLP.pdf"
+      },
+      {
+        "title": "CFPB Complaint 23997758 — Texas — False Statements on Mortgage Debt",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_23997758_TX.pdf"
+      },
+      {
+        "title": "CFPB Complaint 24189729 — Texas",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_24189729_TX.pdf"
+      },
+      {
+        "title": "CFPB Complaint 3541458 — Texas",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_3541458_TX.pdf"
+      },
+      {
+        "title": "CFPB Complaint 8363185 — Texas",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_8363185_TX.pdf"
+      },
+      {
+        "title": "CFPB Complaint 2953327 — Texas",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_2953327_TX.pdf"
+      },
+      {
+        "title": "Dallas County Substitute Trustee's Deed 201500283919",
+        "href": "files/uwm/mccarthy-holthus/DallasCounty_201500283919_Substitute_Trustees_Deed_MH_Return.pdf"
+      },
+      {
+        "title": "Dallas County Substitute Trustee's Deed 201600321046",
+        "href": "files/uwm/mccarthy-holthus/DallasCounty_201600321046_Substitute_Trustees_Deed_MH_Return.pdf"
+      },
+      {
+        "title": "CFPB Complaint 17986194 — California",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_17986194_CA.pdf"
+      },
+      {
+        "title": "CFPB Complaint 2217904 — Arizona",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_2217904_AZ.pdf"
+      },
+      {
+        "title": "CFPB Complaint 23042469 — Colorado",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_23042469_CO.pdf"
+      },
+      {
+        "title": "CFPB Complaint 7070990 — New Mexico",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_7070990_NM.pdf"
+      },
+      {
+        "title": "CFPB Complaint 24148804 — Oregon",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_24148804_OR.pdf"
+      },
+      {
+        "title": "CFPB Complaint 13695698 — Washington",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_13695698_WA.pdf"
+      },
+      {
+        "title": "CFPB Complaint 3049224 — Nevada",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_3049224_NV.pdf"
+      },
+      {
+        "title": "CFPB Complaint 19168040 — Arkansas",
+        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_19168040_AR.pdf"
       }
-    ]
+    ],
+    "kills_lede": "These hit first. The library below does not end."
   }
 }

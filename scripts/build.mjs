@@ -1157,6 +1157,11 @@ function killShotsHtml(id, root) {
   const kills = spec.kills || [];
   if (!kills.length) return "";
   const kicker = spec.kills_kicker || "TOP 5 KILL SHOTS";
+  const lede =
+    spec.kills_lede ||
+    (kills.length === 5
+      ? "These five hit first. The library below does not end."
+      : "These hit first. The library below does not end.");
   const items = kills
     .map((k, i) => {
       const n = String(i + 1).padStart(2, "0");
@@ -1170,7 +1175,7 @@ function killShotsHtml(id, root) {
   return `<section class="fm-kills" id="kill-shots">
     <p class="fm-kills-kicker">${esc(kicker)}</p>
     <h2>The worst evidence. Open it.</h2>
-    <p class="fm-kills-lede">These five hit first. The library below does not end.</p>
+    <p class="fm-kills-lede">${esc(lede)}</p>
     <ol class="fm-kills-list">${items}</ol>
   </section>`;
 }
