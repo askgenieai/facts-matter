@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T05:33:51+00:00",
-  "active_id": "carolcorp",
+  "updated": "2026-11-30T08:47:04+00:00",
+  "active_id": "uwm",
   "smtp_ready": false,
   "cadence_hours": 8,
   "agents": [
@@ -9,9 +9,9 @@
       "name": "CarolCorp Agent",
       "short": "CarolCorp",
       "url": "carolcorp/",
-      "status": "composing",
+      "status": "idle",
       "target": {
-        "org": "Dallas County District Attorney — Jason Fine, White Collar Crime Division Chief"
+        "org": "California Attorney General — Housing Strike Force"
       },
       "queue": [
         {
@@ -27,10 +27,10 @@
       "last_sent": null,
       "sent_count": 0,
       "draft": {
-        "to_org": "Dallas County District Attorney — Jason Fine, White Collar Crime Division Chief",
-        "to_role": "White Collar Crime Division / media desk",
+        "to_org": "California Attorney General — Housing Strike Force",
+        "to_role": "Housing / mortgage origination and servicing tips",
         "subject": "Public records — CarolCorp — Facts Matter",
-        "body": "Dallas County District Attorney — Jason Fine, White Collar Crime Division Chief,\n\nFacts Matter is a public-records archive of recorded instruments, court filings, and corporate records.\n\nPublic records documenting recorded assignment chains, self-dealing transfers, and Texas Secretary of State / Form D discrepancies are available for review at https://factsmatterproject.org/carolcorp/\n\nThose materials are clerk-recorded instruments and other public filings relevant to Dallas County, Texas and to a local prosecution, real-estate and financial crime desk. This message is a public-records notice. It is not a settlement communication and it is not legal advice.\n\nIf this is the wrong recipient, please route the notice to the unit that reviews local prosecution, real-estate and financial crime.\n\nFacts Matter Public Records Desk\nhttps://factsmatterproject.org/\n",
+        "body": "California Attorney General — Housing Strike Force,\n\nFacts Matter is a public-records archive of recorded instruments, court filings, and corporate records.\n\nPublic records documenting recorded assignment chains, self-dealing transfers, and Texas Secretary of State / Form D discrepancies are available for review at https://factsmatterproject.org/carolcorp/\n\nThose materials are clerk-recorded instruments and other public filings relevant to California and to a mortgage origination, servicing, housing fraud desk. This message is a public-records notice. It is not a settlement communication and it is not legal advice.\n\nIf this is the wrong recipient, please route the notice to the unit that reviews mortgage origination, servicing, housing fraud.\n\nFacts Matter Public Records Desk\nhttps://factsmatterproject.org/\n",
         "url": "https://factsmatterproject.org/carolcorp/"
       }
     },
@@ -39,7 +39,7 @@
       "name": "UWM Agent",
       "short": "UWM",
       "url": "uwm/",
-      "status": "idle",
+      "status": "composing",
       "target": {
         "org": "Consumer Financial Protection Bureau — Press"
       },
@@ -48,7 +48,7 @@
           "org": "David Woodcock — U.S. Securities and Exchange Commission — Fort Worth Regional Office"
         },
         {
-          "org": "Dave Yost — Ohio Attorney General — Consumer Protection"
+          "org": "Dave Yost — Ohio Attorney General — Communications / Consumer Protection"
         },
         {
           "org": "Levi & Korsinsky LLP"
@@ -184,5 +184,27 @@
         "url": "https://factsmatterproject.org/rocket/"
       }
     }
-  ]
+  ],
+  "last_scan": {
+    "at": "2026-11-30T08:47:04+00:00",
+    "added": 0,
+    "errors": [
+      {
+        "url": "https://www.texasbar.com/media",
+        "error": "503 Server Error: Service Unavailable for url: https://www.texasbar.com/media"
+      },
+      {
+        "url": "https://www.hudoig.gov/about-hud-oig/contact-oig",
+        "error": "403 Client Error: Forbidden for url: https://www.hudoig.gov/about-hud-oig/contact-oig"
+      },
+      {
+        "url": "https://www.tarrantda.com/",
+        "error": "HTTPSConnectionPool(host='www.tarrantda.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.tarrantda.com', port=443): Failed to resolve 'www.tarrantda.com' ([Errno -2] Name or service not known)\"))"
+      },
+      {
+        "url": "https://www.texasobserver.org/about/contact/",
+        "error": "403 Client Error: Forbidden for url: https://www.texasobserver.org/about/contact/"
+      }
+    ]
+  }
 }
