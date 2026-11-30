@@ -20,6 +20,16 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 — tonight-watch ticker restore
+
+- INCOMING TRAFFIC uses unique_last_hour (or 1-hour unique_visitors delta) > 10. Pageviews-last-hour no longer flips the flag. Latest sample unique_last_hour **4**, incoming **off**.
+- Overlay sms_sent restored to **577**. Watch loop no longer overwrites a higher packed text count with unique-destination 515.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Fake SENT/ENGAGED.
+
+---
+
 ## Session: 2026-11-30 — Everett Pages size fix + pacer_34868 hunt
 
 - Four full recordings over GitHub Pages 1 GB (Nov 6 58 MB, Nov 12 51 MB, Nov 17 intake 31 MB, Nov 10 27 MB) play from `raw.githubusercontent.com`. Clips stay on Pages. `pages.yml` excludes those four files.

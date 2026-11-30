@@ -40,7 +40,7 @@
     },
     "household_queued": 35,
     "household_sent": 31,
-    "sms_sent": 515,
+    "sms_sent": 577,
     "sms_failed": 1,
     "status": "ARMED and SENDING",
     "channels_active": [
@@ -106,7 +106,7 @@
         "pacer": 0
       },
       "notes": {
-        "reddit": "skipped public JSON (403) — set token and token; r/mortgage: HTTP 403; r/realestate: HTTP 403; r/legaladvice: HTTP 403",
+        "reddit": "skipped public JSON (403) \u2014 set token and token; r/mortgage: HTTP 403; r/realestate: HTTP 403; r/legaladvice: HTTP 403",
         "cfpb": "not due",
         "courtlistener": "not due",
         "google_reviews": "not due",
@@ -145,11 +145,11 @@
         "pacer": 0
       },
       "notes": {
-        "courtlistener": "skipped — CourtListener v4 pending; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
+        "courtlistener": "skipped \u2014 CourtListener v4 pending; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
         "county_clerks": "Dallas: index loaded, no target names on landing page; Collin: Blocked by anti-bot protection: Cloudflare JS challenge; Denton: index loaded, no target names on landing page; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page",
         "pmg_site": "ONLINE www; apex TLS infra (not a takedown); wayback 20261129153000; no content change",
         "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=5",
-        "pacer": "skipped — PACER is a paid login system; CourtListener is the public docket path"
+        "pacer": "skipped \u2014 PACER is a paid login system; CourtListener is the public docket path"
       },
       "ran": [
         "courtlistener",
@@ -173,11 +173,11 @@
         "pacer": 0
       },
       "notes": {
-        "courtlistener": "skipped — CourtListener v4 pending; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
+        "courtlistener": "skipped \u2014 CourtListener v4 pending; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
         "county_clerks": "Dallas: index loaded, no target names on landing page; Collin: index loaded, no target names on landing page; Denton: index loaded, no target names on landing page; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page",
         "pmg_site": "ONLINE www; apex TLS infra (not a takedown); wayback 20261129153000; no content change",
         "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=5; pinged",
-        "pacer": "skipped — PACER is a paid login system; CourtListener is the public docket path"
+        "pacer": "skipped \u2014 PACER is a paid login system; CourtListener is the public docket path"
       },
       "ran": [
         "courtlistener",
@@ -201,11 +201,11 @@
         "pacer": 0
       },
       "notes": {
-        "courtlistener": "skipped — CourtListener v4 pending; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
+        "courtlistener": "skipped \u2014 CourtListener v4 pending; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
         "county_clerks": "Dallas: index loaded, no target names on landing page; Collin: index loaded, no target names on landing page; Denton: index loaded, no target names on landing page; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page",
         "pmg_site": "ONLINE www; apex TLS infra (not a takedown); wayback 20261129153000; no content change",
         "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=0; pinged",
-        "pacer": "skipped — PACER is a paid login system; CourtListener is the public docket path"
+        "pacer": "skipped \u2014 PACER is a paid login system; CourtListener is the public docket path"
       },
       "ran": [
         "courtlistener",
@@ -313,12 +313,12 @@
         "pacer": 0
       },
       "notes": {
-        "reddit": "skipped public JSON (403) — set token and token; r/mortgage: HTTP 403; r/realestate: HTTP 403; r/legaladvice: HTTP 403",
+        "reddit": "skipped public JSON (403) \u2014 set token and token; r/mortgage: HTTP 403; r/realestate: HTTP 403; r/legaladvice: HTTP 403",
         "cfpb": "ok",
-        "courtlistener": "skipped — CourtListener v4 pending; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
-        "google_reviews": "skipped — set GOOGLE_PLACES_API_KEY",
-        "facebook": "skipped — Graph search is closed; needs a page token",
-        "nextdoor": "skipped — no public API",
+        "courtlistener": "skipped \u2014 CourtListener v4 pending; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
+        "google_reviews": "skipped \u2014 set GOOGLE_PLACES_API_KEY",
+        "facebook": "skipped \u2014 Graph search is closed; needs a page token",
+        "nextdoor": "skipped \u2014 no public API",
         "bbb": "ok",
         "county_clerks": "Dallas: index loaded, no target names on landing page; Collin: Blocked by anti-bot protection: Cloudflare JS challenge; Denton: index loaded, no target names on landing page; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page",
         "news": "not due",
@@ -328,7 +328,7 @@
         "sec_edgar": "CIK JSON HTTP Error 403: Forbidden; HTTP 403; HTTP 403; HTTP 403",
         "nmls": "not due",
         "texas_sos": "not due",
-        "pacer": "skipped — PACER is a paid login system; CourtListener is the public docket path",
+        "pacer": "skipped \u2014 PACER is a paid login system; CourtListener is the public docket path",
         "private": "lead bodies not persisted on Actions; set COLONY_LEADS_WEBHOOK or run on the Mac"
       },
       "ran": [
@@ -414,7 +414,7 @@
         "cfpb": "ok",
         "county_clerks": "index loaded or scan error",
         "news": "ok",
-        "pmg_site": "apex URL TLS infrastructure (not a takedown); www was not fetched this pass; stale wayback 20240224235721 recast — www ONLINE as of 20261129021950",
+        "pmg_site": "apex URL TLS infrastructure (not a takedown); www was not fetched this pass; stale wayback 20240224235721 recast \u2014 www ONLINE as of 20261129021950",
         "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=5; baseline stored",
         "sec_edgar": "CIK JSON HTTP Error 403: Forbidden; Blocked by anti-bot protection: HTTP 403 with HTML content (4876 bytes); Blocked by anti-bot protection: HTTP 403 with HTML content (4878 bytes); Blocked by anti-bot protection: HTTP 403 with HTML content (4876 bytes)",
         "nmls": "no 244917 text"
@@ -445,13 +445,13 @@
         "county_clerks": 0
       },
       "notes": {
-        "reddit": "skipped public JSON (403) — set token and token",
-        "courtlistener": "skipped — CourtListener v4 pending",
-        "google_reviews": "skipped — set GOOGLE_PLACES_API_KEY",
-        "facebook": "skipped — Graph search is closed; needs a page token",
-        "nextdoor": "skipped — no public API",
-        "bbb": "skipped — no public API; search bbb.org by hand",
-        "county_clerks": "skipped — Dallas/Collin/Denton/Tarrant/Rockwall clerk portals are login walls"
+        "reddit": "skipped public JSON (403) \u2014 set token and token",
+        "courtlistener": "skipped \u2014 CourtListener v4 pending",
+        "google_reviews": "skipped \u2014 set GOOGLE_PLACES_API_KEY",
+        "facebook": "skipped \u2014 Graph search is closed; needs a page token",
+        "nextdoor": "skipped \u2014 no public API",
+        "bbb": "skipped \u2014 no public API; search bbb.org by hand",
+        "county_clerks": "skipped \u2014 Dallas/Collin/Denton/Tarrant/Rockwall clerk portals are login walls"
       }
     }
   ],
@@ -525,14 +525,14 @@
     "direct_email": 28,
     "unique_phones": 516,
     "unique_emails": 296,
-    "sms_sent": 515,
+    "sms_sent": 577,
     "sms_failed": 1
   },
   "war_room": {
     "status": "ACTIVE"
   },
   "traffic": {
-    "incoming": true,
+    "incoming": false,
     "last_check": "2026-11-30T18:56:48Z",
     "unique_visitors": 155,
     "unique_last_hour": 4,

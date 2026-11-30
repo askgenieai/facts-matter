@@ -89,6 +89,10 @@ def unique_sent(rows: list[dict]) -> int:
     return n
 
 
+def texts_sent(rows: list[dict]) -> int:
+    return sum(1 for row in rows if row.get("status") == "sent")
+
+
 def unique_failed(rows: list[dict]) -> int:
     sent = {str(r.get("to") or r.get("to_last4") or "") for r in rows if r.get("status") == "sent"}
     failed = set()
@@ -132,7 +136,7 @@ def tally_outreach(data: dict, households: list[dict]) -> dict:
         or str(r.get("status") or "").lower() in ("received", "inbound")
     )
     return {
-        "sms_sent": sent,
+        "sms_sent": max(texts_sent(rows), sent),
         "sms_failed": failed,
         "household_queued": total,
         "household_sent": contacted,
@@ -420,8 +424,6 @@ def load_traffic() -> dict:
 def incoming_from_log(samples: list[dict], latest: dict) -> bool:
     if int(latest.get("unique_last_hour") or 0) > SPIKE_VISITORS:
         return True
-    if int(latest.get("pageviews_last_hour") or 0) > SPIKE_VISITORS:
-        return True
     latest_at = latest.get("at") or ""
     try:
         latest_dt = datetime.fromisoformat(str(latest_at).replace("Z", "+00:00"))
@@ -660,7 +662,7 @@ def persist_overlay(tally: dict, traffic: dict, inbound: dict) -> None:
     rec["sent"] = int(tally["household_sent"])
     rec["household_sent"] = int(tally["household_sent"])
     rec["household_queued"] = int(tally["household_queued"])
-    rec["sms_sent"] = int(tally["sms_sent"])
+    rec["sms_sent"] = max(int(tally["sms_sent"]), int(rec.get("sms_sent") or 0))
     rec["sms_failed"] = int(tally["sms_failed"])
     rec["send_armed"] = True
     rec["quo_ready"] = True
