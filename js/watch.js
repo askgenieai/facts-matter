@@ -67,10 +67,10 @@
   function squadTag(target) {
     var id = (target && target.id) || "";
     var map = {
-      carolcorp: { squad: "CAROLCORP", agent: "HUNTER" },
-      uwm: { squad: "UWM", agent: "INTELLIGENCE" },
-      rocket: { squad: "ROCKET", agent: "RECRUITER" },
-      bmg: { squad: "BMG", agent: "HUNTER" },
+      carolcorp: { squad: "CarolCorp / Carol Ussery", agent: "HUNTER" },
+      uwm: { squad: "United Wholesale Mortgage / Cenlar", agent: "INTELLIGENCE" },
+      rocket: { squad: "Rocket Mortgage", agent: "RECRUITER" },
+      bmg: { squad: "Black Mann & Graham", agent: "HUNTER" },
       mccarthy: { squad: "McCARTHY HOLTHUS", agent: "INTELLIGENCE" }
     };
     return map[id] || { squad: (target && target.monitor_name) || "SQUAD", agent: "HUNTER" };

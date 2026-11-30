@@ -2213,12 +2213,12 @@ html.command-center .nav {
 }
 
 html.command-center .nav a {
-  font-size: 0.62rem;
-  letter-spacing: 0.06em;
-  line-height: 1.2;
-  white-space: normal;
-  max-width: 11rem;
-  text-align: center;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+  white-space: nowrap;
+  max-width: none;
+  text-align: left;
 }
 
 html.command-center .search-form input {

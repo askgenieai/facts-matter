@@ -4,7 +4,7 @@
   "kicker": "What we're watching",
   "home": {
     "title": "All five companies",
-    "subtitle": "CarolCorp · UWM · Rocket Mortgage · Black Mann & Graham LLP · McCarthy Holthus LLP",
+    "subtitle": "CarolCorp / Carol Ussery · United Wholesale Mortgage / Cenlar · Rocket Mortgage · Black Mann & Graham · McCarthy Holthus",
     "monitor_name": "FIVE NAMED TARGETS",
     "total_sources": 47
   },
@@ -14,7 +14,7 @@
       "href": "carolcorp/",
       "title": "Carol L. Ussery",
       "subtitle": "8404 Fisher Dr, Frisco TX 75033 — CarolCorp LLC — PMG LLC — PMG Fund 1",
-      "monitor_name": "CAROL L. USSERY",
+      "monitor_name": "CarolCorp / Carol Ussery",
       "total_sources": 47,
       "changes_week": 5,
       "sources": [
@@ -203,10 +203,10 @@
     "uwm": {
       "id": "uwm",
       "href": "uwm/",
-      "title": "United Wholesale Mortgage / United Shore Financial Services",
+      "title": "United Wholesale Mortgage / Cenlar",
       "legal_names": "United Wholesale Mortgage, LLC / United Shore Financial Services, LLC / UWM Holdings Corporation (NYSE: UWMC) / formerly Shore Mortgage",
       "subtitle": "585 S. Boulevard E, Pontiac MI 48341 — UWM Holdings Corporation (NYSE: UWMC) — sub-servicer Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618",
-      "monitor_name": "UNITED WHOLESALE MORTGAGE / UNITED SHORE",
+      "monitor_name": "United Wholesale Mortgage / Cenlar",
       "total_sources": 28,
       "changes_week": 2,
       "stock": {
@@ -425,7 +425,7 @@
       "href": "rocket/",
       "title": "Rocket Mortgage",
       "subtitle": "1050 Woodward Ave, Detroit MI 48226 — Rocket Companies (NYSE: RKT)",
-      "monitor_name": "ROCKET MORTGAGE LLC",
+      "monitor_name": "Rocket Mortgage",
       "total_sources": 16,
       "changes_week": 4,
       "stock": {
@@ -525,9 +525,9 @@
     "bmg": {
       "id": "bmg",
       "href": "uwm/bmg/",
-      "title": "Black Mann & Graham LLP",
+      "title": "Black Mann & Graham",
       "subtitle": "Attorneys at Law — Closing Counsel / Named Trustee / Fee Recipient",
-      "monitor_name": "BLACK MANN & GRAHAM LLP",
+      "monitor_name": "Black Mann & Graham",
       "total_sources": 12,
       "changes_week": 0,
       "status_line": "Zero disciplinary actions on record — until now.",

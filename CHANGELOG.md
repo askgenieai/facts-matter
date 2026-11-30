@@ -20,6 +20,21 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 nav names — Cenlar mapping
+
+### Nav on every page
+- **CarolCorp / Carol Ussery**
+- **United Wholesale Mortgage / Cenlar**
+- **Rocket Mortgage**
+- **Black Mann & Graham**
+- McCarthy Holthus stays spelled. Command-center nav CSS no longer clips the labels (`max-width: none`, `white-space: nowrap`). Cache `20261130o`.
+- Chatbot stays **Facts Matter AI**. Public pages stay free of Twilio, Quo, SendGrid, Crawl4AI, Telnyx, Apify, OpenCode.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Send the Monday CarolCorp people early. Invent personal emails. Invent CFPB 803+. Put vendor names back on the ticker, ops floor, or chatbot. Restore the 11rem nav clip.
+
+---
+
 ## Session: 2026-11-30 public channel copy
 
 ### EMAIL / TEXT / VOICE / AI only
