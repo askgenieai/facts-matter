@@ -75,7 +75,7 @@
   function titleFromAnchor(a) {
     var li = a.closest("li");
     if (li) {
-      var strong = li.querySelector("strong");
+      var strong = li.querySelector("strong, .fm-kills-title");
       if (strong && strong.textContent.trim()) return strong.textContent.trim();
     }
     var text = (a.getAttribute("aria-label") || a.textContent || "").trim();
