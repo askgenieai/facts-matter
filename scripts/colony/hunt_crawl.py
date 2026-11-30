@@ -90,7 +90,7 @@ EDGAR_URLS = (
     "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
 )
 EDGAR_JSON = "https://data.sec.gov/submissions/CIK0001974172.json"
-EDGAR_UA = "FactsMatterColony/1.0 (factsmatter.tips@gmail.com; +https://askgenieai.github.io/facts-matter/)"
+EDGAR_UA = "FactsMatterColony/1.0 (factsmatter.tips@gmail.com; +https://factsmatterproject.org/)"
 
 INSTRUMENT_RE = re.compile(r"\b(20\d{2}[-/]\d{4,9}|20\d{10,12})\b")
 NEEDLES = (

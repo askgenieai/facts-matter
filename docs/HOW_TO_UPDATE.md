@@ -14,7 +14,7 @@ The live site is generated from `content/` plus PDFs in `files/`.
 3. Open `scripts/build.mjs` and add a matching `add(...)` page (copy an existing placeholder door).
 4. Create `files/new-id/` with type subfolders and a `.gitkeep`.
 5. Run `npm run build`.
-6. Commit and push `main`. GitHub Pages publishes https://askgenieai.github.io/facts-matter/
+6. Commit and push `main`. GitHub Pages publishes https://factsmatterproject.org/
 
 ## Add documents
 

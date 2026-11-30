@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "content" / "war-room"
-CANONICAL = "https://askgenieai.github.io/facts-matter/"
+CANONICAL = "https://factsmatterproject.org/"
 
 
 def now() -> datetime:

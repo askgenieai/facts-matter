@@ -5,7 +5,7 @@ Operator handoff for Grok sessions working this repo. **Read this file and `STAT
 These two files are in git so the next session sees them. They are excluded from the GitHub Pages artifact — they are not a public door.
 
 Repo: `/Users/brad/Projects/facts-matter` (`askgenieai/facts-matter`, branch `main`).  
-Live: https://askgenieai.github.io/facts-matter/
+Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ## Protocol
 
@@ -17,6 +17,20 @@ Live: https://askgenieai.github.io/facts-matter/
 6. Do not live-send Colony or War Room mail unless Brad arms send (`FACTS_MATTER_COLONY_SEND=1`).
 7. Do not invent homeowner emails. Do not put discovered emails on GitHub Pages.
 8. Before ending: append a session block (newest first), update `STATUS.md`, commit if the job shipped.
+
+---
+
+## Session: 2026-11-29 ~19:20 CST
+
+### Bought factsmatterproject.org and pointed it at GitHub Pages
+- Namecheap order **220900524** (transaction 268019664), Nov 29 2026 08:12 PM. Domain Registration factsmatterproject.org 1 year $8.48 + ICANN $0.20 + Free Domain Privacy $0. **Charged $8.68** on PayPal Debit Mastercard last4 5660. Account **factsmatterbn**. Free privacy ON. PremiumDNS OFF. No hosting.
+- Colony spend logged via `budget.authorize` category `domain_registration`. Lifetime **$63.54 / $100**, remaining **$36.46**.
+- Namecheap BasicDNS: apex A ×4 `185.199.108.153` / `109.153` / `110.153` / `111.153`; `www` CNAME `askgenieai.github.io`. Parking URL-redirect and parkingpage CNAME removed.
+- GitHub Pages custom domain `factsmatterproject.org`. Repo `CNAME` file. `https_enforced` stays off until Let's Encrypt exists. github.io still redirects here once DNS is public.
+- Canonical and outreach templates now `https://factsmatterproject.org/` (SMS copy uses factsmatterproject.org). Donate / FormSubmit / household folder URLs rebuild from `content/site.json`. Big Pickle CORS allows the new origin.
+
+### Do not
+- Fake ENGAGED. Auto-pay Quo A2P $19.50. Commit `mirrors.yml`. Persist PAN/CVV. Pay $17.36 duplicate cart. Retry Chase 8520. Hijack HomeGenie tunnels.
 
 ---
 

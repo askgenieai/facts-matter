@@ -65,7 +65,7 @@ def build_brief() -> Path:
         y = _line(c, 0.85 * inch, y, f"Last sent: {row.get('last_sent') or 'none'}")
         y = _line(c, 0.85 * inch, y, f"Total sent: {row.get('sent_count') or 0}")
         y -= 8
-        y = _line(c, 0.85 * inch, y, "Evidence page: https://askgenieai.github.io/facts-matter/" + agent.get("url", ""), 10, 13)
+        y = _line(c, 0.85 * inch, y, "Evidence page: https://factsmatterproject.org/" + agent.get("url", ""), 10, 13)
         y -= 10
         c.setFont("Times-Bold", 12)
         c.drawString(0.85 * inch, y, "Queue")

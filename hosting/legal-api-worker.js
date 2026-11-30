@@ -109,7 +109,7 @@ async function llm(env, messages) {
 
 async function loadAssistantKb(env) {
   const kbUrl =
-    env.KB_URL || "https://askgenieai.github.io/facts-matter/data/assistant-kb.json";
+    env.KB_URL || "https://factsmatterproject.org/data/assistant-kb.json";
   const kb = await fetch(kbUrl).then((r) => r.json());
   const copy = { ...kb };
   delete copy.api;
@@ -152,7 +152,7 @@ export default {
     if (!kb) {
       try {
         const ctxUrl =
-          env.CONTEXT_URL || "https://askgenieai.github.io/facts-matter/data/legal-context.json";
+          env.CONTEXT_URL || "https://factsmatterproject.org/data/legal-context.json";
         const ctx = await fetch(ctxUrl).then((r) => r.json());
         kb = JSON.stringify({
           people: (ctx.people || []).slice(0, 35),

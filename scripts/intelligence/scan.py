@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 FEED = ROOT / "content" / "intelligence" / "feed.json"
-UA = "FactsMatterIntelligence/1.0 (+https://askgenieai.github.io/facts-matter/)"
+UA = "FactsMatterIntelligence/1.0 (+https://factsmatterproject.org/)"
 
 QUERIES = [
     "CarolCorp Inc",

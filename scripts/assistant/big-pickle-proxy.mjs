@@ -23,7 +23,7 @@ const OPENCODE_BIN =
   process.env.OPENCODE_BIN || path.join(os.homedir(), ".opencode", "bin", "opencode");
 const KB_PATH = path.join(ROOT, "data", "assistant-kb.json");
 const KB_URL =
-  process.env.KB_URL || "https://askgenieai.github.io/facts-matter/data/assistant-kb.json";
+  process.env.KB_URL || "https://factsmatterproject.org/data/assistant-kb.json";
 const SYSTEM_PROMPT = `You are Facts Matter AI. You talk like a person who has read the public-record file and is sitting with a homeowner at the kitchen table.
 
 HOW TO TALK
@@ -40,6 +40,10 @@ HOW TO TALK
 - Never give legal advice. Never discuss Rule 408 or the operator's private life.`;
 const PICKLE_MS = Number(process.env.FM_PICKLE_TIMEOUT_MS || 90_000);
 const ALLOW_ORIGIN = [
+  "https://factsmatterproject.org",
+  "https://www.factsmatterproject.org",
+  "http://factsmatterproject.org",
+  "http://www.factsmatterproject.org",
   "https://askgenieai.github.io",
   "http://127.0.0.1:8765",
   "http://localhost:8765"

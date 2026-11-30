@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 
 from store import contacts_for, email_key, load
 
-SITE = "https://askgenieai.github.io/facts-matter/"
+SITE = "https://factsmatterproject.org/"
 
 
 def sent_recently(log: dict, email: str, days: int) -> bool:

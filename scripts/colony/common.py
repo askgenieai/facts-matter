@@ -28,19 +28,19 @@ HUNT_TARGETS_PATH = COLONY / "hunt-targets.json"
 
 WAR_ROOM_COLONY = Path.home() / "WAR_ROOM" / "FACTS_MATTER_SECURITY" / "colony"
 
-CANONICAL = "https://askgenieai.github.io/facts-matter/"
-UA = "FactsMatterColony/1.0 (+https://askgenieai.github.io/facts-matter/; public-records research)"
+CANONICAL = "https://factsmatterproject.org/"
+UA = "FactsMatterColony/1.0 (+https://factsmatterproject.org/; public-records research)"
 
 TEMPLATE = (
     "Public records show a potential title defect connected to your property at [address]. "
     "Recorded instruments involving [entity] may affect your title. You can review and download "
-    "the documents at factsmatter.info — search your name or street address. This is an automated "
+    "the documents at factsmatterproject.org — search your name or street address. This is an automated "
     "notification from Facts Matter, operated by B&N Digital Holdings Trust."
 )
 
 TEMPLATE_SECONDARY = (
     "We found public records that may affect the title on the property at [address]. "
-    "This may concern someone in your household. They can review the documents at factsmatter.info "
+    "This may concern someone in your household. They can review the documents at factsmatterproject.org "
     "by searching the address. This is an automated notification from Facts Matter, a public records "
     "platform operated by B&N Digital Holdings Trust."
 )

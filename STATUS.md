@@ -2,8 +2,8 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-Live site: https://askgenieai.github.io/facts-matter/ — **HTTP 200**. `gh` is authenticated as **askgenieai**.  
-HEAD when last updated: Facts Matter AI talks (this session). Recruiter **ARMED and SENDING**. War Room **ACTIVE**. Visitor ingest **ntfy.sh**. Unique browsers **45**. Unique last hour **4**. Pageviews today **85**. Incoming traffic **off**. ENGAGED **0**. PMG **ONLINE — MONITORING**.  
+Live site: https://factsmatterproject.org/ — GitHub Pages custom domain (apex A ×4 + www CNAME). `https://askgenieai.github.io/facts-matter/` still redirects here. HTTPS is off until GitHub issues the cert. `gh` is authenticated as **askgenieai**.  
+HEAD when last updated: factsmatterproject.org on Pages (this session). Recruiter **ARMED and SENDING**. War Room **ACTIVE**. Visitor ingest **ntfy.sh**. Unique browsers **45**. Unique last hour **4**. Pageviews today **85**. Incoming traffic **off**. ENGAGED **0**. PMG **ONLINE — MONITORING**.  
 Rebuild: `npm run build` for this job (`npm run rebuild` only when indexing files). Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`. Start Big Pickle: `scripts/assistant/start-big-pickle.sh`.
 
 **www.privatemortgagegroup.com: ONLINE — MONITORING.** No takedown. Wayback baseline `20261127230230`. Post-delivery `20261129021950`. Hunter recapture `20261129153000` (Nov 29 09:30 CST). Homepage text/pages/links unchanged vs Nov 27. S3 Last-Modified still 17 Nov 2026 06:39:48 GMT. Apex TLS alert 80 is infrastructure, not SITE DOWN. Any content change after `2026-11-28T19:20:00Z` is a post-notice modification. Do not display SITE DOWN.
@@ -51,8 +51,8 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 
 - PayPal Business: **not created**. Candidate email `factsmatter.tips@gmail.com`. Operator name B&N Digital Holdings Trust / DBA Facts Matter.
 - Public rules: `content/colony/budget-rules.json` (copied to `data/colony/`).
-- Spend gate: `scripts/colony/budget.py`. Desk working balance is remaining colony funds (**$45.14**). PayPal Business still not created.
-- Lifetime log: **$54.86 / $100** (Telnyx $2 + Quo $38 + Apify caps $9 + SMS $5.86). Remaining **$45.14**. Ask before any item above $20. Do not auto-pay Quo A2P $19.50.
+- Spend gate: `scripts/colony/budget.py`. Desk working balance is remaining colony funds (**$36.46**). PayPal Business still not created.
+- Lifetime log: **$63.54 / $100** (Telnyx $2 + Quo $38 + Apify caps $9 + SMS $5.86 + Namecheap factsmatterproject.org $8.68 order 220900524). Remaining **$36.46**. Ask before any item above $20. Do not auto-pay Quo A2P $19.50.
 - Private desk + logs: `~/WAR_ROOM/FACTS_MATTER_SECURITY/budget/` (`serve.sh`, localhost:8788). Token in `config.json`. Setup in `SETUP.md`.
 - Donations are gifts. Not tax-deductible unless a 501(c)(3) determination is published.
 
@@ -72,7 +72,7 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 
 - Tips / submit / unsubscribe: `factsmatter.tips@gmail.com`
 - Press line in README: `Brad@salisroofing.com`
-- Outreach templates still say `factsmatter.info`; canonical working URL is `https://askgenieai.github.io/facts-matter/`
+- Outreach templates and canonical: `https://factsmatterproject.org/`. Domain registrar Namecheap account **factsmatterbn**. Tips mailbox stays `factsmatter.tips@gmail.com`.
 - `content/site.json` `visit_webhook` is `""`
 - Visitor beacon: `js/site.js` + `content/site.json` `track_url` → ntfy.sh pageview ingest (pathname/vid/sid/tz only). Private cache `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/hits-cache.json`.
 - Old admin desk on `facts-matter-track.dear-pasta.workers.dev` is dead. Setup in `~/WAR_ROOM/FACTS_MATTER_SECURITY/track/SETUP.md`. Frisco geo-IP alerts stay unwired until a real Worker or Vercel function exists.

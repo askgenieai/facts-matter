@@ -212,7 +212,7 @@
       esc(county) +
       " County, Texas.\n\nThe clerk index shows these instrument numbers: " +
       esc(nums) +
-      ".\n\nThe face of those PDFs shows PMG LLC assigning a deed of trust into PMG Fund 1 with Carol L. Ussery signing both sides, and related double-sale / correction / name-swap patterns documented on Facts Matter.\n\nFacts Matter archive (public records):\nhttps://askgenieai.github.io/facts-matter/carolcorp/\n\nI request a review of the recorded chain, the NMLS record for Carol Ussery (NMLS 244917), and the PMG Fund I Form D (CIK 0001974172) claiming $0 sold against assigned volume.\n\nThis is a public-records complaint. It is not a settlement communication.</pre>";
+      ".\n\nThe face of those PDFs shows PMG LLC assigning a deed of trust into PMG Fund 1 with Carol L. Ussery signing both sides, and related double-sale / correction / name-swap patterns documented on Facts Matter.\n\nFacts Matter archive (public records):\nhttps://factsmatterproject.org/carolcorp/\n\nI request a review of the recorded chain, the NMLS record for Carol Ussery (NMLS 244917), and the PMG Fund I Form D (CIK 0001974172) claiming $0 sold against assigned volume.\n\nThis is a public-records complaint. It is not a settlement communication.</pre>";
     (ctx.portals || []).forEach(function (portal) {
       html += "<p><a href='" + esc(portal.url) + "'>" + esc(portal.name) + "</a>" + (portal.note ? " — " + esc(portal.note) : "") + "</p>";
     });
@@ -237,7 +237,7 @@
       esc(names) +
       ". Under Texas Finance Code §343.108, I demand that you record a release of the lien described in the deed of trust recorded as instrument " +
       esc(num) +
-      " and every later assignment of that instrument into PMG Fund 1.\n\nThe recorded chain is published as public record at https://askgenieai.github.io/facts-matter/carolcorp/\n\nMail the recorded release to me and file it with the county clerk of the county where the land sits.\n\nVery truly yours,\n" +
+      " and every later assignment of that instrument into PMG Fund 1.\n\nThe recorded chain is published as public record at https://factsmatterproject.org/carolcorp/\n\nMail the recorded release to me and file it with the county clerk of the county where the land sits.\n\nVery truly yours,\n" +
       esc(names) +
       "</pre>";
     if (letter) {

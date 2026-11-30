@@ -17,7 +17,7 @@ from bs4 import BeautifulSoup
 
 from store import email_key, load, now_iso, save
 
-UA = "FactsMatterDesk/1.0 (+https://askgenieai.github.io/facts-matter/)"
+UA = "FactsMatterDesk/1.0 (+https://factsmatterproject.org/)"
 TIMEOUT = 20
 DELAY = 2.0
 SKIP_HOSTS = {

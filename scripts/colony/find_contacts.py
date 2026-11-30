@@ -397,7 +397,7 @@ def write_mail(household: dict) -> Path | None:
     body = (
         f"Public records show a potential title defect connected to your property at {addr}. "
         f"Recorded instruments involving PMG Fund 1 may affect your title. You can review and download "
-        "the documents at factsmatter.info — search your name or street address. This is an automated "
+        "the documents at factsmatterproject.org — search your name or street address. This is an automated "
         "notification from Facts Matter, operated by B&N Digital Holdings Trust."
     )
     dest.write_text(

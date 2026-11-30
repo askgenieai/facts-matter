@@ -4625,7 +4625,7 @@ writeHomeChainsData();
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");
 fs.writeFileSync(
   path.join(ROOT, "robots.txt"),
-  "User-agent: *\nAllow: /\nSitemap: https://askgenieai.github.io/facts-matter/\n"
+  `User-agent: *\nAllow: /\nSitemap: ${site.canonical}\n`
 );
 
 console.log(`Wrote ${pages.length} pages and ${searchIndex.length} search records.`);

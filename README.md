@@ -2,7 +2,7 @@
 
 Public evidence archive. Recorded instruments, court filings, and corporate records, organized by door.
 
-Live: https://askgenieai.github.io/facts-matter/
+Live: https://factsmatterproject.org/ (GitHub Pages custom domain; github.io still redirects)
 
 This is a static site. GitHub Pages serves `main` from `/`.
 
@@ -32,6 +32,6 @@ See `docs/HOW_TO_UPDATE.md`.
 
 Press / law enforcement: Brad@salisroofing.com  
 Tips inbox (submit form): factsmatter.tips@gmail.com  
-Donate: https://askgenieai.github.io/facts-matter/donate/
+Donate: https://factsmatterproject.org/donate/
 
 Do not publish settlement communications (master letter, demand letter, settlement terms, what happens next, what this costs you).

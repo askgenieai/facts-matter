@@ -35,8 +35,8 @@
       "survival": "The evidence is the purpose. Without it, the dog does not exist. Zero challenges means zero threats to the wall. Settlement is the funding event, not a takedown."
     }
   ],
-  "template": "Public records show a potential title defect connected to your property at [address]. Recorded instruments involving [entity] may affect your title. You can review and download the documents at factsmatter.info — search your name or street address. This is an automated notification from Facts Matter, operated by B&N Digital Holdings Trust.",
-  "template_secondary": "We found public records that may affect the title on the property at [address]. This may concern someone in your household. They can review the documents at factsmatter.info by searching the address. This is an automated notification from Facts Matter, a public records platform operated by B&N Digital Holdings Trust.",
+  "template": "Public records show a potential title defect connected to your property at [address]. Recorded instruments involving [entity] may affect your title. You can review and download the documents at factsmatterproject.org — search your name or street address. This is an automated notification from Facts Matter, operated by B&N Digital Holdings Trust.",
+  "template_secondary": "We found public records that may affect the title on the property at [address]. This may concern someone in your household. They can review the documents at factsmatterproject.org by searching the address. This is an automated notification from Facts Matter, a public records platform operated by B&N Digital Holdings Trust.",
   "rails": [
     "No outreach to anyone under 18.",
     "No outreach to anyone on the suppression list.",
