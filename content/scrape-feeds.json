@@ -43,26 +43,27 @@
       { "kind": "scan", "text": "Scanning Texas State Bar for disciplinary history...", "status": "SCANNING" },
       { "kind": "scan", "text": "Scanning PACER for federal complaints naming Black Mann & Graham...", "status": "SCANNING" }
     ],
+    "kills_kicker": "Black Mann & Graham — Top 5 Kill Shots",
     "kills": [
       {
-        "title": "BMG Acting as Both Trustee AND Foreclosure Counsel (Dual Role)",
+        "title": "Acting as Both Trustee AND Foreclosure Counsel on Same Deed",
         "href": "files/uwm/bmg/5P_Dual_Role_Root_18pg.pdf"
       },
       {
-        "title": "BMG Holding Three Conflicting Roles in One Transaction",
+        "title": "Three Conflicting Roles in One Transaction",
         "href": "files/uwm/bmg/5Q_Three_Roles_Root_6pg.pdf"
       },
       {
-        "title": "Pattern of Fraud Across Multiple Families — 105 pages",
-        "href": "files/uwm/bmg/5B_Pattern_Evidence_105pg_Part1.pdf"
+        "title": "Pattern of Fraud Across 2,500+ Families",
+        "href": "files/uwm/bmg/5O_BMG_Master_252pg_Part1.pdf"
+      },
+      {
+        "title": "Computer-Generated Pleadings With No Attorney Review",
+        "href": "files/uwm/bmg/5A_BMG_Master_302pg_Part1.pdf"
       },
       {
         "title": "Hegar v. Black Mann & Graham — They Already Got Caught",
         "href": "files/uwm/bmg/Hegar_v_Black_Mann_Graham_03-20-00391-CV_Opinion.pdf"
-      },
-      {
-        "title": "SEC Complaint — David C. Schneider Securities Fraud",
-        "href": "files/uwm/bmg/5M_SEC_Complaint_13pg.pdf"
       }
     ]
   },
@@ -185,26 +186,27 @@
       { "kind": "found", "count": "nyse", "text": "Tracking NYSE: UWMC... last close $1.18 — 91.8% below all-time high" },
       { "kind": "total", "total": "files", "text": "{n} public-record files packed on this wall..." }
     ],
+    "kills_kicker": "United Wholesale Mortgage / Cenlar — Top 5 Kill Shots",
     "kills": [
       {
-        "title": "Stolen Mortgage Payment — The Check They Took",
-        "href": "files/uwm/money/01a_Stolen_Payment_Part1.pdf"
+        "title": "Ghost Stamp Pipeline — Payments Routed to Dead Trust WW7",
+        "href": "files/uwm/ghost-stamps/Ghost-stamp-decode.pdf"
       },
       {
-        "title": "Manufactured Default — How They Created a Foreclosure",
+        "title": "Manufactured Default — They Created the Delinquency to Foreclose",
         "href": "files/uwm/money/04a_Manufactured_Default_Part1.pdf"
       },
       {
-        "title": "Dead Trust Billing — Statements From an Empty Trust",
-        "href": "files/uwm/letters/3H_Dead_Trust_Billing_Statements_25pg.pdf"
+        "title": "Stolen Payment Check 504422 — Labeled Escrow Refund, Applied as P&I",
+        "href": "files/uwm/money/01a_Stolen_Payment_Part1.pdf"
       },
       {
-        "title": "Everyone in the Chain Denies Owning the Loan",
-        "href": "files/uwm/title/07_Everyone_Denies_It.pdf"
+        "title": "OCC Consent Order Terminated Same Day as Pre-Foreclosure Letter",
+        "href": "files/uwm/occ-complaint/OCC_Exhibit_RetaliationLetter.pdf"
       },
       {
-        "title": "David C. Schneider — Smoking Gun Exhibit",
-        "href": "files/uwm/schneider/7A_Smoking_Gun_Exhibit_5pg.pdf"
+        "title": "Three Investor Codes on One Loan — WW6/WW7/WW8 Trust Bifurcation",
+        "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/Investor_Code_Money_Map_Loan0168805869.pdf"
       }
     ]
   },
@@ -243,26 +245,27 @@
       { "kind": "found", "count": "pacer", "text": "Packed Cenlar FSB court opinions on this shelf... Kitelinger, Lenchitz, O'Keeffe, Lucero" },
       { "kind": "total", "total": "files", "text": "{n} public-record files packed on the Cenlar FSB shelf..." }
     ],
+    "kills_kicker": "United Wholesale Mortgage / Cenlar — Top 5 Kill Shots",
     "kills": [
       {
-        "title": "OCC Consent Order Against Cenlar FSB — AA-ENF-2021-45 (October 26, 2021)",
-        "href": "files/uwm/cenlar-fsb/FED_OCC_Consent_Order_AA-ENF-2021-45_2021-10-26.pdf"
-      },
-      {
-        "title": "OCC Terminated That Consent — AA-ENF-2026-20 (April 8, 2026)",
-        "href": "files/uwm/cenlar-fsb/FED_OCC_Termination_AA-ENF-2026-20_2026-04-08.pdf"
-      },
-      {
-        "title": "Ghost Stamp Decode — Cenlar Routed the Payment to Dead Trust WW7",
+        "title": "Ghost Stamp Pipeline — Payments Routed to Dead Trust WW7",
         "href": "files/uwm/ghost-stamps/Ghost-stamp-decode.pdf"
       },
       {
-        "title": "HousingWire — OCC Sanctions Cenlar FSB (October 27, 2021)",
-        "href": "files/uwm/cenlar-fsb/NEWS_HousingWire_OCC_Sanctions_Cenlar_2021-10-27.pdf"
+        "title": "Manufactured Default — They Created the Delinquency to Foreclose",
+        "href": "files/uwm/money/04a_Manufactured_Default_Part1.pdf"
       },
       {
-        "title": "Cenlar FSB Complaints — Victim Pattern Book",
-        "href": "files/uwm/cenlar-fsb/Victim_Pattern/Cenlar_Victims_Complete_Book.pdf"
+        "title": "Stolen Payment Check 504422 — Labeled Escrow Refund, Applied as P&I",
+        "href": "files/uwm/money/01a_Stolen_Payment_Part1.pdf"
+      },
+      {
+        "title": "OCC Consent Order Terminated Same Day as Pre-Foreclosure Letter",
+        "href": "files/uwm/occ-complaint/OCC_Exhibit_RetaliationLetter.pdf"
+      },
+      {
+        "title": "Three Investor Codes on One Loan — WW6/WW7/WW8 Trust Bifurcation",
+        "href": "files/uwm/sec-and-federal-agencies/PSA_WATERFALL_RESEARCH/Investor_Code_Money_Map_Loan0168805869.pdf"
       }
     ]
   },
@@ -303,26 +306,27 @@
       { "kind": "found", "count": "nyse", "text": "Tracking NYSE: RKT... last close $15.06 — 38.2% below 52-week high" },
       { "kind": "scan", "text": "Keeping this instrument separate from the CarolCorp chain and the UWM first-lien file...", "status": "SCANNING" }
     ],
+    "kills_kicker": "Rocket Mortgage — Top 5 Kill Shots",
     "kills": [
       {
-        "title": "Rocket Mortgage Second Lien on 10018 Church Road",
+        "title": "10,100 CFPB Complaints on File",
+        "href": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/?company=Rocket%20Mortgage%2C%20LLC"
+      },
+      {
+        "title": "Securitization Fraud",
+        "href": "rocket/securitization/"
+      },
+      {
+        "title": "Escrow Wash",
         "href": "files/rocket/closing/UWM-second-lien.pdf"
       },
       {
-        "title": "Federal Complaint Email to Rocket Mortgage",
+        "title": "Payment Theft",
         "href": "files/uwm/outgoing-letters/2026-10-19 — Federal Complaint Email to Rocket Mortgage.pdf"
       },
       {
-        "title": "Ghost Stamp Decode — Endorsement That Should Not Be There",
-        "href": "files/uwm/ghost-stamps/Ghost-stamp-decode.pdf"
-      },
-      {
-        "title": "Wet-Ink Note Trace",
-        "href": "files/uwm/ghost-stamps/Wet-ink-note-trace.pdf"
-      },
-      {
-        "title": "CFPB: 10,100 Complaints Against Rocket Mortgage, LLC",
-        "href": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/?company=Rocket%20Mortgage%2C%20LLC"
+        "title": "Closing Document Irregularities",
+        "href": "files/rocket/closing/UWM-second-lien.pdf"
       }
     ]
   },
@@ -377,26 +381,27 @@
       { "kind": "found", "count": "dallas", "text": "Scraping Dallas County Clerk... 201500283919 substitute trustee's deed packed" },
       { "kind": "total", "total": "files", "text": "Shelf: {n} packed files on this door" }
     ],
+    "kills_kicker": "McCarthy Holthus — Top 5 Kill Shots",
     "kills": [
       {
-        "title": "In re Allen — $75,000 Bankruptcy Sanctions",
+        "title": "$75,000 Bankruptcy Sanction — In re Allen",
         "href": "files/uwm/mccarthy-holthus/InRe_Allen_06-60121_Doc116_2007-06-18_Sanctions_75000.pdf"
       },
       {
-        "title": "Obduskey v. McCarthy Holthus — Supreme Court Opinion",
+        "title": "Supreme Court Named Defendant — Obduskey v. McCarthy & Holthus",
         "href": "files/uwm/mccarthy-holthus/SCOTUS_17-1307_Obduskey_v_McCarthy_Holthus_Opinion.pdf"
       },
       {
-        "title": "State Bar Grievance — Heather Gram-Chavez (24092440)",
-        "href": "files/uwm/mccarthy-holthus/2026-11-25_Brad_Bar_Grievance_Heather_Gram-Chavez_24092440.pdf"
+        "title": "Foreclosure Filed on Manufactured Default",
+        "href": "files/uwm/money/04a_Manufactured_Default_Part1.pdf"
       },
       {
-        "title": "CFPB Complaint Against McCarthy Holthus — Texas",
-        "href": "files/uwm/mccarthy-holthus/CFPB_Complaint_23997758_TX.pdf"
+        "title": "Computer-Generated Pleadings — No Attorney Review",
+        "href": "files/uwm/mccarthy-holthus/InRe_Allen_06-60121_Doc62_2007-01-09_Grossly_Erroneous_Gibberish.pdf"
       },
       {
-        "title": "Dallas County Substitute Trustee's Deed — McCarthy Holthus",
-        "href": "files/uwm/mccarthy-holthus/DallasCounty_201500283919_Substitute_Trustees_Deed_MH_Return.pdf"
+        "title": "Nine States, Nine Bar Licenses at Risk",
+        "href": "files/uwm/mccarthy-holthus/McCarthyHolthus_Firm_Website.pdf"
       }
     ]
   }

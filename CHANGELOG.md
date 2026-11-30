@@ -20,6 +20,21 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 entity TOP 5 KILL SHOTS
+
+### Same CarolCorp format on every entity door
+- Numbered 01–05. Plain English titles. Red OPEN. **The worst evidence. Open it.**
+- UWM / Cenlar: ghost-stamp WW7, manufactured default, check 504422, OCC + pre-foreclosure letter, WW6/WW7/WW8.
+- Black Mann & Graham: dual role, three roles, 2,500+ families, computer-generated pleadings, Hegar.
+- McCarthy Holthus: In re Allen $75k, Obduskey, manufactured-default foreclosure, computer-generated pleadings, nine-state bars.
+- Rocket Mortgage: CFPB 10,100, securitization, escrow wash, payment theft, closing irregularities.
+- CarolCorp kill shots unchanged.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Rename court-exhibit PDFs. Publish Rule 408. Name personal-harm files. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Reload the ops-brain LaunchAgent. Touch court Chrome. File Agency 1–9 from this page. Fake SENT/ENGAGED. Send the Monday CarolCorp people early. Invent personal emails. Invent CFPB 803+. Put vendor names back on the ticker, ops floor, or chatbot. Restore the 11rem nav clip.
+
+---
+
 ## Session: 2026-11-30 nav names — Cenlar mapping
 
 ### Nav on every page

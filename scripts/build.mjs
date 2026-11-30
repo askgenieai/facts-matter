@@ -1153,8 +1153,10 @@ function scrapeFeedHtml(id) {
 }
 
 function killShotsHtml(id, root) {
-  const kills = (scrapeFeeds[id] && scrapeFeeds[id].kills) || [];
+  const spec = scrapeFeeds[id] || {};
+  const kills = spec.kills || [];
   if (!kills.length) return "";
+  const kicker = spec.kills_kicker || "TOP 5 KILL SHOTS";
   const items = kills
     .map((k, i) => {
       const n = String(i + 1).padStart(2, "0");
@@ -1166,7 +1168,7 @@ function killShotsHtml(id, root) {
     })
     .join("");
   return `<section class="fm-kills" id="kill-shots">
-    <p class="fm-kills-kicker">TOP 5 KILL SHOTS</p>
+    <p class="fm-kills-kicker">${esc(kicker)}</p>
     <h2>The worst evidence. Open it.</h2>
     <p class="fm-kills-lede">These five hit first. The library below does not end.</p>
     <ol class="fm-kills-list">${items}</ol>
