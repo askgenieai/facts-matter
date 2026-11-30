@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T23:57:00Z",
+  "updated": "2026-11-30T00:19:09Z",
   "hunter": {
-    "last_scan": "2026-11-29T22:42:43Z",
-    "scans_logged": 5,
-    "leads_found_week": 56,
-    "research_leads": 37,
+    "last_scan": "2026-11-30T00:05:45Z",
+    "scans_logged": 6,
+    "leads_found_week": 57,
+    "research_leads": 1,
     "contactable_leads": 0,
     "sources": {
       "reddit": 0,
@@ -13,12 +13,12 @@
       "google_reviews": 0,
       "facebook": 0,
       "nextdoor": 0,
-      "bbb": 5,
+      "bbb": 0,
       "county_clerks": 0,
       "news": 0,
-      "industry_news": 2,
+      "industry_news": 0,
       "pmg_site": 0,
-      "pmg_domain": 0,
+      "pmg_domain": 1,
       "sec_edgar": 0,
       "nmls": 0,
       "texas_sos": 0,
@@ -33,7 +33,7 @@
     "crawl4ai_installed": true
   },
   "recruiter": {
-    "sent": 31,
+    "sent": 282,
     "followups": 0,
     "suppressed": 0,
     "cold": 0,
@@ -46,8 +46,8 @@
       "text": true,
       "voice": false
     },
-    "household_queued": 35,
-    "household_sent": 31,
+    "household_queued": 3,
+    "household_sent": 63,
     "quo_ready": true,
     "sms_sent": 515,
     "sms_failed": 1,
@@ -90,6 +90,55 @@
     }
   },
   "scans": [
+    {
+      "at": "2026-11-30T00:05:45Z",
+      "hits": 1,
+      "research": 1,
+      "contactable": 0,
+      "engine": "Crawl4AI",
+      "sources": {
+        "reddit": 0,
+        "cfpb": 0,
+        "courtlistener": 0,
+        "google_reviews": 0,
+        "facebook": 0,
+        "nextdoor": 0,
+        "bbb": 0,
+        "county_clerks": 0,
+        "news": 0,
+        "industry_news": 0,
+        "pmg_site": 0,
+        "pmg_domain": 1,
+        "sec_edgar": 0,
+        "nmls": 0,
+        "texas_sos": 0,
+        "pacer": 0
+      },
+      "notes": {
+        "reddit": "not due",
+        "cfpb": "not due",
+        "courtlistener": "not due",
+        "google_reviews": "not due",
+        "facebook": "not due",
+        "nextdoor": "not due",
+        "bbb": "not due",
+        "county_clerks": "not due",
+        "news": "not due",
+        "industry_news": "not due",
+        "pmg_site": "engine urllib; ONLINE www; apex TLS infra (not a takedown); wayback 20261129153000; no content change",
+        "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=0; ntfy skipped \u2014 no COLONY_NTFY_TOPIC",
+        "sec_edgar": "not due",
+        "nmls": "not due",
+        "texas_sos": "not due",
+        "pacer": "not due",
+        "private": "lead bodies not persisted on Actions; set COLONY_LEADS_WEBHOOK or run on the Mac",
+        "tinyfish": "backup idle \u2014 set TINYFISH_API_KEY (free at agent.tinyfish.ai)"
+      },
+      "ran": [
+        "pmg_site",
+        "pmg_domain"
+      ]
+    },
     {
       "at": "2026-11-29T22:42:43Z",
       "hits": 7,
@@ -263,14 +312,14 @@
   ],
   "households": {
     "total": 35,
-    "direct_email": 28,
+    "direct_email": 25,
     "secondary_named": 18,
-    "secondary_email": 5,
+    "secondary_email": 6,
     "social_profile": 0,
-    "needs_mail": 7,
+    "needs_mail": 10,
     "status": {
-      "NOT_REACHED": 4,
-      "CONTACTED": 31,
+      "NOT_REACHED": 3,
+      "CONTACTED": 32,
       "DELIVERED": 0,
       "ENGAGED": 0,
       "ACTIVE": 0
@@ -279,9 +328,12 @@
       "antonio-pena-angon",
       "genoveva-mandujano-de-martinez",
       "juan-carlos-carreno",
-      "cristian-abel-hernandez",
       "alfredo-sanchez-chavez",
+      "elen-jakeline-murcia-valle",
+      "feliciano-juarez-diaz",
       "carlos-alfredo-zelaya",
+      "jorge-olvera-nunez",
+      "sergio-alvarez-torrijos",
       "jesus-cabello-rodriguez"
     ],
     "direct_ids": [
@@ -300,15 +352,12 @@
       "ana-beatriz-ramirez-rodriguez",
       "hugo-leonardo-guevara-sanchez",
       "maria-guadalupe-castaneda-hernandez",
+      "cristian-abel-hernandez",
       "ranulfo-garza-mireles",
       "norma-aracely-arteaga-perez",
-      "elen-jakeline-murcia-valle",
-      "feliciano-juarez-diaz",
       "carlos-de-jesus-aragon-garcia",
       "rogelio-ortega-mendoza",
       "rafael-lopez-mendez",
-      "jorge-olvera-nunez",
-      "sergio-alvarez-torrijos",
       "adelaido-vasquez-jijon",
       "armando-denova-cruz",
       "gloria-icela-villa",
@@ -317,9 +366,12 @@
     "secondary_ids": [
       "genoveva-mandujano-de-martinez",
       "juan-carlos-carreno",
-      "cristian-abel-hernandez",
       "alfredo-sanchez-chavez",
+      "elen-jakeline-murcia-valle",
+      "feliciano-juarez-diaz",
       "carlos-alfredo-zelaya",
+      "jorge-olvera-nunez",
+      "sergio-alvarez-torrijos",
       "jesus-cabello-rodriguez"
     ]
   },

@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-29T07:01:26Z",
+  "updated": "2026-11-30T00:19:09Z",
   "summary": {
     "total": 35,
-    "direct_email": 28,
+    "direct_email": 25,
     "secondary_named": 18,
-    "secondary_email": 5,
+    "secondary_email": 6,
     "social_profile": 0,
-    "needs_mail": 7,
+    "needs_mail": 10,
     "status": {
-      "NOT_REACHED": 4,
-      "CONTACTED": 31,
+      "NOT_REACHED": 3,
+      "CONTACTED": 32,
       "DELIVERED": 0,
       "ENGAGED": 0,
       "ACTIVE": 0
@@ -18,9 +18,12 @@
       "antonio-pena-angon",
       "genoveva-mandujano-de-martinez",
       "juan-carlos-carreno",
-      "cristian-abel-hernandez",
       "alfredo-sanchez-chavez",
+      "elen-jakeline-murcia-valle",
+      "feliciano-juarez-diaz",
       "carlos-alfredo-zelaya",
+      "jorge-olvera-nunez",
+      "sergio-alvarez-torrijos",
       "jesus-cabello-rodriguez"
     ],
     "direct_ids": [
@@ -39,15 +42,12 @@
       "ana-beatriz-ramirez-rodriguez",
       "hugo-leonardo-guevara-sanchez",
       "maria-guadalupe-castaneda-hernandez",
+      "cristian-abel-hernandez",
       "ranulfo-garza-mireles",
       "norma-aracely-arteaga-perez",
-      "elen-jakeline-murcia-valle",
-      "feliciano-juarez-diaz",
       "carlos-de-jesus-aragon-garcia",
       "rogelio-ortega-mendoza",
       "rafael-lopez-mendez",
-      "jorge-olvera-nunez",
-      "sergio-alvarez-torrijos",
       "adelaido-vasquez-jijon",
       "armando-denova-cruz",
       "gloria-icela-villa",
@@ -56,9 +56,12 @@
     "secondary_ids": [
       "genoveva-mandujano-de-martinez",
       "juan-carlos-carreno",
-      "cristian-abel-hernandez",
       "alfredo-sanchez-chavez",
+      "elen-jakeline-murcia-valle",
+      "feliciano-juarez-diaz",
       "carlos-alfredo-zelaya",
+      "jorge-olvera-nunez",
+      "sergio-alvarez-torrijos",
       "jesus-cabello-rodriguez"
     ]
   },
@@ -218,7 +221,7 @@
       "secondary_email": true,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "homeowner_sms",
+      "next_channel": "co_owner_email",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=genoveva-mandujano-de-martinez#find-your-name"
     },
     {
@@ -227,7 +230,7 @@
       "co_owners": [],
       "city": "Dallas",
       "county": "Dallas",
-      "status": "NOT_REACHED",
+      "status": "CONTACTED",
       "direct_email": true,
       "secondary_named": false,
       "secondary_email": false,
@@ -358,12 +361,12 @@
       "city": "Garland",
       "county": "Dallas",
       "status": "CONTACTED",
-      "direct_email": false,
+      "direct_email": true,
       "secondary_named": true,
-      "secondary_email": true,
+      "secondary_email": false,
       "social_profile": false,
-      "needs_mail": true,
-      "next_channel": "homeowner_sms",
+      "needs_mail": false,
+      "next_channel": "homeowner_email",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=cristian-abel-hernandez#find-your-name"
     },
     {
@@ -422,12 +425,12 @@
       "city": "Dallas",
       "county": "Dallas",
       "status": "CONTACTED",
-      "direct_email": true,
+      "direct_email": false,
       "secondary_named": true,
       "secondary_email": false,
       "social_profile": false,
-      "needs_mail": false,
-      "next_channel": "homeowner_email",
+      "needs_mail": true,
+      "next_channel": "co_owner_sms",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=elen-jakeline-murcia-valle#find-your-name"
     },
     {
@@ -439,12 +442,12 @@
       "city": "Lancaster",
       "county": "Dallas",
       "status": "CONTACTED",
-      "direct_email": true,
+      "direct_email": false,
       "secondary_named": true,
       "secondary_email": true,
       "social_profile": false,
-      "needs_mail": false,
-      "next_channel": "homeowner_email",
+      "needs_mail": true,
+      "next_channel": "co_owner_email",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=feliciano-juarez-diaz#find-your-name"
     },
     {
@@ -520,12 +523,12 @@
       "city": "Mesquite",
       "county": "Dallas",
       "status": "CONTACTED",
-      "direct_email": true,
+      "direct_email": false,
       "secondary_named": true,
-      "secondary_email": false,
+      "secondary_email": true,
       "social_profile": false,
-      "needs_mail": false,
-      "next_channel": "homeowner_email",
+      "needs_mail": true,
+      "next_channel": "co_owner_email",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=jorge-olvera-nunez#find-your-name"
     },
     {
@@ -537,12 +540,12 @@
       "city": "Balch Springs",
       "county": "Dallas",
       "status": "CONTACTED",
-      "direct_email": true,
+      "direct_email": false,
       "secondary_named": true,
-      "secondary_email": false,
+      "secondary_email": true,
       "social_profile": false,
-      "needs_mail": false,
-      "next_channel": "homeowner_email",
+      "needs_mail": true,
+      "next_channel": "co_owner_email",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=sergio-alvarez-torrijos#find-your-name"
     },
     {
@@ -591,7 +594,7 @@
       "secondary_email": false,
       "social_profile": false,
       "needs_mail": true,
-      "next_channel": "homeowner_sms",
+      "next_channel": "physical_mail",
       "folder": "https://askgenieai.github.io/facts-matter/carolcorp/?h=jesus-cabello-rodriguez#find-your-name"
     },
     {
