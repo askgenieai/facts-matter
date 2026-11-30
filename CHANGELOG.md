@@ -26,7 +26,7 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 - Namecheap order **220900524** (transaction 268019664), Nov 29 2026 08:12 PM. Domain Registration factsmatterproject.org 1 year $8.48 + ICANN $0.20 + Free Domain Privacy $0. **Charged $8.68** on PayPal Debit Mastercard last4 5660. Account **factsmatterbn**. Free privacy ON. PremiumDNS OFF. No hosting.
 - Colony spend logged via `budget.authorize` category `domain_registration`. Lifetime **$63.54 / $100**, remaining **$36.46**.
 - Namecheap BasicDNS: apex A ×4 `185.199.108.153` / `109.153` / `110.153` / `111.153`; `www` CNAME `askgenieai.github.io`. Parking URL-redirect and parkingpage CNAME removed.
-- GitHub Pages custom domain `factsmatterproject.org`. Repo `CNAME` file. `https_enforced` stays off until Let's Encrypt exists. github.io still redirects here once DNS is public.
+- GitHub Pages custom domain `factsmatterproject.org`. Repo `CNAME` file. Let's Encrypt approved for apex + www (expires 2027-02-27). `https_enforced` **true**. Live HTTPS 200 with canonical `https://factsmatterproject.org/`. github.io redirects here.
 - Canonical and outreach templates now `https://factsmatterproject.org/` (SMS copy uses factsmatterproject.org). Donate / FormSubmit / household folder URLs rebuild from `content/site.json`. Big Pickle CORS allows the new origin.
 
 ### Do not

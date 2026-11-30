@@ -2,7 +2,7 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-Live site: https://factsmatterproject.org/ — GitHub Pages custom domain (apex A ×4 + www CNAME). `https://askgenieai.github.io/facts-matter/` still redirects here. HTTPS is off until GitHub issues the cert. `gh` is authenticated as **askgenieai**.  
+Live site: https://factsmatterproject.org/ — GitHub Pages custom domain (apex A ×4 + www CNAME). HTTPS **on** (Let's Encrypt approved, expires 2027-02-27, `https_enforced` true). `www` and `https://askgenieai.github.io/facts-matter/` redirect here. `gh` is authenticated as **askgenieai**.  
 HEAD when last updated: factsmatterproject.org on Pages (this session). Recruiter **ARMED and SENDING**. War Room **ACTIVE**. Visitor ingest **ntfy.sh**. Unique browsers **45**. Unique last hour **4**. Pageviews today **85**. Incoming traffic **off**. ENGAGED **0**. PMG **ONLINE — MONITORING**.  
 Rebuild: `npm run build` for this job (`npm run rebuild` only when indexing files). Do not run `python3 scripts/load-wall.py`. Dump thumbs: `python3 scripts/make-dump-and-walk.py --walk` or `--dump`. Assistant tests: `node scripts/test-assistant.mjs`. Start Big Pickle: `scripts/assistant/start-big-pickle.sh`.
 
