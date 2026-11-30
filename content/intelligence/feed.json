@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T00:43:00Z",
-  "last_scan": "2026-11-30T00:43:00Z",
+  "updated": "2026-11-30T19:43:02Z",
+  "last_scan": "2026-11-30T19:43:02Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -28,7 +28,7 @@
     {
       "id": "7a3f5866e3e9ca71",
       "at": "2026-11-29T22:42:40Z",
-      "title": "[Inventory](https://altosresearch.com/solutions_overview)885,339▼ 9,353 [30-yr Fixed Rate](https://www.housingwire.com/…",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)885,339\u25bc 9,353 [30-yr Fixed Rate](https://www.housingwire.com/\u2026",
       "url": "https://www.housingwire.com/?s=Cenlar",
       "source": "industry press",
       "query": "UWM Cenlar CarolCorp",
@@ -40,7 +40,7 @@
     {
       "id": "ff04795d2ad1f249",
       "at": "2026-11-29T22:42:40Z",
-      "title": "[Inventory](https://altosresearch.com/solutions_overview)885,339▼ 9,353 [30-yr Fixed Rate](https://www.housingwire.com/…",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)885,339\u25bc 9,353 [30-yr Fixed Rate](https://www.housingwire.com/\u2026",
       "url": "https://www.housingwire.com/?s=United+Wholesale+Mortgage",
       "source": "industry press",
       "query": "UWM Cenlar CarolCorp",
@@ -134,7 +134,7 @@
     {
       "id": "be7f368893563f02",
       "at": "2026-11-29T20:46:36Z",
-      "title": "What’s Pennymac’s strategy behind the Cenlar acquisition? - HousingWire",
+      "title": "What\u2019s Pennymac\u2019s strategy behind the Cenlar acquisition? - HousingWire",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11aklDR1ByTUphcGFNNEUtSkJ1U3FMSlpneWtCanJGVml4VWVnUmJhY2tiMUZORVF6UHhZbHo1aUVEU1F0WWdVTXBTcmQ0dGRMNUtxVGI1NnlnbTcxQ2F6OWF1eWd3U0FVTWc?oc=5",
       "source": "Google News",
       "query": "Cenlar",
@@ -145,7 +145,7 @@
     {
       "id": "7890f43ecb63e052",
       "at": "2026-11-29T20:46:36Z",
-      "title": "PennyMac Acquires Cenlar’s Subservicing Business - themortgagepoint.com",
+      "title": "PennyMac Acquires Cenlar\u2019s Subservicing Business - themortgagepoint.com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcW9SRi1CZjFRNDlBMk4tOVdqZlpncFVFdkdMQXNETmxvWmt6YnAzSlZObl9vU0JiT1VVVVdEUENWaFF5SUZSelFyX1g1c1RnaW13RzBsTkJGNlNTS3B5NmdZWmtaZ1pfMEtfQkEzQnpWSHRVRnZ3VEtvamQxd0N0Q2o2R1lGX1dFT0VGbDN5OHJTdw?oc=5",
       "source": "Google News",
       "query": "Cenlar",
@@ -196,7 +196,7 @@
     {
       "id": "pmg-online-20261129021950",
       "at": "2026-11-29T02:19:50Z",
-      "title": "privatemortgagegroup.com — ONLINE — MONITORING — last snapshot Nov 27, next check in 2 hrs",
+      "title": "privatemortgagegroup.com \u2014 ONLINE \u2014 MONITORING \u2014 last snapshot Nov 27, next check in 2 hrs",
       "url": "https://www.privatemortgagegroup.com/",
       "source": "PMG site watch",
       "query": "www.privatemortgagegroup.com",
@@ -218,7 +218,7 @@
     {
       "id": "pmg-compare-20261127-20261129",
       "at": "2026-11-29T02:19:50Z",
-      "title": "Compare vs Nov 27 23:02:30 UTC — no content change. Homepage text, pages, and links match. Cloudflare email hashes rotate.",
+      "title": "Compare vs Nov 27 23:02:30 UTC \u2014 no content change. Homepage text, pages, and links match. Cloudflare email hashes rotate.",
       "url": "https://web.archive.org/web/20261127230230/https://www.privatemortgagegroup.com/",
       "source": "PMG site watch",
       "query": "www.privatemortgagegroup.com",
@@ -229,7 +229,7 @@
     {
       "id": "pmg-apex-tls-infra",
       "at": "2026-11-29T02:19:50Z",
-      "title": "INFRASTRUCTURE — apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
+      "title": "INFRASTRUCTURE \u2014 apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
       "url": "https://www.privatemortgagegroup.com/",
       "source": "PMG site watch",
       "query": "privatemortgagegroup.com",
@@ -240,7 +240,7 @@
     {
       "id": "760358bd6b56b0f7",
       "at": "2026-11-28T20:49:09Z",
-      "title": "INFRASTRUCTURE — apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
+      "title": "INFRASTRUCTURE \u2014 apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
       "url": "https://www.privatemortgagegroup.com/",
       "source": "PMG site watch",
       "query": "privatemortgagegroup.com",
@@ -306,7 +306,7 @@
     {
       "id": "e652ad1ed5850804",
       "at": "2026-11-28T20:47:30Z",
-      "title": "Pennymac’s $740bn Cenlar servicing move aims to keep pace with Rocket and UWM - Mortgage Professional America",
+      "title": "Pennymac\u2019s $740bn Cenlar servicing move aims to keep pace with Rocket and UWM - Mortgage Professional America",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2dLNkR3bDBFVThxajE3LW9vaDE0dlRoLUtSWmNXREtQNVhHTllkWHNsRGs4d1lnTEhWMjI3WmJsSjdjdm1QSVg3OFVPbUdCNUdoTHI4M2p2bV9KQUx1ZFFRS3QwZzdMN3U5eHFGTngtNV9YbmtlWThMTlEzN0NDVnF0bGs3V2dmR3BBRC1jckh5VGZIT2RoYi10ZU9JcDUxbUpWWWFTdHcyVFBmTHloUlVQbmxxLUttVV9obVdKOFN1WGkxSFc4?oc=5",
       "source": "Google News",
       "query": "Cenlar",
@@ -483,7 +483,7 @@
     },
     {
       "id": "e652ad1ed5850804",
-      "title": "Pennymac’s $740bn Cenlar servicing move aims to keep pace with Rocket and UWM - Mortgage Professional America",
+      "title": "Pennymac\u2019s $740bn Cenlar servicing move aims to keep pace with Rocket and UWM - Mortgage Professional America",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2dLNkR3bDBFVThxajE3LW9vaDE0dlRoLUtSWmNXREtQNVhHTllkWHNsRGs4d1lnTEhWMjI3WmJsSjdjdm1QSVg3OFVPbUdCNUdoTHI4M2p2bV9KQUx1ZFFRS3QwZzdMN3U5eHFGTngtNV9YbmtlWThMTlEzN0NDVnF0bGs3V2dmR3BBRC1jckh5VGZIT2RoYi10ZU9JcDUxbUpWWWFTdHcyVFBmTHloUlVQbmxxLUttVV9obVdKOFN1WGkxSFc4?oc=5",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     },
@@ -537,7 +537,7 @@
     },
     {
       "id": "760358bd6b56b0f7",
-      "title": "INFRASTRUCTURE — apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
+      "title": "INFRASTRUCTURE \u2014 apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
       "url": "https://www.privatemortgagegroup.com/",
       "note": "Apex TLS is infrastructure. www is the live site."
     },
@@ -567,13 +567,13 @@
     },
     {
       "id": "7890f43ecb63e052",
-      "title": "PennyMac Acquires Cenlar’s Subservicing Business - themortgagepoint.com",
+      "title": "PennyMac Acquires Cenlar\u2019s Subservicing Business - themortgagepoint.com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcW9SRi1CZjFRNDlBMk4tOVdqZlpncFVFdkdMQXNETmxvWmt6YnAzSlZObl9vU0JiT1VVVVdEUENWaFF5SUZSelFyX1g1c1RnaW13RzBsTkJGNlNTS3B5NmdZWmtaZ1pfMEtfQkEzQnpWSHRVRnZ3VEtvamQxd0N0Q2o2R1lGX1dFT0VGbDN5OHJTdw?oc=5",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     },
     {
       "id": "be7f368893563f02",
-      "title": "What’s Pennymac’s strategy behind the Cenlar acquisition? - HousingWire",
+      "title": "What\u2019s Pennymac\u2019s strategy behind the Cenlar acquisition? - HousingWire",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11aklDR1ByTUphcGFNNEUtSkJ1U3FMSlpneWtCanJGVml4VWVnUmJhY2tiMUZORVF6UHhZbHo1aUVEU1F0WWdVTXBTcmQ0dGRMNUtxVGI1NnlnbTcxQ2F6OWF1eWd3U0FVTWc?oc=5",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     },
@@ -621,13 +621,13 @@
     },
     {
       "id": "ff04795d2ad1f249",
-      "title": "[Inventory](https://altosresearch.com/solutions_overview)885,339▼ 9,353 [30-yr Fixed Rate](https://www.housingwire.com/…",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)885,339\u25bc 9,353 [30-yr Fixed Rate](https://www.housingwire.com/\u2026",
       "url": "https://www.housingwire.com/?s=United+Wholesale+Mortgage",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     },
     {
       "id": "7a3f5866e3e9ca71",
-      "title": "[Inventory](https://altosresearch.com/solutions_overview)885,339▼ 9,353 [30-yr Fixed Rate](https://www.housingwire.com/…",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)885,339\u25bc 9,353 [30-yr Fixed Rate](https://www.housingwire.com/\u2026",
       "url": "https://www.housingwire.com/?s=Cenlar",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     },
@@ -644,9 +644,9 @@
     "www": "https://www.privatemortgagegroup.com/",
     "status": "ONLINE",
     "verb": "MONITORING",
-    "headline": "privatemortgagegroup.com — ONLINE — MONITORING — last snapshot Nov 27, next check in 2 hrs",
+    "headline": "privatemortgagegroup.com \u2014 ONLINE \u2014 MONITORING \u2014 last snapshot Nov 27, next check in 2 hrs",
     "last_snapshot": "20261129021950",
-    "last_snapshot_label": "Nov 28 20:19 CST (Wayback 20261129021950) — 7 hours after package delivery",
+    "last_snapshot_label": "Nov 28 20:19 CST (Wayback 20261129021950) \u2014 7 hours after package delivery",
     "last_snapshot_url": "https://web.archive.org/web/20261129021950/https://www.privatemortgagegroup.com/",
     "baseline_snapshot": "20261127230230",
     "baseline_label": "Nov 27 23:02:30 UTC",
