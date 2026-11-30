@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:27:05Z",
+  "updated": "2026-11-30T07:56:58Z",
   "hunter": {
     "last_scan": "2026-11-30T03:15:39Z",
     "scans_logged": 10,
@@ -479,9 +479,9 @@
   },
   "traffic": {
     "incoming": false,
-    "last_check": "2026-11-30T07:26:58Z",
+    "last_check": "2026-11-30T07:56:50Z",
     "unique_visitors": 150,
-    "unique_last_hour": 4,
+    "unique_last_hour": 0,
     "live": 0,
     "today_pageviews": 179
   },
