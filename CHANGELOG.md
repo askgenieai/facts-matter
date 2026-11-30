@@ -20,6 +20,20 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 3:52 PM CST — CarolCorp Shasteen CC blast SENT
+
+### Carol Ussery / Nick Zuetel / Amy Sayre / SN Servicing / Michael Shasteen
+- One Twilio Email from `evidence@factsmatterproject.org` with 11 packed inboxes in **To** so they see each other's names. Twilio Email **rejected** `cc` and `replyTo` (HTTP 400). Body names all five people.
+- **11/11 DELIVERED** at 2026-11-30T21:52:22Z (3:52 PM CST), operation `comms_operation_01m8q73nzzfnda3tzbtvev5amk`: Carol directory gmail, Carol@ / Admin@ / Processing@ / Preapproval@ PrivateMortgageGroup.com, amy@augustrei.com, BorrowerServices@ / LenderServices@ AugustREI.com, customserv@snsc.com, dpollio@snsc.com, Michael.Shasteen@supremelending.com (packed closing-disclosure inbox).
+- **13/13 Quo SMS accepted** to packed published numbers (Carol directory + PMG office + PMG line, August REI main + toll-free, seven SN Contact.aspx numbers, Shasteen exhibit last4 8488). Landline/800 carrier delivery unknown.
+- Entity email running total **59 accepted / 56 DELIVERED / 3 UNDELIVERED** (OCC PublicAffairs3, OCC CongressionalLiaison, lk@lk-law.com). Household 296 still gated. Amy Rockwall home not used. Skip-traced personal emails not put on Pages.
+- Spend: $0.13 SMS. Remaining **$35.48** of $100.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Fake SENT/ENGAGED. Invent personal emails. Resend the 12:30 five as a duplicate of this wave. Put skip-traced personal emails or Amy's Rockwall home on Pages.
+
+---
+
 ## Session: 2026-11-30 — tonight-watch ticker restore
 
 - INCOMING TRAFFIC uses unique_last_hour (or 1-hour unique_visitors delta) > 10. Pageviews-last-hour no longer flips the flag. Latest sample unique_last_hour **4**, incoming **off**.

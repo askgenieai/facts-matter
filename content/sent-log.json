@@ -1,7 +1,7 @@
 {
   "kicker": "SENT LOG",
   "lede": "Packed deliveries. The public-records file is already in these inboxes.",
-  "note": "Times are America/Chicago. Only DELIVERED rows. CarolCorp Monday people packed 12:30 PM. Official-site homeowner follow-up packed 12:37 PM (31 households). OCC media and Congressional Affairs bounced. lk@lk-law.com bounced. FBI Dallas is portal-only. DFPI consumer-complaint portal was not filed. Household email stays pending.",
+  "note": "Times are America/Chicago. Only DELIVERED rows. CarolCorp Monday people packed 12:30 PM. Shasteen-inclusive CC wave packed 3:52 PM. Official-site homeowner follow-up packed 12:37 PM (31 households). OCC media and Congressional Affairs bounced. lk@lk-law.com bounced. FBI Dallas is portal-only. DFPI consumer-complaint portal was not filed. Household email stays pending.",
   "sent": [
     {
       "id": "txag-day1",
@@ -176,6 +176,18 @@
       "at": "2026-11-30T18:43:44Z",
       "when": "Nov 30, 12:43 PM",
       "text": "Evidence-update follow-up texts delivered to 31 of 35 identified households"
+    },
+    {
+      "id": "carolcorp-shastain",
+      "at": "2026-11-30T21:52:22Z",
+      "when": "Nov 30, 3:52 PM",
+      "text": "Notice delivered to Carol Ussery, Nick Zuetel, Amy Sayre, SN Servicing, and Michael Shasteen"
+    },
+    {
+      "id": "carolcorp-shastain-sms",
+      "at": "2026-11-30T21:52:14Z",
+      "when": "Nov 30, 3:52 PM",
+      "text": "Public-records texts delivered to Carol Ussery, August REI, SN Servicing, and Michael Shasteen published numbers"
     }
   ],
   "upcoming": [
