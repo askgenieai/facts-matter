@@ -63,6 +63,12 @@ try {
 } catch {
   carolcorpPressure = {};
 }
+let carolcorpFilings = { filings: [] };
+try {
+  carolcorpFilings = readJson("content/carolcorp-agency-filings.json");
+} catch {
+  carolcorpFilings = { filings: [] };
+}
 let homeownerList = { people: [] };
 try {
   homeownerList = readJson("content/homeowners.json");
@@ -1098,6 +1104,48 @@ function writePressureData() {
   fs.writeFileSync(path.join(dir, "carolcorp-pressure.json"), JSON.stringify(sanitizePublicValue(spec)));
 }
 
+function writeAgencyFilingsData() {
+  const spec = JSON.parse(JSON.stringify(carolcorpFilings || { filings: [] }));
+  const dir = path.join(ROOT, "data");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "carolcorp-agency-filings.json"), JSON.stringify(sanitizePublicValue(spec)));
+}
+
+function agencyFilingsHtml(root) {
+  const spec = carolcorpFilings || {};
+  const filings = spec.filings || [];
+  if (!filings.length) return "";
+  const items = filings
+    .map((row) => {
+      const href = publicFileHref(root, row.href || "");
+      const thumb = publicFileHref(root, row.thumb || "");
+      const kind = viewerKind(href);
+      const viewer = kind ? ` data-viewer="${kind}"` : "";
+      const shot = thumb
+        ? `<a class="fm-filings-shot" href="${esc(href)}"${viewer}><img src="${esc(thumb)}" alt="${esc(row.agency || "Agency filing")}" width="640" height="800" loading="lazy"></a>`
+        : "";
+      return `<li>
+        ${shot}
+        <div class="fm-filings-body">
+          <p class="fm-filings-agency">${esc(row.agency || "")}</p>
+          <p class="fm-filings-meta"><time datetime="${esc(row.at || "")}">${esc(row.when || "")}</time> · ${esc(row.type || "")}</p>
+          <p class="fm-filings-id">${esc(row.confirmation || "")}</p>
+        </div>
+        <span class="fm-filings-status" data-status="${esc(row.status || "FILED")}">${esc(row.status || "FILED")}</span>
+        ${killOpenButton(root, row.href || "")}
+      </li>`;
+    })
+    .join("");
+  return `<section class="fm-filings" id="agency-filings">
+    <div class="fm-filings-inner">
+      <p class="fm-filings-kicker">${esc(spec.kicker || "AGENCY FILINGS")}</p>
+      <h2>${esc(spec.heading || "Every complaint is real and filed.")}</h2>
+      ${spec.lede ? `<p class="fm-filings-lede">${esc(spec.lede)}</p>` : ""}
+      <ol class="fm-filings-list">${items}</ol>
+    </div>
+  </section>`;
+}
+
 function sentLogHtml() {
   const sent = sentLog.sent || [];
   const upcoming = sentLog.upcoming || [];
@@ -1793,8 +1841,8 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <meta name="description" content="${esc(description || site.description)}">
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
-  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261201a">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261201a">
+  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261201b">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261201b">
   ${extraHead || ""}
 </head>
 <body>
@@ -4490,13 +4538,14 @@ add(
   "carolcorp",
   [{ label: "CarolCorp / Carol Ussery" }],
   `${pressureBannerHtml()}
+  ${agencyFilingsHtml("../")}
   ${scrapeFeedHtml("carolcorp")}
   ${targetIdentityHtml("carolcorp", "The recorded paper is on this page. Carol L. Ussery signs both sides. Open any document.")}
   ${killShotsHtml("carolcorp", "../")}
   <div class="fm-target-tabs fm-target-stack">
     <div class="fm-tab-panel is-evidence" id="panel-evidence">
       ${proofHtml("../")}
-      <p class="section-jump"><a href="#proof">The documents</a> · <a href="#evidence-wall">99 court exhibits</a> · <a href="#find-your-name">Find your property</a> · <a href="#what-you-can-do">What you can do</a> · ${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="../entities/">Who's involved</a> · <a href="scheme/">Enterprise map</a> · <a href="#fight-back">How to fight back</a> · <a href="#watch">We're watching</a></p>
+      <p class="section-jump"><a href="#agency-filings">Agency filings</a> · <a href="#proof">The documents</a> · <a href="#evidence-wall">99 court exhibits</a> · <a href="#find-your-name">Find your property</a> · <a href="#what-you-can-do">What you can do</a> · ${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="../entities/">Who's involved</a> · <a href="scheme/">Enterprise map</a> · <a href="#fight-back">How to fight back</a> · <a href="#watch">We're watching</a></p>
       <section id="evidence-wall">
         <h2 class="wall-heading">Evidence wall</h2>
         <p class="lede-inline">99 court exhibits first. Then the self-deals, the county index, and every other shelf. Open a file to read it on this page.</p>
@@ -5551,6 +5600,7 @@ writeSurvivalData();
 writeIncentiveData();
 writeHeadlinesData();
 writePressureData();
+writeAgencyFilingsData();
 writeHomeChainsData();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");

@@ -20,6 +20,24 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-01 5:25 PM CST — CarolCorp AGENCY FILINGS receipts on /carolcorp/
+
+### Public receipts
+- New section **AGENCY FILINGS** on `/carolcorp/` (`#agency-filings`), directly under REGULATORY PRESSURE.
+- Each card: agency, date, complaint type, confirmation number, thumbnail, OPEN to the actual confirmation PDF.
+- Files in `files/carolcorp/agency-filings/`:
+  - Collin DA intake email **DELIVERED** receipt + referral body
+  - FBI IC3 confirmation `7a237ffd1f3349bfbfbe63af81e1798b` (sliced screenshot)
+  - SEC TCR confirmation `17961-656-174-036` (agency export)
+  - USAO NDTX filled walk-in form
+  - Texas SML File **270385 CLOSED** letter (personal `Brad@salisroofing.com` line redacted)
+- Did not resubmit IC3/TCR. Did not resend email. Cache `command.css` `20261201b`. Overlay sms_sent **577**.
+
+### Do not
+- Put the SEC confirmation token on Pages. Publish `sec-confirmation.html`. Mix UWM evidence. Resubmit the packed IC3 or TCR IDs. Run `load-wall.py`. Commit `mirrors.yml`. Live-blast 296.
+
+---
+
 ## Session: 2026-12-01 5:00 PM CST — CarolCorp agency criminal referrals
 
 ### GO

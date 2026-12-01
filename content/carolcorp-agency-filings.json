@@ -1,0 +1,63 @@
+{
+  "kicker": "AGENCY FILINGS",
+  "heading": "Every complaint is real and filed.",
+  "lede": "Open the confirmation. These are the receipts from the agencies. CarolCorp only.",
+  "packed_at": "2026-12-01T23:20:00Z",
+  "filings": [
+    {
+      "id": "collin-da",
+      "agency": "Collin County District Attorney Greg Willis",
+      "when": "Dec 1, 2026",
+      "at": "2026-12-01T22:19:56Z",
+      "type": "Criminal referral — forgery, wire fraud, unlicensed lending",
+      "confirmation": "Email DELIVERED to intake@co.collin.tx.us",
+      "status": "DELIVERED",
+      "href": "files/carolcorp/agency-filings/04_Collin_DA_Referral_Delivered.pdf",
+      "thumb": "files/carolcorp/agency-filings/04_Collin_DA_Referral_Delivered-thumb.jpg"
+    },
+    {
+      "id": "fbi-ic3",
+      "agency": "FBI — Internet Crime Complaint Center (IC3)",
+      "when": "Dec 1, 2026",
+      "at": "2026-12-01T22:38:20Z",
+      "type": "Mortgage fraud / wire fraud complaint",
+      "confirmation": "7a237ffd1f3349bfbfbe63af81e1798b",
+      "status": "FILED",
+      "href": "files/carolcorp/agency-filings/01_FBI_IC3_Confirmation.pdf",
+      "thumb": "files/carolcorp/agency-filings/01_FBI_IC3_Confirmation-thumb.jpg"
+    },
+    {
+      "id": "sec-tcr",
+      "agency": "SEC Fort Worth — Tip, Complaint, Referral",
+      "when": "Dec 1, 2026",
+      "at": "2026-12-01T22:54:00Z",
+      "type": "Material misstatement — PMG Fund I, LLC",
+      "confirmation": "17961-656-174-036",
+      "status": "FILED",
+      "href": "files/carolcorp/agency-filings/02_SEC_TCR_Confirmation.pdf",
+      "thumb": "files/carolcorp/agency-filings/02_SEC_TCR_Confirmation-thumb.jpg"
+    },
+    {
+      "id": "usao-ndtx",
+      "agency": "U.S. Attorney Northern District of Texas",
+      "when": "Dec 1, 2026",
+      "at": "2026-12-01T22:18:00Z",
+      "type": "Criminal referral + walk-in complaint form",
+      "confirmation": "Walk-in form emailed to USAO NDTX",
+      "status": "DELIVERED",
+      "href": "files/carolcorp/agency-filings/03_USAO_NDTX_WalkIn_Complaint.pdf",
+      "thumb": "files/carolcorp/agency-filings/03_USAO_NDTX_WalkIn_Complaint-thumb.jpg"
+    },
+    {
+      "id": "tx-sml",
+      "agency": "Texas Department of Savings and Mortgage Lending",
+      "when": "Nov 30, 2026 / closed Dec 1",
+      "at": "2026-12-01T01:46:36Z",
+      "type": "Consumer complaint — Carol L. Ussery NMLS 244917",
+      "confirmation": "File 270385 CLOSED",
+      "status": "CLOSED",
+      "href": "files/carolcorp/agency-filings/05_Texas_SML_File_270385_Close_Letter.pdf",
+      "thumb": "files/carolcorp/agency-filings/05_Texas_SML_File_270385_Close_Letter-thumb.jpg"
+    }
+  ]
+}
