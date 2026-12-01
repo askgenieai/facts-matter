@@ -1185,6 +1185,62 @@ function scrapeFeedHtml(id) {
   </section>`;
 }
 
+function receiptsHtml(id, root) {
+  const spec = scrapeFeeds[id] || {};
+  const receipts = spec.receipts || [];
+  if (!receipts.length) return "";
+  const kicker = spec.receipts_kicker || "BMG'S OWN RECEIPTS";
+  const heading = spec.receipts_heading || "We're showing you what BMG filed.";
+  const lede = spec.receipts_lede || "Their own documents first. Then the analysis.";
+  const items = receipts
+    .map((k, i) => {
+      const n = String(i + 1).padStart(2, "0");
+      return `<li class="fm-kills-item">
+        <span class="fm-kills-n">${n}</span>
+        <p class="fm-kills-title">${esc(k.title)}</p>
+        ${killOpenButton(root, k.href)}
+      </li>`;
+    })
+    .join("");
+  return `<section class="fm-kills fm-receipts" id="bmg-receipts">
+    <p class="fm-kills-kicker">${esc(kicker)}</p>
+    <h2>${esc(heading)}</h2>
+    <p class="fm-kills-lede">${esc(lede)}</p>
+    <ol class="fm-kills-list">${items}</ol>
+  </section>`;
+}
+
+function extraFilingsAsItems(filings) {
+  return (filings || []).map((f, i) => {
+    const href = String(f.href || "");
+    const filename = href.split("/").pop() || `more-${i}.pdf`;
+    return {
+      id: `bmg-more-${i}`,
+      label: f.title || filename,
+      filename,
+      href,
+      kind: "pdf"
+    };
+  });
+}
+
+function bmgShelfOrdered(group, extraFilings) {
+  const items = [...(group.items || [])];
+  const leadNames = [
+    "5K_State_Bar_Supplement_8pg.pdf",
+    "5M_SEC_Complaint_13pg.pdf",
+    "Hegar_v_Black_Mann_Graham_03-20-00391-CV_Opinion.pdf",
+    "5L_Public_Record_Sources_3pg.pdf"
+  ];
+  const byName = new Map(items.map((it) => [it.filename, it]));
+  const lead = leadNames.map((n) => byName.get(n)).filter(Boolean);
+  const leadSet = new Set(leadNames);
+  const rest = items.filter((it) => !leadSet.has(it.filename));
+  const seen = new Set(items.map((it) => it.href));
+  const extra = extraFilingsAsItems(extraFilings).filter((it) => it.href && !seen.has(it.href));
+  return { ...group, items: [...lead, ...rest, ...extra] };
+}
+
 function killShotsHtml(id, root) {
   const spec = scrapeFeeds[id] || {};
   const kills = spec.kills || [];
@@ -1216,6 +1272,7 @@ function killShotsHtml(id, root) {
 function targetAssaultHtml(id, root) {
   if (!scrapeFeeds[id]) return "";
   return `${scrapeFeedHtml(id)}
+  ${receiptsHtml(id, root)}
   ${killShotsHtml(id, root)}`;
 }
 
@@ -1736,8 +1793,8 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <meta name="description" content="${esc(description || site.description)}">
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
-  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261130s">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130s">
+  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261201a">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261201a">
   ${extraHead || ""}
 </head>
 <body>
@@ -4715,10 +4772,12 @@ for (const g of uwmWall.groups || []) {
       : shelfName;
   const libraryNote =
     g.id === "bmg"
-      ? "The full 27-file evidence library. Open any file."
+      ? "State Bar complaint, SEC complaint, Hegar, public-record sources, then the rest of the packed library. Open any file."
       : g.id === "cenlar-fsb"
         ? "The packed Cenlar FSB library — OCC orders, court cases, and the victim pattern. Open any file."
         : `${n} file${n === 1 ? "" : "s"}`;
+  const shelfGroup =
+    g.id === "bmg" ? bmgShelfOrdered(g, (scrapeFeeds.bmg || {}).more_filings) : g;
   const shelf = `<div class="wall-bar">
       <form class="wall-search" role="search" onsubmit="return false">
         <input type="search" id="wall-q" placeholder="Filter this shelf" aria-label="Filter this shelf">
@@ -4726,11 +4785,12 @@ for (const g of uwmWall.groups || []) {
     </div>
     <section class="wall-group" data-group="${esc(g.id)}" id="evidence-wall">
       <p class="lede-inline">${esc(libraryNote)}</p>
-      ${uwmShelfBody(g, "../../")}
+      ${uwmShelfBody(shelfGroup, "../../")}
     </section>`;
   const body = introId
     ? `${scrapeFeedHtml(introId)}
     ${targetIdentityHtml(introId, g.lede || "")}
+    ${receiptsHtml(introId, "../../")}
     ${killShotsHtml(introId, "../../")}
     ${targetTabsHtml({
       evidence: `${shelf}

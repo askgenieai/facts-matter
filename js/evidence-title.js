@@ -114,7 +114,7 @@
   addParted("5B Pattern Evidence 105pg", "Pattern of Fraud Across Multiple Families", 2);
   add("5C BMG Section 66pg", "Deeds of Trust Prepared by Black Mann & Graham (66 pages)");
   add("5D Trustees Section 29pg", "BMG Acting as Substitute Trustee (29 pages)");
-  add("5E Corrections Section 19pg", "BMG Correction Instruments — Covering Their Tracks (19 pages)");
+  add("5E Corrections Section 19pg", "Correction Agreements — Covering Their Tracks (19 pages)");
   add("5F Goldome Section 17pg", "Goldome Title — BMG's California Operation (17 pages)");
   add("5G Dual Role 18pg", "BMG Acting as Both Trustee AND Foreclosure Counsel (18 pages)");
   add("5H Three Roles One Fee 6pg", "BMG Holding Three Conflicting Roles — One Fee (6 pages)");
@@ -125,6 +125,7 @@
   add("5M SEC Complaint 13pg", "SEC Complaint — David C. Schneider Securities Fraud");
   add("5N 10018 Church Rd 7pg", "10018 Church Road — Our Case File");
   addParted("5O BMG Master 252pg", "Black Mann & Graham — National Foreclosure Evidence", 4);
+  add("5O BMG Master 252pg Part1", "Black Mann & Graham — National Foreclosure Evidence (Part 1) — 81 pages");
   add("5P Dual Role Root 18pg", "BMG Acting as Both Trustee AND Foreclosure Counsel");
   add("5Q Three Roles Root 6pg", "BMG Holding Three Conflicting Roles in One Transaction");
   add("5R Correction Agreement Root 3pg", "Correction Agreements — Covering Their Tracks");

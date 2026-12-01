@@ -20,6 +20,25 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 10:16 PM CST — BMG door receipts-first
+
+### `/uwm/bmg/` order
+- After LIVE DISPATCH + instrument counter + identity: **BMG'S OWN RECEIPTS** (8 packed files, green OPEN).
+  - National Foreclosure Evidence Parts 1–4 (`5O`; Part 1 is 81 pages)
+  - Correction Agreements — Covering Their Tracks (19 pages) (`5E`)
+  - BMG Acting as Substitute Trustee (`5D`)
+  - Deeds of Trust Prepared by Black Mann & Graham (`5C`)
+  - Deed of Trust Red Flags — Highlighted (`5J`)
+- **KILL SHOTS 01–05** unchanged (dual role, three roles, 2,500+ families, computer-generated pleadings, Hegar).
+- Library: State Bar / SEC / Hegar / public-record sources first, then the rest of the 27-file shelf. Extra packed filings that used to sit in kill shots 16–28 stay on this page at the bottom of the wall (Rosales/Sousa/Mergerson, CFPB CA, national-pattern instruments, seven-felonies checklist).
+- Lede: “We're not telling you what BMG did. We're showing you what BMG filed.”
+- Cache `command.css` / `site.css` `20261201a`. `npm run build` only. Overlay JSON restored. Ticker **577**. Incoming off.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Fake SENT/ENGAGED. Treat Hegar as a foreclosure judgment. Print 2,527 as unique-sale families. Put filled grievances on Pages.
+
+---
+
 ## Session: 2026-11-30 7:46 PM CST — CarolCorp post-escalation (shareholder + SML + pressure banner)
 
 ### Step 1 — shareholder CarolCorp packages SENT

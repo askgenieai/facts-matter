@@ -171,6 +171,43 @@
         "status": "SCANNING"
       }
     ],
+    "receipts_kicker": "BMG'S OWN RECEIPTS",
+    "receipts_heading": "We're showing you what BMG filed.",
+    "receipts_lede": "We're not telling you what BMG did. We're showing you what BMG filed.",
+    "receipts": [
+      {
+        "title": "Black Mann & Graham \u2014 National Foreclosure Evidence (Part 1) \u2014 81 pages",
+        "href": "files/uwm/bmg/5O_BMG_Master_252pg_Part1.pdf"
+      },
+      {
+        "title": "Black Mann & Graham \u2014 National Foreclosure Evidence (Part 2)",
+        "href": "files/uwm/bmg/5O_BMG_Master_252pg_Part2.pdf"
+      },
+      {
+        "title": "Black Mann & Graham \u2014 National Foreclosure Evidence (Part 3)",
+        "href": "files/uwm/bmg/5O_BMG_Master_252pg_Part3.pdf"
+      },
+      {
+        "title": "Black Mann & Graham \u2014 National Foreclosure Evidence (Part 4)",
+        "href": "files/uwm/bmg/5O_BMG_Master_252pg_Part4.pdf"
+      },
+      {
+        "title": "Correction Agreements \u2014 Covering Their Tracks (19 pages)",
+        "href": "files/uwm/bmg/5E_Corrections_Section_19pg.pdf"
+      },
+      {
+        "title": "BMG Acting as Substitute Trustee",
+        "href": "files/uwm/bmg/5D_Trustees_Section_29pg.pdf"
+      },
+      {
+        "title": "Deeds of Trust Prepared by Black Mann & Graham",
+        "href": "files/uwm/bmg/5C_BMG_Section_66pg.pdf"
+      },
+      {
+        "title": "Deed of Trust Red Flags \u2014 Highlighted",
+        "href": "files/uwm/bmg/5J_DOT_Highlights_7pg.pdf"
+      }
+    ],
     "kills_kicker": "Black Mann & Graham \u2014 Kill Shots",
     "kills": [
       {
@@ -192,47 +229,10 @@
       {
         "title": "Hegar v. Black Mann & Graham \u2014 They Already Got Caught",
         "href": "files/uwm/bmg/Hegar_v_Black_Mann_Graham_03-20-00391-CV_Opinion.pdf"
-      },
-      {
-        "title": "Pattern of Fraud Across Multiple Families",
-        "href": "files/uwm/bmg/5B_Pattern_Evidence_105pg_Part1.pdf"
-      },
-      {
-        "title": "Deeds of Trust Prepared by Black Mann & Graham",
-        "href": "files/uwm/bmg/5C_BMG_Section_66pg.pdf"
-      },
-      {
-        "title": "BMG Acting as Substitute Trustee",
-        "href": "files/uwm/bmg/5D_Trustees_Section_29pg.pdf"
-      },
-      {
-        "title": "Correction Instruments \u2014 Covering Their Tracks",
-        "href": "files/uwm/bmg/5E_Corrections_Section_19pg.pdf"
-      },
-      {
-        "title": "Goldome Title \u2014 BMG's California Operation",
-        "href": "files/uwm/bmg/5F_Goldome_Section_17pg.pdf"
-      },
-      {
-        "title": "State Bar Profiles \u2014 Black Mann & Graham Attorneys",
-        "href": "files/uwm/bmg/5K_State_Bar_Supplement_8pg.pdf"
-      },
-      {
-        "title": "SEC Tip \u2014 Schneider Certifications and This Trust",
-        "href": "files/uwm/bmg/5M_SEC_Complaint_13pg.pdf"
-      },
-      {
-        "title": "Black Mann & Graham Named Trustee and Closing Counsel on This Deed",
-        "href": "files/uwm/bmg/5N_10018_Church_Rd_7pg.pdf"
-      },
-      {
-        "title": "Deed of Trust Red Flags \u2014 Highlighted",
-        "href": "files/uwm/bmg/5S_DOT_Highlights_Root_7pg.pdf"
-      },
-      {
-        "title": "Correction Agreements \u2014 Covering Their Tracks",
-        "href": "files/uwm/bmg/5R_Correction_Agreement_Root_3pg.pdf"
-      },
+      }
+    ],
+    "kills_lede": "These five hit first. The library below does not end.",
+    "more_filings": [
       {
         "title": "BMG Foreclosure \u2014 Rosales Family",
         "href": "files/uwm/bmg-foreclosure-pattern/12A_Rosales_201100047210_5pg.pdf"
@@ -285,8 +285,7 @@
         "title": "Seven Felonies at Closing \u2014 BMG Checklist on the Letterhead",
         "href": "files/uwm/title/08_Seven_Closing_Felonies.pdf"
       }
-    ],
-    "kills_lede": "These hit first. The library below does not end."
+    ]
   },
   "carolcorp": {
     "id": "carolcorp",

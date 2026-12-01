@@ -3999,6 +3999,31 @@ a.btn.fm-kills-open:hover {
   color: #fff;
   border-color: #ff5e5e;
 }
+.fm-receipts {
+  margin-top: 0.2rem;
+}
+.fm-receipts .fm-kills-kicker {
+  color: var(--hold);
+}
+.fm-receipts .fm-kills-item {
+  border-color: var(--green);
+  box-shadow: 0 0 16px rgba(124, 255, 154, 0.1);
+}
+.fm-receipts .fm-kills-n {
+  color: var(--hold);
+}
+.fm-receipts .fm-kills-open,
+.fm-receipts a.btn.fm-kills-open {
+  background: var(--green);
+  color: #07090b;
+  border-color: var(--green);
+}
+.fm-receipts .fm-kills-open:hover,
+.fm-receipts a.btn.fm-kills-open:hover {
+  background: #b6ffc4;
+  color: #07090b;
+  border-color: #b6ffc4;
+}
 @media (max-width: 640px) {
   .fm-kills-item {
     grid-template-columns: 2rem 1fr;
