@@ -1,7 +1,7 @@
 {
   "kicker": "SENT LOG",
   "lede": "Packed deliveries. The public-records file is already in these inboxes.",
-  "note": "Times are America/Chicago. Only DELIVERED rows. CarolCorp Monday people packed 12:30 PM. Shasteen-inclusive CC wave packed 3:52 PM. Named-reporter media hunt packed 4:25 PM. Official-site homeowner follow-up packed 12:37 PM (31 households). CarolCorp / SN shareholder packages packed 7:28 PM. Texas SML online complaint received 7:46 PM. OCC media and Congressional Affairs bounced. lk@lk-law.com bounced. FBI Dallas is portal-only. DFPI consumer-complaint portal was not filed. Household email stays pending. HousingWire / NMP / Texas Observer desks stay skipped until a packed named-reporter inbox exists.",
+  "note": "Times are America/Chicago. Only DELIVERED rows. CarolCorp Monday people packed 12:30 PM. Shasteen-inclusive CC wave packed 3:52 PM. Named-reporter media hunt packed 4:25 PM. Official-site homeowner follow-up packed 12:37 PM (31 households). CarolCorp / SN shareholder packages packed 7:28 PM. Texas SML online complaint received 7:46 PM and closed Dec 1 as File 270385. CarolCorp criminal referrals Dec 1: Collin DA intake DELIVERED, SEC dfw DELIVERED, USAO NDTX Media DELIVERED with walk-in form, FBI tips@ UNDELIVERED, FBI IC3 filed, SEC TCR filed. OCC media and Congressional Affairs bounced. lk@lk-law.com bounced. nick@privatemortgagegroup.com bounced. DFPI consumer-complaint portal was not filed. Household email stays pending. HousingWire / NMP / Texas Observer desks stay skipped until a packed named-reporter inbox exists.",
   "sent": [
     {
       "id": "txag-day1",
@@ -254,6 +254,36 @@
       "at": "2026-12-01T01:46:36Z",
       "when": "Nov 30, 7:46 PM",
       "text": "Texas SML online consumer complaint filed against Carol Ussery, NMLS 244917"
+    },
+    {
+      "id": "collin-da-carolcorp",
+      "at": "2026-12-01T22:19:56Z",
+      "when": "Dec 1, 4:20 PM",
+      "text": "CarolCorp criminal referral delivered to Collin County DA Greg Willis at intake@co.collin.tx.us"
+    },
+    {
+      "id": "sec-dfw-carolcorp-referral",
+      "at": "2026-12-01T22:18:00Z",
+      "when": "Dec 1, 4:18 PM",
+      "text": "CarolCorp criminal referral delivered to SEC Fort Worth at dfw@sec.gov"
+    },
+    {
+      "id": "usao-ndtx-carolcorp",
+      "at": "2026-12-01T22:18:00Z",
+      "when": "Dec 1, 4:18 PM",
+      "text": "CarolCorp criminal referral and NDTX walk-in form delivered to USAO Northern District of Texas"
+    },
+    {
+      "id": "fbi-ic3-carolcorp",
+      "at": "2026-12-01T22:38:20Z",
+      "when": "Dec 1, 4:38 PM",
+      "text": "CarolCorp-only FBI IC3 complaint filed, submission 7a237ffd1f3349bfbfbe63af81e1798b"
+    },
+    {
+      "id": "sec-tcr-carolcorp",
+      "at": "2026-12-01T22:54:00Z",
+      "when": "Dec 1, 4:54 PM",
+      "text": "CarolCorp-only SEC TCR filed, submission 17961-656-174-036"
     }
   ],
   "upcoming": [

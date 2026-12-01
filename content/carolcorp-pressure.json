@@ -1,12 +1,12 @@
 {
   "kicker": "REGULATORY PRESSURE",
-  "complaints_filed": 1,
-  "agencies_notified": 11,
+  "complaints_filed": 3,
+  "agencies_notified": 14,
   "notice_line": "CarolCorp notice: NO RESPONSE",
   "notice_status": "NO RESPONSE",
-  "packed_at": "2026-12-01T01:46:36Z",
-  "when": "Nov 30, 7:46 PM",
-  "banner_note": "Texas SML online complaint received Nov 30, 7:46 PM. Packed email notices to 11 agencies. CarolCorp has not answered the public-records notice.",
+  "packed_at": "2026-12-01T22:54:00Z",
+  "when": "Dec 1, 4:54 PM",
+  "banner_note": "Texas SML File 270385 closed Dec 1. Collin County DA, FBI IC3, SEC TCR, and USAO NDTX referred Dec 1. CarolCorp has not answered the public-records notice.",
   "complaint": {
     "id": "tx-sml-online",
     "agency": "Texas Department of Savings and Mortgage Lending",
@@ -14,8 +14,8 @@
     "portal": "https://www.sml.texas.gov/consumers/complaints/form/",
     "when": "Nov 30, 7:46 PM",
     "at": "2026-12-01T01:46:36Z",
-    "confirmation": "Thank you for contacting the Department of Savings and Mortgage Lending. Our staff has received your message and we look forward to responding shortly.",
-    "complaint_number": ""
+    "confirmation": "Texas SML File 270385 closed December 1, 2026. Investigator Fabiola Bernal. Reasonable cause does not exist to conduct an investigation.",
+    "complaint_number": "270385 CLOSED"
   },
   "agencies": [
     "Texas Attorney General",
@@ -28,7 +28,10 @@
     "California DFPI",
     "California Attorney General Housing Strike Force",
     "Texas Department of Savings and Mortgage Lending",
-    "Michigan Attorney General"
+    "Michigan Attorney General",
+    "Collin County District Attorney",
+    "FBI Dallas Field Office",
+    "U.S. Attorney Northern District of Texas"
   ],
-  "disclaimer": "Packed counts. Email tips are agency notifications. One online regulatory complaint is on the record (Texas SML). No Rule 408 settlement demand is on the record. CarolCorp notice: NO RESPONSE."
+  "disclaimer": "Packed counts. Email tips are agency notifications. Online filings on the record: Texas SML File 270385 (closed), FBI IC3, SEC TCR. No Rule 408 settlement demand is on the record. CarolCorp notice: NO RESPONSE."
 }

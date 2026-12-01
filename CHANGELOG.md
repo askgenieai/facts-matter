@@ -20,6 +20,33 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-01 5:00 PM CST — CarolCorp agency criminal referrals
+
+### GO
+- Four-agency CarolCorp-only criminal referral. From `evidence@factsmatterproject.org`. Principals in To (Twilio Email has no CC). No UWM evidence. Packed facts in the body: **CarolCorp, Inc.** (not LLC), last assignee **Family Benefit Life Insurance Company**, payoff **$855,473.09**, wire **$179,556.18**, **35** packed households, Texas SML File **270385 CLOSED**.
+
+### Email (Twilio Email)
+- Wave 1 ~4:18 PM CST: SEC Fort Worth `dfw@sec.gov` **DELIVERED**; USAO NDTX `USATXN.Media@usdoj.gov` **DELIVERED** with filled walk-in form; `tips@fbi.gov` **UNDELIVERED**; `DAInfo@collincountytx.gov` **UNDELIVERED**.
+- Wave 2 ~4:20 PM CST: Collin County DA `intake@co.collin.tx.us` **DELIVERED**.
+- Principal copies each wave: `Carol@PrivateMortgageGroup.com` **DELIVERED**; `Admin@PrivateMortgageGroup.com` **DELIVERED** (packed Nick desk); `amy@augustrei.com` **DELIVERED**; `customserv@snsc.com` **DELIVERED**; `nick@privatemortgagegroup.com` **UNDELIVERED**.
+- Entity email running total **99 accepted / 89 DELIVERED / 10 UNDELIVERED**.
+
+### Portals (required — email is not the FBI/SEC filing path)
+- FBI Mortgage Fraud on tips.fbi.gov redirects to IC3. New CarolCorp-only IC3 **7a237ffd1f3349bfbfbe63af81e1798b** filed 12/1/2026 5:38:20 PM EST. Do not resubmit. Do not treat as an update to UWM IC3 `ac283121c4f9423180848a54e5cc5581`.
+- SEC TCR **17961-656-174-036** (material misstatement; PMG Fund I, LLC; SML close letter attached; whistleblower No; identified Bradley Patrick Sykes). Do not resubmit. Do not treat as a supplement to UWM TCR `17915-172-253-844`. Do not print the confirmation token.
+
+### Operator SMS
+- Confirmation text last4 4272 via Quo **SMS_OK**. Colony remaining **$35.46**. Overlay sms_sent stays **577**.
+
+### Site overlay
+- `/carolcorp/` pressure banner **3** complaints / **14** agencies. SML complaint number **270385 CLOSED**. SENT LOG rows for Collin DA, SEC dfw, USAO NDTX, FBI IC3, SEC TCR.
+- Private packet: `~/WAR_ROOM/FACTS_MATTER_SECURITY/colony/carolcorp-agency-2026-12-01/`. Do not put the SML close letter on GitHub Pages.
+
+### Do not
+- Resubmit IC3 `7a237ffd1f3349bfbfbe63af81e1798b` or SEC TCR `17961-656-174-036`. Mix UWM evidence (four versions of the note, ghost stamps, manufactured default, escrow wash). Run `/tmp/carolcorp_48h_escalation.py`. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Resend nick@ / DAInfo / tips@. Email `TXN.WebMaster@usdoj.gov`. Use Collin sheriff tip411 now that intake@ delivered. Call the packed entity CarolCorp LLC. Print First Berkshire as last assignee. Print payoff $655,473.09. Publish Amy’s Rockwall home. Commit `mirrors.yml`, `.env`, or private household JSON.
+
+---
+
 ## Session: 2026-11-30 10:16 PM CST — BMG door receipts-first
 
 ### `/uwm/bmg/` order
