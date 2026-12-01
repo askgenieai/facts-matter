@@ -3495,6 +3495,68 @@ html.command-center .fm-tab-panel.is-evidence .agency-list li {
 }
 
 /* Live scrape terminal + kill shots on the five target doors */
+.fm-pressure {
+  position: relative;
+  width: 100vw;
+  max-width: 100vw;
+  margin: 0.35rem 0 0.15rem;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  background:
+    radial-gradient(ellipse at top, rgba(90, 0, 0, 0.38), transparent 58%),
+    #090505;
+  border-top: 2px solid #ff4d4d;
+  border-bottom: 2px solid #ff4d4d;
+  box-shadow: inset 0 0 80px rgba(60, 0, 0, 0.45), 0 0 24px rgba(255, 80, 80, 0.16);
+  font-family: var(--mono);
+  color: var(--ink);
+}
+.fm-pressure-kicker {
+  margin: 0 auto;
+  max-width: 1180px;
+  padding: 0.85rem 1.2rem 0.2rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.34em;
+  color: #ff8a8a;
+  text-transform: uppercase;
+}
+.fm-pressure-counts {
+  list-style: none;
+  margin: 0 auto;
+  max-width: 1180px;
+  padding: 0.15rem 1.2rem 0.55rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+.fm-pressure-counts li {
+  margin: 0;
+  padding: 0.55rem 0.65rem;
+  background: rgba(0, 0, 0, 0.42);
+  border: 1px solid #5a1a1a;
+  color: #f3d0d0;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+.fm-pressure-counts li strong {
+  display: block;
+  color: #fff;
+  font-size: 1.35rem;
+  letter-spacing: 0.04em;
+}
+.fm-pressure-note {
+  margin: 0 auto;
+  max-width: 1180px;
+  padding: 0 1.2rem 0.95rem;
+  color: #c9a0a0;
+  font-size: 0.74rem;
+}
+@media (max-width: 720px) {
+  .fm-pressure-counts {
+    grid-template-columns: 1fr;
+  }
+}
+
 .fm-scrape {
   position: relative;
   width: 100vw;

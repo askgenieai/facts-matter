@@ -599,7 +599,8 @@
     {
       "id": "levi-korsinsky",
       "agents": [
-        "uwm"
+        "uwm",
+        "carolcorp"
       ],
       "org": "Levi & Korsinsky LLP",
       "role": "Shareholder litigation contact",
@@ -612,20 +613,22 @@
     {
       "id": "robbins-llp",
       "agents": [
-        "uwm"
+        "uwm",
+        "carolcorp"
       ],
       "org": "Robbins LLP",
       "role": "Shareholder litigation contact",
-      "email": "",
+      "email": "info@robbinsllp.com",
       "jurisdiction": "United States",
       "beat": "securities class action, public-company records",
-      "source_url": "https://www.robbinsllp.com/contact/",
+      "source_url": "https://robbinsllp.com/equinix-inc/",
       "priority": 2
     },
     {
       "id": "kaplan-fox",
       "agents": [
-        "uwm"
+        "uwm",
+        "carolcorp"
       ],
       "org": "Kaplan Fox & Kilsheimer LLP",
       "role": "Shareholder litigation contact",
@@ -638,7 +641,8 @@
     {
       "id": "bleichmar",
       "agents": [
-        "uwm"
+        "uwm",
+        "carolcorp"
       ],
       "org": "Bleichmar Fonti & Auld LLP",
       "role": "Shareholder litigation contact",

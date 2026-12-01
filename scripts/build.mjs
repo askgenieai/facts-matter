@@ -57,6 +57,12 @@ try {
 } catch {
   sentLog = { sent: [], upcoming: [] };
 }
+let carolcorpPressure = {};
+try {
+  carolcorpPressure = readJson("content/carolcorp-pressure.json");
+} catch {
+  carolcorpPressure = {};
+}
 let homeownerList = { people: [] };
 try {
   homeownerList = readJson("content/homeowners.json");
@@ -1066,6 +1072,32 @@ function killOpenButton(root, href) {
   return `<a class="btn fm-kills-open" href="${esc(full)}">OPEN</a>`;
 }
 
+function pressureBannerHtml() {
+  const spec = carolcorpPressure || {};
+  if (spec.complaints_filed == null) return "";
+  const nComplaints = Number(spec.complaints_filed) || 0;
+  const nAgencies = Number(spec.agencies_notified) || 0;
+  const complaintWord = nComplaints === 1 ? "complaint" : "complaints";
+  const status = spec.notice_status || "NO RESPONSE";
+  const noticePrefix = "CarolCorp notice:";
+  return `<section class="fm-pressure" id="pressure" data-pressure="carolcorp">
+    <p class="fm-pressure-kicker">${esc(spec.kicker || "REGULATORY PRESSURE")}</p>
+    <ul class="fm-pressure-counts">
+      <li><strong>${esc(String(nComplaints))}</strong> regulatory ${complaintWord} filed</li>
+      <li><strong>${esc(String(nAgencies))}</strong> agencies notified</li>
+      <li>${esc(noticePrefix)} <strong>${esc(status)}</strong></li>
+    </ul>
+    ${spec.banner_note ? `<p class="fm-pressure-note">${esc(spec.banner_note)}</p>` : ""}
+  </section>`;
+}
+
+function writePressureData() {
+  const spec = JSON.parse(JSON.stringify(carolcorpPressure || {}));
+  const dir = path.join(ROOT, "data");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "carolcorp-pressure.json"), JSON.stringify(sanitizePublicValue(spec)));
+}
+
 function sentLogHtml() {
   const sent = sentLog.sent || [];
   const upcoming = sentLog.upcoming || [];
@@ -1704,8 +1736,8 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <meta name="description" content="${esc(description || site.description)}">
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
-  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261130r">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130r">
+  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261130s">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261130s">
   ${extraHead || ""}
 </head>
 <body>
@@ -1740,7 +1772,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
     navigator.serviceWorker.register("${esc(root)}sw.js").catch(function () {});
   }
   </script>
-  <script src="${esc(root)}js/site.js?v=20261130r"></script>${body.includes("data-headlines") ? `\n  <script src="${esc(root)}js/headlines.js"></script>` : ""}
+  <script src="${esc(root)}js/site.js?v=20261130s"></script>${body.includes("data-headlines") ? `\n  <script src="${esc(root)}js/headlines.js"></script>` : ""}
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js?v=20261130p"></script>
@@ -4400,7 +4432,8 @@ add(
   "CarolCorp / Carol Ussery",
   "carolcorp",
   [{ label: "CarolCorp / Carol Ussery" }],
-  `${scrapeFeedHtml("carolcorp")}
+  `${pressureBannerHtml()}
+  ${scrapeFeedHtml("carolcorp")}
   ${targetIdentityHtml("carolcorp", "The recorded paper is on this page. Carol L. Ussery signs both sides. Open any document.")}
   ${killShotsHtml("carolcorp", "../")}
   <div class="fm-target-tabs fm-target-stack">
@@ -5457,6 +5490,7 @@ writeEscalationData();
 writeSurvivalData();
 writeIncentiveData();
 writeHeadlinesData();
+writePressureData();
 writeHomeChainsData();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");

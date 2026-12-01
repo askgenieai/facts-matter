@@ -1,0 +1,34 @@
+{
+  "kicker": "REGULATORY PRESSURE",
+  "complaints_filed": 1,
+  "agencies_notified": 11,
+  "notice_line": "CarolCorp notice: NO RESPONSE",
+  "notice_status": "NO RESPONSE",
+  "packed_at": "2026-12-01T01:46:36Z",
+  "when": "Nov 30, 7:46 PM",
+  "banner_note": "Texas SML online complaint received Nov 30, 7:46 PM. Packed email notices to 11 agencies. CarolCorp has not answered the public-records notice.",
+  "complaint": {
+    "id": "tx-sml-online",
+    "agency": "Texas Department of Savings and Mortgage Lending",
+    "against": "Carol L. Ussery, NMLS 244917",
+    "portal": "https://www.sml.texas.gov/consumers/complaints/form/",
+    "when": "Nov 30, 7:46 PM",
+    "at": "2026-12-01T01:46:36Z",
+    "confirmation": "Thank you for contacting the Department of Savings and Mortgage Lending. Our staff has received your message and we look forward to responding shortly.",
+    "complaint_number": ""
+  },
+  "agencies": [
+    "Texas Attorney General",
+    "Consumer Financial Protection Bureau",
+    "SEC Enforcement, Fort Worth",
+    "Dallas County District Attorney",
+    "Texas State Bar",
+    "Texas Real Estate Commission",
+    "Ohio Attorney General",
+    "California DFPI",
+    "California Attorney General Housing Strike Force",
+    "Texas Department of Savings and Mortgage Lending",
+    "Michigan Attorney General"
+  ],
+  "disclaimer": "Packed counts. Email tips are agency notifications. One online regulatory complaint is on the record (Texas SML). No Rule 408 settlement demand is on the record. CarolCorp notice: NO RESPONSE."
+}

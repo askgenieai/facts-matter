@@ -20,6 +20,37 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-11-30 7:46 PM CST — CarolCorp post-escalation (shareholder + SML + pressure banner)
+
+### Step 1 — shareholder CarolCorp packages SENT
+- From `evidence@factsmatterproject.org`. Subject: Exposed Mortgage Fraud Ring — CarolCorp / SN Servicing.
+- **4/4 DELIVERED** 7:28–7:29 PM CST (2026-12-01T01:28–01:29Z):
+  - Levi & Korsinsky `Info@ZLK.com` `comms_email_54d63dped7at1bdeww69xr0aad`
+  - Robbins LLP `info@robbinsllp.com` `comms_email_2jkzxfkpcjb01830hvgdnfc7r5` (first packed Robbins inbox)
+  - Kaplan Fox `mail@kaplanfox.com` `comms_email_11yp2jqpd9bywrmbyaz8atnfhc`
+  - Bleichmar Fonti & Auld `inquiries@bfalaw.com` `comms_email_7dp6azq8rnb518dewkabw5e2wv`
+- `lk@lk-law.com` not resent. Household 296 gated. No Rule 408 attachments.
+- Entity email running total **69 accepted / 66 DELIVERED / 3 UNDELIVERED** (OCC PublicAffairs3, OCC CongressionalLiaison, lk@lk-law.com).
+
+### Step 2 — Amy Sayre FIND only
+- Packed business: `amy@augustrei.com` (already DELIVERED 12:30 PM and 3:52 PM), Broadway office, notary ID 128834038.
+- Packed notary mailing is a Rockwall home. **Do not publish on Pages. Do not send to personal without a new GO.**
+- No confirmed personal non-augustrei email. No confirmed LinkedIn URL. Do not mix Amy Diane Sayre of Frisco.
+
+### Step 3 — Texas SML online complaint FILED
+- Official path is https://www.sml.texas.gov/consumers/complaints/form/ (Ninja Form). `mortgage.nationwidelicensingsystem.org` is the NMLS State Resource Center and has no consumer-complaint form.
+- Against Carol L. Ussery, NMLS 244917. Signed Bradley Patrick Sykes. Received **Nov 30, 7:46 PM CST**.
+- Confirmation: “Thank you for contacting the Department of Savings and Mortgage Lending. Our staff has received your message and we look forward to responding shortly.” No complaint number at submit. Do not count the 12:22 AM SML email as this filing.
+
+### Step 4 — CarolCorp pressure banner
+- `/carolcorp/` counter from packed numbers: **1 regulatory complaint filed. 11 agencies notified. CarolCorp notice: NO RESPONSE.**
+- Honest notice line: no Rule 408 settlement demand went. Monday/Shasteen waves were notices. Cache `command.css` `20261130s`.
+
+### Do not
+- Run `python3 scripts/load-wall.py`. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296. Set `FACTS_MATTER_COLONY_EMAIL=1`. Fake SENT/ENGAGED. Invent personal emails. Resend the four shareholder packages. Resubmit the SML form. Publish Amy’s Rockwall home. Print “Settlement demand” unless a Rule 408 demand is on the record. Run `/tmp/carolcorp_48h_escalation.py` without a new GO.
+
+---
+
 ## Session: 2026-11-30 4:25 PM CST — named-reporter media hunt SENT
 
 ### Six personalized pitches, packed published inboxes only
