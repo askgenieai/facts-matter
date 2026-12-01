@@ -69,6 +69,12 @@ try {
 } catch {
   carolcorpFilings = { filings: [] };
 }
+let bmgHunter = { cases: [], scans: [] };
+try {
+  bmgHunter = readJson("content/bmg-plaintiff-hunter.json");
+} catch {
+  bmgHunter = { cases: [], scans: [] };
+}
 let homeownerList = { people: [] };
 try {
   homeownerList = readJson("content/homeowners.json");
@@ -1111,6 +1117,65 @@ function writeAgencyFilingsData() {
   fs.writeFileSync(path.join(dir, "carolcorp-agency-filings.json"), JSON.stringify(sanitizePublicValue(spec)));
 }
 
+function writeBmgHunterData() {
+  const spec = JSON.parse(JSON.stringify(bmgHunter || { cases: [], scans: [] }));
+  const dir = path.join(ROOT, "data");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "bmg-plaintiff-hunter.json"), JSON.stringify(sanitizePublicValue(spec)));
+}
+
+function bmgHunterHtml(root) {
+  const spec = bmgHunter || {};
+  const cases = spec.cases || [];
+  if (!cases.length) return "";
+  const items = cases
+    .map((row) => {
+      const open = row.href ? killOpenButton(root, row.href) : "";
+      return `<li data-case="${esc(row.id || "")}" data-outreach="${esc(row.outreach || "LOCATED")}">
+        <p class="fm-hunter-name">${esc(row.name || "")}</p>
+        <p class="fm-hunter-meta">${esc(row.year || "")} · ${esc(row.court || "")} · ${esc(row.number || "")}</p>
+        <p class="fm-hunter-about">${esc(row.about || "")}</p>
+        <p class="fm-hunter-out">${esc(row.status || "")}</p>
+        <span class="fm-hunter-pill" data-outreach-pill data-status="${esc(row.outreach || "LOCATED")}">${esc(row.outreach || "LOCATED")}</span>
+        ${open}
+      </li>`;
+    })
+    .join("");
+  const queue = (spec.queue || [])
+    .slice(0, 5)
+    .map((q) => `<li>${esc(q)}</li>`)
+    .join("");
+  const payload = JSON.stringify({
+    cases: cases.map((c) => ({
+      id: c.id,
+      scan: c.scan,
+      outreach: c.outreach || "LOCATED"
+    })),
+    scans: spec.scans || [],
+    queue: spec.queue || [],
+    attorneys_contacted: spec.attorneys_contacted || 0
+  }).replace(/</g, "\\u003c");
+  return `<section class="fm-hunter" data-bmg-hunter id="former-plaintiffs" aria-label="Former plaintiffs active search">
+    <div class="fm-hunter-scan" aria-hidden="true"></div>
+    <div class="fm-hunter-inner">
+      <p class="fm-hunter-kicker"><span class="fm-hunter-dot" aria-hidden="true"></span>${esc(spec.kicker || "FORMER PLAINTIFFS — ACTIVE SEARCH")} · <span data-hunter-clock>00:00:00</span></p>
+      <h2>${esc(spec.heading || "Former plaintiffs — active search")}</h2>
+      ${spec.lede ? `<p class="fm-hunter-lede">${esc(spec.lede)}</p>` : ""}
+      <div class="fm-hunter-counts">
+        <div>CASES FOUND:<strong data-hunter-found>0</strong></div>
+        <div>ATTORNEYS CONTACTED:<strong data-hunter-attorneys>0</strong></div>
+      </div>
+      <p class="fm-hunter-status">SCANNING <span data-hunter-source>PACER</span>...</p>
+      <ol class="fm-hunter-cases">${items}</ol>
+      <div class="fm-hunter-queue">
+        <p class="fm-hunter-queue-kicker">NEXT UP</p>
+        <ol data-hunter-queue>${queue}</ol>
+      </div>
+      <script type="application/json" data-hunter-json>${payload}</script>
+    </div>
+  </section>`;
+}
+
 function agencyFilingsHtml(root) {
   const spec = carolcorpFilings || {};
   const filings = spec.filings || [];
@@ -1842,7 +1907,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
   <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261201b">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261201b">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261201c">
   ${extraHead || ""}
 </head>
 <body>
@@ -1881,7 +1946,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js?v=20261130p"></script>
-  <script src="${esc(root)}js/assistant.js?v=20261130p"></script>${body.includes("data-evidence-carousel") ? `\n  <script src="${esc(root)}js/evidence-carousel.js?v=20261130j"></script>` : ""}${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261130n"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js?v=20261130o"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js?v=20261130n"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js?v=20261130n"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant.js?v=20261130p"></script>${body.includes("data-evidence-carousel") ? `\n  <script src="${esc(root)}js/evidence-carousel.js?v=20261130j"></script>` : ""}${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261130e"></script>\n  <script src="${esc(root)}js/dump.js?v=20261130e"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261130n"></script>` : ""}${body.includes("data-bmg-hunter") ? `\n  <script src="${esc(root)}js/bmg-hunter.js?v=20261201c"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js?v=20261130o"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js?v=20261130n"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js?v=20261130n"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -4838,6 +4903,7 @@ for (const g of uwmWall.groups || []) {
     </section>`;
   const body = introId
     ? `${scrapeFeedHtml(introId)}
+    ${introId === "bmg" ? bmgHunterHtml("../../") : ""}
     ${targetIdentityHtml(introId, g.lede || "")}
     ${receiptsHtml(introId, "../../")}
     ${killShotsHtml(introId, "../../")}
@@ -5393,6 +5459,22 @@ for (const [slug, title, to] of redirects) {
   );
 }
 
+pages.push({
+  file: "bmg/index.html",
+  html: layout({
+    root: "../",
+    title: "Black Mann & Graham",
+    description: "Public-record cases naming Black Mann & Graham LLP. Former plaintiffs — active search.",
+    current: "bmg",
+    extraHead: `<script>location.replace("../uwm/bmg/#former-plaintiffs");</script>
+  <noscript><meta http-equiv="refresh" content="0;url=../uwm/bmg/#former-plaintiffs"></noscript>
+  <link rel="canonical" href="${esc(site.canonical)}uwm/bmg/">`,
+    crumb: crumb("../", [{ href: "uwm/bmg/", label: "Black Mann & Graham" }]),
+    body: `${pageHeader("Black Mann & Graham", "Former plaintiffs — active search", "The live BMG door is /uwm/bmg/.")}
+      <p><a class="btn" href="../uwm/bmg/#former-plaintiffs">Open the BMG door</a></p>`
+  })
+});
+
 const searchIndex = [];
 function pushIdx(title, href, blurb, extra) {
   const t = publicLabel(title);
@@ -5601,6 +5683,7 @@ writeIncentiveData();
 writeHeadlinesData();
 writePressureData();
 writeAgencyFilingsData();
+writeBmgHunterData();
 writeHomeChainsData();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");

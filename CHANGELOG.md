@@ -20,6 +20,36 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-01 evening — BMG former-plaintiff hunter + live panel
+
+### Hunt (packed only)
+- Hegar v. Black, Mann, & Graham, L.L.P., 03-20-00391-CV / D-1-GN-19-001725 (Travis 261st / Tex. App.—Austin Feb. 25, 2022). Sales-tax take-nothing on appeal. Not a foreclosure judgment.
+- Johnson v. Lakeview Loan Servicing, LLC et al., S.D. Tex. 4:26-cv-03289, filed Apr 23, 2026. BMG and Calvin C. Mann, Jr. named defendants. Open. Plaintiff counsel not packed (pro se).
+- Dallas DC-26-22025 — BMG named defendant. Open. Operator docket.
+- NDTX 3:26-cv-03913-S — BMG named defendant on the federal complaint. Open. Operator docket.
+- CFPB complaint 6331248 against BLACK MANN & GRAHAM LLP (Mortgage / closing on a VA mortgage / Texas). Closed with explanation. Consumer name redacted. Only CFPB company-name hit.
+
+### Not packed as BMG-as-defendant lawsuits
+- Rosales / Sousa / Mergerson = foreclosure recordings.
+- Barrett Daffin / In re Allen $75k is not BMG.
+- Goldome, Inc. is not Goldome Documents, Inc.
+- Jones 4:15-cv-00756 (BMG as counsel, later dropped). Zitoun (BMG not a defendant). Sprout (BMG as creditor). Anderson Kingsville DOT (borrower, not a plaintiff).
+- Texas State Bar: no public discipline packed. Avvo / Lawyers.com: no client reviews packed.
+
+### Panel
+- **FORMER PLAINTIFFS — ACTIVE SEARCH** on `/uwm/bmg/` (`#former-plaintiffs`), after LIVE DISPATCH. `/bmg/` redirects there.
+- CASES FOUND ticks 0 → packed hits. ATTORNEYS CONTACTED stays **0**. Outreach pills stay **LOCATED**. SCANNING [source]... Next-up queue is the next five indexes.
+- Public panel: case name, year, court, outcome. No phones, emails, or home addresses. Johnson street is not on the page. Operator homeowner name is not on the page.
+
+### Outreach
+- Recruiter ARMED. Zero packed former-plaintiff or plaintiff-attorney inboxes. Did not invent emails. Did not send. Did not email hello@bmandg.com, Thompson Coe, or BMG defense counsel as “former plaintiff attorneys.” Did not mix CarolCorp or UWM evidence. Did not set `FACTS_MATTER_COLONY_EMAIL=1`. Did not live-blast 296.
+- Cache `command.css` `20261201c`. Overlay sms_sent **577**.
+
+### Do not
+- Fake SENT/DELIVERED. Treat Hegar as a foreclosure win. Print 2,527 as unique-sale families. Dump 35 CarolCorp households onto this door. Put skip-traced contact on Pages.
+
+---
+
 ## Session: 2026-12-01 5:25 PM CST — CarolCorp AGENCY FILINGS receipts on /carolcorp/
 
 ### Public receipts
