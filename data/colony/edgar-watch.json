@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-02T02:04:20Z",
-  "checks": 2,
-  "new": 22,
+  "updated": "2026-12-02T23:26:48Z",
+  "checks": 3,
+  "new": 34,
   "filings": [
     {
       "id": "48cf0f64865a9877",
@@ -112,6 +112,114 @@
       "description": "",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001974172",
       "kind": "filing"
+    },
+    {
+      "id": "130c3e7b9e6f0318",
+      "name": "Sequoia Mortgage Trust 2013-7 (CIK 0001576709)",
+      "form": "10-K",
+      "query": "\"United Wholesale Mortgage\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "e6289777425f6945",
+      "name": "Sequoia Mortgage Trust 2013-2 (CIK 0001564968)",
+      "form": "10-K",
+      "query": "\"United Wholesale Mortgage\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "0bc211f44d341bbb",
+      "name": "Sequoia Mortgage Trust 2013-8 (CIK 0001577310)",
+      "form": "10-K",
+      "query": "\"United Wholesale Mortgage\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "49bd99002c3fadef",
+      "name": "Sequoia Mortgage Trust 2013-3 (CIK 0001567958)",
+      "form": "10-K",
+      "query": "\"United Wholesale Mortgage\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "e5e33298b8b0efdc",
+      "name": "Sequoia Mortgage Trust 2012-6 (CIK 0001561167)",
+      "form": "10-K",
+      "query": "\"United Wholesale Mortgage\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "160dd2c39d6a666a",
+      "name": "Sequoia Mortgage Trust 2013-6 (CIK 0001574593)",
+      "form": "10-K",
+      "query": "\"United Wholesale Mortgage\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "d1e9a18c65454258",
+      "name": "Sequoia Mortgage Trust 2013-6 (CIK 0001574593)",
+      "form": "10-K",
+      "query": "\"United Shore Financial Services\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "5240b8c075bdcb26",
+      "name": "Sequoia Mortgage Trust 2013-2 (CIK 0001564968)",
+      "form": "10-K",
+      "query": "\"United Shore Financial Services\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "b1dabf9cd3578e51",
+      "name": "Sequoia Mortgage Trust 2013-8 (CIK 0001577310)",
+      "form": "10-K",
+      "query": "\"United Shore Financial Services\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "9074148300e30aec",
+      "name": "Sequoia Mortgage Trust 2013-3 (CIK 0001567958)",
+      "form": "10-K",
+      "query": "\"United Shore Financial Services\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "c959fd6b24a75d98",
+      "name": "Sequoia Mortgage Trust 2012-6 (CIK 0001561167)",
+      "form": "10-K",
+      "query": "\"United Shore Financial Services\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "8fcbafa53575a6e4",
+      "name": "Sequoia Mortgage Trust 2013-4 (CIK 0001570440)",
+      "form": "10-K",
+      "query": "\"United Shore Financial Services\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
     }
   ],
   "events": [
@@ -124,6 +232,12 @@
     {
       "at": "2026-12-02T02:04:20Z",
       "new": 0,
+      "errors": 0,
+      "alerts": 0
+    },
+    {
+      "at": "2026-12-02T23:26:48Z",
+      "new": 12,
       "errors": 0,
       "alerts": 0
     }
