@@ -27,6 +27,7 @@ from crew.bus import (  # noqa: E402
     load_book,
     load_crew_state,
     load_dashboard,
+    operator_alert,
     push_event,
     save_dashboard,
     save_private,
@@ -134,23 +135,7 @@ def courtlistener_docket(query: str) -> dict:
 
 def maybe_alert_operator(text: str) -> str:
     """SMS Brad on scrub only. Recruiter outreach stays held."""
-    if os.environ.get("FACTS_MATTER_CREW_ALERT") == "0":
-        return "suppressed"
-    to_phone = (os.environ.get("FACTS_MATTER_OPERATOR_SMS") or "").strip()
-    if not to_phone:
-        return "no operator number"
-    try:
-        sys.path.insert(0, str(SCRIPTS))
-        import budget
-        import recruit
-
-        gate = budget.authorize("guard", "sms_api_credits", 0.01, "Guard Dog operator alert")
-        if not gate.get("ok"):
-            return f"budget {gate.get('reason')}"
-        recruit.send_sms(to_phone, text[:220])
-        return "sms"
-    except Exception as exc:  # noqa: BLE001
-        return f"sms-fail {type(exc).__name__}"
+    return operator_alert(text, agent="guard", item="Guard Dog operator alert")
 
 
 def run(*, use_llm: bool = True, alert: bool = True, wayback_on_change: bool = True) -> dict:
@@ -250,5 +235,35 @@ def run(*, use_llm: bool = True, alert: bool = True, wayback_on_change: bool = T
         push_event(dash, "hunter", "Guard Dog change — rescan sources", "scan")
         push_event(dash, "analyst", "Guard Dog change — review captures", "scan")
         push_event(dash, "recruiter", "Guard Dog change — outreach still HELD", "hold")
+        try:
+            from crew.stamp import stamp_new
+
+            stamp_new(limit=12)
+        except Exception:  # noqa: BLE001
+            pass
+    extra = {}
+    fast = os.environ.get("FACTS_MATTER_CREW_FAST") == "1"
+    if not fast:
+        try:
+            from crew.clerks import run as clerks_run
+
+            extra["clerks"] = clerks_run(alert=alert, use_llm=False)
+        except Exception as exc:  # noqa: BLE001
+            extra["clerks"] = {"ok": False, "error": type(exc).__name__}
+        try:
+            from crew.edgar import run as edgar_run
+
+            extra["edgar"] = edgar_run(alert=alert, use_llm=False)
+        except Exception as exc:  # noqa: BLE001
+            extra["edgar"] = {"ok": False, "error": type(exc).__name__}
+        if os.environ.get("GITHUB_ACTIONS") != "true":
+            try:
+                from crew.stamp import stamp_new
+
+                extra["stamp"] = stamp_new(limit=8)
+            except Exception as exc:  # noqa: BLE001
+                extra["stamp"] = {"ok": False, "error": type(exc).__name__}
+    dash = load_dashboard()
+    dash["guard"] = {"last_run": iso(), "changes": changes, "alerts": alerts, "pmg": pmg_status}
     save_dashboard(dash)
-    return {"ok": True, "changes": changes, "alerts": alerts, "pmg": pmg_status, "checks": log["checks"]}
+    return {"ok": True, "changes": changes, "alerts": alerts, "pmg": pmg_status, "checks": log["checks"], "extra": extra}

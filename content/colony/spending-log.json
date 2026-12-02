@@ -1,8 +1,8 @@
 {
   "ceiling_usd": 100.0,
   "ask_above_usd": 20,
-  "spent_usd": 64.54,
-  "remaining_usd": 35.46,
+  "spent_usd": 64.6,
+  "remaining_usd": 35.4,
   "currency": "USD",
   "entries": [
     {
@@ -6232,7 +6232,61 @@
       "amount": 0.01,
       "ok": true,
       "reason": "authorized"
+    },
+    {
+      "at": "2026-12-02T01:37:15Z",
+      "service": "sms_api_credits",
+      "agent": "guard",
+      "item": "Crew live operator notice",
+      "amount": 0.01,
+      "ok": true,
+      "reason": "authorized"
+    },
+    {
+      "at": "2026-12-02T01:37:15Z",
+      "service": "sms_api_credits",
+      "agent": "recruiter",
+      "item": "Quo SMS public-records notice",
+      "amount": 0.01,
+      "ok": true,
+      "reason": "authorized"
+    },
+    {
+      "at": "2026-12-02T01:58:29Z",
+      "service": "sms_api_credits",
+      "agent": "guard",
+      "item": "Crew live operator notice",
+      "amount": 0.01,
+      "ok": true,
+      "reason": "authorized"
+    },
+    {
+      "at": "2026-12-02T01:58:29Z",
+      "service": "sms_api_credits",
+      "agent": "recruiter",
+      "item": "Quo SMS public-records notice",
+      "amount": 0.01,
+      "ok": true,
+      "reason": "authorized"
+    },
+    {
+      "at": "2026-12-02T01:58:33Z",
+      "service": "sms_api_credits",
+      "agent": "guard",
+      "item": "Crew live operator notice",
+      "amount": 0.01,
+      "ok": true,
+      "reason": "authorized"
+    },
+    {
+      "at": "2026-12-02T01:58:33Z",
+      "service": "sms_api_credits",
+      "agent": "recruiter",
+      "item": "Quo SMS public-records notice",
+      "amount": 0.01,
+      "ok": true,
+      "reason": "authorized"
     }
   ],
-  "updated": "2026-12-01T22:54:52Z"
+  "updated": "2026-12-02T01:58:33Z"
 }

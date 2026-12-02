@@ -1,0 +1,233 @@
+{
+  "updated": "2026-12-02T01:50:53Z",
+  "checks": 1,
+  "new": 22,
+  "filings": [
+    {
+      "id": "48cf0f64865a9877",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "4",
+      "accession": "0002032458-26-000032",
+      "filed": "2026-11-23",
+      "description": "FORM 4",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing"
+    },
+    {
+      "id": "e760e9cde6bfb922",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "4",
+      "accession": "0002012135-26-000027",
+      "filed": "2026-11-18",
+      "description": "FORM 4",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing"
+    },
+    {
+      "id": "5fcf610265e04ba3",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "4",
+      "accession": "0002034857-26-000018",
+      "filed": "2026-11-18",
+      "description": "FORM 4",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing"
+    },
+    {
+      "id": "33c1b7712dff89c1",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "4",
+      "accession": "0002012135-26-000025",
+      "filed": "2026-11-17",
+      "description": "FORM 4",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing"
+    },
+    {
+      "id": "0d924665165026da",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "4",
+      "accession": "0002034857-26-000016",
+      "filed": "2026-11-17",
+      "description": "FORM 4",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing"
+    },
+    {
+      "id": "9f949819218c6da7",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "4",
+      "accession": "0001460835-26-000006",
+      "filed": "2026-11-17",
+      "description": "FORM 4",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing"
+    },
+    {
+      "id": "c1d55bb5fd55afc3",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "144",
+      "accession": "0001959173-26-008099",
+      "filed": "2026-11-17",
+      "description": "",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing"
+    },
+    {
+      "id": "0247c7eb4b7fe18d",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "144",
+      "accession": "0001959173-26-008098",
+      "filed": "2026-11-17",
+      "description": "",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing"
+    },
+    {
+      "id": "c328c30ec46a1dbd",
+      "cik": "0001974172",
+      "name": "PMG Fund I, LLC",
+      "form": "D/A",
+      "accession": "0001974172-24-000001",
+      "filed": "2024-04-08",
+      "description": "",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001974172",
+      "kind": "filing"
+    },
+    {
+      "id": "4a96eb0e4e913fc9",
+      "cik": "0001974172",
+      "name": "PMG Fund I, LLC",
+      "form": "D",
+      "accession": "0001974172-23-000001",
+      "filed": "2023-05-08",
+      "description": "",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001974172",
+      "kind": "filing"
+    },
+    {
+      "id": "130c3e7b9e6f0318",
+      "name": "['Sequoia Mortgage Trust 2013-7 (CIK [phone])']",
+      "form": "10-K",
+      "query": "\"United Wholesale Mortgage\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "e6289777425f6945",
+      "name": "['Sequoia Mortgage Trust 2013-2 (CIK [phone])']",
+      "form": "10-K",
+      "query": "\"United Wholesale Mortgage\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "0bc211f44d341bbb",
+      "name": "['Sequoia Mortgage Trust 2013-8 (CIK [phone])']",
+      "form": "10-K",
+      "query": "\"United Wholesale Mortgage\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "49bd99002c3fadef",
+      "name": "['Sequoia Mortgage Trust 2013-3 (CIK [phone])']",
+      "form": "10-K",
+      "query": "\"United Wholesale Mortgage\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "e5e33298b8b0efdc",
+      "name": "['Sequoia Mortgage Trust 2012-6 (CIK [phone])']",
+      "form": "10-K",
+      "query": "\"United Wholesale Mortgage\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "160dd2c39d6a666a",
+      "name": "['Sequoia Mortgage Trust 2013-6 (CIK [phone])']",
+      "form": "10-K",
+      "query": "\"United Wholesale Mortgage\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "d1e9a18c65454258",
+      "name": "['Sequoia Mortgage Trust 2013-6 (CIK [phone])']",
+      "form": "10-K",
+      "query": "\"United Shore Financial Services\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "5240b8c075bdcb26",
+      "name": "['Sequoia Mortgage Trust 2013-2 (CIK [phone])']",
+      "form": "10-K",
+      "query": "\"United Shore Financial Services\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "b1dabf9cd3578e51",
+      "name": "['Sequoia Mortgage Trust 2013-8 (CIK [phone])']",
+      "form": "10-K",
+      "query": "\"United Shore Financial Services\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "9074148300e30aec",
+      "name": "['Sequoia Mortgage Trust 2013-3 (CIK [phone])']",
+      "form": "10-K",
+      "query": "\"United Shore Financial Services\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "c959fd6b24a75d98",
+      "name": "['Sequoia Mortgage Trust 2012-6 (CIK [phone])']",
+      "form": "10-K",
+      "query": "\"United Shore Financial Services\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    },
+    {
+      "id": "8fcbafa53575a6e4",
+      "name": "['Sequoia Mortgage Trust 2013-4 (CIK [phone])']",
+      "form": "10-K",
+      "query": "\"United Shore Financial Services\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
+    }
+  ],
+  "events": [
+    {
+      "at": "2026-12-02T01:50:53Z",
+      "new": 22,
+      "errors": 0,
+      "alerts": 0
+    }
+  ]
+}

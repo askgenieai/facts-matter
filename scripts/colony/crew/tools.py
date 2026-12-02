@@ -77,3 +77,36 @@ class GuardTool(BaseTool):
         from crew.guard import run
 
         return json.dumps(run(use_llm=False, alert=True), indent=2)
+
+
+class StampTool(BaseTool):
+    name: str = "stamp_evidence"
+    description: str = "Stamp packed evidence files. Writes a public sha256 manifest. Proof files stay private."
+    args_schema: Type[BaseModel] = EmptyArgs
+
+    def _run(self) -> str:
+        from crew.stamp import run
+
+        return json.dumps(run(mode="new"), indent=2)
+
+
+class ClerkTool(BaseTool):
+    name: str = "clerk_watch"
+    description: str = "Poll Dallas, Collin, Denton, Tarrant, Rockwall clerk indexes for named entities. SMS Brad on a new instrument number."
+    args_schema: Type[BaseModel] = EmptyArgs
+
+    def _run(self) -> str:
+        from crew.clerks import run
+
+        return json.dumps(run(alert=True), indent=2)
+
+
+class GraphTool(BaseTool):
+    name: str = "entity_graph"
+    description: str = "Rebuild the clickable CarolCorp entity map JSON from packed entities and connections."
+    args_schema: Type[BaseModel] = EmptyArgs
+
+    def _run(self) -> str:
+        from crew.graph import run
+
+        return json.dumps(run(), indent=2)

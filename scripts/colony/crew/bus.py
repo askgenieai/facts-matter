@@ -38,6 +38,10 @@ DASHBOARD_PATH = COLONY / "colony_dashboard.json"
 GUARD_STATE_PATH = COLONY / "guard-state.json"
 GUARD_TARGETS_PATH = COLONY / "guard-targets.json"
 CREW_STATE_PATH = COLONY / "crew-state.json"
+OTS_MANIFEST_PATH = COLONY / "ots-manifest.json"
+CLERK_WATCH_PATH = COLONY / "clerk-watch.json"
+TWEET_QUEUE_PATH = COLONY / "tweet-queue.json"
+EDGAR_WATCH_PATH = COLONY / "edgar-watch.json"
 
 EMAIL_RE = re.compile(r"[A-Z0-9._%+\-]+@[A-Z0-9.\-]+\.[A-Z]{2,}", re.I)
 PHONE_RE = re.compile(r"(?:\+?1[-.\s]?)?(?:\(?\d{3}\)?[-.\s]?)\d{3}[-.\s]?\d{4}")
@@ -131,6 +135,17 @@ def empty_dashboard() -> dict:
         "hunter": {"last_run": "", "new_targets": 0, "sources": {}},
         "analyst": {"last_run": "", "new_defects": 0},
         "guard": {"last_run": "", "changes": 0, "pmg": "ONLINE — MONITORING"},
+        "upgrades": {
+            "stamp": {"status": "OFF"},
+            "clerks": {"status": "OFF"},
+            "tweets": {"status": "HELD"},
+            "graph": {"status": "OFF"},
+            "forensics": {"status": "OFF"},
+            "edgar": {"status": "OFF"},
+            "voice": {"status": "HELD"},
+            "osint": {"status": "PRIVATE"},
+            "briefs": {"status": "OFF"},
+        },
         "events": [],
     }
 
@@ -206,3 +221,25 @@ def save_crew_state(state: dict) -> None:
 
 def gha() -> bool:
     return os.environ.get("GITHUB_ACTIONS") == "true"
+
+
+def operator_alert(text: str, *, agent: str = "guard", item: str = "operator alert") -> str:
+    """SMS Brad. Recruiter outreach stays held. Budget 1 cent."""
+    if os.environ.get("FACTS_MATTER_CREW_ALERT") == "0":
+        return "suppressed"
+    if CREW_SEND_ARMED:
+        return "refusing while crew send is armed"
+    to_phone = (os.environ.get("FACTS_MATTER_OPERATOR_SMS") or "").strip()
+    if not to_phone:
+        return "no operator number"
+    try:
+        import budget
+        import recruit
+
+        gate = budget.authorize(agent, "sms_api_credits", 0.01, item)
+        if not gate.get("ok"):
+            return f"budget {gate.get('reason')}"
+        recruit.send_sms(to_phone, clip(text, 220))
+        return "sms"
+    except Exception as exc:  # noqa: BLE001
+        return f"sms-fail {type(exc).__name__}"

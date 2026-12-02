@@ -1,0 +1,255 @@
+{
+  "updated": "2026-12-02T01:50:37Z",
+  "note": "Colony polls these clerk indexes. Native email-alert signup needs an operator login inside the portal. No clerk account was created.",
+  "counties": [
+    "Dallas",
+    "Collin",
+    "Denton",
+    "Tarrant",
+    "Rockwall"
+  ],
+  "names": [
+    "CarolCorp Inc",
+    "CarolCorp",
+    "Carol L. Ussery",
+    "Private Mortgage Group",
+    "PMG Fund No. 1",
+    "PMG Fund I",
+    "PMG Fund Manager LLC",
+    "Amy Sayre",
+    "John Bristol",
+    "ICM Capital Markets",
+    "Family Benefit Life Insurance Company",
+    "FBLIC",
+    "SN Servicing Corporation"
+  ],
+  "checks": 1,
+  "new": 0,
+  "walled": 20,
+  "instruments": [
+    {
+      "id": "7c63b09baf4d8355",
+      "instrument": "2025-27075",
+      "county": "Denton",
+      "entity": "CarolCorp",
+      "source": "packed",
+      "label": "Denton 2025-27075 \u2014 PMG LLC \u2192 PMG Fund 1"
+    },
+    {
+      "id": "f23458378c1a9ea9",
+      "instrument": "2026-11460",
+      "county": "Denton",
+      "entity": "CarolCorp",
+      "source": "packed",
+      "label": "Denton 2026-11460 \u2014 Ussery Member \u2192 PMG Fund 1"
+    },
+    {
+      "id": "1b38d39e4342fbe1",
+      "instrument": "2026-11461",
+      "county": "Denton",
+      "entity": "CarolCorp",
+      "source": "packed",
+      "label": "Denton 2026-11461 \u2014 Ussery Member \u2192 U.S. Bank Trust NA trustee"
+    },
+    {
+      "id": "1963d6dcc9043211",
+      "instrument": "202500093123",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "source": "packed",
+      "label": "Dallas [phone]23 \u2014 PMG LLC \u2192 PMG Fund 1"
+    },
+    {
+      "id": "7266bfaa354a2058",
+      "instrument": "202500152479",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "source": "packed",
+      "label": "Dallas [phone]79 \u2014 PMG LLC \u2192 Advanta IRA Services"
+    },
+    {
+      "id": "e03ad2496f4abf88",
+      "instrument": "202500227485",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "source": "packed",
+      "label": "Dallas [phone]85 \u2014 PMG LLC \u2192 PMG Fund 1"
+    },
+    {
+      "id": "339e957e4446e877",
+      "instrument": "202500227453",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "source": "packed",
+      "label": "Dallas [phone]53 \u2014 PMG LLC \u2192 First National Bank of America"
+    },
+    {
+      "id": "8e78e35fdee46d18",
+      "instrument": "202400223442",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "source": "packed",
+      "label": "Dallas [phone]42 \u2014 first PMG \u2192 Fund 1 assignment"
+    },
+    {
+      "id": "d73d66ffd6684e92",
+      "instrument": "202500047911",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "source": "packed",
+      "label": "Dallas [phone]11 \u2014 second PMG \u2192 Fund 1 assignment"
+    },
+    {
+      "id": "adbb0266565d7c43",
+      "instrument": "202600106645",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "source": "packed",
+      "label": "Dallas [phone]45 \u2014 cancellation of the first assignment"
+    },
+    {
+      "id": "e89990370a2158bc",
+      "instrument": "202600109521",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "source": "packed",
+      "label": "Dallas [phone]21 \u2014 correction of the first assignment"
+    },
+    {
+      "id": "3b794571d4a4cf3b",
+      "instrument": "202500043336",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "source": "packed",
+      "label": "Dallas [phone]36 \u2014 PMG \u2192 Fund 1 of Faustino\u2019s deed of trust"
+    },
+    {
+      "id": "3562bf440e3d26ff",
+      "instrument": "202600136330",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "source": "packed",
+      "label": "Dallas [phone]30 \u2014 same legal, Carcamo name in the body"
+    },
+    {
+      "id": "16520d01d5f2034f",
+      "instrument": "202100149341",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "source": "files",
+      "label": "Dallas-202100149341-ICM-to-FBLIC-assignment"
+    },
+    {
+      "id": "a0d8fb76a5883ebf",
+      "instrument": "2021-90924",
+      "county": "Denton",
+      "entity": "CarolCorp",
+      "source": "files",
+      "label": "Denton-2021-90924-CarolCorp-to-ICM-assignment"
+    },
+    {
+      "id": "e5609d6a9f6f5b65",
+      "instrument": "202100149340",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "source": "files",
+      "label": "Dallas-202100149340-CarolCorp-to-ICM-assignment"
+    },
+    {
+      "id": "0324ef9846b215aa",
+      "instrument": "2021-90925",
+      "county": "Denton",
+      "entity": "CarolCorp",
+      "source": "files",
+      "label": "Denton-2021-90925-ICM-to-FBLIC-assignment"
+    },
+    {
+      "id": "70bf9ef544883486",
+      "instrument": "202100086404",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "source": "files",
+      "label": "Dallas-202100086404-CarolCorp-to-ICM-assignment"
+    }
+  ],
+  "events": [
+    {
+      "id": "22b5ca114719b489",
+      "at": "2026-12-02T01:50:35Z",
+      "county": "Dallas",
+      "url": "https://dallas.tx.publicsearch.us/",
+      "status": 403,
+      "walled": true,
+      "kind": "baseline",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "91f4d05e10ef7211",
+      "at": "2026-12-02T01:50:35Z",
+      "county": "Collin",
+      "url": "https://collin.tx.publicsearch.us/",
+      "status": 403,
+      "walled": true,
+      "kind": "baseline",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "a64a9e4667973490",
+      "at": "2026-12-02T01:50:36Z",
+      "county": "Denton",
+      "url": "https://denton.tx.publicsearch.us/",
+      "status": 403,
+      "walled": true,
+      "kind": "baseline",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "1dbc91bad0f5f27a",
+      "at": "2026-12-02T01:50:36Z",
+      "county": "Tarrant",
+      "url": "https://tarrant.tx.publicsearch.us/",
+      "status": 403,
+      "walled": true,
+      "kind": "baseline",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "41380324fcbea5b8",
+      "at": "2026-12-02T01:50:37Z",
+      "county": "Rockwall",
+      "url": "https://www.rockwallcountytexas.com/113/Property-Records",
+      "status": 200,
+      "walled": false,
+      "kind": "baseline",
+      "error": ""
+    }
+  ],
+  "hashes": {
+    "Dallas": {
+      "hash": "e5e20977e709725780b26e3c",
+      "status": 403,
+      "at": "2026-12-02T01:50:35Z"
+    },
+    "Collin": {
+      "hash": "e3fe4671bbce2da52389f097",
+      "status": 403,
+      "at": "2026-12-02T01:50:35Z"
+    },
+    "Denton": {
+      "hash": "5c1e405fba939d54e034e972",
+      "status": 403,
+      "at": "2026-12-02T01:50:36Z"
+    },
+    "Tarrant": {
+      "hash": "12034c1ec11cc7eef366801c",
+      "status": 403,
+      "at": "2026-12-02T01:50:36Z"
+    },
+    "Rockwall": {
+      "hash": "7529125674d6c7f581340f9d",
+      "status": 200,
+      "at": "2026-12-02T01:50:37Z"
+    }
+  },
+  "alerted": 0
+}

@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -32,13 +33,35 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Facts Matter CrewAI colony")
     p.add_argument(
         "job",
-        choices=("hunter", "recruiter", "analyst", "guard", "cycle", "test", "notify-operator"),
+        choices=(
+            "hunter",
+            "recruiter",
+            "analyst",
+            "guard",
+            "cycle",
+            "test",
+            "notify-operator",
+            "stamp",
+            "clerks",
+            "tweets",
+            "graph",
+            "forensics",
+            "edgar",
+            "voice",
+            "osint",
+            "briefs",
+            "pages",
+            "upgrades",
+        ),
     )
     p.add_argument("--crew", action="store_true", help="Also run a CrewAI Agent kickoff")
     p.add_argument("--fast", action="store_true", default=True, help="Skip hunt.py Crawl4AI (default)")
     p.add_argument("--crawl", action="store_true", help="Allow hunt.py county-clerk crawl")
     p.add_argument("--no-llm", action="store_true", help="Skip Gemini summaries")
     p.add_argument("--no-alert", action="store_true", help="Guard Dog: do not SMS Brad")
+    p.add_argument("--message", default="", help="Operator SMS body for notify-operator")
+    p.add_argument("--county", action="store_true", help="Stamp county PDFs too")
+    p.add_argument("--motion", default="", help="Path to a defendant motion for briefs")
     return p.parse_args(argv)
 
 
@@ -64,6 +87,46 @@ def run_job(name: str, args: argparse.Namespace) -> dict:
         from crew.guard import run
 
         return run(use_llm=not args.no_llm, alert=not args.no_alert)
+    if name == "stamp":
+        from crew.stamp import run
+
+        return run(mode="all" if args.county else "priority", include_county=args.county)
+    if name == "clerks":
+        from crew.clerks import run
+
+        return run(alert=not args.no_alert)
+    if name == "tweets":
+        from crew.tweets import run
+
+        return run()
+    if name == "graph":
+        from crew.graph import run
+
+        return run()
+    if name == "forensics":
+        from crew.forensics import run
+
+        return run()
+    if name == "edgar":
+        from crew.edgar import run
+
+        return run(alert=not args.no_alert)
+    if name == "voice":
+        from crew.voice_hold import run
+
+        return run()
+    if name == "osint":
+        from crew.osint import run
+
+        return run()
+    if name == "briefs":
+        from crew.briefs import run
+
+        return run(motion_path=args.motion, use_llm=not args.no_llm)
+    if name == "pages":
+        from crew.stamp import run
+
+        return run(mode="pages")
     raise ValueError(name)
 
 
@@ -77,8 +140,25 @@ def cycle(args: argparse.Namespace) -> dict:
     return {"hunter": hunter, "analyst": analyst, "recruiter": recruiter, "guard": guard, "sent": 0}
 
 
+def upgrades(args: argparse.Namespace) -> dict:
+    """Install-order smoke of upgrades 1–10. Voice and tweets stay HELD. No outreach."""
+    args.no_alert = True
+    out = {}
+    for name in ("stamp", "clerks", "tweets", "graph", "forensics", "edgar", "voice", "osint", "briefs", "pages"):
+        try:
+            out[name] = run_job(name, args)
+        except Exception as exc:  # noqa: BLE001
+            out[name] = {"ok": False, "error": f"{type(exc).__name__}: {exc}"}
+    out["ok"] = all(isinstance(v, dict) and v.get("ok", True) for k, v in out.items() if k != "ok")
+    out["recruiter_held"] = True
+    out["voice_held"] = (out.get("voice") or {}).get("status") == "HELD"
+    out["tweets_held"] = (out.get("tweets") or {}).get("status") == "HELD"
+    return out
+
+
 def self_test(args: argparse.Namespace) -> dict:
     """Fast cycle plus Gemini probe. No outreach. Guard does not SMS."""
+    os.environ["FACTS_MATTER_CREW_FAST"] = "1"
     args.no_alert = True
     from crew.llm import complete, gemini_key
 
@@ -129,14 +209,17 @@ def notify_operator(body: str) -> dict:
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     if args.job == "notify-operator":
-        out = notify_operator(
+        body = (args.message or "").strip() or (
             "Facts Matter colony crew is live. Hunter 6h, Recruiter 8h HELD, "
             "Analyst on hunter, Guard Dog 30m. No outreach until you confirm."
         )
+        out = notify_operator(body)
     elif args.job == "cycle":
         out = cycle(args)
     elif args.job == "test":
         out = self_test(args)
+    elif args.job == "upgrades":
+        out = upgrades(args)
     else:
         out = run_job(args.job, args)
     print(json.dumps(out, indent=2, default=str)[:8000])

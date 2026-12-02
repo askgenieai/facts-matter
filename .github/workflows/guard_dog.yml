@@ -15,7 +15,7 @@ concurrency:
 jobs:
   guard:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     env:
       FACTS_MATTER_CREW_HOLD: "1"
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

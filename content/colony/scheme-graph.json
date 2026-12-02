@@ -1,0 +1,1192 @@
+{
+  "updated": "2026-12-02T01:50:31Z",
+  "title": "CarolCorp enterprise map",
+  "center": "ussery",
+  "nodes": [
+    {
+      "id": "carolcorp-llc",
+      "name": "CarolCorp LLC",
+      "chip": "CAROLCORP LLC",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Enterprise hub named on the Hunt / SOS watch list. Same Frisco address as CarolCorp, Inc.",
+      "status": "ACTIVE",
+      "href": "../../carolcorp/",
+      "wall": 0,
+      "people": [
+        "Carol L. Ussery"
+      ],
+      "instruments": [
+        "2025-27075",
+        "2026-11460",
+        "2026-11461",
+        "202500093123",
+        "202500152479",
+        "202500227485",
+        "202500227453",
+        "202400223442",
+        "202500047911",
+        "202600106645",
+        "202600109521",
+        "202500043336"
+      ],
+      "center": true
+    },
+    {
+      "id": "carolcorp-inc",
+      "name": "CarolCorp, Inc.",
+      "chip": "CAROLCORP INC",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Incorporated originating entity on the Church Road instrument and related Texas paper.",
+      "status": "ACTIVE",
+      "href": "../../carolcorp/",
+      "wall": 0,
+      "people": [
+        "Carol L. Ussery"
+      ],
+      "instruments": [
+        "2025-27075",
+        "2026-11460",
+        "2026-11461",
+        "202500093123",
+        "202500152479",
+        "202500227485",
+        "202500227453",
+        "202400223442",
+        "202500047911",
+        "202600106645",
+        "202600109521",
+        "202500043336"
+      ],
+      "center": true
+    },
+    {
+      "id": "pmg-llc",
+      "name": "Private Mortgage Group, LLC",
+      "chip": "PMG LLC",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Assignor on the 36 self-dealing assignments into PMG Fund 1. Carol L. Ussery and Nick Zuetel associated.",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../carolcorp/assignments/",
+      "wall": 0,
+      "people": [
+        "Carol L. Ussery",
+        "Nick Zuetel"
+      ],
+      "instruments": [
+        "2025-27075",
+        "2026-11460",
+        "2026-11461",
+        "202500093123",
+        "202500152479",
+        "202500227485",
+        "202500227453",
+        "202400223442",
+        "202500047911",
+        "202600106645",
+        "202600109521",
+        "202500043336"
+      ],
+      "center": false
+    },
+    {
+      "id": "pmg-fund-1",
+      "name": "PMG Fund I, LLC",
+      "chip": "PMG FUND 1",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Assignee on the self-dealing assignments. SEC CIK [phone]. Form D prints $0 sold and 0 investors. Texas SOS [phone], In Existence, formed February 24, 2023. Registered agent Kelle\u2026",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../carolcorp/sec-form-d/",
+      "wall": 0,
+      "people": [
+        "Patrick Duffy",
+        "Carol L. Ussery"
+      ],
+      "instruments": [
+        "2025-27075",
+        "2026-11460",
+        "2026-11461",
+        "202500093123",
+        "202500152479",
+        "202500227485",
+        "202500227453",
+        "202400223442",
+        "202500047911",
+        "202600106645",
+        "202600109521",
+        "202500043336"
+      ],
+      "center": false
+    },
+    {
+      "id": "pmg-fund-manager",
+      "name": "PMG Fund Manager, LLC",
+      "chip": "PMG FUND MANAGER",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Texas SOS [phone]. In Existence. Formed February 24, 2023. Registered agent James D. Eggleston Jr., 102 Houston Ave Suite 300, Weatherford. Registered address 103 N Preston Rd Ste\u2026",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../carolcorp/#carol-attorney",
+      "wall": 0,
+      "people": [
+        "Carol L. Ussery",
+        "James D. Eggleston Jr."
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "pmg-fund-2",
+      "name": "PMG Fund 2 LLC",
+      "chip": "PMG FUND 2",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Named on the enterprise map and the Operations SOS hunt list. No packed PDF face on this wall.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/scheme/",
+      "wall": 0,
+      "people": [
+        "Carol L. Ussery"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "jennington",
+      "name": "The Jennington Group",
+      "chip": "JENNINGTON",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Named on the enterprise map as a shell vehicle. Jean Francois Zaky. Previous owner / seller-funder on the Church Road chain.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/scheme/",
+      "wall": 0,
+      "people": [
+        "Jean Francois Zaky"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "gold-coast",
+      "name": "Gold Coast Equity LLC",
+      "chip": "GOLD COAST",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Named on the enterprise map as a related shell. Jean Francois Zaky.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/scheme/",
+      "wall": 0,
+      "people": [
+        "Jean Francois Zaky"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "mfr-title",
+      "name": "MFR Title LLC",
+      "chip": "MFR TITLE",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Shell entity named on the enterprise map. No packed instrument face on this wall yet.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/scheme/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "august-mfg",
+      "name": "August MFG LLC",
+      "chip": "AUGUST MFG",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Named on the enterprise map as a shell. No packed instrument face on this wall yet.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/scheme/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "august-rei",
+      "name": "August REI LLC",
+      "chip": "AUGUST REI",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Pipeline 2. Homeowners told to pay August REI. Amy Sayre / August REI is the Dallas notary listing on this wall.",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../carolcorp/players/",
+      "wall": 0,
+      "people": [
+        "Amy Sayre"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "with-yetie",
+      "name": "With Yetie LLC",
+      "chip": "WITH YETIE",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Shell entity named on the enterprise map. No packed instrument face on this wall yet.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/scheme/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "ntd-patterson",
+      "name": "NTD Patterson LLC",
+      "chip": "NTD PATTERSON",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Shell entity named on the enterprise map. No packed instrument face on this wall yet.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/scheme/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "hoinvest400",
+      "name": "HOInvest400",
+      "chip": "HOINVEST400",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Buyer at trustee sales. Same building as SN Servicing on the public record. Dedicated shelf on the CarolCorp wall.",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../carolcorp/hoinvest400/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "garden-homes",
+      "name": "Garden Homes",
+      "chip": "GARDEN HOMES",
+      "kind": "entity",
+      "group": "originators",
+      "role": "Subdivision name on recorded legal descriptions (example: Windsor Park Garden Homes on the Dallas index). It is a legal description, not a CarolCorp officer.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "ussery",
+      "name": "Carol L. Ussery",
+      "chip": "USSERY",
+      "kind": "person",
+      "group": "people",
+      "role": "Principal of CarolCorp / PMG. NMLS 244917. Signs assignor and assignee on the 36 self-dealing assignments. Herself foreclosed on in Frisco in 2010.",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../carolcorp/players/",
+      "wall": 0,
+      "people": [
+        "Carol L. Ussery"
+      ],
+      "instruments": [
+        "2025-27075",
+        "2026-11460",
+        "2026-11461",
+        "202500093123",
+        "202500152479",
+        "202500227485",
+        "202500227453",
+        "202400223442",
+        "202500047911",
+        "202600106645",
+        "202600109521",
+        "202500043336"
+      ],
+      "center": true
+    },
+    {
+      "id": "zaky",
+      "name": "Jean Francois Zaky",
+      "chip": "ZAKY",
+      "kind": "person",
+      "group": "people",
+      "role": "Previous owner of 10018 Church Road. Jennington Group and Gold Coast Equity LLC. Seller/funder on the Church Road chain.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/players/",
+      "wall": 0,
+      "people": [
+        "Jean Francois Zaky"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "zuetel",
+      "name": "Nick Zuetel",
+      "chip": "ZUETEL",
+      "kind": "person",
+      "group": "people",
+      "role": "Document preparation on CarolCorp and Private Mortgage Group transactions.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/players/",
+      "wall": 0,
+      "people": [
+        "Nick Zuetel"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "sayre",
+      "name": "Amy Sayre",
+      "chip": "SAYRE",
+      "kind": "person",
+      "group": "people",
+      "role": "Texas notary, Garland. Notarized instruments across multiple properties. Listed on this wall as Amy Sayre / August REI. The Bridge.",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../carolcorp/notary/",
+      "wall": 0,
+      "people": [
+        "Amy Sayre"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "shasteen",
+      "name": "Michael Shasteen",
+      "chip": "SHASTEEN",
+      "kind": "person",
+      "group": "people",
+      "role": "Originator on the CarolCorp purchase. NMLS 1098861, Highlands Residential Mortgage. Recorded name is Michael Shasteen. Some copy shortens it to Shastain.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/players/",
+      "wall": 0,
+      "people": [
+        "Michael Shasteen"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "duffy",
+      "name": "Patrick Duffy",
+      "chip": "DUFFY",
+      "kind": "person",
+      "group": "people",
+      "role": "Manager, PMG Fund I, LLC. Signs the SEC Form D and Form D/A.",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../carolcorp/sec-form-d/",
+      "wall": 0,
+      "people": [
+        "Patrick Duffy"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "mitchell",
+      "name": "Lisa Ann Mitchell",
+      "chip": "MITCHELL",
+      "kind": "person",
+      "group": "people",
+      "role": "Notary on Collin County instruments in the chain.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/notary/",
+      "wall": 0,
+      "people": [
+        "Lisa Ann Mitchell"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "bristol",
+      "name": "John Bristol",
+      "chip": "BRISTOL",
+      "kind": "person",
+      "group": "people",
+      "role": "Substitute trustee named on deeds of trust in the pipeline.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/players/",
+      "wall": 0,
+      "people": [
+        "John Bristol"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "holland",
+      "name": "Allison Holland",
+      "chip": "HOLLAND",
+      "kind": "person",
+      "group": "people",
+      "role": "Officer titles shift from VP (2016\u20132018) to EVP (2022\u20132026) on recorded appointments.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/players/",
+      "wall": 0,
+      "people": [
+        "Allison Holland"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "alexander",
+      "name": "Krystyna Alexander",
+      "chip": "ALEXANDER",
+      "kind": "person",
+      "group": "people",
+      "role": "Named on enterprise instruments and related filings. CFPB database match on the watch feed.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/players/",
+      "wall": 0,
+      "people": [
+        "Krystyna Alexander"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "ramsey",
+      "name": "Jason Ramsey",
+      "chip": "RAMSEY",
+      "kind": "person",
+      "group": "people",
+      "role": "HSTX Title escrow officer on the Church Road closing.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/players/",
+      "wall": 0,
+      "people": [
+        "Jason Ramsey"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "eggleston",
+      "name": "James D. Eggleston Jr.",
+      "chip": "EGGLESTON",
+      "kind": "person",
+      "group": "people",
+      "role": "Carol L. Ussery's defense counsel. Texas Bar 06482700. Board Certified Commercial Real Estate (2007) and Farm and Ranch (2006). Founding partner, Eggleston King Davis LLP, 102 Hou\u2026",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../carolcorp/#carol-attorney",
+      "wall": 0,
+      "people": [
+        "James D. Eggleston Jr."
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "sn-servicing",
+      "name": "SN Servicing Corporation",
+      "chip": "SN SERVICING",
+      "kind": "entity",
+      "group": "servicers",
+      "role": "SN Servicing. Services CarolCorp paper. Homeowners told to pay August REI; money routes to SN Servicing / Family Benefit Life Insurance Company. $900K data-breach class action fla\u2026",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../carolcorp/sn-self-dealing/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "fblic",
+      "name": "Family Benefit Life Insurance Company",
+      "chip": "FBLIC",
+      "kind": "entity",
+      "group": "servicers",
+      "role": "Named on recorded releases, including a release that prints the wrong account number. GBU / First Trinity sub. Cite this legal name \u2014 not a different carrier.",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../carolcorp/fblic-releases/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "gsr",
+      "name": "GSR Capital Markets Inc",
+      "chip": "GSR CAPITAL",
+      "kind": "entity",
+      "group": "servicers",
+      "role": "Named on the enterprise map (Baker St, Irvine CA \u2014 broker of fund / Steben Roberts Trust). The recorded face on this wall is ICM Capital Markets, Inc. Those names are not swapped \u2026",
+      "status": "MONITORING",
+      "href": "../../carolcorp/icm/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "us-bank",
+      "name": "U.S. Bank Trust NA",
+      "chip": "U.S. BANK TRUST",
+      "kind": "entity",
+      "group": "servicers",
+      "role": "Named trustee on some recorded instruments (including a Zamora Denton assignment on the double-selling shelf).",
+      "status": "MONITORING",
+      "href": "../../carolcorp/double-selling/",
+      "wall": 0,
+      "people": [],
+      "instruments": [
+        "2026-11461"
+      ],
+      "center": false
+    },
+    {
+      "id": "icm",
+      "name": "ICM Capital Markets, Inc.",
+      "chip": "ICM",
+      "kind": "entity",
+      "group": "servicers",
+      "role": "Named on the Church Road chain and related New York docket. Pipeline 1: CarolCorp \u2192 ICM \u2192 FBLIC. Public threads sometimes print ICN; the recorded face is ICM.",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../carolcorp/icm/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "arkley",
+      "name": "Arkley / Ark-La-Tex",
+      "chip": "ARKLEY",
+      "kind": "entity",
+      "group": "servicers",
+      "role": "SN Servicing affiliate appearing in federal dockets.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/players/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "prestige",
+      "name": "Anderson Vela / Prestige Default Services",
+      "chip": "PRESTIGE DEFAULT",
+      "kind": "entity",
+      "group": "servicers",
+      "role": "Default and substitute-trustee shop used on pipeline files.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/players/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "cendera",
+      "name": "Cendera Bank",
+      "chip": "CENDERA BANK",
+      "kind": "entity",
+      "group": "servicers",
+      "role": "Named on enterprise paper in the Church Road file.",
+      "status": "MONITORING",
+      "href": "../../carolcorp/players/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "uwm",
+      "name": "United Wholesale Mortgage, LLC / United Shore Financial Services, LLC",
+      "chip": "United Wholesale Mortgage / Cenlar",
+      "kind": "entity",
+      "group": "uwm",
+      "role": "United Wholesale Mortgage, LLC / United Shore Financial Services, LLC / UWM Holdings Corporation (NYSE: UWMC) / formerly Shore Mortgage. First-lien file on this wall. 585 S. Boule\u2026",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../uwm/",
+      "wall": 0,
+      "people": [
+        "David Schneider",
+        "Pete G"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "cenlar",
+      "name": "Cenlar FSB (Federal Savings Bank)",
+      "chip": "CENLAR FSB",
+      "kind": "entity",
+      "group": "uwm",
+      "role": "Sub-servicer for United Wholesale Mortgage. Processes the payments. OCC consent order EA-2021-043 / AA-ENF-2021-45, terminated April 8, 2026 (AA-ENF-2026-20). Ghost-stamp routing \u2026",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../uwm/cenlar-fsb/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "schneider",
+      "name": "David C. Schneider",
+      "chip": "SCHNEIDER",
+      "kind": "person",
+      "group": "uwm",
+      "role": "SEC EX-33 certifications for GSMBS 2021-PJ8 and OCC consent-and-violation dossier. Securities-fraud paper on this wall.",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../uwm/schneider/",
+      "wall": 0,
+      "people": [
+        "David C. Schneider"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "pete-g",
+      "name": "Pete G",
+      "chip": "PETE G",
+      "kind": "person",
+      "group": "uwm",
+      "role": "UWM attorney. Named in the case narrative as \u201cPete the Tyrant.\u201d No packed PDF filename on this wall uses that name yet.",
+      "status": "MONITORING",
+      "href": "../../uwm/",
+      "wall": 0,
+      "people": [
+        "Pete G"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "gsmbs",
+      "name": "GSMBS 2021-PJ8",
+      "chip": "GSMBS 2021-PJ8",
+      "kind": "entity",
+      "group": "uwm",
+      "role": "SEC-registered trust. The legitimate-appearing front on the first-lien file.",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../uwm/sec-filings/",
+      "wall": 0,
+      "people": [
+        "David Schneider"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "ww-codes",
+      "name": "WW6 / WW7 / WW8",
+      "chip": "WW CODES",
+      "kind": "entity",
+      "group": "uwm",
+      "role": "Batch / investor codes. WW7 and WW8 are the dead-trust codes on the money-trace exhibits.",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../uwm/money/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "morgan-stanley",
+      "name": "Morgan Stanley",
+      "chip": "MORGAN STANLEY",
+      "kind": "entity",
+      "group": "uwm",
+      "role": "Interim funder named in the UWM chain narrative. No packed PDF filename on this wall uses that name yet.",
+      "status": "MONITORING",
+      "href": "../../uwm/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "forethought",
+      "name": "Forethought Life Insurance",
+      "chip": "FORETHOUGHT",
+      "kind": "entity",
+      "group": "uwm",
+      "role": "Held the obligation for three years undisclosed. Packed under SEC / PSA waterfall research.",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../uwm/sec-and-federal-agencies/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "mers",
+      "name": "MERS",
+      "chip": "MERS",
+      "kind": "entity",
+      "group": "uwm",
+      "role": "Mortgage Electronic Registration Systems. Private electronic registry used to obscure the assignment chain. Investor-code changes on the watch list. \u201cSecuritization: N/A\u201d on the c\u2026",
+      "status": "MONITORING",
+      "href": "../../rights/mers/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "shellpoint",
+      "name": "Shellpoint Mortgage Servicing / NewRez LLC",
+      "chip": "SHELLPOINT / NEWREZ",
+      "kind": "entity",
+      "group": "uwm",
+      "role": "Servicing transfer on the UWM watch list. No packed PDF filename on this wall uses those names yet.",
+      "status": "MONITORING",
+      "href": "../../uwm/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "bmg",
+      "name": "Black Mann & Graham LLP",
+      "chip": "Black Mann & Graham",
+      "kind": "entity",
+      "group": "foreclosure",
+      "role": "BMG is Black Mann & Graham LLP. They prepare deeds of trust, act as substitute trustee in foreclosures, and file instruments across multiple counties. Closing counsel, named trust\u2026",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../uwm/bmg/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "mccarthy",
+      "name": "McCarthy Holthus LLP",
+      "chip": "MCCARTHY HOLTHUS",
+      "kind": "entity",
+      "group": "foreclosure",
+      "role": "Foreclosure counsel on the UWM chain. The foreclosure mill. They file the foreclosure paperwork. In re Allen (2007) $75,000 bankruptcy sanctions. Operates in ten states: TX CA CO \u2026",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../uwm/mccarthy-holthus/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "rocket",
+      "name": "Rocket Mortgage LLC",
+      "chip": "ROCKET",
+      "kind": "entity",
+      "group": "rocket",
+      "role": "Second-lien file. Rocket Companies (NYSE: RKT), 1050 Woodward Ave, Detroit MI 48226. Packed closing PDF is UWM-second-lien.pdf. Trust name on the Rocket door: RCKT MORTGAGE TRUST \u2026",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../rocket/",
+      "wall": 0,
+      "people": [],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "scholer-tornquist",
+      "name": "Scholer & Tornquist P.A.",
+      "chip": "SCHOLER & TORNQUIST",
+      "kind": "entity",
+      "group": "law",
+      "role": "Dallas/Plano firm. Packed exhibit: 01 W8 Check Tornquist CEO. George H. (Skip) Raters named in the CarolCorp-chain narrative. Judge Karen Gren Scholer (NDTX) is a different person.",
+      "status": "MONITORING",
+      "href": "../../uwm/loaded-gun/",
+      "wall": 0,
+      "people": [
+        "George H. (Skip) Raters"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "eggleston-king-davis",
+      "name": "Eggleston King Davis LLP",
+      "chip": "EGGLESTON KING DAVIS",
+      "kind": "entity",
+      "group": "law",
+      "role": "Weatherford firm. Founded 2005. Offices Weatherford, Fort Worth, Sacramento. Carol L. Ussery's defense counsel shop. Founding partner James D. Eggleston Jr. (Bar 06482700) is regi\u2026",
+      "status": "MONITORING",
+      "href": "../../carolcorp/#carol-attorney",
+      "wall": 0,
+      "people": [
+        "James D. Eggleston Jr.",
+        "Jack B. Eggleston",
+        "Phil King",
+        "Whitney A. Davis",
+        "David D. Rapp"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "everett",
+      "name": "Judge Scott W. Everett",
+      "chip": "EVERETT",
+      "kind": "person",
+      "group": "courts",
+      "role": "U.S. Bankruptcy Judge, N.D. Tex., Dallas. Appointed June 2022. Sixteen years Haynes and Boone. Case 26-34868-swe13. Packed receipts on /everett/.",
+      "status": "UNDER INVESTIGATION",
+      "href": "../../everett/",
+      "wall": 80,
+      "people": [
+        "Scott W. Everett"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "haynes-boone",
+      "name": "Haynes and Boone, LLP",
+      "chip": "HAYNES AND BOONE",
+      "kind": "entity",
+      "group": "law",
+      "role": "Judge Everett's firm 1998\u20132014. Tubular Synergy 24-80056-swe7 Dkt 372 approved $682,911.37. David Staab, 10 docket entries as filer.",
+      "status": "MONITORING",
+      "href": "../../everett/",
+      "wall": 3,
+      "people": [
+        "David Staab",
+        "Scott W. Everett"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "jernigan",
+      "name": "Chief Judge Stacey G.C. Jernigan",
+      "chip": "JERNIGAN",
+      "kind": "person",
+      "group": "courts",
+      "role": "Haynes and Boone 1989\u20132006; Head of Business Reorganization 2000\u20132006. Overlapped with Everett 1998\u20132006. Now Chief Judge and Bankruptcy Observer to the Fifth Circuit Judicial Cou\u2026",
+      "status": "MONITORING",
+      "href": "../../everett/",
+      "wall": 5,
+      "people": [
+        "Stacey G.C. Jernigan"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "bergreen",
+      "name": "Jenni Bergreen",
+      "chip": "BERGREEN",
+      "kind": "person",
+      "group": "courts",
+      "role": "Courtroom deputy to Judge Everett. [email]. November 9, 5:11 p.m.: \u201cPer the judge we will not be hearing this on an emergency basis.\u201d",
+      "status": "MONITORING",
+      "href": "../../everett/",
+      "wall": 8,
+      "people": [
+        "Jenni Bergreen"
+      ],
+      "instruments": [],
+      "center": false
+    },
+    {
+      "id": "powers",
+      "name": "Thomas Powers",
+      "chip": "POWERS",
+      "kind": "person",
+      "group": "courts",
+      "role": "Chapter 13 Trustee, Dallas. [email]. November 5: \u201cplease call me at 2 pm today.\u201d November 20: \u201cThe dismissal is easily resolved.\u201d",
+      "status": "MONITORING",
+      "href": "../../everett/",
+      "wall": 3,
+      "people": [
+        "Thomas Powers"
+      ],
+      "instruments": [],
+      "center": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ussery",
+      "target": "carolcorp-inc",
+      "rel": "principal of",
+      "instrument": ""
+    },
+    {
+      "source": "ussery",
+      "target": "carolcorp-llc",
+      "rel": "principal of",
+      "instrument": ""
+    },
+    {
+      "source": "ussery",
+      "target": "pmg-llc",
+      "rel": "principal of",
+      "instrument": "NMLS 244917"
+    },
+    {
+      "source": "ussery",
+      "target": "pmg-fund-1",
+      "rel": "member / assignor",
+      "instrument": "self-dealing assignments"
+    },
+    {
+      "source": "ussery",
+      "target": "pmg-fund-manager",
+      "rel": "named member",
+      "instrument": "Texas PIR"
+    },
+    {
+      "source": "carolcorp-inc",
+      "target": "pmg-llc",
+      "rel": "same shop",
+      "instrument": ""
+    },
+    {
+      "source": "carolcorp-inc",
+      "target": "icm",
+      "rel": "assigned to",
+      "instrument": "202100086404"
+    },
+    {
+      "source": "carolcorp-inc",
+      "target": "icm",
+      "rel": "assigned to",
+      "instrument": "202100149340"
+    },
+    {
+      "source": "icm",
+      "target": "fblic",
+      "rel": "assigned to",
+      "instrument": "202100149341"
+    },
+    {
+      "source": "fblic",
+      "target": "sn-servicing",
+      "rel": "serviced by",
+      "instrument": ""
+    },
+    {
+      "source": "sn-servicing",
+      "target": "fblic",
+      "rel": "routes payments to",
+      "instrument": ""
+    },
+    {
+      "source": "sayre",
+      "target": "carolcorp-inc",
+      "rel": "notarized by",
+      "instrument": "202100086404"
+    },
+    {
+      "source": "sayre",
+      "target": "icm",
+      "rel": "notarized by",
+      "instrument": "202100149340"
+    },
+    {
+      "source": "sayre",
+      "target": "august-rei",
+      "rel": "listed with",
+      "instrument": "Dallas notary / August REI"
+    },
+    {
+      "source": "bristol",
+      "target": "icm",
+      "rel": "trustee for",
+      "instrument": ""
+    },
+    {
+      "source": "zuetel",
+      "target": "pmg-llc",
+      "rel": "document prep",
+      "instrument": ""
+    },
+    {
+      "source": "zuetel",
+      "target": "carolcorp-inc",
+      "rel": "document prep",
+      "instrument": ""
+    },
+    {
+      "source": "eggleston",
+      "target": "pmg-fund-manager",
+      "rel": "registered agent",
+      "instrument": "SOS 0804942120"
+    },
+    {
+      "source": "eggleston",
+      "target": "ussery",
+      "rel": "counsel for",
+      "instrument": "Bar 06482700"
+    },
+    {
+      "source": "eggleston-king-davis",
+      "target": "eggleston",
+      "rel": "firm of",
+      "instrument": ""
+    },
+    {
+      "source": "pmg-fund-manager",
+      "target": "pmg-fund-1",
+      "rel": "manager of",
+      "instrument": ""
+    },
+    {
+      "source": "pmg-llc",
+      "target": "pmg-fund-1",
+      "rel": "assigned to",
+      "instrument": "double assignment"
+    },
+    {
+      "source": "shasteen",
+      "target": "carolcorp-inc",
+      "rel": "originator",
+      "instrument": "NMLS 1098861"
+    },
+    {
+      "source": "duffy",
+      "target": "pmg-fund-1",
+      "rel": "manager of",
+      "instrument": "SEC Form D"
+    },
+    {
+      "source": "mitchell",
+      "target": "carolcorp-inc",
+      "rel": "notarized by",
+      "instrument": "Collin"
+    },
+    {
+      "source": "sn-servicing",
+      "target": "arkley",
+      "rel": "affiliate of",
+      "instrument": ""
+    },
+    {
+      "source": "fblic",
+      "target": "us-bank",
+      "rel": "related trustee",
+      "instrument": "Denton 2026-11461"
+    },
+    {
+      "source": "icm",
+      "target": "gsr",
+      "rel": "recorded face / map name",
+      "instrument": "cite ICM"
+    },
+    {
+      "source": "ussery",
+      "target": "carolcorp-llc",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "ussery",
+      "target": "carolcorp-inc",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "ussery",
+      "target": "pmg-llc",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "zuetel",
+      "target": "pmg-llc",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "duffy",
+      "target": "pmg-fund-1",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "ussery",
+      "target": "pmg-fund-1",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "ussery",
+      "target": "pmg-fund-manager",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "eggleston",
+      "target": "pmg-fund-manager",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "ussery",
+      "target": "pmg-fund-2",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "zaky",
+      "target": "jennington",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "zaky",
+      "target": "gold-coast",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "sayre",
+      "target": "august-rei",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "schneider",
+      "target": "uwm",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "pete-g",
+      "target": "uwm",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "schneider",
+      "target": "gsmbs",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "eggleston",
+      "target": "eggleston-king-davis",
+      "rel": "named on",
+      "instrument": ""
+    },
+    {
+      "source": "everett",
+      "target": "haynes-boone",
+      "rel": "named on",
+      "instrument": ""
+    }
+  ],
+  "count": 55,
+  "connections": 45,
+  "note": "Packed public-record connections. Click a node for instruments. No home addresses."
+}

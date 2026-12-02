@@ -75,6 +75,16 @@ try {
 } catch {
   carolcorpAttorney = {};
 }
+let carolcorpForensics = {};
+try {
+  carolcorpForensics = readJson("content/carolcorp/forensics.json");
+} catch {
+  try {
+    carolcorpForensics = readJson("content/colony/forensics.json");
+  } catch {
+    carolcorpForensics = {};
+  }
+}
 let bmgHunter = { cases: [], scans: [] };
 try {
   bmgHunter = readJson("content/bmg-plaintiff-hunter.json");
@@ -1260,6 +1270,41 @@ function carolcorpAttorneyHtml(root) {
   </section>`;
 }
 
+function forensicHtml() {
+  const spec = carolcorpForensics || {};
+  if (!spec.title && !spec.kicker) return "";
+  const facts = [
+    ["PDFs scanned", spec.documents_scanned || 0],
+    ["Sayre text hits", spec.sayre_text_hits || 0],
+    ["Images extracted", spec.images_extracted || 0],
+    ["Indicator groups", (spec.indicators || []).length]
+  ]
+    .map(([k, v]) => `<li><span>${esc(k)}</span><strong>${esc(v)}</strong></li>`)
+    .join("");
+  const items = (spec.indicators || [])
+    .map(
+      (it) => `<article class="fm-forensic-item">
+      <h3>${esc(it.title || it.code || "Indicator")}</h3>
+      <p>${esc(it.detail || "")}</p>
+    </article>`
+    )
+    .join("");
+  const files = (spec.files || [])
+    .filter((f) => f.sayre_text)
+    .slice(0, 12)
+    .map((f) => esc(f.name))
+    .join(" · ");
+  return `<section class="fm-forensic" id="forensic-notary">
+    <p class="fm-forensic-kicker">${esc(spec.kicker || "FORENSIC ANALYSIS — NOTARIZATION ANOMALIES")}</p>
+    <h2>${esc(spec.title || "AI Analysis — Amy Sayre Notarization Anomalies")}</h2>
+    <p class="fm-forensic-lede">${esc(spec.method || "")}</p>
+    <ul class="fm-forensic-facts">${facts}</ul>
+    ${items || "<p class='fm-forensic-note'>This pass extracted notary faces and compared image hashes. No identical-hash group packed yet.</p>"}
+    ${files ? `<p class="fm-forensic-files">Sayre-text PDFs: ${files}</p>` : ""}
+    <p class="fm-forensic-note">${esc(spec.disclaimer || "Indicators from scan comparison. Not a courtroom finding of forgery. Not legal advice.")}</p>
+  </section>`;
+}
+
 function sentLogHtml() {
   const sent = sentLog.sent || [];
   const upcoming = sentLog.upcoming || [];
@@ -1843,7 +1888,13 @@ function schemeSvg(root) {
       return `<div class="scheme-col"><h3>${esc(g.title)}</h3><div class="scheme-nodes">${boxes}</div></div>`;
     })
     .join("");
-  return `<div class="scheme scheme-map" id="enterprise-map" role="navigation" aria-label="Enterprise map">
+  return `<section class="scheme-live" data-scheme-graph>
+    <p class="scheme-kicker">Interactive entity map — click a name for instruments and connections</p>
+    <div id="scheme-graph" class="scheme-graph" aria-label="Interactive CarolCorp entity map"></div>
+    <aside id="scheme-graph-panel" class="scheme-graph-panel" hidden></aside>
+    <p class="scheme-graph-legend"><span><i style="background:#ff3b3b"></i>originators</span><span><i style="background:#e6c35a"></i>people</span><span><i style="background:#7cff9a"></i>servicers</span><span><i style="background:#6aa6ff"></i>UWM chain</span></p>
+  </section>
+  <div class="scheme scheme-map" id="enterprise-map" role="navigation" aria-label="Enterprise map">
     <p class="scheme-kicker">Enterprise map — every name opens that company's documents</p>
     <div class="flow">
       <a class="box scheme-node" href="${esc(root)}carolcorp/?entity=pmg-llc#evidence-wall"><strong>CarolCorp / PMG LLC</strong><span>Originating entity. Carol L. Ussery signs.</span></a>
@@ -1957,7 +2008,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <meta name="theme-color" content="#07090b">
   <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261201b">
   <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261201d">
-  ${extraHead || ""}
+  ${body.includes("data-scheme-graph") || body.includes("id=\"forensic-notary\"") ? `  <link rel="stylesheet" href="${esc(root)}css/scheme-graph.css?v=20261202a">\n  ` : ""}${extraHead || ""}
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -1991,7 +2042,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
     navigator.serviceWorker.register("${esc(root)}sw.js").catch(function () {});
   }
   </script>
-  <script src="${esc(root)}js/site.js?v=20261130s"></script>${body.includes("data-headlines") ? `\n  <script src="${esc(root)}js/headlines.js"></script>` : ""}
+  <script src="${esc(root)}js/site.js?v=20261130s"></script>${body.includes("data-scheme-graph") ? `\n  <script src="${esc(root)}js/scheme-graph.js?v=20261202a"></script>` : ""}${body.includes("data-headlines") ? `\n  <script src="${esc(root)}js/headlines.js"></script>` : ""}
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js?v=20261130p"></script>
@@ -4654,13 +4705,14 @@ add(
   `${pressureBannerHtml()}
   ${agencyFilingsHtml("../")}
   ${carolcorpAttorneyHtml("../")}
+  ${forensicHtml()}
   ${scrapeFeedHtml("carolcorp")}
   ${targetIdentityHtml("carolcorp", "The recorded paper is on this page. Carol L. Ussery signs both sides. Open any document.")}
   ${killShotsHtml("carolcorp", "../")}
   <div class="fm-target-tabs fm-target-stack">
     <div class="fm-tab-panel is-evidence" id="panel-evidence">
       ${proofHtml("../")}
-      <p class="section-jump"><a href="#agency-filings">Agency filings</a> · <a href="#carol-attorney">Carol's attorney</a> · <a href="#proof">The documents</a> · <a href="#evidence-wall">99 court exhibits</a> · <a href="#find-your-name">Find your property</a> · <a href="#what-you-can-do">What you can do</a> · ${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="../entities/">Who's involved</a> · <a href="scheme/">Enterprise map</a> · <a href="#fight-back">How to fight back</a> · <a href="#watch">We're watching</a></p>
+      <p class="section-jump"><a href="#agency-filings">Agency filings</a> · <a href="#carol-attorney">Carol's attorney</a> · <a href="#forensic-notary">Notary scan</a> · <a href="#proof">The documents</a> · <a href="#evidence-wall">99 court exhibits</a> · <a href="#find-your-name">Find your property</a> · <a href="#what-you-can-do">What you can do</a> · ${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="../entities/">Who's involved</a> · <a href="scheme/">Enterprise map</a> · <a href="#fight-back">How to fight back</a> · <a href="#watch">We're watching</a></p>
       <section id="evidence-wall">
         <h2 class="wall-heading">Evidence wall</h2>
         <p class="lede-inline">99 court exhibits first. Then the self-deals, the county index, and every other shelf. Open a file to read it on this page.</p>

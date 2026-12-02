@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#07090b">
   <link rel="stylesheet" href="../../css/site.css?v=20261201b">
   <link rel="stylesheet" href="../../css/command.css?v=20261201d">
-  
+  <link rel="stylesheet" href="../../css/scheme-graph.css?v=20261202a">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -46,6 +46,12 @@
     <p class="kicker">CarolCorp / Carol Ussery</p>
     <h1>Scheme map</h1>
     <p class="lede">Visual pipeline of the recorded assignment mill.</p>
+  </section>
+  <section class="scheme-live" data-scheme-graph>
+    <p class="scheme-kicker">Interactive entity map — click a name for instruments and connections</p>
+    <div id="scheme-graph" class="scheme-graph" aria-label="Interactive CarolCorp entity map"></div>
+    <aside id="scheme-graph-panel" class="scheme-graph-panel" hidden></aside>
+    <p class="scheme-graph-legend"><span><i style="background:#ff3b3b"></i>originators</span><span><i style="background:#e6c35a"></i>people</span><span><i style="background:#7cff9a"></i>servicers</span><span><i style="background:#6aa6ff"></i>UWM chain</span></p>
   </section>
   <div class="scheme scheme-map" id="enterprise-map" role="navigation" aria-label="Enterprise map">
     <p class="scheme-kicker">Enterprise map — every name opens that company's documents</p>
@@ -125,6 +131,7 @@
   }
   </script>
   <script src="../../js/site.js?v=20261130s"></script>
+  <script src="../../js/scheme-graph.js?v=20261202a"></script>
   <script src="../../js/entities.js"></script>
   <script src="../../js/pdf-viewer.js"></script>
   <script src="../../js/assistant-engine.js?v=20261130p"></script>

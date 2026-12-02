@@ -1,0 +1,206 @@
+{
+  "updated": "2026-12-02T01:51:21Z",
+  "title": "AI Analysis \u2014 Amy Sayre Notarization Anomalies",
+  "kicker": "FORENSIC ANALYSIS \u2014 NOTARIZATION ANOMALIES",
+  "method": "Local scan of packed assignment and notary PDFs. Image hashes and notary-block dates compared. No third-party account was created for this pass.",
+  "disclaimer": "Indicators from scan comparison. Not a courtroom finding of forgery. Not legal advice.",
+  "documents_scanned": 22,
+  "instrument_faces": 16,
+  "sayre_text_hits": 10,
+  "images_extracted": 72,
+  "identical_groups": 0,
+  "indicators": [
+    {
+      "code": "ink_density_spread",
+      "severity": "minor",
+      "title": "Ink-density spread across extracted stamp images",
+      "detail": "Normalized brightness spread 0.8348. Different scans and different ink both produce spread; this is an indicator, not a finding of forgery."
+    },
+    {
+      "code": "date_inconsistency",
+      "severity": "minor",
+      "title": "Multiple dates on the same face",
+      "detail": "1 PDF(s) print three or more distinct dates in the extracted text.",
+      "files": [
+        {
+          "file": "1N_Assignment_Chain_7pg.pdf",
+          "dates": [
+            "March 26, 2021",
+            "February 8, 2021",
+            "February 12,\n2021",
+            "2/15/2021",
+            "February 23, 2021",
+            "February 15,\n2021",
+            "May 19, 2021",
+            "2/12/2021"
+          ]
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "name": "Collin-20211006002043100-CarolCorp-to-ICM-assignment.pdf",
+      "sayre_text": false,
+      "dates": [],
+      "images": 2
+    },
+    {
+      "name": "Collin-20220111000060770-ICM-to-FBLIC-assignment.pdf",
+      "sayre_text": false,
+      "dates": [],
+      "images": 5
+    },
+    {
+      "name": "Dallas-202100086404-CarolCorp-to-ICM-assignment.pdf",
+      "sayre_text": false,
+      "dates": [],
+      "images": 4
+    },
+    {
+      "name": "Dallas-202100149340-CarolCorp-to-ICM-assignment.pdf",
+      "sayre_text": false,
+      "dates": [],
+      "images": 3
+    },
+    {
+      "name": "Dallas-202100149341-ICM-to-FBLIC-assignment.pdf",
+      "sayre_text": false,
+      "dates": [],
+      "images": 4
+    },
+    {
+      "name": "Denton-2021-90924-CarolCorp-to-ICM-assignment.pdf",
+      "sayre_text": false,
+      "dates": [],
+      "images": 3
+    },
+    {
+      "name": "Denton-2021-90925-ICM-to-FBLIC-assignment.pdf",
+      "sayre_text": false,
+      "dates": [],
+      "images": 4
+    },
+    {
+      "name": "20080155834-APPOINTMENT-OF-SUBSTITUTE-TRUST.pdf",
+      "sayre_text": false,
+      "dates": [],
+      "images": 3
+    },
+    {
+      "name": "2017-145240-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE.pdf",
+      "sayre_text": false,
+      "dates": [],
+      "images": 4
+    },
+    {
+      "name": "201900037161-APPOINTMENT-OF-SUBSTITUTE-TRUST.pdf",
+      "sayre_text": false,
+      "dates": [],
+      "images": 3
+    },
+    {
+      "name": "202300044934-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE.pdf",
+      "sayre_text": false,
+      "dates": [],
+      "images": 5
+    },
+    {
+      "name": "202300127968-APPOINTMENT-OF-TRUSTEE-SUBSTITUTE-TRUSTEE.pdf",
+      "sayre_text": false,
+      "dates": [],
+      "images": 4
+    },
+    {
+      "name": "15_B2500A_Amy_Sayre.pdf",
+      "sayre_text": true,
+      "dates": [],
+      "images": 2
+    },
+    {
+      "name": "1N_Assignment_Chain_7pg.pdf",
+      "sayre_text": true,
+      "dates": [
+        "March 26, 2021",
+        "February 8, 2021",
+        "February 12,\n2021",
+        "2/15/2021"
+      ],
+      "images": 12
+    },
+    {
+      "name": "CarolCorp_B1040.pdf",
+      "sayre_text": true,
+      "dates": [
+        "11/05/2026"
+      ],
+      "images": 0
+    },
+    {
+      "name": "Sykes_v_CarolCorp_Adversary_Complaint.pdf",
+      "sayre_text": true,
+      "dates": [
+        "February 12, 2021",
+        "February 6, 2021",
+        "February 23, 2021",
+        "May 19, 2021"
+      ],
+      "images": 0
+    },
+    {
+      "name": "Sykes_v_CarolCorp_Adversary_Complaint_FILING_READY.pdf",
+      "sayre_text": true,
+      "dates": [
+        "February 12, 2021",
+        "February 6, 2021",
+        "February 23, 2021",
+        "May 19, 2021"
+      ],
+      "images": 0
+    },
+    {
+      "name": "Sykes_v_CarolCorp_B1040_Cover_Sheet.pdf",
+      "sayre_text": true,
+      "dates": [],
+      "images": 0
+    },
+    {
+      "name": "Sykes_v_CarolCorp_Certificate_of_Service.pdf",
+      "sayre_text": true,
+      "dates": [
+        "11/05/2026"
+      ],
+      "images": 1
+    },
+    {
+      "name": "Sykes_v_CarolCorp_Certificate_of_Service_Motion.pdf",
+      "sayre_text": true,
+      "dates": [
+        "11/05/2026"
+      ],
+      "images": 1
+    },
+    {
+      "name": "Sykes_v_CarolCorp_Emergency_Motion_Quiet_Title.pdf",
+      "sayre_text": true,
+      "dates": [
+        "February 12, 2021",
+        "February 6, 2021",
+        "October 19, 2026",
+        "October 4,\n2021"
+      ],
+      "images": 0
+    },
+    {
+      "name": "\u00a7XIII \u2014 The Origination.pdf",
+      "sayre_text": true,
+      "dates": [
+        "February 8, 2021",
+        "February 23, 2021",
+        "February 23, 2021",
+        "February 12, 2021"
+      ],
+      "images": 12
+    }
+  ]
+}

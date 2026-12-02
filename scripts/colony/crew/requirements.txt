@@ -4,3 +4,5 @@ crewai==1.15.47
 crewai-tools==1.15.47
 google-genai>=1.0.0
 pypdf>=5.0.0
+opentimestamps-client>=0.7.0
+stramp>=0.3.0

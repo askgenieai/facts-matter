@@ -1,0 +1,140 @@
+{
+  "updated": "2026-12-02T01:50:31Z",
+  "status": "HELD",
+  "send_armed": false,
+  "composed": 13,
+  "posted": 0,
+  "held": 13,
+  "items": [
+    {
+      "id": "d4a0e7009ce366c7",
+      "status": "HELD",
+      "text": "NEW: double assignment found on CarolCorp pipeline. Instrument #2025-27075. Denton County. Same pipeline. Same notary. factsmatterproject.org/carolcorp",
+      "instrument": "2025-27075",
+      "county": "Denton",
+      "entity": "CarolCorp",
+      "defect": "double_assignment",
+      "composed_at": "2026-12-02T01:50:31Z"
+    },
+    {
+      "id": "7e88c06103487d9e",
+      "status": "HELD",
+      "text": "NEW: double assignment found on CarolCorp pipeline. Instrument #2026-11460. Denton County. Same pipeline. Same notary. factsmatterproject.org/carolcorp",
+      "instrument": "2026-11460",
+      "county": "Denton",
+      "entity": "CarolCorp",
+      "defect": "double_assignment",
+      "composed_at": "2026-12-02T01:50:31Z"
+    },
+    {
+      "id": "fde3216348b455c4",
+      "status": "HELD",
+      "text": "NEW: double assignment found on CarolCorp pipeline. Instrument #2026-11461. Denton County. Same pipeline. Same notary. factsmatterproject.org/carolcorp",
+      "instrument": "2026-11461",
+      "county": "Denton",
+      "entity": "CarolCorp",
+      "defect": "double_assignment",
+      "composed_at": "2026-12-02T01:50:31Z"
+    },
+    {
+      "id": "db984c334dd801b5",
+      "status": "HELD",
+      "text": "NEW: double assignment found on CarolCorp pipeline. Instrument #[phone]23. Dallas County. Same pipeline. Same notary. factsmatterproject.org/carolcorp",
+      "instrument": "202500093123",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "defect": "double_assignment",
+      "composed_at": "2026-12-02T01:50:31Z"
+    },
+    {
+      "id": "82c6858124c5020f",
+      "status": "HELD",
+      "text": "NEW: double assignment found on CarolCorp pipeline. Instrument #[phone]79. Dallas County. Same pipeline. Same notary. factsmatterproject.org/carolcorp",
+      "instrument": "202500152479",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "defect": "double_assignment",
+      "composed_at": "2026-12-02T01:50:31Z"
+    },
+    {
+      "id": "7731cb6f358425d9",
+      "status": "HELD",
+      "text": "NEW: double assignment found on CarolCorp pipeline. Instrument #[phone]85. Dallas County. Same pipeline. Same notary. factsmatterproject.org/carolcorp",
+      "instrument": "202500227485",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "defect": "double_assignment",
+      "composed_at": "2026-12-02T01:50:31Z"
+    },
+    {
+      "id": "ae3d7385fa815a1c",
+      "status": "HELD",
+      "text": "NEW: double assignment found on CarolCorp pipeline. Instrument #[phone]53. Dallas County. Same pipeline. Same notary. factsmatterproject.org/carolcorp",
+      "instrument": "202500227453",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "defect": "double_assignment",
+      "composed_at": "2026-12-02T01:50:31Z"
+    },
+    {
+      "id": "9be66ebc17509290",
+      "status": "HELD",
+      "text": "NEW: void instrument found on CarolCorp pipeline. Instrument #[phone]42. Dallas County. Same pipeline. Same notary. factsmatterproject.org/carolcorp",
+      "instrument": "202400223442",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "defect": "void_instrument",
+      "composed_at": "2026-12-02T01:50:31Z"
+    },
+    {
+      "id": "c413f151aa846a12",
+      "status": "HELD",
+      "text": "NEW: void instrument found on CarolCorp pipeline. Instrument #[phone]11. Dallas County. Same pipeline. Same notary. factsmatterproject.org/carolcorp",
+      "instrument": "202500047911",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "defect": "void_instrument",
+      "composed_at": "2026-12-02T01:50:31Z"
+    },
+    {
+      "id": "f19757446627c5cf",
+      "status": "HELD",
+      "text": "NEW: void instrument found on CarolCorp pipeline. Instrument #[phone]45. Dallas County. Same pipeline. Same notary. factsmatterproject.org/carolcorp",
+      "instrument": "202600106645",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "defect": "void_instrument",
+      "composed_at": "2026-12-02T01:50:31Z"
+    },
+    {
+      "id": "5b3bccd68eef8885",
+      "status": "HELD",
+      "text": "NEW: void instrument found on CarolCorp pipeline. Instrument #[phone]21. Dallas County. Same pipeline. Same notary. factsmatterproject.org/carolcorp",
+      "instrument": "202600109521",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "defect": "void_instrument",
+      "composed_at": "2026-12-02T01:50:31Z"
+    },
+    {
+      "id": "cc6b36e91033d286",
+      "status": "HELD",
+      "text": "NEW: name swap found on CarolCorp pipeline. Instrument #[phone]36. Dallas County. Same pipeline. Same notary. factsmatterproject.org/carolcorp",
+      "instrument": "202500043336",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "defect": "name_swap",
+      "composed_at": "2026-12-02T01:50:31Z"
+    },
+    {
+      "id": "29a4802c491a5710",
+      "status": "HELD",
+      "text": "NEW: name swap found on CarolCorp pipeline. Instrument #[phone]30. Dallas County. Same pipeline. Same notary. factsmatterproject.org/carolcorp",
+      "instrument": "202600136330",
+      "county": "Dallas",
+      "entity": "CarolCorp",
+      "defect": "name_swap",
+      "composed_at": "2026-12-02T01:50:31Z"
+    }
+  ]
+}

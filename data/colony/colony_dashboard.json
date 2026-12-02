@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T01:35:40Z",
+  "updated": "2026-12-02T01:55:16Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -61,6 +61,120 @@
       "agent": "guard",
       "text": "Guard Dog 0 changes \u00b7 PMG ONLINE \u2014 MONITORING",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-02T01:50:31Z",
+      "agent": "analyst",
+      "text": "Entity map 55 nodes / 45 links",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-02T01:50:31Z",
+      "agent": "recruiter",
+      "text": "Public posts HELD \u00b7 13 queued",
+      "kind": "hold"
+    },
+    {
+      "at": "2026-12-02T01:50:32Z",
+      "agent": "recruiter",
+      "text": "Voice HELD \u2014 script ready, no calls",
+      "kind": "hold"
+    },
+    {
+      "at": "2026-12-02T01:50:32Z",
+      "agent": "analyst",
+      "text": "Motion-response draft ready \u2014 operator review, not filed",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-02T01:50:37Z",
+      "agent": "guard",
+      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-02T01:50:46Z",
+      "agent": "analyst",
+      "text": "Notary scan 22 PDFs \u00b7 3 indicator group(s)",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-02T01:50:53Z",
+      "agent": "analyst",
+      "text": "EDGAR watch 22 new / 22 packed",
+      "kind": "alert"
+    },
+    {
+      "at": "2026-12-02T01:51:16Z",
+      "agent": "hunter",
+      "text": "OSINT dossiers 4 private",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-02T01:51:21Z",
+      "agent": "analyst",
+      "text": "Notary scan 22 PDFs \u00b7 2 indicator group(s)",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-02T01:52:10Z",
+      "agent": "guard",
+      "text": "Evidence stamps 199 new / 199 total",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-02T01:55:16Z",
+      "agent": "guard",
+      "text": "Evidence stamps 80 new / 199 total",
+      "kind": "scan"
     }
-  ]
+  ],
+  "upgrades": {
+    "graph": {
+      "status": "LIVE",
+      "nodes": 55,
+      "edges": 45
+    },
+    "tweets": {
+      "status": "HELD",
+      "queued": 13,
+      "posted": 0
+    },
+    "voice": {
+      "status": "HELD",
+      "calls": 0,
+      "window": "08:00-21:00 CT"
+    },
+    "briefs": {
+      "status": "READY",
+      "filed": false
+    },
+    "clerks": {
+      "status": "LIVE",
+      "counties": 5,
+      "new": 0,
+      "walled": 20,
+      "note": "poll+SMS; portal email signup needs operator login"
+    },
+    "forensics": {
+      "status": "LIVE",
+      "documents": 22,
+      "indicators": 2
+    },
+    "edgar": {
+      "status": "LIVE",
+      "new": 22,
+      "filings": 22,
+      "source": "data.sec.gov"
+    },
+    "osint": {
+      "status": "PRIVATE",
+      "dossiers": 4
+    },
+    "stamp": {
+      "status": "LIVE",
+      "stamped": 80,
+      "pending": 199
+    }
+  }
 }

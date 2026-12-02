@@ -10,6 +10,7 @@ scripts/drip/__pycache__/
 scripts/intelligence/__pycache__/
 scripts/colony/__pycache__/
 scripts/colony/crew/__pycache__/
+*.ots
 content/colony/private-leads.json
 content/colony/private-staging.json
 content/colony/suppression.json

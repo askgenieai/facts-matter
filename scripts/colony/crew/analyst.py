@@ -229,5 +229,19 @@ def run(*, use_llm: bool = True, seed_patterns: bool = True) -> dict:
     push_event(dash, "analyst", line, "alert" if added else "ok")
     if added:
         push_event(dash, "recruiter", "Analyst defects ready for receipt drip — HELD", "hold")
+        try:
+            from crew.tweets import queue_from_defects
+
+            queued = queue_from_defects(fresh)
+            if queued:
+                push_event(dash, "recruiter", f"Public posts HELD · {len(queued)} queued", "hold")
+        except Exception:  # noqa: BLE001
+            pass
+        try:
+            from crew.graph import run as graph_run
+
+            graph_run(use_llm=False)
+        except Exception:  # noqa: BLE001
+            pass
     save_dashboard(dash)
     return {"ok": True, "new": added, "count": len(items), "critical": crit, "receipts": receipts}
