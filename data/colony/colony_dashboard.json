@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T01:55:16Z",
+  "updated": "2026-12-02T02:04:20Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -127,6 +127,30 @@
       "agent": "guard",
       "text": "Evidence stamps 80 new / 199 total",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-02T02:04:16Z",
+      "agent": "recruiter",
+      "text": "Public posts HELD \u00b7 0 queued",
+      "kind": "hold"
+    },
+    {
+      "at": "2026-12-02T02:04:16Z",
+      "agent": "analyst",
+      "text": "Entity map 55 nodes / 45 links",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-02T02:04:18Z",
+      "agent": "guard",
+      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-02T02:04:20Z",
+      "agent": "analyst",
+      "text": "EDGAR watch 0 new / 10 packed",
+      "kind": "scan"
     }
   ],
   "upgrades": {
@@ -163,8 +187,8 @@
     },
     "edgar": {
       "status": "LIVE",
-      "new": 22,
-      "filings": 22,
+      "new": 0,
+      "filings": 10,
       "source": "data.sec.gov"
     },
     "osint": {

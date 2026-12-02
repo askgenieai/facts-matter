@@ -158,7 +158,12 @@ def run(*, alert: bool = True, use_llm: bool = False) -> dict:
     watch = load_book(WATCH_PATH, empty_watch())
     seen = {str(r.get("instrument") or ""): r for r in watch.get("instruments") or []}
     for row in packed_instruments():
-        seen.setdefault(row["instrument"], row)
+        prev = seen.get(row["instrument"])
+        if prev is None:
+            seen[row["instrument"]] = row
+        elif prev.get("source") in {"packed", "files"}:
+            prev["label"] = row.get("label") or prev.get("label") or ""
+            prev["county"] = prev.get("county") or row.get("county") or ""
     events = list(watch.get("events") or [])
     new_rows = []
     walled = 0

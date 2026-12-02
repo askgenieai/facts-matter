@@ -85,14 +85,15 @@ def compose_text(row: dict) -> str:
     kind = DEFECT_LABEL.get(code, code.replace("_", " ") or "title defect")
     num = str(row.get("instrument") or "").strip() or "unnumbered"
     county = str(row.get("county") or "").strip() or "Texas"
-    entity = strip_pii(str(row.get("entity") or "CarolCorp"))
-    entity = ADDR_RE.sub("[property]", entity)
+    entity = ADDR_RE.sub("[property]", strip_pii(str(row.get("entity") or "CarolCorp")))
+    kind = ADDR_RE.sub("[property]", strip_pii(kind))
+    county = ADDR_RE.sub("[property]", strip_pii(county))
+    # Keep the instrument number intact. Do not run strip_pii on the assembled body.
     body = (
         f"NEW: {kind} found on {entity} pipeline. "
         f"Instrument #{num}. {county} County. "
         f"Same pipeline. Same notary. {LINK}"
     )
-    body = strip_pii(body)
     body = ADDR_RE.sub("[property]", body)
     if len(body) > 260:
         body = body[:257] + "…"
@@ -110,6 +111,10 @@ def queue_from_defects(rows: list[dict] | None = None) -> list[dict]:
     for row in rows:
         rid = hash_id("tweet", row.get("id") or "", row.get("instrument") or "")
         if rid in seen:
+            for existing in items:
+                if existing.get("id") == rid and existing.get("status") == "HELD":
+                    existing["text"] = compose_text(row)
+                    existing["instrument"] = row.get("instrument") or existing.get("instrument") or ""
             continue
         if not (row.get("instrument") or row.get("flags")):
             continue

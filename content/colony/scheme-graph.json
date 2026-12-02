@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T01:50:31Z",
+  "updated": "2026-12-02T02:04:16Z",
   "title": "CarolCorp enterprise map",
   "center": "ussery",
   "nodes": [
@@ -97,7 +97,7 @@
       "chip": "PMG FUND 1",
       "kind": "entity",
       "group": "originators",
-      "role": "Assignee on the self-dealing assignments. SEC CIK [phone]. Form D prints $0 sold and 0 investors. Texas SOS [phone], In Existence, formed February 24, 2023. Registered agent Kelle\u2026",
+      "role": "Assignee on the self-dealing assignments. SEC CIK 0001974172. Form D prints $0 sold and 0 investors. Texas SOS 0804942128, In Existence, formed February 24, 2023. Registered agent\u2026",
       "status": "UNDER INVESTIGATION",
       "href": "../../carolcorp/sec-form-d/",
       "wall": 0,
@@ -127,7 +127,7 @@
       "chip": "PMG FUND MANAGER",
       "kind": "entity",
       "group": "originators",
-      "role": "Texas SOS [phone]. In Existence. Formed February 24, 2023. Registered agent James D. Eggleston Jr., 102 Houston Ave Suite 300, Weatherford. Registered address 103 N Preston Rd Ste\u2026",
+      "role": "Texas SOS 0804942120. In Existence. Formed February 24, 2023. Registered agent James D. Eggleston Jr., 102 Houston Ave Suite 300, Weatherford. Registered address 103 N Preston Rd \u2026",
       "status": "UNDER INVESTIGATION",
       "href": "../../carolcorp/#carol-attorney",
       "wall": 0,

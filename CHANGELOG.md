@@ -20,15 +20,21 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-01 night — Colony upgrade repair (instrument numbers)
+
+Phone stripper was matching 12-digit Dallas instrument numbers, Texas SOS file numbers, and SEC CIKs as phones. Regex now requires separators. Rebuilt the HELD tweet queue, clerk labels, entity-map roles, and EDGAR names. Dropped Sequoia full-text junk; EDGAR packed **10** UWM Holdings + PMG Fund I filings. Operator SMS path no longer double-counts the $0.01 budget. No live tweets. No new SMS. Recruiter still HELD.
+
+---
+
 ## Session: 2026-12-01 night — Colony upgrades 1–10
 
 ### Live
 - **U1 OpenTimestamps** — `opentimestamps-client` 0.8.0 in `.venv-py312`. **1911** files stamped (441 non-county + 1470 county PDFs), 0 failed, pending bitcoin calendars. Proofs in WAR_ROOM `colony/stamps/`. Public `content/colony/ots-manifest.json` is sha256 + status only. Guard Dog auto-stamps new files.
 - **U2 Clerk watch** — Dallas / Collin / Denton / Tarrant / Rockwall polled every Guard Dog cycle. Tyler name-search is captcha-walled (20 walls this pass). Packed instrument baseline 18. Native portal email signup still needs Brad's login; no clerk account was created. SMS on a new instrument number.
-- **U3 Public posts** — **HELD.** 13 tweets queued (instrument + entity + county only). No addresses/phones. No post token on this machine. `FACTS_MATTER_TWEET_SEND` stays off.
+- **U3 Public posts** — **HELD.** 13 tweets queued (instrument + entity + county only). No addresses/phones. Dallas 12-digit instrument numbers stay intact. No post token on this machine. `FACTS_MATTER_TWEET_SEND` stays off.
 - **U4 Entity map** — `data/scheme-graph.json` 55 nodes / 45 packed links. Clickable SVG on `/carolcorp/scheme/`. Carol / Ussery at center. No home addresses.
 - **U5 Notary scan** — local image-hash + date compare on 22 PDFs / 16 instrument faces / 72 images. 2 indicator groups (ink-density spread; 1N chain dates). Section on `/carolcorp/#forensic-notary`. Indicators, not a courtroom finding. No new vendor account.
-- **U6 EDGAR** — free `data.sec.gov` for UWM Holdings CIK 0001818874 + PMG Fund I CIK 0001974172 + full-text searches. 22 filings packed this pass. Paid actor not started.
+- **U6 EDGAR** — free `data.sec.gov` for UWM Holdings CIK 0001818874 + PMG Fund I CIK 0001974172. **10** filings packed after dropping unrelated full-text hits. Paid actor not started.
 - **U7 Voice** — **HELD.** Script written. No calls. 8am–9pm CT. Homeowners only after Brad confirms. Defendants blocked. Telnyx FROM is set; voice-clone key empty.
 - **U8 OSINT** — 4 private dossiers (Ussery, Zuetel, Sayre, Eggleston) in WAR_ROOM `colony/osint/`. Not on Pages.
 - **U9 Briefs** — draft writer ready. Sample response in WAR_ROOM `crew/briefs/`. Not filed.

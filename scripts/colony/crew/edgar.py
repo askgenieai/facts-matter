@@ -46,6 +46,7 @@ SEARCHES = (
     '"United Shore Financial Services"',
     '"David C. Schneider" UWM',
 )
+UWM_NEEDLES = ("uwm", "united wholesale", "united shore", "schneider")
 
 
 def empty_watch() -> dict:
@@ -106,6 +107,14 @@ def fulltext(query: str) -> list[dict]:
         src = row.get("_source") or {}
         file_id = (src.get("file_num") or src.get("adsh") or row.get("_id") or "")
         display = src.get("display_names") or src.get("entity") or query
+        if isinstance(display, list):
+            display = display[0] if display else query
+        if isinstance(display, dict):
+            display = display.get("entity_name") or display.get("name") or query
+        name = clip(str(display), 80)
+        blob = f"{name} {query}".lower()
+        if not any(n in blob for n in UWM_NEEDLES):
+            continue
         form = ""
         forms = src.get("form_type") or src.get("form") or ""
         if isinstance(forms, list):
@@ -115,7 +124,7 @@ def fulltext(query: str) -> list[dict]:
         out.append(
             {
                 "id": hash_id("efts", query, str(file_id)),
-                "name": clip(str(display), 80),
+                "name": name,
                 "form": form,
                 "query": query,
                 "filed": src.get("file_date") or src.get("period_ending") or "",
@@ -148,8 +157,26 @@ def run(*, alert: bool = True, use_llm: bool = False) -> dict:
             seen[row["id"]] = row
             fresh.append(row)
 
+    # Drop full-text hits that are not UWM / United Shore / Schneider.
+    kept = []
+    for row in seen.values():
+        blob = " ".join(str(row.get(k) or "") for k in ("name", "cik", "query")).lower()
+        if row.get("kind") == "search" and not any(n in blob for n in UWM_NEEDLES):
+            continue
+        if row.get("kind") == "search" and "[phone]" in str(row.get("name") or ""):
+            continue
+        kept.append(row)
+    seen = {str(r.get("id") or ""): r for r in kept}
+    fresh = [r for r in fresh if r["id"] in seen]
+
     alerts = 0
-    uwm_fresh = [r for r in fresh if "UWM" in (r.get("name") or "") or "Schneider" in (r.get("name") or "") or r.get("cik") == "0001818874"]
+    uwm_fresh = [
+        r
+        for r in fresh
+        if "UWM" in (r.get("name") or "")
+        or "Schneider" in (r.get("name") or "")
+        or r.get("cik") == "0001818874"
+    ]
     for row in uwm_fresh[:3]:
         msg = (
             f"EDGAR: {row.get('form') or 'filing'} {row.get('name')} "

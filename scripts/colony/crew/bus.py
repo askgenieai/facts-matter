@@ -44,7 +44,11 @@ TWEET_QUEUE_PATH = COLONY / "tweet-queue.json"
 EDGAR_WATCH_PATH = COLONY / "edgar-watch.json"
 
 EMAIL_RE = re.compile(r"[A-Z0-9._%+\-]+@[A-Z0-9.\-]+\.[A-Z]{2,}", re.I)
-PHONE_RE = re.compile(r"(?:\+?1[-.\s]?)?(?:\(?\d{3}\)?[-.\s]?)\d{3}[-.\s]?\d{4}")
+# Separators required so 12-digit Dallas instruments, 10-digit SOS numbers,
+# and SEC CIKs are not treated as phone numbers.
+PHONE_RE = re.compile(
+    r"(?:\+1[-.\s]*)?(?:\(\d{3}\)|\b\d{3}[-.\s])[-.\s]*\d{3}[-.\s]\d{4}\b"
+)
 
 PUBLIC_PACK = (
     NEW_TARGETS_PATH,
@@ -233,12 +237,9 @@ def operator_alert(text: str, *, agent: str = "guard", item: str = "operator ale
     if not to_phone:
         return "no operator number"
     try:
-        import budget
         import recruit
 
-        gate = budget.authorize(agent, "sms_api_credits", 0.01, item)
-        if not gate.get("ok"):
-            return f"budget {gate.get('reason')}"
+        # send_sms / quo_sms already authorize $0.01. Do not pre-authorize here.
         recruit.send_sms(to_phone, clip(text, 220))
         return "sms"
     except Exception as exc:  # noqa: BLE001
