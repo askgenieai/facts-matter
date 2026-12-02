@@ -20,6 +20,25 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-02 — Everett wall, 12 new receipts
+
+Added twelve packed PDFs to `/everett/` (door file count 80 → 92). Kill shots now open with ECF 48, the sealed Affidavit of Fact, six Haynes and Boone cover pages, Bergreen Nov 20 / Nov 23, Larson “mere minutes,” JEFS Goldman Sachs Mastercard, SEC ABS-15G GSMBS 2021-PJ8, the Motion to Correct the Record, and the two pre-bench reports. Library, timeline (through Dec 2), JEFS table, and `#the-record` section wired. `npm run build`. Cache `scrape-feed.js` `20261202a`. Recruiter untouched. No Rule 408. No `load-wall.py`.
+
+### Live
+- `files/everett/orders/2026-12-01_Court_ECF48_Order_Denying_Recusal_26-34868-swe13.pdf` (BNC00006, signed Dec 1 2026)
+- `files/everett/affidavits/2026-12-01_Scan_Affidavit_of_Fact_Signed_Notarized_Sealed.pdf`
+- `files/everett/prebench/` six-cases + career 2112 + appearances 2239
+- `files/everett/emails/2026-12-01_Bergreen_Forwarded_to_Everett.pdf` and `..._Bergreen_Holding_Pattern.pdf`
+- `files/everett/orders/2026-12-01_Larson_Mere_Minutes_Order.pdf`
+- `files/everett/jefs/2026-12-01_JEFS_2024_Goldman_Sachs_Mastercard.pdf`
+- `files/everett/sec/` ABS-15G depositor + 7-page trust data exhibit
+- `files/everett/motions/2026-12-02_Motion_to_Correct_the_Record.pdf`
+
+### Do not
+- Invent DELIVERED for Olsen / Fix the Court / Above the Law / Reuters Legal / Bloomberg Law / Texas Lawyer. Send outreach. Run `load-wall.py`. Commit `mirrors.yml` or `.env`. Put Rule 408 on Pages. Claim the 9024 motion is already e-filed.
+
+---
+
 ## Session: 2026-12-01 night — Everett live dispatch is newsrooms
 
 Judicial-misconduct door `/everett/` was painting the global agency SENT LOG (Texas AG, CFPB, SEC) and court-watch desks (Fifth Circuit / PACER / JEFS / State Bar / Haynes and Boone / Dallas Morning News). Agencies do not police this judge. Reporters do.

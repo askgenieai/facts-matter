@@ -35,7 +35,7 @@ export function everettEvidenceHtml(root, h) {
       </div>
     </li>`;
 
-  return `<p class="section-jump"><a href="#hook">The hook</a> · <a href="#who-he-is">Who he is</a> · <a href="#double-standard">The double standard</a> · <a href="#the-money">The money</a> · <a href="#the-conflict">The conflict</a> · <a href="#the-timeline">The timeline</a> · <a href="#the-audio">The audio</a> · <a href="#the-receipts">The receipts</a> · <a href="#jefs">Financial disclosures</a> · <a href="#the-pattern">The pattern</a> · <a href="#watch">We're watching</a></p>
+  return `<p class="section-jump"><a href="#hook">The hook</a> · <a href="#the-record">The record</a> · <a href="#who-he-is">Who he is</a> · <a href="#double-standard">The double standard</a> · <a href="#the-money">The money</a> · <a href="#the-conflict">The conflict</a> · <a href="#the-timeline">The timeline</a> · <a href="#the-audio">The audio</a> · <a href="#the-receipts">The receipts</a> · <a href="#jefs">Financial disclosures</a> · <a href="#the-pattern">The pattern</a> · <a href="#watch">We're watching</a></p>
 
   <section class="fm-hook" id="hook">
     <p class="fm-kills-kicker">THE HOOK</p>
@@ -61,10 +61,25 @@ export function everettEvidenceHtml(root, h) {
           <li>Case dismissed on the clerk's deficiency.</li>
           <li>Motion to vacate ignored.</li>
           <li>Audio proof ignored.</li>
+          <li>ECF 48 — recusal denied, signed December 1, 2026.</li>
         </ul>
       </article>
     </div>
     <p class="fm-hook-open">${open("files/everett/hook/SAME_JUDGE_SAME_COURTHOUSE_SAME_TIME.pdf")}</p>
+  </section>
+
+  <section id="the-record">
+    <p class="fm-kills-kicker">THE RECORD</p>
+    <h2>ECF 48. The affidavit. The motion that answers it.</h2>
+    <p class="lede-inline">On December 1, 2026, Judge Everett signed the order denying recusal in 26-34868-swe13 (BNC00006 / ECF 48). The same day the Debtor executed a five-page Affidavit of Fact — wet-ink, notarized, thumbprinted, sealed. The packed Motion to Correct the Record (Fed. R. Bankr. P. 9024) answers the four statements in that order. Bergreen’s November 20 and November 23 emails sit in the same chain: papers forwarded; then a holding pattern until chambers spoke.</p>
+    ${docs([
+      ["files/everett/orders/2026-12-01_Court_ECF48_Order_Denying_Recusal_26-34868-swe13.pdf", "ECF 48 — Order Denying Motion for Recusal — signed December 1, 2026 (BNC00006)", "PDF"],
+      ["files/everett/affidavits/2026-12-01_Scan_Affidavit_of_Fact_Signed_Notarized_Sealed.pdf", "Affidavit of Fact — signed, notarized, thumbprinted, sealed December 1, 2026", "PDF"],
+      ["files/everett/motions/2026-12-02_Motion_to_Correct_the_Record.pdf", "Motion to Correct the Record — Fed. R. Bankr. P. 9024 — answers ECF 48", "PDF"],
+      ["files/everett/emails/2026-12-01_Bergreen_Forwarded_to_Everett.pdf", "Bergreen November 20, 10:59 a.m. — “forwarded to Judge Everett for review.”", "PDF"],
+      ["files/everett/emails/2026-12-01_Bergreen_Holding_Pattern.pdf", "Bergreen November 23, 9:37 a.m. — “holding pattern until I hear from the Judge Everett.”", "PDF"],
+      ["files/everett/orders/2026-12-01_Larson_Mere_Minutes_Order.pdf", "Larson sua sponte dismissal — “crossed by mere minutes.” — November 24, 2026 — 26-35398-mvl13", "PDF"]
+    ])}
   </section>
 
   <section id="who-he-is">
@@ -81,7 +96,12 @@ export function everettEvidenceHtml(root, h) {
       <li><strong>June 2, 2022</strong> — Appointed United States Bankruptcy Judge, Northern District of Texas, by the Fifth Circuit. Dallas 1421 / Wichita Falls 222.</li>
     </ul>
     <p>Clerk phone (214) 753-2016. Courtroom deputy (214) 753-2060. Judicial support specialist (214) 753-2088. Courtroom deputy Jenni Bergreen, swe_settings@txnb.uscourts.gov, (214) 753-2071.</p>
-    ${docs([["files/everett/bio/Trellis_Judge_Scott_W_Everett_biography.pdf", "Trellis biography — Hon. Scott W. Everett", "PDF"]])}
+    ${docs([
+      ["files/everett/bio/Trellis_Judge_Scott_W_Everett_biography.pdf", "Trellis biography — Hon. Scott W. Everett", "PDF"],
+      ["files/everett/prebench/2026-12-01_2112_Report_Judge_Everett_PreBench_Career.pdf", "Pre-bench career report — Haynes and Boone 1998–2014 (11 pages)", "PDF"],
+      ["files/everett/prebench/2026-12-01_2239_Report_Judge_Everett_PreBench_Appearances.pdf", "Pre-bench appearances report — six packed Haynes and Boone dockets (7 pages)", "PDF"],
+      ["files/everett/prebench/2026-12-01_Six_Cases_Cover_Pages.pdf", "Six cases cover pages — Wooley, Frazin (circuit and adversary), UniCourt, Lehman, Stage Stores", "PDF"]
+    ])}
   </section>
 
   <section id="double-standard">
@@ -109,7 +129,9 @@ export function everettEvidenceHtml(root, h) {
       ["files/everett/dr-phil/Fifth_Circuit_Complaint_Judge_Everett_v2.pdf", "Fifth Circuit judicial-conduct complaint v2 — November 22, 2026", "PDF"],
       ["files/everett/pride/Pride_Over_People_A_Bully_With_a_Gavel.pdf", "Pride Over People — A Bully With a Gavel (24 pages)", "PDF"],
       ["files/everett/orders/2026-11-12_Order_Denying_Expedited_Setting.pdf", "Order denying expedited setting — November 12, 2026", "PDF"],
-      ["files/everett/orders/2026-11-19_Order_Dismissing_Case_26-34868-swe13.pdf", "Order dismissing case — BTXN 060 — November 19, 2026", "PDF"]
+      ["files/everett/orders/2026-11-19_Order_Dismissing_Case_26-34868-swe13.pdf", "Order dismissing case — BTXN 060 — November 19, 2026", "PDF"],
+      ["files/everett/orders/2026-12-01_Court_ECF48_Order_Denying_Recusal_26-34868-swe13.pdf", "ECF 48 — Order denying recusal — December 1, 2026", "PDF"],
+      ["files/everett/orders/2026-12-01_Larson_Mere_Minutes_Order.pdf", "Larson order — “crossed by mere minutes.” — November 24, 2026", "PDF"]
     ])}
   </section>
 
@@ -147,7 +169,7 @@ export function everettEvidenceHtml(root, h) {
 
   <section id="the-timeline">
     <p class="fm-kills-kicker">THE TIMELINE</p>
-    <h2>November 2 through November 24. A receipt on every beat.</h2>
+    <h2>November 2 through December 2. A receipt on every beat.</h2>
     <ol class="fm-timeline">
       ${beat("Nov 2", "EDS confirmation", "mario_zavala@txnb.uscourts.gov, 12:28 p.m. Form submission from Electronic Document Submission System. Case 26-34868-swe13. https://www.txnb.uscourts.gov/node/2564/submission/229.", "files/everett/emails/2026-11-02_Court_Email_NDTX_EDS_Form_Submission_Confirmation.pdf")}
       ${beat("Nov 3", "Letter to Trustee Powers", "Debtor to Thomas Powers: filed because entities claiming against the homestead manufactured a default. Packed PDF, page 1.", "files/everett/emails/2026-11-03_Brad_Sent_Email_Thomas_Powers.pdf")}
@@ -162,10 +184,12 @@ export function everettEvidenceHtml(root, h) {
       ${beat("Nov 16", "Related district docket — Dkt 215 unfile / revoke ECF", "3:26-cv-03913-S-BW. Magistrate Judge Brian McKay. Unfiled notices; electronic filing restricted. Related civil docket, not Everett’s bankruptcy docket.", "files/everett/related/2026-11-16_Dkt_215_Order_Unfile_160-213_Revoke_ECF.pdf")}
       ${beat("Nov 17", "Intake found the lost adversaries. $88 receipt. IFP granted on the civil docket.", "Intake clerk: “I did locate them, so evidently they fixed that for you.” Receipt 3002413, $88. Bergreen issued summonses in 26-03119-swe and 26-03120-swe. Related civil docket: Mag. McKay granted amended IFP (Dkt 219).", "files/everett/orders/2026-11-17_Court_BK_Installment_Receipt_88_26-34868-swe13.pdf")}
       ${beat("Nov 19", "Form dismissal. Stay gone.", "BTXN 060 (rev. 10/19). “ORDERED Other: that this case is DISMISSED.” Boxes checked: Official Form 106Dec, Chapter 13 plan, employee income records — the papers handed across the counter on November 6.", "files/everett/orders/2026-11-19_Order_Dismissing_Case_26-34868-swe13.pdf")}
-      ${beat("Nov 20", "Recusal. FTCA notice. Trustee: “The dismissal is easily resolved.”", "Motion for recusal under 28 U.S.C. § 455(a) and Rule 5004(a). Notice of Intent, FTCA administrative claim. Tom Powers, 13:33:43 +0000: “Do you have a file marked copy of the Declaration and paystubs? If not, file a motion to reinstate your case and file those documents. The dismissal is easily resolved. I am not your attorney. I cannot” — packed inbound truncated there. No Plaud audio for this date is on disk. No inbound Bergreen “all documents forwarded” file for this date is isolated; the November 9 email already recites “the papers have been forwarded to Judge Everett for review.”", "files/everett/motions/2026-11-20_Brad_Motion_Recusal_and_Reassignment_Bankruptcy_Judge.pdf")}
+      ${beat("Nov 20", "Recusal. Bergreen forwards the file. Trustee: “The dismissal is easily resolved.”", "Motion for recusal under 28 U.S.C. § 455(a) and Rule 5004(a). Notice of Intent, FTCA administrative claim. Jenni Bergreen, 10:59 a.m. CST: “All documents you have filed have been forwarded to Judge Everett for review.” Tom Powers, 13:33:43 +0000: “The dismissal is easily resolved.” No Plaud audio for this date is on disk.", "files/everett/emails/2026-12-01_Bergreen_Forwarded_to_Everett.pdf")}
       ${beat("Nov 22", "Fifth Circuit judicial-conduct complaint", "28 U.S.C. § 351(a). Chief Judge Jennifer W. Elrod, 600 S. Maestri Place, New Orleans. Envelope marked COMPLAINT OF MISCONDUCT.", "files/everett/dr-phil/Fifth_Circuit_Complaint_Judge_Everett_v2.pdf")}
-      ${beat("Nov 23", "Three voluntary dismissals. New case. New judge.", "Adversaries 26-03117 / 26-03119 / 26-03120 dismissed citing § 455(a). Letter to Chief Judge Jernigan. New Chapter 13 26-35398-mvl13, Judge Michelle V. Larson, entered 3:52 p.m. Receipt 3002431, $50.", "files/everett/orders/2026-11-23_Court_Notice_of_Bankruptcy_Case_Filing_26-35398-mvl13.pdf")}
-      ${beat("Nov 24", "Court recusal motion and § 1307(b) notice", "Court version of the recusal motion and notice of voluntary dismissal under 11 U.S.C. § 1307(b) in 26-34868-swe13.", "files/everett/motions/2026-11-24_Court_Motion_Recusal_Judge_Everett_26-34868-swe13.pdf")}
+      ${beat("Nov 23", "Holding pattern. New case. New judge.", "Bergreen, 9:37 a.m. CST: “I am in a holding pattern until I hear from the Judge Everett.” Adversaries 26-03117 / 26-03119 / 26-03120 dismissed citing § 455(a). New Chapter 13 26-35398-mvl13, Judge Michelle V. Larson, entered 3:52 p.m. Receipt 3002431, $50.", "files/everett/emails/2026-12-01_Bergreen_Holding_Pattern.pdf")}
+      ${beat("Nov 24", "“Crossed by mere minutes.” Recusal motion and § 1307(b) notice.", "Judge Larson, 26-35398-mvl13: “The Order Vacating Dismissal and the new filing crossed by mere minutes.” Sua sponte dismissal without prejudice, no fee. Same day: court recusal motion and notice of voluntary dismissal under 11 U.S.C. § 1307(b) in 26-34868-swe13.", "files/everett/orders/2026-12-01_Larson_Mere_Minutes_Order.pdf")}
+      ${beat("Dec 1", "ECF 48. Affidavit of Fact sealed.", "Judge Everett signed the order denying recusal (BNC00006 / ECF 48). Same day: five-page Affidavit of Fact, wet-ink, notarized, thumbprinted, sealed.", "files/everett/orders/2026-12-01_Court_ECF48_Order_Denying_Recusal_26-34868-swe13.pdf")}
+      ${beat("Dec 2", "Motion to Correct the Record", "Packed Fed. R. Bankr. P. 9024 motion answering the four statements in ECF 48. Captioned 26-35398-mvl13. Not e-filed from this page.", "files/everett/motions/2026-12-02_Motion_to_Correct_the_Record.pdf")}
     </ol>
   </section>
 
@@ -193,6 +217,8 @@ export function everettEvidenceHtml(root, h) {
     <h3>Bergreen / Zavala / Powers</h3>
     ${docs([
       ["files/everett/emails/2026-11-09_Court_Email_Bergreen_No_Emergency_Hearing.pdf", "Bergreen November 9 — “not an emergency” / papers forwarded to Judge Everett", "PDF"],
+      ["files/everett/emails/2026-12-01_Bergreen_Forwarded_to_Everett.pdf", "Bergreen November 20, 10:59 a.m. — “All documents you have filed have been forwarded to Judge Everett for review.”", "PDF"],
+      ["files/everett/emails/2026-12-01_Bergreen_Holding_Pattern.pdf", "Bergreen November 23, 9:37 a.m. — “holding pattern until I hear from the Judge Everett.”", "PDF"],
       ["files/everett/emails/2026-11-09_to_11-11_Court_Email_Bergreen_Thread_26-3117.pdf", "Bergreen thread November 9–11, including missing-filings warning", "PDF"],
       ["files/everett/emails/2026-11-12_Jenni_Bergreen_Email_Lost_Adversaries.txt", "Bergreen — lost adversaries", "TXT"],
       ["files/everett/emails/2026-11-17_Court_Email_Bergreen_Summons_26-03119_and_26-03120.md", "Bergreen November 17 — summonses 26-03119 and 26-03120", "MD"],
@@ -209,6 +235,7 @@ export function everettEvidenceHtml(root, h) {
       ["files/everett/motions/2026-11-19_Emergency_Motion_Vacate_Dismissal.pdf", "Emergency motion to vacate dismissal — 33 pages", "PDF"],
       ["files/everett/motions/2026-11-20_Brad_Motion_Recusal_and_Reassignment_Bankruptcy_Judge.pdf", "Motion for recusal and reassignment — § 455(a) / Rule 5004(a) — November 20", "PDF"],
       ["files/everett/motions/2026-11-24_Court_Motion_Recusal_Judge_Everett_26-34868-swe13.pdf", "Court recusal motion — November 24", "PDF"],
+      ["files/everett/motions/2026-12-02_Motion_to_Correct_the_Record.pdf", "Motion to Correct the Record — Fed. R. Bankr. P. 9024 — answers ECF 48", "PDF"],
       ["files/everett/dr-phil/Fifth_Circuit_Complaint_Judge_Everett_v2.pdf", "Fifth Circuit judicial-conduct complaint", "PDF"],
       ["files/everett/motions/2026-11-20_Notice_of_Intent_FTCA_Administrative_Claim.pdf", "FTCA notice of intent (administrative claim). Standalone SF-95 form is not on disk.", "PDF"],
       ["files/everett/pride/Pride_Over_People_A_Bully_With_a_Gavel.pdf", "Pride Over People — A Bully With a Gavel", "PDF"],
@@ -222,6 +249,8 @@ export function everettEvidenceHtml(root, h) {
     ${docs([
       ["files/everett/orders/2026-11-12_Order_Denying_Expedited_Setting.pdf", "Order denying expedited setting — November 12", "PDF"],
       ["files/everett/orders/2026-11-19_Order_Dismissing_Case_26-34868-swe13.pdf", "Order dismissing case — November 19", "PDF"],
+      ["files/everett/orders/2026-12-01_Court_ECF48_Order_Denying_Recusal_26-34868-swe13.pdf", "ECF 48 — Order denying recusal — December 1, 2026", "PDF"],
+      ["files/everett/orders/2026-12-01_Larson_Mere_Minutes_Order.pdf", "Larson order — “crossed by mere minutes.” — November 24, 2026 — 26-35398-mvl13", "PDF"],
       ["files/everett/orders/2026-11-17_Court_BK_Installment_Receipt_88_26-34868-swe13.pdf", "Installment receipt $88 — 3002413 — November 17", "PDF"],
       ["files/everett/orders/2026-11-17_Court_Summons_Adversary_26-03119-swe_Rocket.pdf", "Summons — adversary 26-03119-swe Rocket", "PDF"],
       ["files/everett/orders/2026-11-17_Court_Summons_Adversary_26-03120-swe_CarolCorp.pdf", "Summons — adversary 26-03120-swe CarolCorp", "PDF"],
@@ -244,6 +273,7 @@ export function everettEvidenceHtml(root, h) {
     ])}
     <h3>Affidavits</h3>
     ${docs([
+      ["files/everett/affidavits/2026-12-01_Scan_Affidavit_of_Fact_Signed_Notarized_Sealed.pdf", "Affidavit of Fact — signed, notarized, thumbprinted, sealed December 1, 2026", "PDF"],
       ["files/everett/affidavits/2026-11-15_Scan_AFFIDAVIT_Comparative_Processing_Same_Courthouse.pdf", "Affidavit of comparative processing — same courthouse", "PDF"],
       ["files/everett/affidavits/2026-11-20_Brad_Affidavit_Clerk_Lost_Filings.pdf", "Affidavit — clerk lost filings", "PDF"],
       ["files/everett/affidavits/2026-10-14_Scan_AFFIDAVIT_BINDER_COVER.pdf", "Affidavit binder cover (closest packed cover for the document stacks)", "PDF"]
@@ -255,7 +285,18 @@ export function everettEvidenceHtml(root, h) {
       ["files/everett/related/2026-11-16_Dkt_215_Order_Unfile_160-213_Revoke_ECF.pdf", "Dkt 215 — unfile notices / restrict ECF, Mag. Brian McKay, November 16, 2026", "PDF"],
       ["files/everett/related/2026-11-18_Court_NEF_Dkt219_Order_Granting_Amended_IFP.md", "Dkt 219 — amended IFP granted, Mag. Brian McKay, November 17, 2026", "MD"]
     ])}
-    <p class="fm-missing">Not on disk at build: November 20 Plaud audio or transcript; standalone SF-95 form (FTCA notice of intent is packed); courthouse-visit photographs of document stacks; official PACER PDF of TSG Dkt 372 / 306; Stanford recusal Adv. 25-4034; Jones recusal precedent; inbound Bergreen November 20 “all documents forwarded” as its own file (November 9 packed email already recites the papers were forwarded to Judge Everett for review).</p>
+    <h3>Pre-bench Haynes and Boone</h3>
+    ${docs([
+      ["files/everett/prebench/2026-12-01_Six_Cases_Cover_Pages.pdf", "Six cases cover pages — Wooley, Frazin (circuit and adversary), UniCourt, Lehman, Stage Stores", "PDF"],
+      ["files/everett/prebench/2026-12-01_2112_Report_Judge_Everett_PreBench_Career.pdf", "Pre-bench career report (11 pages)", "PDF"],
+      ["files/everett/prebench/2026-12-01_2239_Report_Judge_Everett_PreBench_Appearances.pdf", "Pre-bench appearances report (7 pages)", "PDF"]
+    ])}
+    <h3>SEC — GSMBS 2021-PJ8 / GS Mortgage depositor</h3>
+    ${docs([
+      ["files/everett/sec/2021-08-04_SEC_ABS15G_GSMBS_2021-PJ8_GS_Mortgage_Depositor.pdf", "Form ABS-15G — GS Mortgage Securities Corp. depositor — GSMBS 2021-PJ8 — filed August 4, 2021 — CIK 0000807641", "PDF"],
+      ["files/everett/sec/SEC_Trust_Data_Exhibit_GSMBS_2021-PJ8_7pg.pdf", "SEC trust data exhibit — GSMBS 2021-PJ8 — 7 pages — GS Mortgage Securities Corp. CIK 0000807641", "PDF"]
+    ])}
+    <p class="fm-missing">Not on disk at build: November 20 Plaud audio or transcript; standalone SF-95 form (FTCA notice of intent is packed); courthouse-visit photographs of document stacks; official PACER PDF of TSG Dkt 372 / 306; Stanford recusal Adv. 25-4034; Jones recusal precedent.</p>
   </section>
 
   <section id="jefs">
@@ -288,7 +329,7 @@ export function everettEvidenceHtml(root, h) {
             <td>Annual 2024 (7 pages)</td>
             <td>08/13/2025</td>
             <td>CY 2024</td>
-            <td>Packed PDF on this page.</td>
+            <td>Part VI Liabilities, line 3: Goldman Sachs Mastercard — “Credit card (paid off every month)” — value code J. Packed one-page extract plus the full 7-page annual.</td>
           </tr>
           <tr>
             <td>Annual 2025 (3 pages)</td>
@@ -304,6 +345,7 @@ export function everettEvidenceHtml(root, h) {
       ["files/everett/jefs/2026-11-20_JEFS_Everett_Scott_W_Annual_2022.pdf", "JEFS Annual 2022", "PDF"],
       ["files/everett/jefs/2026-11-20_JEFS_Everett_Scott_W_Annual_2023.pdf", "JEFS Annual 2023", "PDF"],
       ["files/everett/jefs/2026-11-20_JEFS_Everett_Scott_W_Annual_2024.pdf", "JEFS Annual 2024", "PDF"],
+      ["files/everett/jefs/2026-12-01_JEFS_2024_Goldman_Sachs_Mastercard.pdf", "JEFS 2024 p.3 — Goldman Sachs Mastercard — Part VI Liabilities", "PDF"],
       ["files/everett/jefs/2026-11-20_JEFS_Everett_Scott_W_Annual_2025.pdf", "JEFS Annual 2025 — Haynes Boone cash-balance rolled to IRA November 2025", "PDF"],
       ["files/everett/jefs/00_INVENTORY.txt", "JEFS inventory — five reports, source pub.jefs.uscourts.gov", "TXT"]
     ])}

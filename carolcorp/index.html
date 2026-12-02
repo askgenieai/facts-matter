@@ -9,7 +9,8 @@
   <meta name="theme-color" content="#07090b">
   <link rel="stylesheet" href="../css/site.css?v=20261201b">
   <link rel="stylesheet" href="../css/command.css?v=20261201d">
-  <link rel="stylesheet" href="../css/scheme-graph.css?v=20261202a">
+    <link rel="stylesheet" href="../css/scheme-graph.css?v=20261202a">
+  
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -129,16 +130,16 @@
   <section class="fm-forensic" id="forensic-notary">
     <p class="fm-forensic-kicker">FORENSIC ANALYSIS — NOTARIZATION ANOMALIES</p>
     <h2>AI Analysis — Amy Sayre Notarization Anomalies</h2>
-    <p class="fm-forensic-lede">Local scan of packed assignment and notary PDFs. Image hashes and notary-block dates compared on instrument faces. No third-party account was created for this pass.</p>
-    <ul class="fm-forensic-facts"><li><span>PDFs scanned</span><strong>22</strong></li><li><span>Instrument faces</span><strong>16</strong></li><li><span>Sayre text hits</span><strong>10</strong></li><li><span>Images extracted</span><strong>72</strong></li></ul>
+    <p class="fm-forensic-lede">Local scan of packed assignment and notary PDFs. Image hashes and notary-block dates compared. No third-party account was created for this pass.</p>
+    <ul class="fm-forensic-facts"><li><span>PDFs scanned</span><strong>22</strong></li><li><span>Sayre text hits</span><strong>10</strong></li><li><span>Images extracted</span><strong>72</strong></li><li><span>Indicator groups</span><strong>2</strong></li></ul>
     <article class="fm-forensic-item">
       <h3>Ink-density spread across extracted stamp images</h3>
       <p>Normalized brightness spread 0.8348. Different scans and different ink both produce spread; this is an indicator, not a finding of forgery.</p>
-    </article>
-    <article class="fm-forensic-item">
+    </article><article class="fm-forensic-item">
       <h3>Multiple dates on the same face</h3>
-      <p>1N Assignment Chain (7 pages) prints several instrument dates on one exhibit face — March 26, February 8, February 12, February 15, February 23, and May 19, 2021. Expected on a chain exhibit; flagged for review.</p>
+      <p>1 PDF(s) print three or more distinct dates in the extracted text.</p>
     </article>
+    <p class="fm-forensic-files">Sayre-text PDFs: 15_B2500A_Amy_Sayre.pdf · 1N_Assignment_Chain_7pg.pdf · CarolCorp_B1040.pdf · Sykes_v_CarolCorp_Adversary_Complaint.pdf · Sykes_v_CarolCorp_Adversary_Complaint_FILING_READY.pdf · Sykes_v_CarolCorp_B1040_Cover_Sheet.pdf · Sykes_v_CarolCorp_Certificate_of_Service.pdf · Sykes_v_CarolCorp_Certificate_of_Service_Motion.pdf · Sykes_v_CarolCorp_Emergency_Motion_Quiet_Title.pdf · §XIII — The Origination.pdf</p>
     <p class="fm-forensic-note">Indicators from scan comparison. Not a courtroom finding of forgery. Not legal advice.</p>
   </section>
   <section class="fm-scrape" data-scrape="carolcorp" id="live-scrape" aria-label="Live evidence dispatch">
@@ -414,6 +415,7 @@
       </li></ul>
       <div class="fm-scrape-totals"><div><span>Self-deals</span><strong data-total="selfdeals">0</strong></div><div><span>Households</span><strong data-total="households">0</strong></div><div><span>Wall files</span><strong data-total="wall">0</strong></div></div>
       <script type="application/json" data-scrape-json>{"id":"carolcorp","counties":[{"id":"dallas","label":"Dallas County","target":33},{"id":"denton","label":"Denton County","target":3},{"id":"collin","label":"Collin County","target":1},{"id":"corrections","label":"Corrections","target":39},{"id":"sec","label":"SEC EDGAR","target":1}],"totals":[{"id":"selfdeals","label":"Self-deals","target":36},{"id":"households","label":"Households","target":35},{"id":"wall","label":"Wall files","target":2226}],"script":[{"kind":"send","desk":"fine","text":"Sending evidence to Jason Fine, White Collar Crime Division Chief, Dallas County DA...","status":"DELIVERED"},{"kind":"send","desk":"txag","text":"Sending self-dealing assignments to Texas Attorney General Consumer Protection...","status":"QUEUED"},{"kind":"send","desk":"woodcock","text":"Sending Form D $0-sold proof to David Woodcock, Director SEC Enforcement, Fort Worth...","status":"DELIVERED"},{"kind":"send","desk":"sn","text":"Sending money-pipeline notice to SN Servicing Corp...","status":"DELIVERED"},{"kind":"send","desk":"dfpi","text":"Sending crime-ring exhibit to California DFPI...","status":"DELIVERED"},{"kind":"send","desk":"caag","text":"Sending crime-ring exhibit to California AG Housing Strike Force...","status":"DELIVERED"},{"kind":"send","desk":"nmls","text":"Sending NMLS #244917 packet to the Ombudsman desk...","status":"QUEUED"},{"kind":"send","desk":"dmn","text":"Tip submitted — Dallas Morning News: Carol Ussery signs both sides of the assignment...","status":"QUEUED"},{"kind":"found","count":"dallas","text":"Scraping Dallas County Clerk for PMG LLC → PMG Fund 1... {n} self-deals found"},{"kind":"found","count":"denton","text":"Scraping Denton County Clerk... {n} self-deals found"},{"kind":"found","count":"collin","text":"Scraping Collin County Clerk... clerk is on the live watch list"},{"kind":"total","total":"selfdeals","text":"Total: {n} PMG LLC → PMG Fund 1 self-deals on the recorded chain"},{"kind":"found","count":"corrections","text":"Flagging correction instruments... {n} times they tried to fix their own paperwork"},{"kind":"found","count":"sec","text":"Scanning SEC EDGAR for PMG Fund I, LLC CIK 0001974172... Form D $0 sold, 0 investors"},{"kind":"scan","text":"Scanning Texas SOS for PMG Fund 1 LLC — Hunt list: no filing found...","status":"SCANNING"},{"kind":"scan","text":"Watching privatemortgagegroup.com — ONLINE, last snapshot packed...","status":"SCANNING"},{"kind":"total","total":"wall","text":"Wall: {n} packed files across 23 shelves"}]}</script>
+      
     </div>
   </section>
   <section class="hero fm-target-id" id="target-identity">
@@ -9115,7 +9117,7 @@
       <span class="fm-surv-name">RECRUITER</span>
       <span class="fm-surv-live" data-surv-live>ALIVE</span>
       <span class="fm-surv-verb" data-surv-verb>SENDING</span>
-      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-12-01T23:56:59Z">…</time></span>
+      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-12-02T06:57:00Z">…</time></span>
       <p class="fm-surv-note" data-surv-note>ARMED and SENDING · 577 texts · 31 of 35 contacted</p>
       <p class="fm-surv-log" data-surv-log></p>
     </li><li data-surv-agent="builder">
@@ -9131,7 +9133,7 @@
       <span class="fm-surv-name">GUARD DOG</span>
       <span class="fm-surv-live" data-surv-live>ALIVE</span>
       <span class="fm-surv-verb" data-surv-verb>defending</span>
-      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-12-01T23:56:59Z">…</time></span>
+      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-12-02T06:57:00Z">…</time></span>
       <p class="fm-surv-note" data-surv-note>defending 2,226 · challenges 0</p>
       <p class="fm-surv-log" data-surv-log></p>
     </li><li data-surv-agent="legal">
@@ -9139,7 +9141,7 @@
       <span class="fm-surv-name">LEGAL TEAM</span>
       <span class="fm-surv-live" data-surv-live>ALIVE</span>
       <span class="fm-surv-verb" data-surv-verb>drafting</span>
-      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-12-02T00:12:20.230Z">…</time></span>
+      <span class="fm-surv-beat">last heartbeat: <time data-surv-beat datetime="2026-12-02T07:14:40.861Z">…</time></span>
       <p class="fm-surv-note" data-surv-note>on-site engine · 35 Fight Back maps</p>
       <p class="fm-surv-log" data-surv-log></p>
     </li><li data-surv-agent="intel">
@@ -9280,7 +9282,7 @@
       </li></ol>
     </div>
     <p class="detonator-note">Live outreach clock. Recruiter is ARMED and SENDING. 577 texts sent. 31 of 35 homeowners contacted. 4 not reached. TEXT is active. EMAIL and VOICE are pending. Names on the board are already published on this site. This is not legal advice.</p>
-    <script type="application/json" id="ticker-queue-json">{"armed":true,"status":"ARMED and SENDING","cadence_hours":7,"next_send":"2026-12-01T23:11:51Z","pace_label":"War Room ACTIVE — TEXT sending","smtp_ready":false,"sms_sent":577,"household_sent":31,"household_queued":35,"not_reached":4,"channels_active":["TEXT"],"channels_pending":["EMAIL","VOICE"],"war_status":"ACTIVE","incoming_traffic":false,"queue":[{"name":"Jose Luis Vallejo-Canar","city":"Garland","county":"Dallas","address":"Garland, Dallas County","kind":"letter","channel":"EMAIL"},{"name":"CFPB Press","city":"Washington","county":"","kind":"complaint","channel":"EMAIL","address":"Washington"},{"name":"Faustino Canales Aguilera","city":"Farmers Branch","county":"Dallas","address":"Farmers Branch, Dallas County","kind":"letter","channel":"TEXT"},{"name":"California Attorney General — Press Office","city":"Sacramento","county":"","kind":"agency referral","channel":"EMAIL","address":"Sacramento"},{"name":"Kelvin Oneal Carcamo Canales","city":"Mesquite","county":"Dallas","address":"Mesquite, Dallas County","kind":"letter","channel":"VOICE"},{"name":"Dallas County District Attorney","city":"Dallas","county":"Dallas","kind":"agency referral","channel":"EMAIL","address":"Dallas, Dallas County"},{"name":"Miguel Flores Zamora","city":"Sanger","county":"Denton","address":"Sanger, Denton County","kind":"letter","channel":"EMAIL"},{"name":"HUD Office of Inspector General","city":"Washington","county":"","kind":"agency referral","channel":"EMAIL","address":"Washington"},{"name":"Yovana Y Carrillo Fuentes","city":"Lancaster","county":"Dallas","address":"Lancaster, Dallas County","kind":"letter","channel":"TEXT"},{"name":"Office of the Comptroller of the Currency","city":"Washington","county":"","kind":"complaint","channel":"EMAIL","address":"Washington"},{"name":"Antonio Pena Angon","city":"Garland","county":"Dallas","address":"Garland, Dallas County","kind":"letter","channel":"VOICE"},{"name":"Texas Attorney General — Communications","city":"Austin","county":"","kind":"complaint","channel":"EMAIL","address":"Austin"},{"name":"Miguel Carbajal","city":"Balch Springs","county":"Dallas","address":"Balch Springs, Dallas County","kind":"letter","channel":"EMAIL"},{"name":"State Bar of Texas — Chief Disciplinary Counsel","city":"Austin","county":"","kind":"agency referral","channel":"EMAIL","address":"Austin"},{"name":"Jesus Manuel Frayre Caldera","city":"Seagoville","county":"Dallas","address":"Seagoville, Dallas County","kind":"letter","channel":"TEXT"},{"name":"U.S. Securities and Exchange Commission — Fort Worth","city":"Fort Worth","county":"","kind":"agency referral","channel":"EMAIL","address":"Fort Worth"},{"name":"Nereyda Guadalupe Gaona Juarez","city":"Justin","county":"Denton","address":"Justin, Denton County","kind":"letter","channel":"VOICE"},{"name":"Genoveva Mandujano De Martinez","city":"Dallas","county":"Dallas","address":"Dallas, Dallas County","kind":"letter","channel":"EMAIL"}]}</script>
+    <script type="application/json" id="ticker-queue-json">{"armed":true,"status":"ARMED and SENDING","cadence_hours":7,"next_send":"2026-12-01T23:11:51Z","pace_label":"War Room ACTIVE — TEXT sending","smtp_ready":false,"sms_sent":577,"household_sent":31,"household_queued":35,"not_reached":4,"channels_active":["TEXT"],"channels_pending":["EMAIL","VOICE"],"war_status":"ACTIVE","incoming_traffic":true,"queue":[{"name":"Jose Luis Vallejo-Canar","city":"Garland","county":"Dallas","address":"Garland, Dallas County","kind":"letter","channel":"EMAIL"},{"name":"CFPB Press","city":"Washington","county":"","kind":"complaint","channel":"EMAIL","address":"Washington"},{"name":"Faustino Canales Aguilera","city":"Farmers Branch","county":"Dallas","address":"Farmers Branch, Dallas County","kind":"letter","channel":"TEXT"},{"name":"California Attorney General — Press Office","city":"Sacramento","county":"","kind":"agency referral","channel":"EMAIL","address":"Sacramento"},{"name":"Kelvin Oneal Carcamo Canales","city":"Mesquite","county":"Dallas","address":"Mesquite, Dallas County","kind":"letter","channel":"VOICE"},{"name":"Dallas County District Attorney","city":"Dallas","county":"Dallas","kind":"agency referral","channel":"EMAIL","address":"Dallas, Dallas County"},{"name":"Miguel Flores Zamora","city":"Sanger","county":"Denton","address":"Sanger, Denton County","kind":"letter","channel":"EMAIL"},{"name":"HUD Office of Inspector General","city":"Washington","county":"","kind":"agency referral","channel":"EMAIL","address":"Washington"},{"name":"Yovana Y Carrillo Fuentes","city":"Lancaster","county":"Dallas","address":"Lancaster, Dallas County","kind":"letter","channel":"TEXT"},{"name":"Office of the Comptroller of the Currency","city":"Washington","county":"","kind":"complaint","channel":"EMAIL","address":"Washington"},{"name":"Antonio Pena Angon","city":"Garland","county":"Dallas","address":"Garland, Dallas County","kind":"letter","channel":"VOICE"},{"name":"Texas Attorney General — Communications","city":"Austin","county":"","kind":"complaint","channel":"EMAIL","address":"Austin"},{"name":"Miguel Carbajal","city":"Balch Springs","county":"Dallas","address":"Balch Springs, Dallas County","kind":"letter","channel":"EMAIL"},{"name":"State Bar of Texas — Chief Disciplinary Counsel","city":"Austin","county":"","kind":"agency referral","channel":"EMAIL","address":"Austin"},{"name":"Jesus Manuel Frayre Caldera","city":"Seagoville","county":"Dallas","address":"Seagoville, Dallas County","kind":"letter","channel":"TEXT"},{"name":"U.S. Securities and Exchange Commission — Fort Worth","city":"Fort Worth","county":"","kind":"agency referral","channel":"EMAIL","address":"Fort Worth"},{"name":"Nereyda Guadalupe Gaona Juarez","city":"Justin","county":"Denton","address":"Justin, Denton County","kind":"letter","channel":"VOICE"},{"name":"Genoveva Mandujano De Martinez","city":"Dallas","county":"Dallas","address":"Dallas, Dallas County","kind":"letter","channel":"EMAIL"}]}</script>
   </section>
     </div>
   </div>
@@ -9340,7 +9342,7 @@
   <script src="../js/reel.js"></script>
   <script src="../js/evidence-title.js?v=20261130e"></script>
   <script src="../js/dump.js?v=20261130e"></script>
-  <script src="../js/scrape-feed.js?v=20261130n"></script>
+  <script src="../js/scrape-feed.js?v=20261202a"></script>
   <script src="../js/walk.js"></script>
   <script src="../js/watch.js?v=20261130o"></script>
   <script src="../js/escalation.js"></script>
