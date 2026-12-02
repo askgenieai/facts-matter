@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T16:37:32Z",
-  "last_scan": "2026-12-01T16:37:32Z",
+  "updated": "2026-12-02T10:51:58Z",
+  "last_scan": "2026-12-02T10:51:58Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,118 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 10,
   "items": [
+    {
+      "id": "c02d1ba89fb73f4c",
+      "at": "2026-12-02T10:51:58Z",
+      "title": "``` {\"took\":40,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":89,\"relation\":\"eq\"},\"max_score\":26.709278,\"hits\":[{\"_index\"\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "1bf3ee0707bc71c2",
+      "at": "2026-12-02T10:51:58Z",
+      "title": "* [ ![](https://www.sec.gov/edgar/search/images/edgar-logo-2x.png) ](https://www.sec.gov) * [ SEC.gov ](https://www.sec.gov) * [EDGAR](https://www.sec.gov/submit-filings/about-edg\u2026",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001974172&type=&dateb=&owner=include&count=40",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "f27d40dfe3d5b38e",
+      "at": "2026-12-02T10:51:58Z",
+      "title": "``` {\"took\":70,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.586054,\"hits\":[{\"_index\"\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "736c68dc1eacd059",
+      "at": "2026-12-02T10:51:54Z",
+      "title": "EDGAR D 0001974172-23-000001",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001974172",
+      "source": "SEC EDGAR",
+      "query": "CIK 0001974172",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "16f0d292cedeaebe",
+      "at": "2026-12-02T10:51:54Z",
+      "title": "EDGAR D/A 0001974172-24-000001",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001974172",
+      "source": "SEC EDGAR",
+      "query": "CIK 0001974172",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "981048b7ec581ba2",
+      "at": "2026-12-02T10:51:27Z",
+      "title": "2018 Confidence Picks presented by Rocket Mortgage by Quicken Loans - FloTrack",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc2owUjZ2MU1WS29rYmg4Y0thVlpxSzZlM3UzcXFJWXQ0OGtRb2NoR05IMHdJV3pZUFMwWllOQi1UTktJRGNielozRjd3UXhhTGhGUUhWOHFnOENPa2liZEJDM3I3Y1RHeVFlTjhLYkNhZVVHUUcwYzZXSDdLd2RLRzU0S1FqeVh3aVpvcUVMVTV0T3Y2Q25aV2k5Y3hDTURuN21kRGxkNGl2ZnBIWEh3OUplQ19tTTFLb3Nn?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Wed, 02 Dec 2026 00:23:51 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "a3f1b0cfc60e9ba3",
+      "at": "2026-12-02T10:51:26Z",
+      "title": "PFSI: 2Q26 net income was $22M, with $731B servicing UPB and 7% adjusted ROE; AI and Cenlar drive growth - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbDJ2MnpjUXoxSW5McWJVWEdEZWJSTmxDSEFNWkNhVXBucUlvTVlDZkNtalVHazU4alpuYkZHTTZjbTNQbVY3Z1FEczJ2dDYtTUxkTkt6STZMVHJkZHVVN045TXh0X1R0aUkySXZJdkFDMUlyQVdINDB4aGQ2ZnJTNUJTcXlCYVJXTmdnRS1VT0duOFZuLVJDaHRCUFVwTnJab2lNTzBmcFhmdWlqTzdnMTV0OFlnQk5aN0lLLUFUazNBMXQ2ZUpub19LeTZHeWRDRTlIR215M2VScllFeW45VmRwN1Q3bUFMdUFpV0NfdU9McHg1TnVSREdieUQyaVljczZfdmlBQUxnWWZaT2c?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Wed, 29 Jul 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "677d97c529bd0068",
+      "at": "2026-12-02T10:51:26Z",
+      "title": "Management Moves: Fortis Institute and Cenlar - princetoninfo.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNenhVSTBneFotOEVGVDJ4MkZTb3ZoaVJzLUhKTzZnLS02MWIya0F6X0d5bndCX1pQSExKTEhmTVNZaU03TlJsS2JHS2dZZjNNdllEeHFRM1M3TnhOOG8xUUhvR05Kd1Jhamw5VnVkNm5LWGtjR2pLYWVYVnBqSl9QMDNwa2RtX1k?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Mon, 22 Jun 2026 17:59:32 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "8d263cb240bf4801",
+      "at": "2026-12-02T10:51:26Z",
+      "title": "Pennymac to acquire mortgage subservicing giant Cenlar for $257.5M - mpamag.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLUpWTngtWDJEenZuYkVDcG0wU3l0WkNPY2ZPTGhXclFVZEZ1YWp6bFRzdEpPLURLSlFSdVZoSHhUZnhYa1NJOFV3Smd0Q1pCVlJrVmJDS1EwUHVETmVIRG5RVzdIQ0xfc3lRY0tTUVBBMjkyd1QwN1A3YVhSQ0xrTnFFUlhrd01MQ3BVN2kxTXoySVlDbDVsNWFoblRHU3QyaUxwbk1waEs5SlJ0TElUdFpXcFhNZ0pNTTBsSUZYd25uYWY4TFRsYVhNRQ?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Thu, 12 Feb 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "ab94234b5daa467e",
+      "at": "2026-12-02T10:51:26Z",
+      "title": "United Wholesale Mortgage rebounds to third-quarter profit - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY1phMUVvNTJ6RDI4aW1Yd2xkMTBHRTJqSjlWYW93TEhLS0NRYW81djNFeWEwQ2pIYzNuaDRkQjJ5dmFWT3h0TGMta1ZkMEFaUHV5M0hjdF9GekxRNUpDNVQtOE9uVGstR3JDS1FSbHJoaTgyenVYUUh4SlB3blBRRXlBTGM5Z2ltZmJad3A0VTRxVmtuVU5FRTJMT0FjcGtRVmZrTUNOMlB2Q01uYnNpamp6R1NzNkMwQS1MNDh3?oc=5",
+      "source": "Google News",
+      "query": "United Wholesale Mortgage",
+      "published": "Wed, 04 Nov 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
     {
       "id": "4a85a843736d2c23",
       "at": "2026-11-30T00:05:45Z",
@@ -635,6 +745,66 @@
       "id": "4a85a843736d2c23",
       "title": "privatemortgagegroup.com DNS/SSL/subdomain change",
       "url": "https://privatemortgagegroup.com",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "ab94234b5daa467e",
+      "title": "United Wholesale Mortgage rebounds to third-quarter profit - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY1phMUVvNTJ6RDI4aW1Yd2xkMTBHRTJqSjlWYW93TEhLS0NRYW81djNFeWEwQ2pIYzNuaDRkQjJ5dmFWT3h0TGMta1ZkMEFaUHV5M0hjdF9GekxRNUpDNVQtOE9uVGstR3JDS1FSbHJoaTgyenVYUUh4SlB3blBRRXlBTGM5Z2ltZmJad3A0VTRxVmtuVU5FRTJMT0FjcGtRVmZrTUNOMlB2Q01uYnNpamp6R1NzNkMwQS1MNDh3?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "8d263cb240bf4801",
+      "title": "Pennymac to acquire mortgage subservicing giant Cenlar for $257.5M - mpamag.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLUpWTngtWDJEenZuYkVDcG0wU3l0WkNPY2ZPTGhXclFVZEZ1YWp6bFRzdEpPLURLSlFSdVZoSHhUZnhYa1NJOFV3Smd0Q1pCVlJrVmJDS1EwUHVETmVIRG5RVzdIQ0xfc3lRY0tTUVBBMjkyd1QwN1A3YVhSQ0xrTnFFUlhrd01MQ3BVN2kxTXoySVlDbDVsNWFoblRHU3QyaUxwbk1waEs5SlJ0TElUdFpXcFhNZ0pNTTBsSUZYd25uYWY4TFRsYVhNRQ?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "677d97c529bd0068",
+      "title": "Management Moves: Fortis Institute and Cenlar - princetoninfo.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNenhVSTBneFotOEVGVDJ4MkZTb3ZoaVJzLUhKTzZnLS02MWIya0F6X0d5bndCX1pQSExKTEhmTVNZaU03TlJsS2JHS2dZZjNNdllEeHFRM1M3TnhOOG8xUUhvR05Kd1Jhamw5VnVkNm5LWGtjR2pLYWVYVnBqSl9QMDNwa2RtX1k?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "a3f1b0cfc60e9ba3",
+      "title": "PFSI: 2Q26 net income was $22M, with $731B servicing UPB and 7% adjusted ROE; AI and Cenlar drive growth - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbDJ2MnpjUXoxSW5McWJVWEdEZWJSTmxDSEFNWkNhVXBucUlvTVlDZkNtalVHazU4alpuYkZHTTZjbTNQbVY3Z1FEczJ2dDYtTUxkTkt6STZMVHJkZHVVN045TXh0X1R0aUkySXZJdkFDMUlyQVdINDB4aGQ2ZnJTNUJTcXlCYVJXTmdnRS1VT0duOFZuLVJDaHRCUFVwTnJab2lNTzBmcFhmdWlqTzdnMTV0OFlnQk5aN0lLLUFUazNBMXQ2ZUpub19LeTZHeWRDRTlIR215M2VScllFeW45VmRwN1Q3bUFMdUFpV0NfdU9McHg1TnVSREdieUQyaVljczZfdmlBQUxnWWZaT2c?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "981048b7ec581ba2",
+      "title": "2018 Confidence Picks presented by Rocket Mortgage by Quicken Loans - FloTrack",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc2owUjZ2MU1WS29rYmg4Y0thVlpxSzZlM3UzcXFJWXQ0OGtRb2NoR05IMHdJV3pZUFMwWllOQi1UTktJRGNielozRjd3UXhhTGhGUUhWOHFnOENPa2liZEJDM3I3Y1RHeVFlTjhLYkNhZVVHUUcwYzZXSDdLd2RLRzU0S1FqeVh3aVpvcUVMVTV0T3Y2Q25aV2k5Y3hDTURuN21kRGxkNGl2ZnBIWEh3OUplQ19tTTFLb3Nn?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "16f0d292cedeaebe",
+      "title": "EDGAR D/A 0001974172-24-000001",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001974172",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "736c68dc1eacd059",
+      "title": "EDGAR D 0001974172-23-000001",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001974172",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "f27d40dfe3d5b38e",
+      "title": "``` {\"took\":70,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.586054,\"hits\":[{\"_index\"\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "1bf3ee0707bc71c2",
+      "title": "* [ ![](https://www.sec.gov/edgar/search/images/edgar-logo-2x.png) ](https://www.sec.gov) * [ SEC.gov ](https://www.sec.gov) * [EDGAR](https://www.sec.gov/submit-filings/about-edg\u2026",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001974172&type=&dateb=&owner=include&count=40",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "c02d1ba89fb73f4c",
+      "title": "``` {\"took\":40,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":89,\"relation\":\"eq\"},\"max_score\":26.709278,\"hits\":[{\"_index\"\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
