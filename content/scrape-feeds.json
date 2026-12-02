@@ -2056,8 +2056,36 @@
     "entity": "Judge Scott W. Everett",
     "kicker": "LIVE DISPATCH",
     "headline": "Sending evidence \u2014 Judge Scott W. Everett",
+    "sub": "Named desks. Newsrooms. The machine is sending the file. The feed does not stop.",
+    "log_open": "Connecting to newsroom desk...",
     "kills_kicker": "KILL SHOTS",
     "kills_lede": "These hit first. The library below does not end.",
+    "upcoming": [
+      {
+        "when": "Queued",
+        "text": "Everett file to Lise Olsen, Texas Observer"
+      },
+      {
+        "when": "Queued",
+        "text": "Everett file to Fix the Court"
+      },
+      {
+        "when": "Queued",
+        "text": "Everett file to Above the Law"
+      },
+      {
+        "when": "Queued",
+        "text": "Everett file to Reuters Legal"
+      },
+      {
+        "when": "Queued",
+        "text": "Everett file to Bloomberg Law"
+      },
+      {
+        "when": "Queued",
+        "text": "Everett file to Texas Lawyer / Law.com"
+      }
+    ],
     "counties": [
       {
         "id": "visits",
@@ -2099,71 +2127,137 @@
     ],
     "desks": [
       {
-        "id": "fifth",
-        "name": "Fifth Circuit Clerk",
-        "org": "Judicial Conduct \u00a7 351"
+        "id": "casady",
+        "name": "Michelle Casady",
+        "org": "The Texas Lawbook",
+        "status": "DELIVERED"
       },
       {
-        "id": "pacer",
-        "name": "PACER 26-34868",
-        "org": "N.D. Tex. Bankruptcy"
+        "id": "shrake",
+        "name": "Alexa Shrake",
+        "org": "The Texas Lawbook",
+        "status": "DELIVERED"
       },
       {
-        "id": "jefs",
-        "name": "JEFS",
-        "org": "pub.jefs.uscourts.gov"
+        "id": "elliott",
+        "name": "Justin Elliott",
+        "org": "ProPublica",
+        "status": "DELIVERED"
       },
       {
-        "id": "txbar",
-        "name": "State Bar of Texas",
-        "org": "#00796522"
+        "id": "kiel",
+        "name": "Paul Kiel",
+        "org": "ProPublica",
+        "status": "DELIVERED"
       },
       {
-        "id": "hb",
-        "name": "Haynes and Boone",
-        "org": "haynesboone.com"
+        "id": "olsen",
+        "name": "Lise Olsen",
+        "org": "Texas Observer",
+        "status": "QUEUED"
       },
       {
-        "id": "dmn",
-        "name": "Dallas Morning News",
-        "org": "Newsroom tips"
+        "id": "brand",
+        "name": "David Brand",
+        "org": "WNYC / Gothamist",
+        "status": "DELIVERED"
+      },
+      {
+        "id": "fixthecourt",
+        "name": "Fix the Court",
+        "org": "fixthecourt.com",
+        "status": "QUEUED"
+      },
+      {
+        "id": "atl",
+        "name": "Above the Law",
+        "org": "Legal newsroom",
+        "status": "QUEUED"
+      },
+      {
+        "id": "reuters",
+        "name": "Reuters Legal",
+        "org": "Newsroom",
+        "status": "QUEUED"
+      },
+      {
+        "id": "bloomberg",
+        "name": "Bloomberg Law",
+        "org": "Newsroom",
+        "status": "QUEUED"
+      },
+      {
+        "id": "texaslawyer",
+        "name": "Texas Lawyer",
+        "org": "Law.com",
+        "status": "QUEUED"
       }
     ],
     "script": [
       {
         "kind": "send",
-        "desk": "fifth",
-        "text": "Monitoring Fifth Circuit judicial-conduct docket for the packed Everett complaint...",
+        "desk": "casady",
+        "text": "Sending Everett file to Michelle Casady, The Texas Lawbook...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "shrake",
+        "text": "Sending Everett file to Alexa Shrake, The Texas Lawbook...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "elliott",
+        "text": "Sending Everett file to Justin Elliott, ProPublica...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "kiel",
+        "text": "Sending Everett file to Paul Kiel, ProPublica...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "olsen",
+        "text": "Sending Everett file to Lise Olsen, Texas Observer...",
         "status": "QUEUED"
       },
       {
         "kind": "send",
-        "desk": "pacer",
-        "text": "Watching PACER / CourtListener for new activity on 26-34868-swe13...",
+        "desk": "brand",
+        "text": "Sending Everett file to David Brand, WNYC / Gothamist...",
+        "status": "DELIVERED"
+      },
+      {
+        "kind": "send",
+        "desk": "fixthecourt",
+        "text": "Sending Everett file to Fix the Court...",
         "status": "QUEUED"
       },
       {
         "kind": "send",
-        "desk": "jefs",
-        "text": "Watching pub.jefs.uscourts.gov for Scott W. Everett disclosure updates...",
+        "desk": "atl",
+        "text": "Sending Everett file to Above the Law...",
         "status": "QUEUED"
       },
       {
         "kind": "send",
-        "desk": "txbar",
-        "text": "Watching State Bar of Texas #00796522...",
+        "desk": "reuters",
+        "text": "Sending Everett file to Reuters Legal...",
         "status": "QUEUED"
       },
       {
         "kind": "send",
-        "desk": "hb",
-        "text": "Watching haynesboone.com...",
+        "desk": "bloomberg",
+        "text": "Sending Everett file to Bloomberg Law...",
         "status": "QUEUED"
       },
       {
         "kind": "send",
-        "desk": "dmn",
-        "text": "Media tip path points at factsmatterproject.org/everett/...",
+        "desk": "texaslawyer",
+        "text": "Sending Everett file to Texas Lawyer / Law.com...",
         "status": "QUEUED"
       },
       {

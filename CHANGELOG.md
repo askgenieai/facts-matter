@@ -20,6 +20,22 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-01 night — Everett live dispatch is newsrooms
+
+Judicial-misconduct door `/everett/` was painting the global agency SENT LOG (Texas AG, CFPB, SEC) and court-watch desks (Fifth Circuit / PACER / JEFS / State Bar / Haynes and Boone / Dallas Morning News). Agencies do not police this judge. Reporters do.
+
+### Live
+- Header stays **Sending evidence — Judge Scott W. Everett**. Sub is **Named desks. Newsrooms. The machine is sending the file. The feed does not stop.** Log open: **Connecting to newsroom desk...**
+- Desks: Michelle Casady, Alexa Shrake, Justin Elliott, Paul Kiel, Lise Olsen, David Brand, Fix the Court, Above the Law, Reuters Legal, Bloomberg Law, Texas Lawyer / Law.com.
+- Packed named-reporter hunt stays **DELIVERED 4:25 PM** (Casady, Shrake, Elliott, Kiel, Brand). Ambrogi stays in the SENT LOG as a packed media delivery. Olsen / Fix the Court / Above the Law / Reuters Legal / Bloomberg Law / Texas Lawyer stay **QUEUED**. No invented SENT.
+- SENT LOG sits **below** the desks on Everett only. Filtered to packed media/personalized-tip rows so the first screen is newsrooms. Global agency rows stay on CarolCorp / UWM / BMG / Rocket / McCarthy.
+- Generator: `scripts/build.mjs` `scrapeFeedHtml` / `sentLogHtml`. Source: `content/scrape-feeds.json` Everett. Prebuilt `everett/index.html` patched (Pages rsyncs prebuilt HTML; `content/` is excluded). Cache `scrape-feed.js` `20261201e`. No `npm run build`.
+
+### Do not
+- Change BMG / UWM / CarolCorp / Rocket / McCarthy agency desks. Invent DELIVERED for Olsen or the five remaining newsrooms. Send outreach. Run `load-wall.py`. Commit `mirrors.yml` or `.env`.
+
+---
+
 ## Session: 2026-12-01 night — Colony upgrade repair (instrument numbers)
 
 Phone stripper was matching 12-digit Dallas instrument numbers, Texas SOS file numbers, and SEC CIKs as phones. Regex now requires separators. Rebuilt the HELD tweet queue, clerk labels, entity-map roles, and EDGAR names. Dropped Sequoia full-text junk; EDGAR packed **10** UWM Holdings + PMG Fund I filings. Operator SMS path no longer double-counts the $0.01 budget. No live tweets. No new SMS. Recruiter still HELD.

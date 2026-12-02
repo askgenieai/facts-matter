@@ -1305,9 +1305,21 @@ function forensicHtml() {
   </section>`;
 }
 
-function sentLogHtml() {
-  const sent = sentLog.sent || [];
-  const upcoming = sentLog.upcoming || [];
+const MEDIA_SENT_RE =
+  /personalized tip|shrake|elliott|kiel|casady|brand|ambrogi|texas lawbook|propublica|gothamist|lawsites|lawnext|texas observer|lise olsen|above the law|reuters legal|bloomberg law|texas lawyer|fix the court/i;
+
+function isMediaSentRow(row) {
+  return MEDIA_SENT_RE.test(`${row.id || ""} ${row.text || ""}`);
+}
+
+function sentLogHtml(pageId) {
+  let sent = sentLog.sent || [];
+  let upcoming = sentLog.upcoming || [];
+  const spec = scrapeFeeds[pageId] || {};
+  if (pageId === "everett") {
+    sent = sent.filter(isMediaSentRow);
+    if (Array.isArray(spec.upcoming) && spec.upcoming.length) upcoming = spec.upcoming;
+  }
   if (!sent.length && !upcoming.length) return "";
   const sentItems = sent
     .map(
@@ -1351,13 +1363,14 @@ function scrapeFeedHtml(id) {
   };
   const json = JSON.stringify(payload).replace(/</g, "\\u003c");
   const desks = (spec.desks || [])
-    .map(
-      (d) => `<li data-desk="${esc(d.id)}" data-status="QUEUED">
+    .map((d) => {
+      const status = d.status || "QUEUED";
+      return `<li data-desk="${esc(d.id)}" data-status="${esc(status)}">
         <strong>${esc(d.name)}</strong>
         <span>${esc(d.org)}</span>
-        <em data-desk-status>QUEUED</em>
-      </li>`
-    )
+        <em data-desk-status>${esc(status)}</em>
+      </li>`;
+    })
     .join("");
   const counties = (spec.counties || [])
     .map(
@@ -1374,20 +1387,27 @@ function scrapeFeedHtml(id) {
       (t) => `<div><span>${esc(t.label)}</span><strong data-total="${esc(t.id)}">0${esc(t.suffix || "")}</strong></div>`
     )
     .join("");
+  const sub =
+    spec.sub ||
+    "Named desks. County clerks. The machine is sending the file. The feed does not stop.";
+  const open = spec.log_open || "Connecting to public-records desk...";
+  const sentBlock = sentLogHtml(id);
+  const sentFirst = id !== "everett";
   return `<section class="fm-scrape" data-scrape="${esc(id)}" id="live-scrape" aria-label="Live evidence dispatch">
     <div class="fm-scrape-scan" aria-hidden="true"></div>
     <div class="fm-scrape-inner">
       <p class="fm-scrape-kicker"><span class="fm-scrape-dot" aria-hidden="true"></span>${esc(spec.kicker || "LIVE DISPATCH")} · <span class="fm-scrape-clock" data-scrape-clock>00:00:00</span> · IN PROGRESS</p>
       <h2 class="fm-scrape-title">${esc(spec.headline || spec.entity || "Sending evidence")}</h2>
-      <p class="fm-scrape-sub">Named desks. County clerks. The machine is sending the file. The feed does not stop.</p>
-      ${sentLogHtml()}
+      <p class="fm-scrape-sub">${esc(sub)}</p>
+      ${sentFirst ? sentBlock : ""}
       ${desks ? `<ul class="fm-scrape-desks">${desks}</ul>` : ""}
       <div class="fm-scrape-log" data-scrape-log role="log" aria-live="polite">
-        <p class="fm-scrape-line is-live"><span class="fm-scrape-ts">--:--:--</span><span class="fm-scrape-msg">Connecting to public-records desk...</span><span class="fm-scrape-cursor" aria-hidden="true">█</span></p>
+        <p class="fm-scrape-line is-live"><span class="fm-scrape-ts">--:--:--</span><span class="fm-scrape-msg">${esc(open)}</span><span class="fm-scrape-cursor" aria-hidden="true">█</span></p>
       </div>
       <ul class="fm-scrape-counties">${counties}</ul>
       <div class="fm-scrape-totals">${totals}</div>
       <script type="application/json" data-scrape-json>${json}</script>
+      ${sentFirst ? "" : sentBlock}
     </div>
   </section>`;
 }
