@@ -1,0 +1,44 @@
+{
+  "kicker": "CAROL'S ATTORNEY",
+  "heading": "James D. Eggleston Jr. is on this record.",
+  "lede": "Carol L. Ussery's defense counsel. Weatherford real-estate specialist. Registered agent of PMG Fund Manager, LLC. He sent a written demand treating recorded public instruments as defamation.",
+  "name": "James D. Eggleston Jr.",
+  "facts": [
+    { "label": "Name", "value": "James D. Eggleston Jr. / Jim Eggleston" },
+    { "label": "Firm", "value": "Eggleston King Davis LLP" },
+    { "label": "Texas Bar", "value": "06482700 — licensed November 24, 1980 — Eligible to Practice in Texas" },
+    { "label": "Public discipline", "value": "None packed. Avvo: no misconduct found. OpenGovUS Texas Bar dump: no public disciplinary history. Lawyer Legion: Active — Member in Good Standing, licenses last validated October 2026." },
+    { "label": "Specialization", "value": "Board Certified — Commercial Real Estate Law (2007) and Farm and Ranch Real Estate Law (2006), Texas Board of Legal Specialization. Super Lawyers Real Estate 2012–2025. Martindale AV Preeminent." },
+    { "label": "Office", "value": "102 Houston Ave Ste 300, Weatherford, TX 76086" },
+    { "label": "Phone", "value": "817-596-4200" },
+    { "label": "Practice", "value": "His published practice is transactional farm-and-ranch and commercial real estate — private equity financing, business acquisitions, agribusiness, asset protection, partitions and mediations. The firm lists civil litigation (Whitney A. Davis, David D. Rapp). No packed criminal-defense practice. No packed mortgage-foreclosure or consumer-mortgage-fraud defense specialization." }
+  ],
+  "hits": [
+    {
+      "id": "network",
+      "kicker": "ON THE NETWORK",
+      "heading": "Registered agent of PMG Fund Manager, LLC",
+      "text": "Texas Secretary of State file 0804942120 (OpenCorporates 804942120). Domestic LLC. Status In Existence. Certificate of Formation February 24, 2023. Certificate of Amendment September 27, 2024. Trading name PMG Fund Manager, LLC from March 2, 2023. Agent name James D. Eggleston Jr. Agent address 102 Houston Ave Suite 300, Weatherford, TX 76086. Entity registered address 103 N Preston Rd Ste 318, Prosper, TX 75078. Packed Texas PIR names Carol Ussery as member. This is a formation-record connection. No packed clerk-face names him as closing counsel, trustee, or assignee on a CarolCorp, PMG LLC, ICM, FBLIC, or SN Servicing instrument."
+    },
+    {
+      "id": "demand",
+      "kicker": "THE DEMAND",
+      "heading": "Threatened defamation over public records",
+      "text": "Carol's attorney sent a written demand treating the published public-record facts as defamation, including the statement that not one allegation is true. The wall is recorded instruments, Texas SOS filings, and government records. A recorded instrument is not defamation. The letter file is not on this wall yet. The statement is the attorney's written demand as described by the operator."
+    },
+    {
+      "id": "bar",
+      "kicker": "BAR COMPLAINT TARGET",
+      "heading": "On the State Bar list",
+      "text": "If he knew about the recorded instruments and wrote that not one allegation is true anyway, that is Texas Disciplinary Rules of Professional Conduct 4.01 — truthfulness in statements to others. If he did not know, he did not do due diligence before threatening defamation. Rule 3.03 (candor toward the tribunal) applies if those statements enter a court filing. No grievance is packed as filed on this pass."
+    }
+  ],
+  "links": [
+    { "label": "Texas Bar Find a Lawyer", "href": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer&template=/Customsource/MemberDirectory/MemberDirectoryDetail.cfm&ContactID=304754" },
+    { "label": "TBLS profile", "href": "https://www.tbls.org/profile/6482700" },
+    { "label": "Firm bio", "href": "https://ekdlaw.com/james-d-eggleston-jr/" },
+    { "label": "SOS — PMG Fund Manager", "href": "https://opencorporates.com/companies/us_tx/0804942120" },
+    { "label": "State Bar target list", "href": "investigators/#state-bar" },
+    { "label": "Who's involved", "href": "entities/" }
+  ]
+}

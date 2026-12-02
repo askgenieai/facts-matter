@@ -20,6 +20,28 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-01 night — Jim Eggleston / Carol's attorney LIVE
+
+### Packed
+- James D. Eggleston Jr., Texas Bar **06482700**, licensed Nov 24 1980, Eligible to Practice. Avvo: no misconduct found. OpenGovUS Texas Bar dump: no public disciplinary history. Lawyer Legion: Active — Member in Good Standing, licenses last validated October 2026. TBLS Commercial Real Estate (2007) + Farm and Ranch (2006) still on firm bio / Lawyer Legion. Super Lawyers Real Estate 2012–2025. Martindale AV Preeminent.
+- Firm: Eggleston King Davis LLP, 102 Houston Ave Ste 300, Weatherford TX 76086, 817-596-4200, ekdlaw.com. Offices Weatherford / Fort Worth / Sacramento. Civil-litigation bench (Davis, Rapp). Jim's published practice is transactional farm-and-ranch and commercial real estate. No packed criminal-defense practice.
+- **Network:** OpenCorporates Texas **PMG Fund Manager, LLC** 0804942120 / 804942120, In Existence, formed Feb 24 2023, registered agent **James D. Eggleston Jr.**, 102 Houston Ave Suite 300 Weatherford. Registered address 103 N Preston Rd Ste 318, Prosper. Packed PIR names Carol Ussery as member. Zero packed clerk-face grantor/grantee hits. Not closing counsel on a packed DOT.
+- **PMG Fund I, LLC** SOS 0804942128 / 804942128, In Existence, RA **Kelley | Clarke, PC**, Prosper. Do not print Eggleston as Fund I agent.
+- Letter file not located (Gmail MCP revoked; Downloads DEFAMATION-LAWSUIT.eml is Sali's Roofing). Site reports the operator's description of the written demand, including "not one allegation is true," as the attorney's statement. No grievance packed as filed.
+- No packed PACER/Texas sanction, no packed malpractice, no packed FEC/Texas ethics donation tied to this Weatherford lawyer (campaignmoney hits are other James Egglestons). Governor Abbott appointment to Texas Animal Health Commission 2016–2021 is on his firm bio. Founding Chair, Economic Development Council of Parker County 2017–2019. No packed Collin County official link.
+- Texas RPC on the demand is **4.01** (truthfulness to others). **3.03** only if those statements enter a court filing.
+
+### Site
+- `/entities/` +3 cards: James D. Eggleston Jr., Eggleston King Davis LLP, PMG Fund Manager, LLC. Registry **55**.
+- `/carolcorp/#carol-attorney` **CAROL'S ATTORNEY** panel after AGENCY FILINGS: name, firm, bar, specialization, office, practice, SOS RA hit, defamation demand, bar-target language.
+- `/investigators/#state-bar` now names Eggleston beside BMG / McCarthy. Portal unchanged. No grievance claimed as filed.
+- Players, cast, assistant prompt, legal-team knowledge updated. Cache `command.css` `20261201d`. Overlay sms_sent **577**. Did not print jim@ekdlaw.com.
+
+### Do not
+- Invent public discipline, a filed grievance, or clerk-face closing-counsel hits. Treat Fund I RA as Kelley | Clarke. Resend CarolCorp four-agency mail. Live-blast 296. Run `load-wall.py`. Commit `mirrors.yml`.
+
+---
+
 ## Session: 2026-12-01 evening — BMG former-plaintiff hunter + live panel
 
 ### Hunt (packed only)

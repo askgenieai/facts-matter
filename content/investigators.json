@@ -114,14 +114,16 @@
       "id": "state-bar",
       "name": "Texas State Bar — Chief Disciplinary Counsel",
       "short": "State Bar",
-      "role": "Attorney regulation — BMG / McCarthy Holthus",
-      "summary": "Black Mann & Graham: closing counsel, named trustee, and fee recipient on the same transaction. McCarthy Holthus: UWM foreclosure counsel. Both packets are on this site.",
-      "note": "BMG: 5K State Bar Supplement. McCarthy: 2026-11-25 bar grievance (Heather Gram-Chavez 24092440). Zero BMG State Bar disciplinary history — until now.",
+      "role": "Attorney regulation — BMG / McCarthy Holthus / Eggleston",
+      "summary": "Black Mann & Graham: closing counsel, named trustee, and fee recipient on the same transaction. McCarthy Holthus: UWM foreclosure counsel. James D. Eggleston Jr. (06482700): Carol L. Ussery's defense counsel, registered agent of PMG Fund Manager, LLC, wrote that not one allegation is true against recorded instruments. All three packets are on this site.",
+      "note": "BMG: 5K State Bar Supplement. McCarthy: 2026-11-25 bar grievance (Heather Gram-Chavez 24092440). Eggleston: Texas RPC 4.01 (truthfulness to third persons) on the written demand; Rule 3.03 if those statements enter a court filing. No Eggleston grievance packed as filed. Zero public discipline packed on Eggleston. Zero BMG State Bar disciplinary history — until now.",
       "portal": "https://www.texasbar.com/AM/Template.cfm?Section=Grievance_Info_and_Mor",
       "evidence": [
         { "href": "uwm/bmg/", "label": "BMG evidence" },
         { "href": "uwm/bmg-national-pattern/", "label": "BMG national pattern" },
-        { "href": "uwm/mccarthy-holthus/", "label": "McCarthy Holthus evidence" }
+        { "href": "uwm/mccarthy-holthus/", "label": "McCarthy Holthus evidence" },
+        { "href": "carolcorp/#carol-attorney", "label": "Carol's attorney" },
+        { "href": "entities/", "label": "Eggleston / EKD cards" }
       ]
     }
   ]

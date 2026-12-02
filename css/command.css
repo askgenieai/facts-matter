@@ -3694,6 +3694,130 @@ html.command-center .fm-tab-panel.is-evidence .agency-list li {
   }
 }
 
+.fm-atty {
+  position: relative;
+  width: 100vw;
+  max-width: 100vw;
+  margin: 0.15rem 0 0.35rem;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  background:
+    radial-gradient(ellipse at top, rgba(90, 40, 0, 0.42), transparent 58%),
+    #0a0704;
+  border-top: 2px solid #ffb347;
+  border-bottom: 2px solid #ffb347;
+  box-shadow: inset 0 0 80px rgba(80, 24, 0, 0.45), 0 0 24px rgba(255, 179, 71, 0.16);
+  font-family: var(--mono);
+  color: var(--ink);
+}
+.fm-atty-inner {
+  margin: 0 auto;
+  max-width: 1180px;
+  padding: 0.9rem 1.2rem 1.15rem;
+}
+.fm-atty-kicker {
+  margin: 0 0 0.25rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.34em;
+  color: #ffb347;
+  text-transform: uppercase;
+}
+.fm-atty h2 {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: clamp(1.2rem, 3vw, 1.85rem);
+  color: #fff;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.fm-atty-lede {
+  margin: 0.35rem 0 0.85rem;
+  color: #f0d2a8;
+  font-size: 0.92rem;
+}
+.fm-atty-facts {
+  list-style: none;
+  margin: 0 0 0.9rem;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+}
+.fm-atty-facts li {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  gap: 0.75rem;
+  padding: 0.45rem 0.6rem;
+  background: rgba(0, 0, 0, 0.42);
+  border: 1px solid #5a3a12;
+}
+.fm-atty-facts span {
+  color: #ffb347;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding-top: 0.12rem;
+}
+.fm-atty-facts strong {
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+.fm-atty-hits {
+  display: grid;
+  gap: 0.7rem;
+}
+.fm-atty-hit {
+  padding: 0.75rem 0.85rem;
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid #7a4a14;
+}
+.fm-atty-hit[data-hit="network"],
+.fm-atty-hit[data-hit="demand"],
+.fm-atty-hit[data-hit="bar"] {
+  border-color: #ff6b4a;
+  box-shadow: 0 0 18px rgba(255, 80, 40, 0.18);
+}
+.fm-atty-hit-kicker {
+  margin: 0 0 0.2rem;
+  color: #ff6b4a;
+  font-size: 0.68rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+.fm-atty-hit h3 {
+  margin: 0 0 0.35rem;
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+.fm-atty-hit p {
+  margin: 0;
+  color: #f0d2a8;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.fm-atty-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.9rem 0 0;
+}
+.fm-atty-links .btn {
+  border-color: #ffb347;
+  color: #ffb347;
+}
+.fm-atty-links .btn:hover {
+  background: #ffb347;
+  color: #0a0704;
+}
+@media (max-width: 820px) {
+  .fm-atty-facts li {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+}
+
 .fm-scrape {
   position: relative;
   width: 100vw;

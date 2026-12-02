@@ -2,8 +2,8 @@
   "armed": true,
   "status": "ARMED and SENDING",
   "cadence_hours": 7,
-  "next_send": "2026-11-30T15:32:01Z",
-  "pace_label": "War Room ACTIVE \u2014 TEXT sending",
+  "next_send": "2026-12-01T23:11:51Z",
+  "pace_label": "War Room ACTIVE — TEXT sending",
   "smtp_ready": false,
   "sms_sent": 577,
   "household_sent": 31,
@@ -17,7 +17,7 @@
     "VOICE"
   ],
   "war_status": "ACTIVE",
-  "incoming_traffic": true,
+  "incoming_traffic": false,
   "queue": [
     {
       "name": "Jose Luis Vallejo-Canar",
@@ -44,7 +44,7 @@
       "channel": "TEXT"
     },
     {
-      "name": "California Attorney General \u2014 Press Office",
+      "name": "California Attorney General — Press Office",
       "city": "Sacramento",
       "county": "",
       "kind": "agency referral",
@@ -108,7 +108,7 @@
       "channel": "VOICE"
     },
     {
-      "name": "Texas Attorney General \u2014 Communications",
+      "name": "Texas Attorney General — Communications",
       "city": "Austin",
       "county": "",
       "kind": "complaint",
@@ -124,7 +124,7 @@
       "channel": "EMAIL"
     },
     {
-      "name": "State Bar of Texas \u2014 Chief Disciplinary Counsel",
+      "name": "State Bar of Texas — Chief Disciplinary Counsel",
       "city": "Austin",
       "county": "",
       "kind": "agency referral",
@@ -140,7 +140,7 @@
       "channel": "TEXT"
     },
     {
-      "name": "U.S. Securities and Exchange Commission \u2014 Fort Worth",
+      "name": "U.S. Securities and Exchange Commission — Fort Worth",
       "city": "Fort Worth",
       "county": "",
       "kind": "agency referral",

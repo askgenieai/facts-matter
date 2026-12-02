@@ -69,6 +69,12 @@ try {
 } catch {
   carolcorpFilings = { filings: [] };
 }
+let carolcorpAttorney = {};
+try {
+  carolcorpAttorney = readJson("content/carolcorp-attorney.json");
+} catch {
+  carolcorpAttorney = {};
+}
 let bmgHunter = { cases: [], scans: [] };
 try {
   bmgHunter = readJson("content/bmg-plaintiff-hunter.json");
@@ -1211,6 +1217,49 @@ function agencyFilingsHtml(root) {
   </section>`;
 }
 
+function writeCarolcorpAttorneyData() {
+  const spec = JSON.parse(JSON.stringify(carolcorpAttorney || {}));
+  const dir = path.join(ROOT, "data");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "carolcorp-attorney.json"), JSON.stringify(sanitizePublicValue(spec)));
+}
+
+function carolcorpAttorneyHtml(root) {
+  const spec = carolcorpAttorney || {};
+  if (!spec.name) return "";
+  const facts = (spec.facts || [])
+    .map((f) => `<li><span>${esc(f.label || "")}</span><strong>${esc(f.value || "")}</strong></li>`)
+    .join("");
+  const hits = (spec.hits || [])
+    .map(
+      (h) => `<article class="fm-atty-hit" data-hit="${esc(h.id || "")}">
+        <p class="fm-atty-hit-kicker">${esc(h.kicker || "")}</p>
+        <h3>${esc(h.heading || "")}</h3>
+        <p>${esc(h.text || "")}</p>
+      </article>`
+    )
+    .join("");
+  const links = (spec.links || [])
+    .map((l) => {
+      const raw = String(l.href || "");
+      const abs = /^https?:/i.test(raw) || raw.startsWith("mailto:");
+      const href = abs ? raw : `${root}${raw}`;
+      const extra = abs ? ` target="_blank" rel="noopener"` : "";
+      return `<a class="btn ghost" href="${esc(href)}"${extra}>${esc(l.label || "")}</a>`;
+    })
+    .join("");
+  return `<section class="fm-atty" id="carol-attorney">
+    <div class="fm-atty-inner">
+      <p class="fm-atty-kicker">${esc(spec.kicker || "CAROL'S ATTORNEY")}</p>
+      <h2>${esc(spec.heading || spec.name)}</h2>
+      ${spec.lede ? `<p class="fm-atty-lede">${esc(spec.lede)}</p>` : ""}
+      <ul class="fm-atty-facts">${facts}</ul>
+      <div class="fm-atty-hits">${hits}</div>
+      <p class="fm-atty-links">${links}</p>
+    </div>
+  </section>`;
+}
+
 function sentLogHtml() {
   const sent = sentLog.sent || [];
   const upcoming = sentLog.upcoming || [];
@@ -1907,7 +1956,7 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
   <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261201b">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261201c">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261201d">
   ${extraHead || ""}
 </head>
 <body>
@@ -4604,13 +4653,14 @@ add(
   [{ label: "CarolCorp / Carol Ussery" }],
   `${pressureBannerHtml()}
   ${agencyFilingsHtml("../")}
+  ${carolcorpAttorneyHtml("../")}
   ${scrapeFeedHtml("carolcorp")}
   ${targetIdentityHtml("carolcorp", "The recorded paper is on this page. Carol L. Ussery signs both sides. Open any document.")}
   ${killShotsHtml("carolcorp", "../")}
   <div class="fm-target-tabs fm-target-stack">
     <div class="fm-tab-panel is-evidence" id="panel-evidence">
       ${proofHtml("../")}
-      <p class="section-jump"><a href="#agency-filings">Agency filings</a> · <a href="#proof">The documents</a> · <a href="#evidence-wall">99 court exhibits</a> · <a href="#find-your-name">Find your property</a> · <a href="#what-you-can-do">What you can do</a> · ${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="../entities/">Who's involved</a> · <a href="scheme/">Enterprise map</a> · <a href="#fight-back">How to fight back</a> · <a href="#watch">We're watching</a></p>
+      <p class="section-jump"><a href="#agency-filings">Agency filings</a> · <a href="#carol-attorney">Carol's attorney</a> · <a href="#proof">The documents</a> · <a href="#evidence-wall">99 court exhibits</a> · <a href="#find-your-name">Find your property</a> · <a href="#what-you-can-do">What you can do</a> · ${(scamWalk.steps || []).length && fs.existsSync(path.join(ROOT, "js/walk.js")) ? `<a href="#scam-walk">How the scam works</a> · ` : ""}<a href="../entities/">Who's involved</a> · <a href="scheme/">Enterprise map</a> · <a href="#fight-back">How to fight back</a> · <a href="#watch">We're watching</a></p>
       <section id="evidence-wall">
         <h2 class="wall-heading">Evidence wall</h2>
         <p class="lede-inline">99 court exhibits first. Then the self-deals, the county index, and every other shelf. Open a file to read it on this page.</p>
@@ -5560,7 +5610,10 @@ for (const d of HOME_DOORS) {
   pushIdx(d.title, "./homeowners/" + d.href, d.summary, "homeowner title assignment");
 }
 pushIdx("Press / Law Enforcement", "./press/", "One-page summaries.", site.tips);
-pushIdx("Investigators", "./investigators/", "If you're an investigator, start here. Nine agency panels.", "fbi ic3 sec tcr hud oig cfpb occ texas ag collin da dallas da state bar bmg mccarthy");
+pushIdx("Investigators", "./investigators/", "If you're an investigator, start here. Nine agency panels.", "fbi ic3 sec tcr hud oig cfpb occ texas ag collin da dallas da state bar bmg mccarthy eggleston");
+pushIdx("James D. Eggleston Jr.", "./carolcorp/#carol-attorney", "Carol L. Ussery's defense counsel. Texas Bar 06482700. Registered agent of PMG Fund Manager, LLC.", "eggleston jim eggleston ekdlaw weatherford bar 06482700 pmg fund manager defamation");
+pushIdx("Eggleston King Davis LLP", "./carolcorp/#carol-attorney", "Weatherford firm. Carol's defense-counsel shop. 102 Houston Ave Ste 300.", "eggleston king davis ekdlaw weatherford");
+pushIdx("PMG Fund Manager, LLC", "./carolcorp/#carol-attorney", "Texas SOS 0804942120. Registered agent James D. Eggleston Jr.", "pmg fund manager sos 0804942120 eggleston");
 pushIdx("Black Mann & Graham", "./uwm/bmg/", "Closing counsel, named trustee, fee recipient. 2,500+ families.", "bmg black mann graham triple-role state bar");
 pushIdx("McCarthy Holthus LLP", "./uwm/mccarthy-holthus/", "The foreclosure mill behind the machine.", "mccarthy holthus foreclosure mill obduskey cfpb sanctions");
 for (const a of investigators.agencies || []) {
@@ -5683,6 +5736,7 @@ writeIncentiveData();
 writeHeadlinesData();
 writePressureData();
 writeAgencyFilingsData();
+writeCarolcorpAttorneyData();
 writeBmgHunterData();
 writeHomeChainsData();
 

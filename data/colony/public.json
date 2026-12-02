@@ -607,7 +607,7 @@
   },
   "supervisor": {
     "live": true,
-    "updated": "2026-12-01T05:11:34Z",
+    "updated": "2026-12-01T23:56:50Z",
     "checkin": "8am+8pm CT",
     "watch": "15min inbound+court",
     "brain_ok": true,

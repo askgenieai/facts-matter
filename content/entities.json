@@ -139,7 +139,7 @@
       "targets": [
         "carolcorp"
       ],
-      "role": "Assignee on the self-dealing assignments. SEC CIK 0001974172. Form D prints $0 sold and 0 investors. Texas SOS: no filing found on the Hunt list.",
+      "role": "Assignee on the self-dealing assignments. SEC CIK 0001974172. Form D prints $0 sold and 0 investors. Texas SOS 0804942128, In Existence, formed February 24, 2023. Registered agent Kelley | Clarke, PC, Prosper.",
       "address": "",
       "people": [
         "Patrick Duffy",
@@ -159,7 +159,33 @@
       ],
       "groups_uwm": [],
       "href": "carolcorp/sec-form-d/",
-      "note": "Shell receiving self-dealing assignments. Hunt: no SOS filing found."
+      "note": "Texas SOS 0804942128. In Existence. Formed February 24, 2023. Registered address 130 N Preston Rd, Prosper TX 75078. Registered agent Kelley | Clarke, PC, 603 E Broadway Street, Prosper. OpenCorporates 804942128."
+    },
+    {
+      "id": "pmg-fund-manager",
+      "name": "PMG Fund Manager, LLC",
+      "chip": "PMG FUND MANAGER",
+      "kind": "entity",
+      "group": "originators",
+      "targets": [
+        "carolcorp"
+      ],
+      "role": "Texas SOS 0804942120. In Existence. Formed February 24, 2023. Registered agent James D. Eggleston Jr., 102 Houston Ave Suite 300, Weatherford. Registered address 103 N Preston Rd Ste 318, Prosper TX 75078. Packed PIR names Carol Ussery as member.",
+      "address": "103 N Preston Rd Ste 318, Prosper TX 75078",
+      "people": [
+        "Carol L. Ussery",
+        "James D. Eggleston Jr."
+      ],
+      "status": "UNDER INVESTIGATION",
+      "aliases": [
+        "pmg fund manager",
+        "pmg fund manager llc",
+        "pmg fund manager, llc"
+      ],
+      "groups_wall": [],
+      "groups_uwm": [],
+      "href": "carolcorp/#carol-attorney",
+      "note": "OpenCorporates 804942120. Agent name James D. Eggleston Jr. Zero packed clerk-face grantor/grantee hits. This is a formation-record connection."
     },
     {
       "id": "pmg-fund-2",
@@ -629,6 +655,33 @@
       "groups_wall": [],
       "groups_uwm": [],
       "href": "carolcorp/players/"
+    },
+    {
+      "id": "eggleston",
+      "name": "James D. Eggleston Jr.",
+      "chip": "EGGLESTON",
+      "kind": "person",
+      "group": "people",
+      "targets": [
+        "carolcorp"
+      ],
+      "role": "Carol L. Ussery's defense counsel. Texas Bar 06482700. Board Certified Commercial Real Estate (2007) and Farm and Ranch (2006). Founding partner, Eggleston King Davis LLP, 102 Houston Ave Ste 300, Weatherford TX 76086. Texas SOS registered agent of PMG Fund Manager, LLC (0804942120). Written demand treating public-record facts as defamation, including the statement that not one allegation is true. No public disciplinary history packed. On the State Bar target list.",
+      "address": "102 Houston Ave Ste 300, Weatherford TX 76086",
+      "people": [
+        "James D. Eggleston Jr."
+      ],
+      "status": "UNDER INVESTIGATION",
+      "aliases": [
+        "eggleston",
+        "jim eggleston",
+        "james d. eggleston",
+        "james d. eggleston jr",
+        "james d eggleston jr"
+      ],
+      "groups_wall": [],
+      "groups_uwm": [],
+      "href": "carolcorp/#carol-attorney",
+      "note": "Transactional farm-and-ranch specialist. Firm has a civil-litigation bench. No packed criminal-defense practice. No packed clerk-face closing-counsel hit."
     },
     {
       "id": "sn-servicing",
@@ -1172,6 +1225,37 @@
       "groups_uwm": [],
       "href": "uwm/loaded-gun/",
       "note": "Do not conflate the firm with Judge Karen Gren Scholer."
+    },
+    {
+      "id": "eggleston-king-davis",
+      "name": "Eggleston King Davis LLP",
+      "chip": "EGGLESTON KING DAVIS",
+      "kind": "entity",
+      "group": "law",
+      "targets": [
+        "carolcorp"
+      ],
+      "role": "Weatherford firm. Founded 2005. Offices Weatherford, Fort Worth, Sacramento. Carol L. Ussery's defense counsel shop. Founding partner James D. Eggleston Jr. (Bar 06482700) is registered agent of PMG Fund Manager, LLC. Practice areas: ADR, business organizations, civil litigation, equine, estate/probate, oil and gas, public policy, real estate. No packed malpractice or public discipline on the firm.",
+      "address": "102 Houston Ave Ste 300, Weatherford TX 76086",
+      "people": [
+        "James D. Eggleston Jr.",
+        "Jack B. Eggleston",
+        "Phil King",
+        "Whitney A. Davis",
+        "David D. Rapp"
+      ],
+      "status": "MONITORING",
+      "aliases": [
+        "eggleston king davis",
+        "eggleston king davis llp",
+        "eggleston king",
+        "ekdlaw",
+        "ekd"
+      ],
+      "groups_wall": [],
+      "groups_uwm": [],
+      "href": "carolcorp/#carol-attorney",
+      "note": "Firm phone 817-596-4200. Site ekdlaw.com. Do not print a personal inbox."
     },
     {
       "id": "everett",

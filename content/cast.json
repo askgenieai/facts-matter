@@ -275,6 +275,24 @@
       "name": "Scholer & Tornquist",
       "aliases": ["tornquist", "scholer & tornquist", "scholer and tornquist"],
       "answer": "Scholer & Tornquist is a law-firm name on this archive. Do not mix that firm with Judge Karen Gren Scholer, who is the federal judge on 3:26-cv-03913-S. They are different names."
+    },
+    {
+      "id": "eggleston",
+      "name": "James D. Eggleston Jr.",
+      "aliases": ["eggleston", "jim eggleston", "james eggleston", "james d. eggleston", "james d. eggleston jr", "james d eggleston jr", "carol's attorney", "carols attorney"],
+      "answer": "James D. Eggleston Jr. is Carol L. Ussery's defense counsel. Texas Bar 06482700, licensed November 24, 1980, Eligible to Practice. Board Certified in Commercial Real Estate Law (2007) and Farm and Ranch Real Estate Law (2006). Founding partner of Eggleston King Davis LLP at 102 Houston Ave Ste 300, Weatherford TX 76086, 817-596-4200. OpenCorporates names him registered agent of PMG Fund Manager, LLC, Texas SOS 0804942120, formed February 24, 2023, In Existence, registered at 103 N Preston Rd Ste 318, Prosper. Packed PIR names Carol Ussery as a member of that LLC. His published practice is transactional farm-and-ranch and commercial real estate. The firm lists civil litigation. No packed criminal-defense practice. No public disciplinary history packed. He sent a written demand treating the published public-record facts as defamation, including the statement that not one allegation is true. A recorded instrument is not defamation. He is on the State Bar target list under Texas RPC 4.01. No grievance is packed as filed."
+    },
+    {
+      "id": "eggleston-king-davis",
+      "name": "Eggleston King Davis LLP",
+      "aliases": ["eggleston king davis", "eggleston king davis llp", "eggleston king", "ekdlaw", "ekd", "eggleston king davis, llp"],
+      "answer": "Eggleston King Davis LLP is the Weatherford firm at 102 Houston Ave Ste 300, phone 817-596-4200, site ekdlaw.com. Offices in Weatherford, Fort Worth, and Sacramento. Founded 2005. Founding partner James D. Eggleston Jr. is Carol Ussery's defense counsel and the Texas SOS registered agent of PMG Fund Manager, LLC. Partners on the firm site include Phil King, Whitney A. Davis, Jack B. Eggleston (managing partner), Brett F. Gunter, Courtney A. Kuykendall, David D. Rapp, and Jonathan A. Cone. Practice areas include civil litigation, real estate, business organizations, oil and gas, estate and probate. No packed malpractice claim or public discipline on the firm."
+    },
+    {
+      "id": "pmg-fund-manager",
+      "name": "PMG Fund Manager, LLC",
+      "aliases": ["pmg fund manager", "pmg fund manager llc", "pmg fund manager, llc"],
+      "answer": "PMG Fund Manager, LLC is a Texas domestic LLC, SOS file 0804942120, formed February 24, 2023, status In Existence. Registered address 103 N Preston Rd Ste 318, Prosper TX 75078. Registered agent James D. Eggleston Jr., 102 Houston Ave Suite 300, Weatherford. Packed PIR names Carol Ussery as member. Zero packed clerk-face grantor or grantee hits. This is a formation-record connection, not a closing-counsel stamp on a deed of trust."
     }
   ]
 }
