@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:19:25+00:00",
+  "updated": "2026-12-02T14:02:37+00:00",
   "note": "Published press offices, complaint desks, and newsroom tips lines. Role inboxes only. No LinkedIn harvest. Dedup is by email across every agent, 30 days. Portal-only rows have an empty email so compose skips them.",
   "contacts": [
     {
@@ -866,13 +866,9 @@
     }
   ],
   "last_scan": {
-    "at": "2026-12-01T16:19:25+00:00",
+    "at": "2026-12-02T14:02:37+00:00",
     "added": 0,
     "errors": [
-      {
-        "url": "https://www.sos.texas.gov/contact.shtml",
-        "error": "405 Client Error: Not Allowed for url: https://www.sos.texas.gov/contact.shtml"
-      },
       {
         "url": "https://www.texasbar.com/media",
         "error": "503 Server Error: Service Unavailable for url: https://www.texasbar.com/media"
