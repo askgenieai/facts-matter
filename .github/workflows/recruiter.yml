@@ -1,0 +1,41 @@
+name: Colony crew recruiter
+
+on:
+  schedule:
+    - cron: "40 */8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: colony-crew-recruiter
+  cancel-in-progress: false
+
+jobs:
+  recruiter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      FACTS_MATTER_CREW_HOLD: "1"
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            content/colony
+            data/colony
+            scripts/colony
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recruiter compose (HELD — does not send)
+        run: python scripts/colony/crew/run.py recruiter --no-alert
+      - name: Commit recruiter log
+        run: |
+          git config user.name "facts-matter-desk"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/colony data/colony
+          git diff --cached --quiet || git commit -m "Update colony crew recruiter (HELD)"
+          git push

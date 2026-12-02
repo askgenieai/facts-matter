@@ -1,0 +1,66 @@
+{
+  "updated": "2026-12-02T01:35:40Z",
+  "status": "LIVE",
+  "llm": "gemini-3.5-flash-lite",
+  "recruiter": {
+    "send_armed": false,
+    "status": "HELD"
+  },
+  "hunter": {
+    "last_run": "2026-12-02T01:35:35Z",
+    "new_targets": 0,
+    "sources": {
+      "cfpb": 0,
+      "google_news": 0,
+      "courtlistener": 0,
+      "county_clerks": 0
+    },
+    "total": 0
+  },
+  "analyst": {
+    "last_run": "2026-12-02T01:35:35Z",
+    "new_defects": 13,
+    "critical": 11,
+    "major": 2,
+    "minor": 0,
+    "receipts": 5
+  },
+  "guard": {
+    "last_run": "2026-12-02T01:35:40Z",
+    "changes": 0,
+    "alerts": 0,
+    "pmg": "ONLINE \u2014 MONITORING"
+  },
+  "events": [
+    {
+      "at": "2026-12-02T01:35:35Z",
+      "agent": "hunter",
+      "text": "The hunter run skipped the crawl via the fast path. No new records were found across the CFPB, Google News, CourtListener, or county clerk sources.",
+      "kind": "ok"
+    },
+    {
+      "at": "2026-12-02T01:35:36Z",
+      "agent": "analyst",
+      "text": "The analyst run recorded 13 new items, including 11 critical and 2 major issues. Additionally, 5 receipts were logged.",
+      "kind": "alert"
+    },
+    {
+      "at": "2026-12-02T01:35:36Z",
+      "agent": "recruiter",
+      "text": "Analyst defects ready for receipt drip \u2014 HELD",
+      "kind": "hold"
+    },
+    {
+      "at": "2026-12-02T01:35:37Z",
+      "agent": "recruiter",
+      "text": "The recruitment run status is HELD. No messages were composed, followed up, or sent.",
+      "kind": "hold"
+    },
+    {
+      "at": "2026-12-02T01:35:40Z",
+      "agent": "guard",
+      "text": "Guard Dog 0 changes \u00b7 PMG ONLINE \u2014 MONITORING",
+      "kind": "scan"
+    }
+  ]
+}

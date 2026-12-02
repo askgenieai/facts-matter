@@ -1,0 +1,49 @@
+name: Colony crew guard dog
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: colony-crew-guard
+  cancel-in-progress: true
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      FACTS_MATTER_CREW_HOLD: "1"
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      COURTLISTENER_TOKEN: ${{ secrets.COURTLISTENER_TOKEN }}
+      QUO_API_KEY: ${{ secrets.QUO_API_KEY }}
+      QUO_FROM: ${{ secrets.QUO_FROM }}
+      QUO_FROM_NUMBER_ID: ${{ secrets.QUO_FROM_NUMBER_ID }}
+      QUO_API_BASE: ${{ secrets.QUO_API_BASE }}
+      FACTS_MATTER_OPERATOR_SMS: ${{ secrets.FACTS_MATTER_OPERATOR_SMS }}
+      TELNYX_API_KEY: ${{ secrets.TELNYX_API_KEY }}
+      TELNYX_FROM: ${{ secrets.TELNYX_FROM }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            content/colony
+            data/colony
+            scripts/colony
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Guard Dog watch
+        run: python scripts/colony/crew/run.py guard
+      - name: Commit guard log
+        run: |
+          git config user.name "facts-matter-desk"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/colony data/colony
+          git diff --cached --quiet || git commit -m "Update colony crew guard dog"
+          git push

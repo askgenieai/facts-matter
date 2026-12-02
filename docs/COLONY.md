@@ -70,7 +70,21 @@ python3 scripts/colony/find_contacts.py
 python3 scripts/colony/recruit.py
 python3 scripts/colony/build.py
 python3 scripts/colony/tick.py
+.venv-py312/bin/python scripts/colony/crew/run.py test
+.venv-py312/bin/python scripts/colony/crew/run.py cycle
 ```
+
+## CrewAI layer (`scripts/colony/crew/`)
+
+Public `/colony/` stays HTML. CrewAI agents live under `scripts/colony/crew/` so Pages does not publish Python.
+
+- Hunter every 6h (`.github/workflows/hunter.yml`) → `new_targets.json`
+- Recruiter every 8h (`.github/workflows/recruiter.yml`) → `outreach_log.json` — **HELD, does not send** even if `FACTS_MATTER_COLONY_SEND=1`
+- Analyst after Hunter (`.github/workflows/analyst.yml`) → `defects_master.json` + WAR_ROOM receipt drafts
+- Guard Dog every 30m (`.github/workflows/guard_dog.yml`) → `guard_log.json`
+- Dashboard `colony_dashboard.json` on `/ops/`
+
+Gemini: `gemini-2.5-flash` first, then ops-brain fallback (`gemini-3.5-flash-lite`). PACER skipped (paid). PDL skipped while the key is empty. Recruiter send stays off until Brad confirms.
 
 `python3 scripts/colony/hunt.py` re-execs `.venv-py312` (Python 3.12) so Crawl4AI can load. Crawl4AI does not install on the Mac’s Python 3.14. `--all` ignores the 2h/4h/6h/daily/weekly due clocks.
 

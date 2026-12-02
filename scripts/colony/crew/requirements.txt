@@ -1,0 +1,6 @@
+# Local Mac: install into .venv-py312
+#   .venv-py312/bin/python -m pip install -r scripts/colony/crew/requirements.txt
+crewai==1.15.47
+crewai-tools==1.15.47
+google-genai>=1.0.0
+pypdf>=5.0.0

@@ -1,0 +1,44 @@
+{
+  "post_notice_after": "2026-11-28T19:20:00Z",
+  "note": "www.privatemortgagegroup.com is ONLINE. Apex TLS alert is infrastructure, not SITE DOWN. Cloudflare email hashes are not a content change.",
+  "sites": [
+    {
+      "id": "pmg_www",
+      "url": "https://www.privatemortgagegroup.com/",
+      "alert": "post_notice",
+      "wayback": true
+    },
+    {
+      "id": "nmls_244917",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/244917",
+      "alert": "change"
+    },
+    {
+      "id": "nmls_2524161",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/2524161",
+      "alert": "change"
+    },
+    {
+      "id": "ekd",
+      "url": "https://ekdlaw.com/",
+      "alert": "scrub"
+    },
+    {
+      "id": "thompsoncoe",
+      "url": "https://www.thompsoncoe.com/",
+      "alert": "scrub"
+    },
+    {
+      "id": "mccarthy",
+      "url": "https://www.mccarthy-holthus.com/",
+      "alert": "scrub"
+    }
+  ],
+  "dockets": [
+    {
+      "id": "dc-26-22025",
+      "query": "DC-26-22025",
+      "courtlistener": true
+    }
+  ]
+}

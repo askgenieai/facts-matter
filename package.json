@@ -7,6 +7,7 @@
     "index-files": "node scripts/index-files.mjs",
     "rebuild": "node scripts/index-files.mjs && node scripts/build.mjs",
     "desk": ".venv/bin/python scripts/outreach/tick.py --scan --compose --brief",
-    "colony": "python3 scripts/colony/tick.py"
+    "colony": "python3 scripts/colony/tick.py",
+    "colony:crew": ".venv-py312/bin/python scripts/colony/crew/run.py cycle"
   }
 }

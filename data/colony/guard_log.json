@@ -1,0 +1,96 @@
+{
+  "updated": "2026-12-02T01:35:40Z",
+  "checks": 1,
+  "changes": 0,
+  "alerts": 0,
+  "pmg": "ONLINE \u2014 MONITORING",
+  "events": [
+    {
+      "id": "92892fb991605093",
+      "at": "2026-12-02T01:35:37Z",
+      "site": "pmg_www",
+      "url": "https://www.privatemortgagegroup.com/",
+      "status": 200,
+      "hash": "2df7d8454e497f1b47a5da14",
+      "length": 46072,
+      "title": "ITIN Mortgage Lender Texas | Private Mortgage Group | NMLS #2524161",
+      "captcha": false,
+      "kind": "baseline",
+      "error": ""
+    },
+    {
+      "id": "d7c966d5926836e8",
+      "at": "2026-12-02T01:35:38Z",
+      "site": "nmls_244917",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/244917",
+      "status": 404,
+      "hash": "cc0b4e42510d49c6decd4641",
+      "length": 355,
+      "title": "404 Not Found",
+      "captcha": false,
+      "kind": "baseline",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "11a84486d836f083",
+      "at": "2026-12-02T01:35:38Z",
+      "site": "nmls_2524161",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/2524161",
+      "status": 404,
+      "hash": "cc0b4e42510d49c6decd4641",
+      "length": 355,
+      "title": "404 Not Found",
+      "captcha": false,
+      "kind": "baseline",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "7cff835c66675bd2",
+      "at": "2026-12-02T01:35:39Z",
+      "site": "ekd",
+      "url": "https://ekdlaw.com/",
+      "status": 200,
+      "hash": "58232ed6bf4e89051b56e8e3",
+      "length": 287159,
+      "title": "Full Service Law Firm | Weatherford, TX | Eggleston King Davis, LLP",
+      "captcha": true,
+      "kind": "baseline",
+      "error": ""
+    },
+    {
+      "id": "d3153e75e00e4a5a",
+      "at": "2026-12-02T01:35:39Z",
+      "site": "thompsoncoe",
+      "url": "https://www.thompsoncoe.com/",
+      "status": 200,
+      "hash": "5b05d0c1631e955ab5dc6e7a",
+      "length": 195554,
+      "title": "Complex Litigation Law Firm | High-Stakes Litigation Attorneys",
+      "captcha": false,
+      "kind": "baseline",
+      "error": ""
+    },
+    {
+      "id": "38e5858193a6543b",
+      "at": "2026-12-02T01:35:40Z",
+      "site": "mccarthy",
+      "url": "https://www.mccarthy-holthus.com/",
+      "status": 0,
+      "hash": "",
+      "length": 0,
+      "title": "",
+      "captcha": false,
+      "kind": "baseline",
+      "error": "URLError"
+    },
+    {
+      "id": "1e09f3b215b4eb37",
+      "at": "2026-12-02T01:35:40Z",
+      "site": "dc-26-22025",
+      "url": "",
+      "kind": "baseline",
+      "hash": "cb389089be3c368de5cf8ae7",
+      "note": "unkeyed HTML"
+    }
+  ]
+}

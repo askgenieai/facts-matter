@@ -15,7 +15,8 @@
     intel: { items: [] },
     challenges: { exchanges: [] },
     households: { households: [] },
-    trafficLog: { samples: [], incoming_traffic: false }
+    trafficLog: { samples: [], incoming_traffic: false },
+    crew: {}
   };
   var feeds = {
     hunter: [],
@@ -781,7 +782,14 @@
     var contactable = hunterTel().contactable_leads || 0;
     setText("[data-ops-leads]", research);
     setText("[data-ops-contactable]", contactable);
-    setText("[data-ops-engine]", "ENGINE: LIVE");
+    var crew = tel.crew || {};
+    var engine = "ENGINE: LIVE";
+    if (crew.status) {
+      engine = crew.recruiter && crew.recruiter.send_armed === false
+        ? "ENGINE: LIVE · CREW RECRUITER HELD"
+        : "ENGINE: LIVE · CREW";
+    }
+    setText("[data-ops-engine]", engine);
 
     var queued = recTel().household_queued != null ? recTel().household_queued : homes;
     var hhSent = recTel().household_sent || 0;
@@ -1260,6 +1268,9 @@
       }),
       fetchJson(root + "data/colony/traffic-log.json").catch(function () {
         return tel.trafficLog;
+      }),
+      fetchJson(root + "data/colony/colony_dashboard.json").catch(function () {
+        return {};
       })
     ]).then(function (rows) {
       tel.colony = rows[0] || {};
@@ -1271,6 +1282,7 @@
       live = rows[6] || { events: [] };
       tel.households = rows[7] || { households: [] };
       tel.trafficLog = rows[8] || { samples: [], incoming_traffic: false };
+      tel.crew = rows[9] || {};
       applyLiveFlag();
       nextSend = hopTarget(tel.war.next_send, tel.war.cadence_hours);
       if (liveMode) {

@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-02T01:35:36Z",
+  "send_armed": false,
+  "status": "HELD",
+  "composed": 0,
+  "sent": 0,
+  "held": 0,
+  "followups_queued": 0,
+  "pdl": "skipped \u2014 PDL_API_KEY empty",
+  "events": [],
+  "would_send": false
+}

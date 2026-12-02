@@ -20,6 +20,32 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-01 night — CrewAI colony agents (outreach HELD)
+
+### Installed
+- `crewai` 1.15.47 + `crewai-tools` 1.15.47 + `google-genai` + `pypdf` in `.venv-py312` (Python 3.12). Public `/colony/` HTML untouched. Engine is `scripts/colony/crew/`.
+
+### Four agents
+- **Hunter** — CFPB, Google News RSS, CourtListener, Dallas/Collin/Denton/Tarrant/Rockwall clerk probes. PACER skipped (paid). Writes `new_targets.json`.
+- **Recruiter** — compose-only. **HELD.** Ignores `FACTS_MATTER_COLONY_SEND`. No email/SMS to targets. PDL skipped (key empty). `outreach_log.json` status HELD, sent 0.
+- **Analyst** — packed-pattern defect flags (double assignment, void, Sayre, correction, backdate, blank fields, wrong instrument). `defects_master.json`. Receipt drafts in WAR_ROOM, not sent.
+- **Guard Dog** — PMG www, NMLS 244917/2524161, ekdlaw.com, thompsoncoe.com, mccarthy-holthus.com, DC-26-22025. PMG **ONLINE — MONITORING**. First run is baseline hashes.
+
+### Gemini
+- Keyed from WAR_ROOM colony `.env`. Tries `gemini-2.5-flash` first; live probe on this key is **gemini-3.5-flash-lite** (2.5-flash 404, same as ops-brain).
+
+### GitHub Actions
+- `hunter.yml` every 6h, `recruiter.yml` every 8h (no send secret), `analyst.yml` after hunter, `guard_dog.yml` every 30m.
+- Dashboard `colony_dashboard.json` packed to `data/colony/` for `/ops/` (`js/ops.js` ENGINE line). Recruiter pill **CREW RECRUITER HELD**.
+
+### Test
+- Local `run.py test` cycle: hunter 0 new this pass (CFPB/news empty, clerks/CourtListener HTTP walls), analyst 13 packed defects / 5 receipt drafts, recruiter sent 0, Guard Dog 0 changes, Gemini ok. No homeowner outreach.
+
+### Do not
+- Send crew outreach. Flip `CREW_SEND_ARMED`. Live-blast 296. Call PMG SITE DOWN. Commit `.env`, private households, `mirrors.yml`. Run `load-wall.py`.
+
+---
+
 ## Session: 2026-12-01 night — Jim Eggleston / Carol's attorney LIVE
 
 ### Packed

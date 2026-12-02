@@ -5723,7 +5723,7 @@ copyData("intelligence", ["feed.json"]);
   }
 }
 copyData("challenges", ["log.json"]);
-copyData("colony", ["public.json", "agents.json", "households-public.json", "budget-rules.json", "budget-public.json", "hunt-targets.json", "hunt-state.json", "traffic-log.json"]);
+copyData("colony", ["public.json", "agents.json", "households-public.json", "budget-rules.json", "budget-public.json", "hunt-targets.json", "hunt-state.json", "traffic-log.json", "colony_dashboard.json", "new_targets.json", "outreach_log.json", "defects_master.json", "guard_log.json", "guard-state.json", "guard-targets.json", "crew-state.json"]);
 writeLegalContext();
 writeAssistantKb();
 writeOpsSeed();

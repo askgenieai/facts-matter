@@ -1,0 +1,251 @@
+{
+  "updated": "2026-12-02T01:35:35Z",
+  "count": 13,
+  "new": 13,
+  "critical": 11,
+  "major": 2,
+  "minor": 0,
+  "items": [
+    {
+      "id": "a313a06d136fe5aa",
+      "source": "packed_pattern",
+      "entity": "CarolCorp",
+      "instrument": "2025-27075",
+      "label": "Denton 2025-27075 \u2014 PMG LLC \u2192 PMG Fund 1",
+      "flags": [
+        {
+          "code": "double_assignment",
+          "severity": "critical"
+        }
+      ],
+      "severity": "critical",
+      "county": "Denton",
+      "found_at": "2026-12-02T01:35:35Z",
+      "new": false
+    },
+    {
+      "id": "bf88c4a7cb3d2b70",
+      "source": "packed_pattern",
+      "entity": "CarolCorp",
+      "instrument": "2026-11460",
+      "label": "Denton 2026-11460 \u2014 Ussery Member \u2192 PMG Fund 1",
+      "flags": [
+        {
+          "code": "double_assignment",
+          "severity": "critical"
+        }
+      ],
+      "severity": "critical",
+      "county": "Denton",
+      "found_at": "2026-12-02T01:35:35Z",
+      "new": false
+    },
+    {
+      "id": "4ac05f5a73827a94",
+      "source": "packed_pattern",
+      "entity": "CarolCorp",
+      "instrument": "2026-11461",
+      "label": "Denton 2026-11461 \u2014 Ussery Member \u2192 U.S. Bank Trust NA trustee",
+      "flags": [
+        {
+          "code": "double_assignment",
+          "severity": "critical"
+        }
+      ],
+      "severity": "critical",
+      "county": "Denton",
+      "found_at": "2026-12-02T01:35:35Z",
+      "new": false
+    },
+    {
+      "id": "b33f0d53e05e3697",
+      "source": "packed_pattern",
+      "entity": "CarolCorp",
+      "instrument": "202500093123",
+      "label": "Dallas 202500093123 \u2014 PMG LLC \u2192 PMG Fund 1",
+      "flags": [
+        {
+          "code": "double_assignment",
+          "severity": "critical"
+        }
+      ],
+      "severity": "critical",
+      "county": "Dallas",
+      "found_at": "2026-12-02T01:35:35Z",
+      "new": false
+    },
+    {
+      "id": "98dd6c32ca67e3df",
+      "source": "packed_pattern",
+      "entity": "CarolCorp",
+      "instrument": "202500152479",
+      "label": "Dallas 202500152479 \u2014 PMG LLC \u2192 Advanta IRA Services",
+      "flags": [
+        {
+          "code": "double_assignment",
+          "severity": "critical"
+        }
+      ],
+      "severity": "critical",
+      "county": "Dallas",
+      "found_at": "2026-12-02T01:35:35Z",
+      "new": false
+    },
+    {
+      "id": "531b1b453ae9ac53",
+      "source": "packed_pattern",
+      "entity": "CarolCorp",
+      "instrument": "202500227485",
+      "label": "Dallas 202500227485 \u2014 PMG LLC \u2192 PMG Fund 1",
+      "flags": [
+        {
+          "code": "double_assignment",
+          "severity": "critical"
+        }
+      ],
+      "severity": "critical",
+      "county": "Dallas",
+      "found_at": "2026-12-02T01:35:35Z",
+      "new": false
+    },
+    {
+      "id": "157d34de2ee32955",
+      "source": "packed_pattern",
+      "entity": "CarolCorp",
+      "instrument": "202500227453",
+      "label": "Dallas 202500227453 \u2014 PMG LLC \u2192 First National Bank of America",
+      "flags": [
+        {
+          "code": "double_assignment",
+          "severity": "critical"
+        }
+      ],
+      "severity": "critical",
+      "county": "Dallas",
+      "found_at": "2026-12-02T01:35:35Z",
+      "new": false
+    },
+    {
+      "id": "1664967193556964",
+      "source": "packed_pattern",
+      "entity": "CarolCorp",
+      "instrument": "202400223442",
+      "label": "Dallas 202400223442 \u2014 first PMG \u2192 Fund 1 assignment",
+      "flags": [
+        {
+          "code": "void_instrument",
+          "severity": "critical"
+        },
+        {
+          "code": "triple_stack",
+          "severity": "critical"
+        }
+      ],
+      "severity": "critical",
+      "county": "Dallas",
+      "found_at": "2026-12-02T01:35:35Z",
+      "new": false,
+      "paired_with": "2025-27075"
+    },
+    {
+      "id": "5ba1b03964296115",
+      "source": "packed_pattern",
+      "entity": "CarolCorp",
+      "instrument": "202500047911",
+      "label": "Dallas 202500047911 \u2014 second PMG \u2192 Fund 1 assignment",
+      "flags": [
+        {
+          "code": "void_instrument",
+          "severity": "critical"
+        },
+        {
+          "code": "triple_stack",
+          "severity": "critical"
+        }
+      ],
+      "severity": "critical",
+      "county": "Dallas",
+      "found_at": "2026-12-02T01:35:35Z",
+      "new": false,
+      "paired_with": "2025-27075"
+    },
+    {
+      "id": "056d653354171ff2",
+      "source": "packed_pattern",
+      "entity": "CarolCorp",
+      "instrument": "202600106645",
+      "label": "Dallas 202600106645 \u2014 cancellation of the first assignment",
+      "flags": [
+        {
+          "code": "void_instrument",
+          "severity": "critical"
+        },
+        {
+          "code": "triple_stack",
+          "severity": "critical"
+        }
+      ],
+      "severity": "critical",
+      "county": "Dallas",
+      "found_at": "2026-12-02T01:35:35Z",
+      "new": false,
+      "paired_with": "2025-27075"
+    },
+    {
+      "id": "46fb09c2334e2738",
+      "source": "packed_pattern",
+      "entity": "CarolCorp",
+      "instrument": "202600109521",
+      "label": "Dallas 202600109521 \u2014 correction of the first assignment",
+      "flags": [
+        {
+          "code": "void_instrument",
+          "severity": "critical"
+        },
+        {
+          "code": "triple_stack",
+          "severity": "critical"
+        }
+      ],
+      "severity": "critical",
+      "county": "Dallas",
+      "found_at": "2026-12-02T01:35:35Z",
+      "new": false,
+      "paired_with": "2025-27075"
+    },
+    {
+      "id": "94ef7d2138f88488",
+      "source": "packed_pattern",
+      "entity": "CarolCorp",
+      "instrument": "202500043336",
+      "label": "Dallas 202500043336 \u2014 PMG \u2192 Fund 1 of Faustino\u2019s deed of trust",
+      "flags": [
+        {
+          "code": "name_swap",
+          "severity": "major"
+        }
+      ],
+      "severity": "major",
+      "county": "Dallas",
+      "found_at": "2026-12-02T01:35:35Z",
+      "new": false
+    },
+    {
+      "id": "31f1b103257ed1cf",
+      "source": "packed_pattern",
+      "entity": "CarolCorp",
+      "instrument": "202600136330",
+      "label": "Dallas 202600136330 \u2014 same legal, Carcamo name in the body",
+      "flags": [
+        {
+          "code": "name_swap",
+          "severity": "major"
+        }
+      ],
+      "severity": "major",
+      "county": "Dallas",
+      "found_at": "2026-12-02T01:35:35Z",
+      "new": false
+    }
+  ]
+}

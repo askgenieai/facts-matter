@@ -1,0 +1,45 @@
+{
+  "updated": "2026-12-02T01:35:40Z",
+  "hashes": {
+    "pmg_www": {
+      "hash": "2df7d8454e497f1b47a5da14",
+      "status": 200,
+      "length": 46072,
+      "at": "2026-12-02T01:35:37Z"
+    },
+    "nmls_244917": {
+      "hash": "cc0b4e42510d49c6decd4641",
+      "status": 404,
+      "length": 355,
+      "at": "2026-12-02T01:35:38Z"
+    },
+    "nmls_2524161": {
+      "hash": "cc0b4e42510d49c6decd4641",
+      "status": 404,
+      "length": 355,
+      "at": "2026-12-02T01:35:38Z"
+    },
+    "ekd": {
+      "hash": "58232ed6bf4e89051b56e8e3",
+      "status": 200,
+      "length": 287159,
+      "at": "2026-12-02T01:35:39Z"
+    },
+    "thompsoncoe": {
+      "hash": "5b05d0c1631e955ab5dc6e7a",
+      "status": 200,
+      "length": 195554,
+      "at": "2026-12-02T01:35:39Z"
+    },
+    "mccarthy": {
+      "hash": "",
+      "status": 0,
+      "length": 0,
+      "at": "2026-12-02T01:35:40Z"
+    },
+    "dc-26-22025": {
+      "hash": "cb389089be3c368de5cf8ae7",
+      "at": "2026-12-02T01:35:40Z"
+    }
+  }
+}

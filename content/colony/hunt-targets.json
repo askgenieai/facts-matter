@@ -41,7 +41,7 @@
       "id": "courtlistener",
       "every": "6h",
       "handoff": "legal",
-      "terms": ["United Wholesale Mortgage", "Cenlar FSB", "Black Mann Graham", "26-34868-swe13", "Scott W. Everett", "26-34868"]
+      "terms": ["United Wholesale Mortgage", "Cenlar FSB", "Black Mann Graham", "McCarthy Holthus", "CarolCorp", "DC-26-22025", "26-34868-swe13", "Scott W. Everett", "26-34868"]
     },
     {
       "id": "news",

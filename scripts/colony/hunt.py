@@ -102,6 +102,7 @@ COURT_QUERIES = [
     "United Wholesale Mortgage",
     "Cenlar FSB",
     "Black Mann Graham",
+    "McCarthy Holthus",
     '"quiet title" (Dallas OR Collin OR Denton OR Tarrant OR Rockwall)',
     "DTPA (mortgage OR assignment) (Dallas OR Collin OR Denton)",
     "26-34868-swe13",
