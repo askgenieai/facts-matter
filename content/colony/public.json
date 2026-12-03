@@ -1,29 +1,17 @@
 {
-  "updated": "2026-12-03T01:46:32Z",
+  "updated": "2026-12-03T02:05:13Z",
   "hunter": {
-    "last_scan": "2026-12-02T10:52:01Z",
-    "scans_logged": 14,
+    "last_scan": "2026-12-03T02:04:38Z",
+    "scans_logged": 15,
     "leads_found_week": 69,
-    "research_leads": 38,
+    "research_leads": 0,
     "contactable_leads": 0,
     "sources": {
-      "reddit": 0,
-      "cfpb": 2,
       "courtlistener": 0,
-      "google_reviews": 0,
-      "facebook": 0,
-      "nextdoor": 0,
-      "bbb": 0,
       "county_clerks": 0,
-      "news": 5,
-      "industry_news": 0,
       "pmg_site": 0,
       "pmg_domain": 0,
-      "sec_edgar": 5,
-      "nmls": 0,
-      "texas_sos": 0,
-      "pacer": 0,
-      "pacer_34868": 0
+      "pacer": 0
     },
     "engine": "Crawl4AI",
     "stealth": true,
@@ -93,6 +81,35 @@
     }
   },
   "scans": [
+    {
+      "at": "2026-12-03T02:04:38Z",
+      "hits": 0,
+      "research": 0,
+      "contactable": 0,
+      "engine": "Crawl4AI",
+      "sources": {
+        "courtlistener": 0,
+        "county_clerks": 0,
+        "pmg_site": 0,
+        "pmg_domain": 0,
+        "pacer": 0
+      },
+      "notes": {
+        "courtlistener": "skipped \u2014 CourtListener v4 needs COURTLISTENER_TOKEN; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
+        "county_clerks": "Dallas: Blocked by anti-bot protection: Cloudflare JS challenge; Collin: index loaded, no target names on landing page; Denton: Blocked by anti-bot protection: Cloudflare JS challenge; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page; engine Crawl4AI",
+        "pmg_site": "engine urllib; ONLINE www; apex TLS infra (not a takedown); wayback 20261203020420; no content change",
+        "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=5; no change",
+        "pacer": "skipped \u2014 PACER is a paid login system; CourtListener is the public docket path",
+        "tinyfish": "backup idle \u2014 set TINYFISH_API_KEY (free at agent.tinyfish.ai)"
+      },
+      "ran": [
+        "courtlistener",
+        "county_clerks",
+        "pmg_site",
+        "pmg_domain",
+        "pacer"
+      ]
+    },
     {
       "at": "2026-12-02T10:52:01Z",
       "hits": 12,
@@ -675,7 +692,7 @@
   },
   "ops_brain": {
     "live": true,
-    "updated": "2026-12-03T00:32:35Z",
+    "updated": "2026-12-03T02:05:13Z",
     "schedule": "github-actions",
     "model": "gemini-3.5-flash-lite",
     "gemini_keyed": true,
@@ -691,7 +708,7 @@
     "bounced": 1,
     "opened": 0,
     "clicked": 0,
-    "last_scrape": "2026-12-01T20:55:59Z",
+    "last_scrape": "2026-12-03T02:04:38Z",
     "scrape_hits": 0,
     "changed": [],
     "checkin": "8am+8pm CT",
