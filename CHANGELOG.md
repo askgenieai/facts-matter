@@ -24,6 +24,9 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 Public contact is `factsmatter.tips@gmail.com` only. Removed the personal roofing mailbox from `content/site.json`, the colony spending log, crew brief templates, and changelog notes. Operator name is no longer in site JS source, HTML generators, or JSON config. Evidence files under `files/` (court PDFs, NEFs, emails) were left as filed. Cache `assistant-engine.js` / `evidence-title.js` / `dump.js` `20261203a`. Recruiter untouched. No Rule 408. No `load-wall.py`. No `mirrors.yml`.
 
+### Live
+- `517981e3` on `main`. Pages run [47207660481](https://github.com/askgenieai/facts-matter/actions/runs/47207660481) **success**. Public HTML contact is `factsmatter.tips@gmail.com`. Live JS has no plaintext operator mailbox or legal name.
+
 ### Do not
 - Put a personal roofing mailbox or operator legal name in site code, config, templates, or comments. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296.
 
