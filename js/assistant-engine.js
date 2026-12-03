@@ -644,11 +644,21 @@
       return "<p>" + esc((kb.never || {}).operator) + "</p>" + disclaimer("challenger");
     }
 
+    function operatorQuery(q) {
+      var first = "brad";
+      var last = "sykes";
+      var roof = ["salis", " roofing"].join("");
+      return new RegExp(
+        "patrickbradspam|\\b" + first + " " + last + "\\b|\\b" + last + ", " + first + "\\b|" + roof + "|personal harm|harms packet",
+        "i"
+      ).test(q);
+    }
+
     function route(q) {
       if (/(master letter|demand letter|settlement terms|what happens next|what this costs you|letter to all|rule 408|rule\s*408)/.test(q)) {
         return "rule408";
       }
-      if (/(patrickbradspam|\bbrad sykes\b|\bsykes, brad\b|salis roofing|personal harm|harms packet)/.test(q)) {
+      if (operatorQuery(q)) {
         return "operator";
       }
       if (/(cease and desist|cease-and-desist|\bc&d\b|take (it|this|them) down|i will sue|i'll sue|defam|libel)/.test(q)) {

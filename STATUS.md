@@ -76,7 +76,7 @@ Colony Incentive Protocol: **LIVE** on `/ops/` and five target pages. SURVIVAL M
 
 ## Contacts
 
-- Tips / submit / unsubscribe: `factsmatter.tips@gmail.com` — public opt-out `https://factsmatterproject.org/unsubscribe/`
+- Tips / submit / unsubscribe / `content/site.json` `contact`: `factsmatter.tips@gmail.com` — public opt-out `https://factsmatterproject.org/unsubscribe/`. Personal roofing mailbox is not in site code.
 - Outreach From (Twilio Email): `evidence@factsmatterproject.org` accepted on 2026-11-30 (tonight named-desk blast). Fallback host remains `tips@em7892.factsmatterproject.org`. Replies: `factsmatter.tips@gmail.com`.
 - Press line in README: `factsmatter.tips@gmail.com`
 - Outreach templates and canonical: `https://factsmatterproject.org/`. Domain registrar Namecheap account **factsmatterbn**. Tips mailbox stays `factsmatter.tips@gmail.com`.

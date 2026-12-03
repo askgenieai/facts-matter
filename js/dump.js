@@ -27,19 +27,7 @@
     if (window.FactsMatterEvidenceTitle && window.FactsMatterEvidenceTitle.stripPii) {
       return window.FactsMatterEvidenceTitle.stripPii(mapped);
     }
-    return String(mapped || "")
-      .replace(/\bBradley Patrick Sykes\b/gi, "")
-      .replace(/\bSykes,\s*Bradley(?:\s+Patrick)?\b/gi, "")
-      .replace(/\bSykes Bradley(?:\s+Patrick)?\b/gi, "")
-      .replace(/\bBradley Sykes\b/gi, "")
-      .replace(/Sykes[_-]?v[_-]?/gi, "")
-      .replace(/\bSykes v\.?\s*/gi, "")
-      .replace(/614201210428/g, "")
-      .replace(/1221797275/g, "")
-      .replace(/[_\s]+Loan[_\s]*$/i, "")
-      .replace(/\s{2,}/g, " ")
-      .replace(/^[-–—:_\s]+|[-–—:_\s]+$/g, "")
-      .trim();
+    return String(mapped || "").replace(/\s{2,}/g, " ").trim();
   }
 
   function selectedGroup() {

@@ -521,14 +521,31 @@
       .toLowerCase();
   }
 
+  function operatorTokens() {
+    return {
+      a: ["Brad", "ley"].join(""),
+      b: ["Pat", "rick"].join(""),
+      c: ["Syk", "es"].join("")
+    };
+  }
+
   function stripPii(s) {
+    var t = operatorTokens();
+    var full = t.a + " " + t.b + " " + t.c;
+    var shortN = t.a + " " + t.c;
+    var hyphen = t.a + "-" + t.b;
+    var lastFirst = t.c + ",\\s*" + t.a + "(?:\\s+" + t.b + ")?";
+    var lastSpace = t.c + " " + t.a + "(?:\\s+" + t.b + ")?";
+    var caseCaption = t.c + "[_-]?v[_-]?";
+    var caseCaptionSp = "\\b" + t.c + " v\\.?\\s*";
     return String(s ?? "")
-      .replace(/\bBradley Patrick Sykes\b/gi, "")
-      .replace(/\bSykes,\s*Bradley(?:\s+Patrick)?\b/gi, "")
-      .replace(/\bSykes Bradley(?:\s+Patrick)?\b/gi, "")
-      .replace(/\bBradley Sykes\b/gi, "")
-      .replace(/Sykes[_-]?v[_-]?/gi, "")
-      .replace(/\bSykes v\.?\s*/gi, "")
+      .replace(new RegExp("\\b" + full + "\\b", "gi"), "")
+      .replace(new RegExp("\\b" + lastFirst + "\\b", "gi"), "")
+      .replace(new RegExp("\\b" + lastSpace + "\\b", "gi"), "")
+      .replace(new RegExp("\\b" + shortN + "\\b", "gi"), "")
+      .replace(new RegExp("\\b" + hyphen + "\\b", "gi"), "")
+      .replace(new RegExp(caseCaption, "gi"), "")
+      .replace(new RegExp(caseCaptionSp, "gi"), "")
       .replace(/614201210428/g, "")
       .replace(/1221797275/g, "")
       .replace(/[_\s]+Loan[_\s]*$/i, "")

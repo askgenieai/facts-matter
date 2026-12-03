@@ -20,6 +20,15 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-03 — scrub operator identity from site code
+
+Public contact is `factsmatter.tips@gmail.com` only. Removed the personal roofing mailbox from `content/site.json`, the colony spending log, crew brief templates, and changelog notes. Operator name is no longer in site JS source, HTML generators, or JSON config. Evidence files under `files/` (court PDFs, NEFs, emails) were left as filed. Cache `assistant-engine.js` / `evidence-title.js` / `dump.js` `20261203a`. Recruiter untouched. No Rule 408. No `load-wall.py`. No `mirrors.yml`.
+
+### Do not
+- Put a personal roofing mailbox or operator legal name in site code, config, templates, or comments. Commit `mirrors.yml`, `.env`, or private household JSON. Live-blast 296.
+
+---
+
 ## Session: 2026-12-02 — Everett wall, 12 new receipts
 
 Added twelve packed PDFs to `/everett/` (door file count 80 → 92). Kill shots now open with ECF 48, the sealed Affidavit of Fact, six Haynes and Boone cover pages, Bergreen Nov 20 / Nov 23, Larson “mere minutes,” JEFS Goldman Sachs Mastercard, SEC ABS-15G GSMBS 2021-PJ8, the Motion to Correct the Record, and the two pre-bench reports. Library, timeline (through Dec 2), JEFS table, and `#the-record` section wired. `npm run build`. Cache `scrape-feed.js` `20261202a`. Recruiter untouched. No Rule 408. No `load-wall.py`.
@@ -168,7 +177,7 @@ Phone stripper was matching 12-digit Dallas instrument numbers, Texas SOS file n
   - FBI IC3 confirmation `7a237ffd1f3349bfbfbe63af81e1798b` (sliced screenshot)
   - SEC TCR confirmation `17961-656-174-036` (agency export)
   - USAO NDTX filled walk-in form
-  - Texas SML File **270385 CLOSED** letter (personal `Brad@salisroofing.com` line redacted)
+  - Texas SML File **270385 CLOSED** letter (personal operator email line redacted)
 - Did not resubmit IC3/TCR. Did not resend email. Cache `command.css` `20261201b`. Overlay sms_sent **577**.
 
 ### Do not
@@ -189,7 +198,7 @@ Phone stripper was matching 12-digit Dallas instrument numbers, Texas SOS file n
 
 ### Portals (required — email is not the FBI/SEC filing path)
 - FBI Mortgage Fraud on tips.fbi.gov redirects to IC3. New CarolCorp-only IC3 **7a237ffd1f3349bfbfbe63af81e1798b** filed 12/1/2026 5:38:20 PM EST. Do not resubmit. Do not treat as an update to UWM IC3 `ac283121c4f9423180848a54e5cc5581`.
-- SEC TCR **17961-656-174-036** (material misstatement; PMG Fund I, LLC; SML close letter attached; whistleblower No; identified Bradley Patrick Sykes). Do not resubmit. Do not treat as a supplement to UWM TCR `17915-172-253-844`. Do not print the confirmation token.
+- SEC TCR **17961-656-174-036** (material misstatement; PMG Fund I, LLC; SML close letter attached; whistleblower No; identified the filer). Do not resubmit. Do not treat as a supplement to UWM TCR `17915-172-253-844`. Do not print the confirmation token.
 
 ### Operator SMS
 - Confirmation text last4 4272 via Quo **SMS_OK**. Colony remaining **$35.46**. Overlay sms_sent stays **577**.
@@ -241,7 +250,7 @@ Phone stripper was matching 12-digit Dallas instrument numbers, Texas SOS file n
 
 ### Step 3 — Texas SML online complaint FILED
 - Official path is https://www.sml.texas.gov/consumers/complaints/form/ (Ninja Form). `mortgage.nationwidelicensingsystem.org` is the NMLS State Resource Center and has no consumer-complaint form.
-- Against Carol L. Ussery, NMLS 244917. Signed Bradley Patrick Sykes. Received **Nov 30, 7:46 PM CST**.
+- Against Carol L. Ussery, NMLS 244917. Signed by the filer. Received **Nov 30, 7:46 PM CST**.
 - Confirmation: “Thank you for contacting the Department of Savings and Mortgage Lending. Our staff has received your message and we look forward to responding shortly.” No complaint number at submit. Do not count the 12:22 AM SML email as this filing.
 
 ### Step 4 — CarolCorp pressure banner

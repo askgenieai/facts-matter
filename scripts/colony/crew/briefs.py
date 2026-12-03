@@ -50,12 +50,9 @@ Plaintiff asks the Court to deny the motion and grant all relief to which Plaint
 
 Respectfully submitted,
 
-Bradley Sykes
+Plaintiff
 In Propria Persona
-10018 Church Road
-Dallas, Texas 75238
-(214) 499-4272
-Brad@salisroofing.com
+factsmatter.tips@gmail.com
 
 CERTIFICATE OF SERVICE
 I certify that a true copy of this draft will be served as required when the operator files it.
@@ -97,7 +94,7 @@ def draft_from_motion(motion_text: str, *, cause: str = "DC-26-22025", motion_ti
             argument = complete(prompt, max_tokens=500) or argument
         except Exception:  # noqa: BLE001
             pass
-    caption = "BRADLEY SYKES, Plaintiff v. CAROLCORP, INC. et al., Defendants"
+    caption = "Plaintiff v. CAROLCORP, INC. et al., Defendants"
     return TEMPLATE.format(
         cause=cause,
         caption=caption,
