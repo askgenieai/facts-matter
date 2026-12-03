@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T15:19:51Z",
-  "last_scan": "2026-12-02T15:19:51Z",
+  "updated": "2026-12-03T15:06:29Z",
+  "last_scan": "2026-12-03T15:06:29Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,63 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 5,
   "items": [
+    {
+      "id": "a74b613da610703c",
+      "at": "2026-12-03T15:06:29Z",
+      "title": "``` {\"took\":564,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.710102,\"hits\":[{\"_index…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "0100b982ec5fafc5",
+      "at": "2026-12-03T15:06:29Z",
+      "title": "``` {\"took\":642,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.585905,\"hits\":[{\"_index…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "52fa77055c693273",
+      "at": "2026-12-03T15:05:41Z",
+      "title": "Rocket Mortgage Launches Campaign To Take on Record High-Interest Credit Card Debt - Rocket Companies",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ2NZc2p0TEppN0ZBSGpVbkVMMVoyVV9zOXNxMkU0TmV3UDV6VXhXTE0tclFGUlZlblJNSE03am9EUDdsNHZIUnducUJUQVF5UTEtdG5RY20xemtYVkhYVG1ZQ01jbEQxMzZpMVVsTm55UzlRQTMxVmhIbktZZEJ1NmtjZ3NYZk51M0xTQnFHblpvR1BxVmF1RWlMWXZYeUNzSC1aVDRjQU9HQXM1YUkzOFNKZWdvaHhRY3FJWU1NWjdVT19jc1JJYw?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Thu, 06 Aug 2026 07:41:47 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "a85f5a278ae0137e",
+      "at": "2026-12-03T15:05:41Z",
+      "title": "Mr. Cooper exec jumps to Sagent; Pennymac to buy Cenlar's subservicing business - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmFGNGs3NTNBcEdQRkZRRThyV2ZUVy0wS3pBclFtTzRRT3BJNHdhY0lLSWlpZzZEaXVzcHlCVUc2QzhKcThvZnoxemNXSkpkLTY1V1ZDREdvUEpOT2w4QmNDdDNRN1NxYzBhVlFNRzUybHVuWXY5MmY4VktzZG43TkVjLVBWdlloSlRHOERB?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Fri, 13 Feb 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "4acd2bcb250b9d05",
+      "at": "2026-12-03T15:05:40Z",
+      "title": "United Wholesale Mortgage Pushes Through Q3 Amid Headwinds, Predicts Steady Q4 - RISMedia",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQzlyYnlTemZTS1N1N2pXU3Z0eTNfblhuLXlNTzNhbmtrZUFSRzUtYUU2ZjVDT1pZWnVoNkJiTkd6RGMtcEVfVS1GU3RDcXdlZDdTTmdha0dreHpQZy1oV05OaEdzQUlQUVdUU2pPWnMtRjhReFJHRWhDd09OcC1zRXdQSDFOQQ?oc=5",
+      "source": "Google News",
+      "query": "United Wholesale Mortgage",
+      "published": "Wed, 04 Nov 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
     {
       "id": "c02d1ba89fb73f4c",
       "at": "2026-12-02T10:51:58Z",
@@ -804,6 +859,36 @@
     {
       "id": "c02d1ba89fb73f4c",
       "title": "``` {\"took\":40,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":89,\"relation\":\"eq\"},\"max_score\":26.709278,\"hits\":[{\"_index\"…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "4acd2bcb250b9d05",
+      "title": "United Wholesale Mortgage Pushes Through Q3 Amid Headwinds, Predicts Steady Q4 - RISMedia",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQzlyYnlTemZTS1N1N2pXU3Z0eTNfblhuLXlNTzNhbmtrZUFSRzUtYUU2ZjVDT1pZWnVoNkJiTkd6RGMtcEVfVS1GU3RDcXdlZDdTTmdha0dreHpQZy1oV05OaEdzQUlQUVdUU2pPWnMtRjhReFJHRWhDd09OcC1zRXdQSDFOQQ?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "a85f5a278ae0137e",
+      "title": "Mr. Cooper exec jumps to Sagent; Pennymac to buy Cenlar's subservicing business - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmFGNGs3NTNBcEdQRkZRRThyV2ZUVy0wS3pBclFtTzRRT3BJNHdhY0lLSWlpZzZEaXVzcHlCVUc2QzhKcThvZnoxemNXSkpkLTY1V1ZDREdvUEpOT2w4QmNDdDNRN1NxYzBhVlFNRzUybHVuWXY5MmY4VktzZG43TkVjLVBWdlloSlRHOERB?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "52fa77055c693273",
+      "title": "Rocket Mortgage Launches Campaign To Take on Record High-Interest Credit Card Debt - Rocket Companies",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ2NZc2p0TEppN0ZBSGpVbkVMMVoyVV9zOXNxMkU0TmV3UDV6VXhXTE0tclFGUlZlblJNSE03am9EUDdsNHZIUnducUJUQVF5UTEtdG5RY20xemtYVkhYVG1ZQ01jbEQxMzZpMVVsTm55UzlRQTMxVmhIbktZZEJ1NmtjZ3NYZk51M0xTQnFHblpvR1BxVmF1RWlMWXZYeUNzSC1aVDRjQU9HQXM1YUkzOFNKZWdvaHhRY3FJWU1NWjdVT19jc1JJYw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "0100b982ec5fafc5",
+      "title": "``` {\"took\":642,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.585905,\"hits\":[{\"_index…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "a74b613da610703c",
+      "title": "``` {\"took\":564,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.710102,\"hits\":[{\"_index…",
       "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
