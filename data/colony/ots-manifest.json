@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:26:44Z",
+  "updated": "2026-12-03T22:12:07Z",
   "stamped": 1911,
   "pending": 1910,
   "confirmed": 0,
@@ -7,9 +7,9 @@
   "items": [
     {
       "path": "content/colony/defects_master.json",
-      "sha256": "45a5d0788f660161da9cfa10376aafceb6b9f833175576167d0097ed2269b457",
-      "bytes": 6558,
-      "at": "2026-12-02T23:26:44Z",
+      "sha256": "8d1fa26f76950633a076b1608978f30df8e5f886fe83c35d56dcd111f1b4b5ab",
+      "bytes": 6557,
+      "at": "2026-12-03T22:12:07Z",
       "status": "failed",
       "error": "FileNotFoundError"
     },

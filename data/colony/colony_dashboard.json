@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T10:39:50Z",
+  "updated": "2026-12-03T22:12:11Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -26,9 +26,9 @@
     "receipts": 0
   },
   "guard": {
-    "last_run": "2026-12-02T23:26:48Z",
+    "last_run": "2026-12-03T22:12:11Z",
     "changes": 4,
-    "alerts": 0,
+    "alerts": 1,
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
@@ -181,6 +181,18 @@
       "agent": "recruiter",
       "text": "The recruitment record indicates a held status with zero compositions, follow-ups, and transmissions. No further public record details are available.",
       "kind": "hold"
+    },
+    {
+      "at": "2026-12-03T22:12:08Z",
+      "agent": "guard",
+      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-03T22:12:11Z",
+      "agent": "analyst",
+      "text": "EDGAR watch 0 new / 22 packed",
+      "kind": "scan"
     }
   ],
   "upgrades": {
@@ -217,7 +229,7 @@
     },
     "edgar": {
       "status": "LIVE",
-      "new": 12,
+      "new": 0,
       "filings": 22,
       "source": "data.sec.gov"
     },
