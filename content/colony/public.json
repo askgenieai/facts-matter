@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:37:53Z",
+  "updated": "2026-12-03T21:11:05Z",
   "hunter": {
     "last_scan": "2026-12-03T20:34:11Z",
     "scans_logged": 19,
@@ -891,7 +891,7 @@
   },
   "supervisor": {
     "live": true,
-    "updated": "2026-12-02T21:21:53Z",
+    "updated": "2026-12-03T21:11:05Z",
     "checkin": "8am+8pm CT",
     "watch": "15min inbound+court",
     "brain_ok": true,
