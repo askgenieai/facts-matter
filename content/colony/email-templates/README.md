@@ -17,4 +17,4 @@ First line of each file is `SUBJECT:`. Body uses `{{name}}` `{{address}}` `{{ent
 | `media_tip.txt` | Press desk |
 | `attorney_referral.txt` | Counsel packet |
 
-Send path: `scripts/colony/mailer.py` → existing Twilio Email API on Salis Roofing (`TWILIO_API_KEY` / `TWILIO_API_SECRET`). Recruiter still requires `FACTS_MATTER_COLONY_SEND=1`. Do not invent recipients. Do not create Gmail accounts for sender rotation — verify `@factsmatterproject.org` addresses inside Twilio Email after domain auth.
+Send path: `scripts/colony/mailer.py` → existing Twilio Email API on the Twilio Email account (`TWILIO_API_KEY` / `TWILIO_API_SECRET`). Recruiter still requires `FACTS_MATTER_COLONY_SEND=1`. Do not invent recipients. Do not create Gmail accounts for sender rotation — verify `@factsmatterproject.org` addresses inside Twilio Email after domain auth.

@@ -116,8 +116,7 @@ DFW_WORDS = (
 )
 
 POSTAL = (
-    "Facts Matter / B&N Digital Holdings Trust\n"
-    "10018 Church Road\n"
+    "B&N Digital Holdings Trust\n"
     "Dallas, TX 75238"
 )
 

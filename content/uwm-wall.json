@@ -4,7 +4,7 @@
     {
       "id": "money",
       "title": "Money",
-      "lede": "Payments, escrow, and the instrument chain on 10018 Church Road.",
+      "lede": "Payments, escrow, and the instrument chain on Dallas County property.",
       "items": [
         {
           "id": "money-01a_Stolen_Payment_Part1",
@@ -4217,7 +4217,7 @@
         },
         {
           "id": "bmg-5N_10018_Church_Rd_7pg",
-          "label": "5N 10018 Church Rd 7pg",
+          "label": "5N Dallas County property 7pg",
           "filename": "5N_10018_Church_Rd_7pg.pdf",
           "href": "files/uwm/bmg/5N_10018_Church_Rd_7pg.pdf",
           "pages": 7,

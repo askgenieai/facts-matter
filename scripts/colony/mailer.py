@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Facts Matter email bank + send path.
 
-Uses the existing Salis Roofing Twilio Email API (comms.twilio.com/v1/Emails).
+Uses the existing Twilio Email API (comms.twilio.com/v1/Emails).
 Falls back to SendGrid v3 if SENDGRID_API_KEY is set.
 
 Does not create Gmail accounts. Sender rotation is email-senders.json.
@@ -30,7 +30,7 @@ SENDERS_PATH = ROOT / "content" / "colony" / "email-senders.json"
 UNSUB = "factsmatter.tips@gmail.com"
 UNSUB_URL = CANONICAL + "unsubscribe/"
 FROM_NAME = "Facts Matter / B&N Digital Holdings Trust"
-POSTAL = "Facts Matter / B&N Digital Holdings Trust\n10018 Church Road\nDallas, TX 75238"
+POSTAL = "B&N Digital Holdings Trust\nDallas, TX 75238"
 URL_RE = re.compile(r"(https?://[^\s<]+)")
 SMOKE_TO = "patrickbradspam@gmail.com"
 TWILIO_EMAILS = "https://comms.twilio.com/v1/Emails"

@@ -65,8 +65,8 @@ def compose_email(target: dict, sender: str, followup: bool = False) -> dict:
         "This is an automated public-records notice from Facts Matter, "
         "operated by B&N Digital Holdings Trust. It is not legal advice.\n\n"
         f"Unsubscribe: {UNSUB}\n"
-        "Facts Matter / B&N Digital Holdings Trust\n"
-        "10018 Church Road\nDallas, TX 75238"
+        "B&N Digital Holdings Trust\n"
+        "Dallas, TX 75238"
     )
     sms = (
         f"Public records on {entity} may affect title at {loc}. {QUESTION} {SITE} "

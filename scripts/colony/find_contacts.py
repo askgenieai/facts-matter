@@ -423,7 +423,7 @@ h1 {{ font-family: Georgia, serif; font-weight: 400; font-size: 1.6rem; letter-s
 <p>{body}</p>
 <p>Working archive (same folder):<br><a href="{url}">{url}</a></p>
 <p class="foot">One notice. If you want no further mail, write UNSUBSCRIBE to factsmatter.tips@gmail.com.<br>
-Facts Matter / B&amp;N Digital Holdings Trust · 10018 Church Road · Dallas, TX 75238</p>
+B&amp;N Digital Holdings Trust · Dallas, TX 75238</p>
 </body>
 </html>
 """

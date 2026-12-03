@@ -7,5 +7,5 @@
       "label": "Facts Matter Tips"
     }
   ],
-  "note": "Rotate among Facts Matter mailboxes. Recruiter email uses Twilio Email on the existing Salis Roofing account (see content/colony/email-senders.json). Do not create Gmail accounts for rotation. Verify @factsmatterproject.org senders after domain auth."
+  "note": "Rotate among Facts Matter mailboxes. Recruiter email uses Twilio Email on the existing Twilio Email account (see content/colony/email-senders.json). Do not create Gmail accounts for rotation. Verify @factsmatterproject.org senders after domain auth."
 }

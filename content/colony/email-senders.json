@@ -4,7 +4,7 @@
   "unsub": "factsmatter.tips@gmail.com",
   "unsub_url": "https://factsmatterproject.org/unsubscribe/",
   "site": "https://factsmatterproject.org/",
-  "note": "Verify these inside Twilio Email (existing Salis Roofing account). Domain auth on factsmatterproject.org unlocks the @org addresses. Do not create Gmail accounts for rotation.",
+  "note": "Verify these inside Twilio Email (existing Twilio Email account). Domain auth on factsmatterproject.org unlocks the @org addresses. Do not create Gmail accounts for rotation.",
   "identities": [
     {
       "id": "tips_em7892",

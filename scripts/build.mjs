@@ -527,7 +527,7 @@ function proofHtml(root) {
       href: "files/carolcorp/case-exhibits/6J_Promissory_Note_3pg.pdf",
       kicker: "6J — Promissory Note",
       title: "The note — $652,000 to CarolCorp",
-      cap: "February 8, 2021. 10018 Church Rd. CarolCorp, Inc. on the face."
+      cap: "February 8, 2021. Dallas County property. CarolCorp, Inc. on the face."
     },
     {
       src: "img/proof/carolcorp/04-note-signature.jpg",
@@ -568,8 +568,8 @@ function proofHtml(root) {
       src: "img/proof/carolcorp/10-icm-church-rd.jpg",
       href: "files/carolcorp/icm/Dallas-202100086404-CarolCorp-to-ICM-assignment.pdf",
       kicker: "Dallas 202100086404",
-      title: "CarolCorp → ICM — 10018 Church Rd",
-      cap: "Corporation Assignment of Mortgage / Security Deed. 10018 Church Rd, Dallas, TX 75238."
+      title: "CarolCorp → ICM — Dallas County property",
+      cap: "Corporation Assignment of Mortgage / Security Deed. Dallas, TX 75238."
     },
     {
       src: "img/proof/carolcorp/10c-icm-p3.jpg",
@@ -583,7 +583,7 @@ function proofHtml(root) {
       href: "files/carolcorp/case-exhibits/6P_Warranty_Deed_3pg.pdf",
       kicker: "6P — Warranty deed",
       title: "Warranty Deed with Vendor's Lien",
-      cap: "Jean-Francois Zaky and Lydia Zaky. $652,000 payable to CarolCorp, Inc. 10018 Church Road."
+      cap: "Jean-Francois Zaky and Lydia Zaky. $652,000 payable to CarolCorp, Inc. Dallas County property."
     },
     {
       src: "img/proof/carolcorp/09-deed-of-trust.jpg",
@@ -2066,7 +2066,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js?v=20261203a"></script>
-  <script src="${esc(root)}js/assistant.js?v=20261130p"></script>${body.includes("data-evidence-carousel") ? `\n  <script src="${esc(root)}js/evidence-carousel.js?v=20261130j"></script>` : ""}${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261203a"></script>\n  <script src="${esc(root)}js/dump.js?v=20261203a"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261202a"></script>` : ""}${body.includes("data-bmg-hunter") ? `\n  <script src="${esc(root)}js/bmg-hunter.js?v=20261201c"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js?v=20261130o"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js?v=20261130n"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js?v=20261130n"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant.js?v=20261130p"></script>${body.includes("data-evidence-carousel") ? `\n  <script src="${esc(root)}js/evidence-carousel.js?v=20261130j"></script>` : ""}${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261203b"></script>\n  <script src="${esc(root)}js/dump.js?v=20261203a"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261202a"></script>` : ""}${body.includes("data-bmg-hunter") ? `\n  <script src="${esc(root)}js/bmg-hunter.js?v=20261201c"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js?v=20261130o"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js?v=20261130n"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js?v=20261130n"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -4968,7 +4968,7 @@ add(
   "uwm",
   [{ label: "United Wholesale Mortgage / Cenlar" }],
   `${scrapeFeedHtml("uwm")}
-  ${targetIdentityHtml("uwm", "Public-record exhibits on the first-lien file at 10018 Church Road, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
+  ${targetIdentityHtml("uwm", "Public-record exhibits on the first-lien file at Dallas County property, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
   <p class="lede-inline"><a href="cenlar-fsb/">Cenlar FSB (Federal Savings Bank)</a> is the sub-servicer on this file. They process the payments from 425 Phillips Blvd, Ewing NJ 08618. OCC consent AA-ENF-2021-45 / EA-2021-043. Terminated April 8, 2026 (AA-ENF-2026-20). Open the Cenlar FSB complaints and fraud section.</p>
   ${killShotsHtml("uwm", "../")}
   ${targetTabsHtml({
@@ -5556,7 +5556,7 @@ add(
     <textarea id="message" name="message" placeholder="UNSUBSCRIBE"></textarea>
     <button class="btn" type="submit">Unsubscribe</button>
   </form>
-  <p class="empty">You can also email <a href="mailto:${esc(site.tips)}?subject=UNSUBSCRIBE">${esc(site.tips)}</a> with the subject UNSUBSCRIBE. Postal: Facts Matter / B&amp;N Digital Holdings Trust, 10018 Church Road, Dallas, TX 75238.</p>
+  <p class="empty">You can also email <a href="mailto:${esc(site.tips)}?subject=UNSUBSCRIBE">${esc(site.tips)}</a> with the subject UNSUBSCRIBE. Postal: B&amp;N Digital Holdings Trust, Dallas, TX 75238.</p>
   <script>if (location.search.indexOf("sent=1") !== -1) { var el = document.getElementById("flash"); if (el) el.hidden = false; }</script>`,
   "Unsubscribe from Facts Matter email."
 );
@@ -5653,7 +5653,7 @@ for (const d of CAROL_DOORS) {
                 : "";
   pushIdx(d.title, "./carolcorp/" + d.href, d.summary, extra);
 }
-pushIdx("United Wholesale Mortgage / Cenlar", "./uwm/", "United Wholesale Mortgage, LLC / United Shore Financial Services, LLC / UWM Holdings Corporation (NYSE: UWMC) / formerly Shore Mortgage.", "ghost stamp escrow rckt 2025 ces1 0168805869 10018 church dc-26-22025 bmg cenlar fsb united shore financial services shore mortgage uwmc");
+pushIdx("United Wholesale Mortgage / Cenlar", "./uwm/", "United Wholesale Mortgage, LLC / United Shore Financial Services, LLC / UWM Holdings Corporation (NYSE: UWMC) / formerly Shore Mortgage.", "ghost stamp escrow rckt 2025 ces1 0168805869 dallas county property dc-26-22025 bmg cenlar fsb united shore financial services shore mortgage uwmc");
 pushIdx(
   "Cenlar FSB (Federal Savings Bank)",
   "./uwm/cenlar-fsb/",

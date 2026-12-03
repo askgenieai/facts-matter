@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Facts Matter operations brain.
 
-Gemini 2.5 Flash plans copy. Delivery is the existing Salis Roofing Twilio Email
+Gemini 2.5 Flash plans copy. Delivery is the existing Twilio Email
 API (SendGrid product inside Twilio). Crawl4AI scrapes. Quo texts the operator.
 
 Household email (296) stays gated on FACTS_MATTER_COLONY_EMAIL=1.
@@ -55,7 +55,6 @@ from crawl_engine import crawl_one  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 TARGETS_PATH = COLONY / "ops-targets.json"
 TZ = ZoneInfo("America/Chicago")
-OPERATOR_FALLBACK = "+12144994272"
 HOUSEHOLD_CAP = 100
 OPS_SLOTS = {2, 8, 14, 20}
 CHECKIN_HOURS = {8, 20}
@@ -259,13 +258,13 @@ def targets() -> dict:
 
 
 def operator_phone() -> str:
-    raw = (os.environ.get("FACTS_MATTER_OPERATOR_SMS") or "").strip() or OPERATOR_FALLBACK
+    raw = (os.environ.get("FACTS_MATTER_OPERATOR_SMS") or "").strip()
     digits = "".join(ch for ch in raw if ch.isdigit())
     if len(digits) == 11 and digits.startswith("1"):
         return "+" + digits
     if len(digits) == 10:
         return "+1" + digits
-    return raw if raw.startswith("+") else OPERATOR_FALLBACK
+    return raw if raw.startswith("+") else ""
 
 
 def gemini_key() -> str:
@@ -445,6 +444,8 @@ def send_email(to_email: str, subject: str, body: str, state: dict, meta: dict) 
 
 def sms_operator(body: str) -> str:
     dest = operator_phone()
+    if not dest:
+        return "skip:no-operator-sms"
     try:
         via = recruit.send_sms(dest, body)
         log.info("operator sms via %s", via)

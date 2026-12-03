@@ -14,7 +14,6 @@ Or email {{unsub}} with the subject UNSUBSCRIBE.
 
 This is an automated notice from Facts Matter / B&N Digital Holdings Trust. Public records only. Not legal advice.
 
-Facts Matter / B&N Digital Holdings Trust
-10018 Church Road
+B&N Digital Holdings Trust
 Dallas, TX 75238
 {{site}}

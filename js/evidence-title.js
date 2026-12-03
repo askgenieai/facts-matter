@@ -123,7 +123,7 @@
   add("5K State Bar Supplement 8pg", "State Bar Complaint Against Black Mann & Graham (8 pages)");
   add("5L Public Record Sources 3pg", "Public Record Sources");
   add("5M SEC Complaint 13pg", "SEC Complaint — David C. Schneider Securities Fraud");
-  add("5N 10018 Church Rd 7pg", "10018 Church Road — Our Case File");
+  add("5N Dallas County property 7pg", "Dallas County property — Our Case File");
   addParted("5O BMG Master 252pg", "Black Mann & Graham — National Foreclosure Evidence", 4);
   add("5O BMG Master 252pg Part1", "Black Mann & Graham — National Foreclosure Evidence (Part 1) — 81 pages");
   add("5P Dual Role Root 18pg", "BMG Acting as Both Trustee AND Foreclosure Counsel");
@@ -441,10 +441,10 @@
   add("1E FBLIC No Knowledge Letter 1pg", "Family Benefit Life — Letter Saying They Have No Knowledge");
   add("1G Previous Owners Three Roles 1pg", "Previous Owner Held Three Roles in One Deal");
   add("1I Fidelity Denial Second Scan 2pg", "Fidelity — Denial Letter");
-  add("1N Assignment Chain 7pg", "Assignment Chain — 10018 Church Road");
+  add("1N Assignment Chain 7pg", "Assignment Chain — Dallas County property");
   add("1P Three Loans Failure of Consideration 71pg", "Three Loans, Zero Consideration (71 pages)");
   add("1R SN Servicing Letters 3pg", "SN Servicing Letters");
-  add("20260722 CarolClosingDocsReport10018ChurchRd", "Closing Documents Report — 10018 Church Road");
+  add("20260722 CarolClosingDocsReport10018ChurchRd", "Closing Documents Report — Dallas County property");
   add("20260722 DocumentIntelligenceReportLoan1221797275Vol5", "Document Intelligence Report — Volume 5");
   add("6B Wire Fraud Section 19pg", "Wire Fraud at Closing (19 pages)");
   add("6C Redbeard Closing 7pg", "Redbeard Closing File");
@@ -454,14 +454,14 @@
   add("6G Mike Shasteen Messages 55pg", "Mike Shasteen Text Messages");
   add("6H Wire Instructions 5pg", "Wire Instructions — Where Closing Money Was Sent");
   add("6I Delayed Funding Ack 2pg", "Delayed Funding Acknowledgment");
-  add("6J Promissory Note 3pg", "Promissory Note — 10018 Church Road");
-  add("6K Closing Disclosure 5pg", "Closing Disclosure — 10018 Church Road");
-  add("6L Escrow Statement 1pg", "Escrow Statement — 10018 Church Road");
+  add("6J Promissory Note 3pg", "Promissory Note — Dallas County property");
+  add("6K Closing Disclosure 5pg", "Closing Disclosure — Dallas County property");
+  add("6L Escrow Statement 1pg", "Escrow Statement — Dallas County property");
   add("6M Payment Letter 2pg", "Payment Letter");
   add("6N One Borrower Certificate 2pg", "One-Borrower Certificate");
   add("6O Affiliated Business Disclosure 2pg", "Affiliated Business Arrangement Disclosure");
-  add("6P Warranty Deed 3pg", "Warranty Deed — 10018 Church Road");
-  add("6Q Deed of Trust 16pg", "Deed of Trust — 10018 Church Road");
+  add("6P Warranty Deed 3pg", "Warranty Deed — Dallas County property");
+  add("6Q Deed of Trust 16pg", "Deed of Trust — Dallas County property");
   add("6R Texas Disclosure T64 6pg", "Texas Disclosure T-64");
   add("6S Attorney Statement Unsigned 2pg", "Attorney Statement — Unsigned");
   add("6T Owners Policy Transmittal 1pg", "Owner's Title Policy Transmittal");
@@ -499,8 +499,8 @@
   add("URLA Echo Home Loans UWM Loan 1221797275", "Uniform Residential Loan Application — Echo Home Loans / UWM");
   add("§XIII — The Origination", "Section XIII — The Origination");
   add("00 PRESS PLAY", "Press Play — CarolCorp Scheme Video");
-  add("UWM-second-lien", "Rocket Mortgage Second Lien on 10018 Church Road");
-  add("UWM second lien", "Rocket Mortgage Second Lien on 10018 Church Road");
+  add("UWM-second-lien", "Rocket Mortgage Second Lien on Dallas County property");
+  add("UWM second lien", "Rocket Mortgage Second Lien on Dallas County property");
 
   // enterprise / exhibits leftovers
   add("CarolCorp scheme map", "CarolCorp Scheme Map");
@@ -538,6 +538,9 @@
     var lastSpace = t.c + " " + t.a + "(?:\\s+" + t.b + ")?";
     var caseCaption = t.c + "[_-]?v[_-]?";
     var caseCaptionSp = "\\b" + t.c + " v\\.?\\s*";
+    var house = ["100", "18"].join("");
+    var road = ["Chu", "rch"].join("");
+    var street = house + "\\s+" + road + "\\s+R(?:oad|d)\\.?";
     return String(s ?? "")
       .replace(new RegExp("\\b" + full + "\\b", "gi"), "")
       .replace(new RegExp("\\b" + lastFirst + "\\b", "gi"), "")
@@ -546,6 +549,7 @@
       .replace(new RegExp("\\b" + hyphen + "\\b", "gi"), "")
       .replace(new RegExp(caseCaption, "gi"), "")
       .replace(new RegExp(caseCaptionSp, "gi"), "")
+      .replace(new RegExp("\\b" + street + "\\b", "gi"), "Dallas County property")
       .replace(/614201210428/g, "")
       .replace(/1221797275/g, "")
       .replace(/[_\s]+Loan[_\s]*$/i, "")

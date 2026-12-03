@@ -46,7 +46,6 @@ from tonight_watch import (  # noqa: E402
 )
 
 TZ = ZoneInfo("America/Chicago")
-OPERATOR_FALLBACK = "+12144994272"
 STATE_PATH = COLONY / "supervisor-state.json"
 NOTICE_AT = "2026-11-28T19:20:00Z"
 PMG_WWW = "https://www.privatemortgagegroup.com/"
@@ -107,13 +106,13 @@ def save_state(state: dict) -> None:
 
 
 def operator_phone() -> str:
-    raw = (os.environ.get("FACTS_MATTER_OPERATOR_SMS") or "").strip() or OPERATOR_FALLBACK
+    raw = (os.environ.get("FACTS_MATTER_OPERATOR_SMS") or "").strip()
     digits = "".join(ch for ch in raw if ch.isdigit())
     if len(digits) == 11 and digits.startswith("1"):
         return "+" + digits
     if len(digits) == 10:
         return "+1" + digits
-    return raw if raw.startswith("+") else OPERATOR_FALLBACK
+    return raw if raw.startswith("+") else ""
 
 
 def last4(phone: str) -> str:
@@ -123,10 +122,13 @@ def last4(phone: str) -> str:
 
 def sms_operator(body: str) -> str:
     text = (body or "").strip()[:450]
+    dest = operator_phone()
     if not text:
         return "skip:empty"
+    if not dest:
+        return "skip:no-operator-sms"
     try:
-        via = recruit.send_sms(operator_phone(), text)
+        via = recruit.send_sms(dest, text)
         return via
     except Exception as exc:  # noqa: BLE001
         return f"fail:{exc}"

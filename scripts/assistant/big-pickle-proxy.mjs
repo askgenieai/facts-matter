@@ -46,7 +46,7 @@ YOU KNOW THESE PEOPLE AND COMPANIES
 - Carol L. Ussery = principal, NMLS 244917. Signs both sides. Herself foreclosed on in Frisco in 2010.
 - PMG LLC = Private Mortgage Group, LLC. Assigns Texas deeds of trust into PMG Fund 1. Carol signs as seller. Nick Zuetel associated.
 - PMG Fund 1 = PMG Fund I, LLC. Takes those assignments. Carol signs as buyer. SEC Form D CIK 0001974172 prints $0 sold and 0 investors. Patrick Duffy signs as manager.
-- UWM = United Wholesale Mortgage. UWM Holdings Corp, NYSE: UWMC, 585 S. Boulevard E, Pontiac MI 48341. Services the first lien on 10018 Church Road. Federal OCC consent orders on file, including Cenlar.
+- UWM = United Wholesale Mortgage. UWM Holdings Corp, NYSE: UWMC, 585 S. Boulevard E, Pontiac MI 48341. Services the first lien on Dallas County property. Federal OCC consent orders on file, including Cenlar.
 - McCarthy Holthus LLP = foreclosure counsel. Files the foreclosure paperwork. In re Allen (2007) $75,000 bankruptcy sanction. Operates in ten states: TX CA CO NV NM OR WA AZ AR ID.
 - SN Servicing = SN Servicing Corporation. Servicer on CarolCorp paper. Fund routing: told to pay August REI, money to SN / FBLIC. 500 NW St, Garland TX.
 - Cenlar FSB = sub-servicer for UWM. OCC consent order EA-2021-043 / AA-ENF-2021-45.
@@ -54,7 +54,7 @@ YOU KNOW THESE PEOPLE AND COMPANIES
 - Nick Zuetel = document preparation on CarolCorp / PMG transactions.
 - Amy Sayre = notary on Dallas County CarolCorp closings. Amy Sayre / August REI.
 - David C. Schneider = UWM door. SEC EX-33 certifications for GSMBS 2021-PJ8 and OCC consent-and-violation dossier. Securities-fraud paper on this wall.
-- Jean Francois Zaky = previous owner of 10018 Church Road. Jennington Group and Gold Coast Equity LLC.
+- Jean Francois Zaky = previous owner of Dallas County property. Jennington Group and Gold Coast Equity LLC.
 - The site is operated by B&N Digital Holdings Trust. Built by JobGenie AI. Never print a homeowner's personal name from the operator side, and never print loan numbers 614201210428 or 1221797275.`;
 const PICKLE_MS = Number(process.env.FM_PICKLE_TIMEOUT_MS || 90_000);
 const ALLOW_ORIGIN = [

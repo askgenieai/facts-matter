@@ -13,7 +13,6 @@ This notice exists because a name on a public record sits on a defective title c
 Unsubscribe: {{unsub_url}}
 Or email {{unsub}} with subject UNSUBSCRIBE.
 
-Facts Matter / B&N Digital Holdings Trust
-10018 Church Road
+B&N Digital Holdings Trust
 Dallas, TX 75238
 {{site}}

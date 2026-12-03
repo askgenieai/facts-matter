@@ -13,7 +13,6 @@ This is the follow-up. Public records only. Not legal advice. Not a Rule 408 com
 Unsubscribe: {{unsub_url}}
 Or email {{unsub}} with subject UNSUBSCRIBE.
 
-Facts Matter / B&N Digital Holdings Trust
-10018 Church Road
+B&N Digital Holdings Trust
 Dallas, TX 75238
 {{site}}
