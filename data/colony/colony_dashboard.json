@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:26:48Z",
+  "updated": "2026-12-03T07:31:48Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-02T01:35:35Z",
+    "last_run": "2026-12-03T07:31:47Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -163,6 +163,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 12 new / 22 packed",
       "kind": "alert"
+    },
+    {
+      "at": "2026-12-03T07:31:48Z",
+      "agent": "hunter",
+      "text": "The hunter run completed with zero new records across the CFPB, Google News, CourtListener, and county clerk sources. Several target sites returned HTTP errors or required landing\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
