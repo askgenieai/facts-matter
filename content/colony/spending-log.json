@@ -1,8 +1,8 @@
 {
   "ceiling_usd": 100.0,
   "ask_above_usd": 20,
-  "spent_usd": 64.63,
-  "remaining_usd": 35.37,
+  "spent_usd": 64.65,
+  "remaining_usd": 35.35,
   "currency": "USD",
   "entries": [
     {
@@ -6313,7 +6313,25 @@
       "amount": 0.01,
       "ok": true,
       "reason": "authorized"
+    },
+    {
+      "at": "2026-12-03T16:35:23Z",
+      "service": "sms_api_credits",
+      "agent": "recruiter",
+      "item": "Quo SMS public-records notice",
+      "amount": 0.01,
+      "ok": true,
+      "reason": "authorized"
+    },
+    {
+      "at": "2026-12-03T16:35:24Z",
+      "service": "sms_api_credits",
+      "agent": "recruiter",
+      "item": "Quo SMS public-records notice",
+      "amount": 0.01,
+      "ok": true,
+      "reason": "authorized"
     }
   ],
-  "updated": "2026-12-03T02:05:12Z"
+  "updated": "2026-12-03T16:35:24Z"
 }
