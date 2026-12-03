@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03T20:15:45Z",
+  "updated": "2026-12-03T20:37:53Z",
   "hunter": {
-    "last_scan": "2026-12-03T20:12:28Z",
-    "scans_logged": 18,
+    "last_scan": "2026-12-03T20:34:11Z",
+    "scans_logged": 19,
     "leads_found_week": 75,
     "research_leads": 0,
     "contactable_leads": 0,
@@ -70,6 +70,34 @@
     }
   },
   "scans": [
+    {
+      "at": "2026-12-03T20:34:11Z",
+      "hits": 0,
+      "research": 0,
+      "contactable": 0,
+      "engine": "LIVE",
+      "sources": {
+        "courtlistener": 0,
+        "county_clerks": 0,
+        "pmg_site": 0,
+        "pmg_domain": 0,
+        "pacer": 0
+      },
+      "notes": {
+        "courtlistener": "skipped — CourtListener v4 pending; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
+        "county_clerks": "Dallas: Blocked by anti-bot protection: Cloudflare JS challenge; Collin: index loaded, no target names on landing page; Denton: Blocked by anti-bot protection: Cloudflare JS challenge; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page",
+        "pmg_site": "ONLINE www; apex TLS infra (not a takedown); wayback 20261203150557; no content change",
+        "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=0",
+        "pacer": "skipped — PACER is a paid login system; CourtListener is the public docket path"
+      },
+      "ran": [
+        "courtlistener",
+        "county_clerks",
+        "pmg_site",
+        "pmg_domain",
+        "pacer"
+      ]
+    },
     {
       "at": "2026-12-03T20:12:28Z",
       "hits": 0,
@@ -819,7 +847,7 @@
   },
   "ops_brain": {
     "live": true,
-    "updated": "2026-12-03T20:15:45Z",
+    "updated": "2026-12-03T20:37:53Z",
     "schedule": "github-actions",
     "model": "-3.5-flash-lite",
     "mail": "email",
@@ -832,7 +860,7 @@
     "bounced": 1,
     "opened": 0,
     "clicked": 0,
-    "last_scrape": "2026-12-03T20:12:28Z",
+    "last_scrape": "2026-12-03T20:34:11Z",
     "scrape_hits": 0,
     "changed": [],
     "checkin": "8am+8pm CT",
