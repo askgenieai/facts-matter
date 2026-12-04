@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T09:46:34+00:00",
-  "active_id": "carolcorp",
+  "updated": "2026-12-04T19:16:49+00:00",
+  "active_id": "uwm",
   "smtp_ready": false,
   "cadence_hours": 8,
   "agents": [
@@ -9,7 +9,7 @@
       "name": "CarolCorp Agent",
       "short": "CarolCorp",
       "url": "carolcorp/",
-      "status": "composing",
+      "status": "idle",
       "target": {
         "org": "California Attorney General — Housing Strike Force"
       },
@@ -39,7 +39,7 @@
       "name": "UWM Agent",
       "short": "UWM",
       "url": "uwm/",
-      "status": "idle",
+      "status": "composing",
       "target": {
         "org": "Consumer Financial Protection Bureau — Press"
       },
@@ -186,7 +186,7 @@
     }
   ],
   "last_scan": {
-    "at": "2026-12-04T09:46:34+00:00",
+    "at": "2026-12-04T19:16:49+00:00",
     "added": 0,
     "errors": [
       {
