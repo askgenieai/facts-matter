@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T19:56:31Z",
-  "last_scan": "2026-12-03T19:56:31Z",
+  "updated": "2026-12-04T07:52:32Z",
+  "last_scan": "2026-12-04T07:52:32Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,41 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 3,
   "items": [
+    {
+      "id": "b10d5050fe9e30b7",
+      "at": "2026-12-04T07:52:32Z",
+      "title": "Akshay Bhatia lines up a shot on the 14th green during final round of Rocket Mortgage Classic at Detroit Golf Club in Detroit on Sunday, June 30, 2024. - Arizona Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12N29WR2xwQmQ0X1VOOV9MZjJNMHhEcXp3bTBoWkpkTDB5OEh4NE14c3BER3ktaEY5RVZlNkdzREh2NFNQVmIwWVBVcVB3QTFSTDJuenZvTU1nc1p0OE92ZHQ0UE5RcWtoUC1QOWtEOW5uMm5u?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Thu, 03 Dec 2026 20:10:43 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "efc8a6126300c0f0",
+      "at": "2026-12-04T07:52:31Z",
+      "title": "Oaktree invests $1.5B in United Wholesale Mortgage as Ishbia scrambles - The Real Deal",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdENHRlVmODlEdjZORWlSdEtLTExKQ1p5YW9sd0FtXzM3UWJ6N3BDd0hfM2FZSjVXN1ItWnBSaEppTVZDZjNpdzJfMElJbEpRWWFKVjAyNU9hcklhVDU4ZjFDX0xGREwzZ0JncnFCTXhlZVp2YUE0ZzNFcE1LVjNvOC1XQUtiSmNKUVRKdTA1aWxScFlWSnV2V2tMdw?oc=5",
+      "source": "Google News",
+      "query": "United Wholesale Mortgage",
+      "published": "Tue, 11 Aug 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "a6d20fc0660fbfd7",
+      "at": "2026-12-04T07:52:31Z",
+      "title": "Is United Wholesale’s Tale Indicative Of The Wholesale Market? - National Mortgage Professional",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTS14dHB1RGk2SmwyLThUaHRjSWVnRkxwcUNnUU0weGRxQzlOY0pyVm82VU1NaFRVVnJGNF9JbEZEUlBrVmc0M1Vub2UyTThVM1NnWldaTlVkZU8wdmE4b2tjS0lwZ09mWDVlRmlvc2J5Y1YxUkV5NEQxYXBXRlpFRE50U3FEbV9hWkI4cGMwRC11N3FHN1pWY3l6bEw?oc=5",
+      "source": "Google News",
+      "query": "United Wholesale Mortgage",
+      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
     {
       "id": "a74b613da610703c",
       "at": "2026-12-03T15:06:29Z",
@@ -890,6 +923,24 @@
       "id": "a74b613da610703c",
       "title": "``` {\"took\":564,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.710102,\"hits\":[{\"_index…",
       "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "a6d20fc0660fbfd7",
+      "title": "Is United Wholesale’s Tale Indicative Of The Wholesale Market? - National Mortgage Professional",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTS14dHB1RGk2SmwyLThUaHRjSWVnRkxwcUNnUU0weGRxQzlOY0pyVm82VU1NaFRVVnJGNF9JbEZEUlBrVmc0M1Vub2UyTThVM1NnWldaTlVkZU8wdmE4b2tjS0lwZ09mWDVlRmlvc2J5Y1YxUkV5NEQxYXBXRlpFRE50U3FEbV9hWkI4cGMwRC11N3FHN1pWY3l6bEw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "efc8a6126300c0f0",
+      "title": "Oaktree invests $1.5B in United Wholesale Mortgage as Ishbia scrambles - The Real Deal",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdENHRlVmODlEdjZORWlSdEtLTExKQ1p5YW9sd0FtXzM3UWJ6N3BDd0hfM2FZSjVXN1ItWnBSaEppTVZDZjNpdzJfMElJbEpRWWFKVjAyNU9hcklhVDU4ZjFDX0xGREwzZ0JncnFCTXhlZVp2YUE0ZzNFcE1LVjNvOC1XQUtiSmNKUVRKdTA1aWxScFlWSnV2V2tMdw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "b10d5050fe9e30b7",
+      "title": "Akshay Bhatia lines up a shot on the 14th green during final round of Rocket Mortgage Classic at Detroit Golf Club in Detroit on Sunday, June 30, 2024. - Arizona Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12N29WR2xwQmQ0X1VOOV9MZjJNMHhEcXp3bTBoWkpkTDB5OEh4NE14c3BER3ktaEY5RVZlNkdzREh2NFNQVmIwWVBVcVB3QTFSTDJuenZvTU1nc1p0OE92ZHQ0UE5RcWtoUC1QOWtEOW5uMm5u?oc=5",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
