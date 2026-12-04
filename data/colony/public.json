@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:37:53Z",
+  "updated": "2026-12-04T03:08:04Z",
   "hunter": {
     "last_scan": "2026-12-03T20:34:11Z",
     "scans_logged": 19,
@@ -847,7 +847,7 @@
   },
   "ops_brain": {
     "live": true,
-    "updated": "2026-12-03T20:37:53Z",
+    "updated": "2026-12-04T03:08:04Z",
     "schedule": "github-actions",
     "model": "-3.5-flash-lite",
     "mail": "email",
@@ -868,7 +868,7 @@
   },
   "supervisor": {
     "live": true,
-    "updated": "2026-12-02T21:21:53Z",
+    "updated": "2026-12-03T21:11:05Z",
     "checkin": "8am+8pm CT",
     "watch": "15min inbound+court",
     "brain_ok": true,
