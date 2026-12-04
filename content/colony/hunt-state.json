@@ -1,23 +1,23 @@
 {
   "engine": "Crawl4AI",
   "last": {
-    "cfpb": "2026-12-03T15:05:21Z",
+    "cfpb": "2026-12-04T19:04:46Z",
     "county_clerks": "2026-12-03T20:33:57Z",
-    "news": "2026-12-04T07:52:33Z",
-    "pmg_site": "2026-12-04T07:53:55Z",
-    "pmg_domain": "2026-12-04T07:53:56Z",
-    "sec_edgar": "2026-12-03T15:06:29Z",
+    "news": "2026-12-04T19:05:05Z",
+    "pmg_site": "2026-12-04T19:05:23Z",
+    "pmg_domain": "2026-12-04T19:05:48Z",
+    "sec_edgar": "2026-12-04T19:05:54Z",
     "nmls": "2026-11-29T20:46:49Z",
-    "texas_sos": "2026-12-03T15:06:32Z",
-    "reddit": "2026-12-04T07:52:27Z",
-    "courtlistener": "2026-12-04T07:52:30Z",
-    "google_reviews": "2026-12-03T15:05:25Z",
-    "facebook": "2026-12-03T15:05:25Z",
-    "nextdoor": "2026-12-03T15:05:25Z",
-    "bbb": "2026-12-03T15:05:40Z",
-    "industry_news": "2026-12-04T07:52:41Z",
+    "texas_sos": "2026-12-04T19:05:57Z",
+    "reddit": "2026-12-04T19:04:18Z",
+    "courtlistener": "2026-12-04T19:04:50Z",
+    "google_reviews": "2026-12-04T19:04:50Z",
+    "facebook": "2026-12-04T19:04:50Z",
+    "nextdoor": "2026-12-04T19:04:50Z",
+    "bbb": "2026-12-04T19:05:02Z",
+    "industry_news": "2026-12-04T19:05:15Z",
     "pacer": "2026-12-03T20:34:11Z",
-    "pacer_34868": "2026-12-04T07:53:56Z"
+    "pacer_34868": "2026-12-04T19:05:57Z"
   },
   "hashes": {
     "pmg_https": "up",
@@ -27,11 +27,11 @@
     "pmg_site": "0156357e4ceecea1dc77d03e",
     "pmg_apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)",
     "pmg_apex_logged": "1",
-    "pmg_domain": "3739443db3bcc3d8cd7a74ad",
+    "pmg_domain": "7259752c9c9e1aafdb3997d6",
     "pmg_domain_snap": {
       "ips": [
-        "3.33.251.168",
-        "15.197.225.128"
+        "15.197.225.128",
+        "3.33.251.168"
       ],
       "ssl_not_after": "Jan 14 06:41:49 2027 GMT",
       "ssl_issuer": "SSL Corporation",
@@ -40,7 +40,7 @@
       "apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
     }
   },
-  "updated": "2026-12-04T08:57:59Z",
+  "updated": "2026-12-04T19:05:57Z",
   "crawl4ai_installed": true,
   "tinyfish_keyed": false
 }
