@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T22:12:11Z",
+  "updated": "2026-12-04T07:58:20Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-03T07:31:47Z",
+    "last_run": "2026-12-04T07:58:17Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -193,6 +193,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 22 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-04T07:58:20Z",
+      "agent": "hunter",
+      "text": "Public record searches across CFPB, Google News, CourtListener, and multiple Texas county clerks yielded zero new records. The hunt script skipped the crawl via the fast path.",
+      "kind": "ok"
     }
   ],
   "upgrades": {
