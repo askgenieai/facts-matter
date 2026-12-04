@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:48:55Z",
+  "updated": "2026-12-04T20:55:20Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-04T07:58:17Z",
+    "last_run": "2026-12-04T20:55:19Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -235,6 +235,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 22 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-04T20:55:20Z",
+      "agent": "hunter",
+      "text": "The hunt run returned no new public records, with zero findings across CFPB, Google News, CourtListener, and county clerk sources. Several target entities and county websites enco\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
