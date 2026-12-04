@@ -40,7 +40,7 @@
       "apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
     }
   },
-  "updated": "2026-12-04T07:53:56Z",
+  "updated": "2026-12-04T08:57:59Z",
   "crawl4ai_installed": true,
   "tinyfish_keyed": false
 }
