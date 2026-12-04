@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:07:57Z",
+  "updated": "2026-12-04T19:48:55Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -26,9 +26,9 @@
     "receipts": 0
   },
   "guard": {
-    "last_run": "2026-12-04T11:07:57Z",
+    "last_run": "2026-12-04T19:48:55Z",
     "changes": 4,
-    "alerts": 0,
+    "alerts": 1,
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
@@ -220,6 +220,18 @@
     },
     {
       "at": "2026-12-04T11:07:57Z",
+      "agent": "analyst",
+      "text": "EDGAR watch 0 new / 22 packed",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-04T19:48:53Z",
+      "agent": "guard",
+      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-04T19:48:55Z",
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 22 packed",
       "kind": "scan"
