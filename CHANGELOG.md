@@ -26,7 +26,7 @@ Extended the live `/uwm/shellpoint/` door. Four new Evidence blocks: THE LAWSUIT
 
 Dallas County Original Petition dated December 3, 2026 packed (19 pages, 10 counts, 8 defendants). Cause number is blank on the packed file — do not invent a docket number. Forensic exhibits A–D packed: Payment Trace Book (74 pages on disk; petition describes 69), Failure of Consideration (77 pages), Money Trace (22 pages), Transfer Notice & Batch Code Decode (6 pages).
 
-93 Debt Doctor MP3s packed (~3.2 GB, all under 100 MB). 140 YouTube auto-caption `.srt` packed. GitHub cannot host ~40 GB of video: 57 Debt Doctor channel MP4s + 26 of 43 Win-Win + 17/17 guest appearances stay on the preservation disk and are listed with YouTube URLs. Three Debt Doctor playlist items and 17 Win-Win items were bot-blocked at pull. Real Estate Lowdown RSS was empty. Auto-captions are not certified transcripts.
+93 Debt Doctor MP3s packed (~3.2 GB, all under 100 MB). 140 YouTube auto-caption `.srt` packed. GitHub cannot host ~40 GB of video: 57 Debt Doctor channel MP4s + 26 of 43 Win-Win + 17/17 guest appearances stay on the preservation disk and are listed with YouTube URLs. Three Debt Doctor playlist items and 17 Win-Win items were bot-blocked at pull. Real Estate Lowdown RSS was empty. Auto-captions are not certified transcripts. GitHub remote pack limit is 2 GiB, so the MP3s shipped as two audio commits (`bd8219c2` E000–E047, `21363d79` E048–E091) plus this door commit (`de045c13`, includes E092).
 
 First Lien Capital LP CIK 0001857969 — two Form Ds (Apr 21 and Apr 26, 2021) packed; EDGAR has nothing else. FLIC Residential Mortgage Loan Trust 1 has zero EDGAR hits. Bar grievances stay off this page.
 
