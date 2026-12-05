@@ -1,10 +1,10 @@
 {
   "started_at": "2026-11-28T06:00:00Z",
   "status": "ACTIVE",
-  "cadence_hours": 7,
-  "pace_label": "One notice every 6–8 hours",
-  "next_send": "2026-12-05T09:29:13Z",
-  "week": 1,
+  "cadence_hours": 4,
+  "pace_label": "Stepped up — about every 4 hours",
+  "next_send": "2026-12-05T17:26:10Z",
+  "week": 2,
   "smtp_ready": false,
   "tiers": [
     {
