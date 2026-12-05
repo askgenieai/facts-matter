@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T02:07:46Z",
+  "updated": "2026-12-05T07:53:28Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-04T20:55:19Z",
+    "last_run": "2026-12-05T07:53:25Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -265,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 22 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-05T07:53:28Z",
+      "agent": "hunter",
+      "text": "Public records queries returned zero new results across all checked agencies and databases. The hunt execution skipped the crawl via the fast path due to HTTP errors during search\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
