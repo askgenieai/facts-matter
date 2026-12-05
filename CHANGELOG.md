@@ -20,6 +20,15 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-04 — First Lien Form Ds as PDFs (not JSON/HTML OPEN)
+
+Lawsuit, exhibits A–D, Served and Ran, Rithm 10-K/10-Q, and the warning-timeline PDFs were already real `%PDF` files (petition SHA `6f8c18ad…` matches WAR_ROOM `01_Original_Petition.pdf`). First Lien OPEN had pointed at EDGAR HTML plus a submissions JSON. Those Form Ds are now 6-page PDFs (`FormD_2021-04-21.pdf`, `FormD_Amendment_2021-04-26.pdf`) printed from the official SEC Form D HTML. JSON is off the public OPEN list. EDGAR still has only those two filings.
+
+### Do not
+- Put the EDGAR submissions JSON on an OPEN button. Treat Form D HTML as the public document.
+
+---
+
 ## Session: 2026-12-04 — Shellpoint lawsuit / eight defendants / Bymel / Served and Ran
 
 Extended the live `/uwm/shellpoint/` door. Four new Evidence blocks: THE LAWSUIT, THE DEFENDANTS (8), BILL BYMEL / Debt Doctor, THE WARNING TIMELINE — SERVED AND RAN.
