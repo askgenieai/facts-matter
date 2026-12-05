@@ -1109,7 +1109,7 @@
         "uwm"
       ],
       "role": "Servicer. NMLS 3013. Parent Rithm Capital Corp (NYSE: RITM). 48-state $15.5M consent order Aug 12, 2026. 39,918 dirty clerk instruments in this mill.",
-      "address": "1100 Virginia Drive Suite 125, Fort Washington PA 19034 · 75 Beattie Place Suite 300, Greenville SC",
+      "address": "1100 Virginia Drive Suite 125, Fort Washington PA 19034 \u00b7 75 Beattie Place Suite 300, Greenville SC",
       "people": [
         "Spencer Mosness",
         "Jessica Julia"
@@ -1469,6 +1469,101 @@
       "counts": {
         "total": 3
       }
+    },
+    {
+      "id": "flic-trust",
+      "name": "FLIC Residential Mortgage Loan Trust 1",
+      "chip": "FLIC TRUST 1",
+      "kind": "entity",
+      "group": "uwm",
+      "targets": [
+        "shellpoint"
+      ],
+      "role": "Unregistered trust. Zero EDGAR hits. Wilmington Savings Fund Society, FSB appears as owner trustee on clerk instruments in the Shellpoint mill.",
+      "address": "",
+      "people": [
+        "Bill Bymel"
+      ],
+      "status": "UNDER INVESTIGATION",
+      "aliases": [
+        "flic",
+        "flic trust",
+        "flic residential",
+        "flic residential mortgage loan trust 1"
+      ],
+      "groups_wall": [],
+      "groups_uwm": [],
+      "href": "uwm/shellpoint/#defendant-flic"
+    },
+    {
+      "id": "first-lien-capital",
+      "name": "First Lien Capital LP",
+      "chip": "FIRST LIEN CAPITAL",
+      "kind": "entity",
+      "group": "uwm",
+      "targets": [
+        "shellpoint"
+      ],
+      "role": "Bill Bymel's outfit. CIK 0001857969. Two Form Ds on EDGAR (April 21 and April 26, 2021) and nothing else.",
+      "address": "18100 Von Karman Ave, Suite 870, Irvine CA 92612 (EDGAR city spelled IRIVE)",
+      "people": [
+        "Bill Bymel"
+      ],
+      "status": "UNDER INVESTIGATION",
+      "aliases": [
+        "first lien capital",
+        "first lien capital lp",
+        "flc"
+      ],
+      "groups_wall": [],
+      "groups_uwm": [],
+      "href": "uwm/shellpoint/#defendant-first-lien"
+    },
+    {
+      "id": "wilmington",
+      "name": "Wilmington Savings Fund Society, FSB",
+      "chip": "WSFS",
+      "kind": "entity",
+      "group": "uwm",
+      "targets": [
+        "shellpoint"
+      ],
+      "role": "Owner trustee of FLIC Residential Mortgage Loan Trust 1 on clerk instruments in this mill.",
+      "address": "",
+      "people": [],
+      "status": "MONITORING",
+      "aliases": [
+        "wilmington",
+        "wsfs",
+        "wilmington savings",
+        "wilmington savings fund society"
+      ],
+      "groups_wall": [],
+      "groups_uwm": [],
+      "href": "uwm/shellpoint/#defendant-wilmington"
+    },
+    {
+      "id": "bymel",
+      "name": "Bill Bymel",
+      "chip": "BILL BYMEL",
+      "kind": "person",
+      "group": "uwm",
+      "targets": [
+        "shellpoint"
+      ],
+      "role": "The Debt Doctor. CEO/CIO First Lien Capital LP. Signed the April 26, 2021 Form D/A. 93 packed podcast episodes.",
+      "address": "",
+      "people": [],
+      "status": "UNDER INVESTIGATION",
+      "aliases": [
+        "bymel",
+        "bill bymel",
+        "william bymel",
+        "debt doctor"
+      ],
+      "groups_wall": [],
+      "groups_uwm": [],
+      "href": "uwm/shellpoint/#bymel"
     }
   ]
 }

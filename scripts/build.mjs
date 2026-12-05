@@ -107,6 +107,11 @@ try {
 } catch {
   /* packed mill library optional at rebuild */
 }
+try {
+  shellpointLib.bymel = readJson("content/bymel.json");
+} catch {
+  shellpointLib.bymel = { podcasts: [], youtube: [], winwin: [], guests: [], honesty: {} };
+}
 let homeownerList = { people: [] };
 try {
   homeownerList = readJson("content/homeowners.json");
@@ -2044,8 +2049,8 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <meta name="description" content="${esc(description || site.description)}">
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
-  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261204a">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261204a">
+  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261205a">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261205a">
   ${body.includes("data-scheme-graph") || body.includes("id=\"forensic-notary\"") ? `  <link rel="stylesheet" href="${esc(root)}css/scheme-graph.css?v=20261202a">\n  ` : ""}${extraHead || ""}
 </head>
 <body>
@@ -2084,7 +2089,7 @@ ${lead ? `  ${lead}\n` : ""}${banner}    <div class="wrap">
   <script src="${esc(root)}js/entities.js"></script>
   <script src="${esc(root)}js/pdf-viewer.js"></script>
   <script src="${esc(root)}js/assistant-engine.js?v=20261203a"></script>
-  <script src="${esc(root)}js/assistant.js?v=20261130p"></script>${body.includes("data-evidence-carousel") ? `\n  <script src="${esc(root)}js/evidence-carousel.js?v=20261130j"></script>` : ""}${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261203b"></script>\n  <script src="${esc(root)}js/dump.js?v=20261203a"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261202a"></script>` : ""}${body.includes("data-shellpoint-mill") ? `\n  <script src="${esc(root)}js/shellpoint.js?v=20261204a"></script>` : ""}${body.includes("data-bmg-hunter") ? `\n  <script src="${esc(root)}js/bmg-hunter.js?v=20261201c"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js?v=20261130o"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js?v=20261130n"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js?v=20261130n"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
+  <script src="${esc(root)}js/assistant.js?v=20261130p"></script>${body.includes("data-evidence-carousel") ? `\n  <script src="${esc(root)}js/evidence-carousel.js?v=20261130j"></script>` : ""}${body.includes("data-intro") ? `\n  <script src="${esc(root)}js/intro.js"></script>` : ""}${body.includes("data-reel") ? `\n  <script src="${esc(root)}js/reel.js"></script>` : ""}${body.includes("data-dump-stage") ? `\n  <script src="${esc(root)}js/evidence-title.js?v=20261203b"></script>\n  <script src="${esc(root)}js/dump.js?v=20261203a"></script>` : ""}${body.includes("data-scrape") ? `\n  <script src="${esc(root)}js/scrape-feed.js?v=20261202a"></script>` : ""}${body.includes("data-shellpoint-mill") ? `\n  <script src="${esc(root)}js/shellpoint.js?v=20261205a"></script>` : ""}${body.includes("data-bmg-hunter") ? `\n  <script src="${esc(root)}js/bmg-hunter.js?v=20261201c"></script>` : ""}${body.includes("data-scam-walk") ? `\n  <script src="${esc(root)}js/walk.js"></script>` : ""}${body.includes("data-watch") || (lead && String(lead).includes("data-watch")) ? `\n  <script src="${esc(root)}js/watch.js?v=20261130o"></script>` : ""}${body.includes("data-escalation") || (lead && String(lead).includes("data-escalation")) ? `\n  <script src="${esc(root)}js/escalation.js"></script>` : ""}${body.includes("data-survival") || (lead && String(lead).includes("data-survival")) ? `\n  <script src="${esc(root)}js/survival.js"></script>` : ""}${body.includes("data-incentive") || (lead && String(lead).includes("data-incentive")) ? `\n  <script src="${esc(root)}js/incentive.js"></script>` : ""}${body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/ticker.js?v=20261130n"></script>` : ""}${body.includes("data-outreach") && !body.includes("data-outreach-ticker") ? `\n  <script src="${esc(root)}js/outreach.js"></script>` : ""}${body.includes("data-legal-chat") ? `\n  <script src="${esc(root)}js/legal-team.js"></script>` : ""}${body.includes("data-war-room") ? `\n  <script src="${esc(root)}js/war-room.js"></script>` : ""}${body.includes("data-intel") ? `\n  <script src="${esc(root)}js/intelligence.js"></script>` : ""}${body.includes("data-colony") ? `\n  <script src="${esc(root)}js/colony.js"></script>` : ""}${body.includes("data-ops") ? `\n  <script src="${esc(root)}js/ops.js?v=20261130n"></script>` : ""}${body.includes("data-donate") ? `\n  <script src="${esc(root)}js/donate.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -4488,13 +4493,13 @@ function targetDoorsHtml(root) {
           target: true,
           featured: true,
           title: "Shellpoint / NewRez",
-          summary: "NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013). Parent Rithm Capital Corp (NYSE: RITM). 48-state consent order. 39,918 dirty instruments.",
+          summary: "NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013). Parent Rithm Capital Corp (NYSE: RITM). Dallas County Original Petition December 3, 2026 — 8 defendants. 39,918 dirty instruments. 93 Debt Doctor episodes.",
           badge: "AGENTS ACTIVE",
           status: "AGENTS ACTIVE",
           stats: [
-            "39,918 dirty instruments",
-            "7,908 clean — they know how to do it right",
-            "$23.15M settled · CFPB 13,913"
+            "8 defendants — Dec 3, 2026 petition",
+            "39,918 dirty / 7,908 clean",
+            "93 Debt Doctor episodes · $23.15M settled"
           ],
           chain: doorChainRows("shellpoint", root)
         },
@@ -5011,7 +5016,7 @@ add(
   `${scrapeFeedHtml("uwm")}
   ${targetIdentityHtml("uwm", "Public-record exhibits on the first-lien file at Dallas County property, the Dallas County case, and the nationwide pattern. Court cover sheets are off these public files.")}
   <p class="lede-inline"><a href="cenlar-fsb/">Cenlar FSB (Federal Savings Bank)</a> is the sub-servicer on this file. They process the payments from 425 Phillips Blvd, Ewing NJ 08618. OCC consent AA-ENF-2021-45 / EA-2021-043. Terminated April 8, 2026 (AA-ENF-2026-20). Open the Cenlar FSB complaints and fraud section.</p>
-  <p class="lede-inline"><a href="shellpoint/">NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013)</a> is the transferee on the Oct 30, 2026 transfer notice. Parent Rithm Capital Corp (NYSE: RITM). 48-state $15.5M consent order. 39,918 dirty clerk instruments. Open the Shellpoint / NewRez section.</p>
+  <p class="lede-inline"><a href="shellpoint/">NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013)</a> is the transferee on the Oct 30, 2026 transfer notice. Parent Rithm Capital Corp (NYSE: RITM). Dallas County Original Petition dated December 3, 2026 names eight defendants. 48-state $15.5M consent order. 39,918 dirty clerk instruments. 93 Debt Doctor episodes. Open the Shellpoint / NewRez section.</p>
   ${killShotsHtml("uwm", "../")}
   ${targetTabsHtml({
     evidence: `${uwmJump(uwmWall.groups || [])}
@@ -5133,7 +5138,7 @@ add(
     },
     shellpointLib
   ),
-  "NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013). Parent Rithm Capital Corp (NYSE: RITM). 48-state $15.5M consent order. 39,918 dirty instruments. 7,908 clean."
+  "NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013). Parent Rithm Capital Corp (NYSE: RITM). Dallas County Original Petition December 3, 2026 — 8 defendants. 48-state $15.5M consent order. 39,918 dirty instruments. 93 Debt Doctor episodes."
 );
 
 add(
@@ -5731,8 +5736,8 @@ pushIdx(
 pushIdx(
   "Shellpoint / NewRez",
   "./uwm/shellpoint/",
-  "NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013). Parent Rithm Capital Corp (NYSE: RITM). 48-state $15.5M consent order. 39,918 dirty clerk instruments.",
-  "shellpoint newrez rithm ritm nmls 3013 mosness jessica julia 15.5m washington dfi 811 836 dirty instruments"
+  "NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013). Parent Rithm Capital Corp (NYSE: RITM). Dallas County Original Petition December 3, 2026 — 8 defendants. 48-state $15.5M consent order. 39,918 dirty clerk instruments. 93 Debt Doctor episodes.",
+  "shellpoint newrez rithm ritm nmls 3013 mosness jessica julia 15.5m washington dfi 811 836 dirty instruments bymel debt doctor flic first lien capital wilmington"
 );
 for (const d of UWM_EVIDENCE_DOORS) pushIdx(d.title, "./uwm/" + d.href, d.summary, "uwm");
 for (const d of UWM_LEGACY_DOORS) pushIdx(d.title, "./uwm/" + d.href, d.summary, "uwm");

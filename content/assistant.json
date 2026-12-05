@@ -175,6 +175,51 @@
       ]
     },
     {
+      "name": "NewRez LLC d/b/a Shellpoint Mortgage Servicing",
+      "role": "NMLS 3013. Parent Rithm Capital Corp (NYSE: RITM). Named on the December 3, 2026 Dallas County Original Petition. 39,918 dirty clerk instruments. 93 Debt Doctor episodes packed on this door.",
+      "on_wall": true,
+      "href": "uwm/shellpoint/",
+      "aliases": [
+        "shellpoint",
+        "newrez",
+        "newrez llc",
+        "shellpoint mortgage servicing",
+        "nmls 3013"
+      ]
+    },
+    {
+      "name": "FLIC Residential Mortgage Loan Trust 1",
+      "role": "Unregistered trust. Zero EDGAR hits. Wilmington Savings Fund Society, FSB appears as owner trustee on clerk instruments in the Shellpoint mill.",
+      "on_wall": true,
+      "href": "uwm/shellpoint/#defendant-flic",
+      "aliases": [
+        "flic",
+        "flic trust",
+        "flic residential"
+      ]
+    },
+    {
+      "name": "First Lien Capital LP",
+      "role": "CIK 0001857969. Two Form Ds on EDGAR (April 21 and April 26, 2021) and nothing else. Bill Bymel's outfit.",
+      "on_wall": true,
+      "href": "uwm/shellpoint/#defendant-first-lien",
+      "aliases": [
+        "first lien capital",
+        "first lien capital lp"
+      ]
+    },
+    {
+      "name": "Wilmington Savings Fund Society, FSB",
+      "role": "Owner trustee of FLIC Residential Mortgage Loan Trust 1 on clerk instruments in the Shellpoint mill.",
+      "on_wall": true,
+      "href": "uwm/shellpoint/#defendant-wilmington",
+      "aliases": [
+        "wilmington",
+        "wsfs",
+        "wilmington savings fund society"
+      ]
+    },
+    {
       "name": "MERS",
       "role": "Mortgage Electronic Registration Systems. Private electronic registry used to obscure the assignment chain.",
       "on_wall": true,
@@ -473,6 +518,35 @@
         "thomas powers",
         "tom powers",
         "trustee powers"
+      ]
+    },
+    {
+      "name": "Bill Bymel",
+      "role": "The Debt Doctor. Named individually on the December 3, 2026 Dallas County Original Petition. CEO/CIO of First Lien Capital LP. Signed the April 26, 2021 Form D/A. 93 Debt Doctor episodes packed on the Shellpoint door.",
+      "href": "uwm/shellpoint/#bymel",
+      "aliases": [
+        "bymel",
+        "bill bymel",
+        "william bymel",
+        "debt doctor"
+      ]
+    },
+    {
+      "name": "Spencer Mosness",
+      "role": "Chief Legal / Audit / Risk Officer, NewRez / Shellpoint. Signed the 48-state $15.5M consent order.",
+      "href": "uwm/shellpoint/",
+      "aliases": [
+        "mosness",
+        "spencer mosness"
+      ]
+    },
+    {
+      "name": "Jessica Julia",
+      "role": "General Counsel, NewRez LLC d/b/a Shellpoint Mortgage Servicing.",
+      "href": "uwm/shellpoint/",
+      "aliases": [
+        "jessica julia",
+        "julia gc"
       ]
     }
   ],

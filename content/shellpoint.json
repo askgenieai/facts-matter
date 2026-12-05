@@ -2170,5 +2170,144 @@
       "href": "files/uwm/shellpoint/regulatory/CFPB_Shellpoint_CompanyResponseBreakdown_Screenshot.png",
       "status": "PACKED"
     }
-  ]
+  ],
+  "lawsuit": {
+    "note": "Dallas County District Court. Original Petition dated December 3, 2026. 19 pages. 10 counts. 8 defendants. Cause number is blank on the packed file.",
+    "counts": [
+      "Count 1 \u2014 Tortious interference with property rights",
+      "Count 2 \u2014 Conspiracy to evade litigation",
+      "Count 3 \u2014 Texas Debt Collection Act, Tex. Fin. Code Ch. 392",
+      "Count 4 \u2014 Fair Debt Collection Practices Act, 15 U.S.C. \u00a7 1692",
+      "Count 5 \u2014 Texas Deceptive Trade Practices Act",
+      "Count 6 \u2014 Fraud",
+      "Count 7 \u2014 Slander of title",
+      "Count 8 \u2014 Civil conspiracy",
+      "Count 9 \u2014 Conversion",
+      "Count 10 \u2014 Unjust enrichment"
+    ],
+    "docs": [
+      {
+        "title": "Dallas County Original Petition \u2014 December 3, 2026 (19 pages, 10 counts, 8 defendants)",
+        "href": "files/uwm/shellpoint/lawsuit/Dallas_County_Original_Petition_2026-12-03.pdf"
+      },
+      {
+        "title": "Exhibit A \u2014 Payment Trace Book (packed file 74 pages; petition describes 69 pages tracing 68 payments)",
+        "href": "files/uwm/shellpoint/lawsuit/Exhibit_A_Payment_Trace_Book.pdf"
+      },
+      {
+        "title": "Exhibit B \u2014 Failure of Consideration (packed file 77 pages \u2014 securitization and MERS transfer history)",
+        "href": "files/uwm/shellpoint/lawsuit/Exhibit_B_Failure_of_Consideration.pdf"
+      },
+      {
+        "title": "Exhibit C \u2014 Money Trace (22 pages)",
+        "href": "files/uwm/shellpoint/lawsuit/Exhibit_C_Money_Trace.pdf"
+      },
+      {
+        "title": "Exhibit D \u2014 Transfer Notice & Batch Code Decode (6 pages; Oct 30, 2026 notice plus token-by-token decode)",
+        "href": "files/uwm/shellpoint/lawsuit/Exhibit_D_Transfer_Notice_Batch_Code_Decode.pdf"
+      }
+    ]
+  },
+  "warning_timeline": [
+    {
+      "title": "Served and Ran (64 pages)",
+      "href": "files/uwm/shellpoint/warning/Served_and_Ran_v2.pdf"
+    },
+    {
+      "title": "Shellpoint Package FINAL (boarding package, 5 pages)",
+      "href": "files/uwm/shellpoint/transfer-file/Shellpoint_Package_FINAL.pdf"
+    },
+    {
+      "title": "SD card cover letter",
+      "href": "files/uwm/shellpoint/transfer-file/Cover_Letter_SD_Card.pdf"
+    },
+    {
+      "title": "Warning emails Nov 9\u201313, 2026 (combined 28 pages)",
+      "href": "files/uwm/shellpoint/transfer-file/WarningEmails_Combined_Nov9-13_2026.pdf"
+    },
+    {
+      "title": "UPS proof of delivery \u2014 EVANS, Greenville SC, Nov 16, 2026, 9:42 a.m.",
+      "href": "files/uwm/shellpoint/transfer-file/UPS_Proof_of_Delivery_Evans_Nov16_2026.pdf"
+    }
+  ],
+  "defendant_docs": {
+    "uwm": [
+      {
+        "title": "Oct 30, 2026 transfer notice \u2014 batch 4-836-JJD94",
+        "href": "files/uwm/shellpoint/transfer-file/Transfer_Notice_Oct30_2026_836.pdf"
+      }
+    ],
+    "cenlar": [
+      {
+        "title": "Oct 30 transfer notice \u2014 batch-code decode",
+        "href": "files/uwm/shellpoint/transfer-file/Transfer_Notice_Oct30_2026_BatchCode_Decode.pdf"
+      },
+      {
+        "title": "Nov 27 statement / welcome letter \u2014 811 barcode decode",
+        "href": "files/uwm/shellpoint/transfer-file/Statement_Barcode_Decode_811.pdf"
+      }
+    ],
+    "shellpoint": [
+      {
+        "title": "Welcome letter Nov 25, 2026 \u2014 barcode 811",
+        "href": "files/uwm/shellpoint/transfer-file/Welcome_Letter_Nov25_2026_811.pdf"
+      },
+      {
+        "title": "Nov 27, 2026 statement \u2014 $10,331.56",
+        "href": "files/uwm/shellpoint/transfer-file/Statement_Nov27_2026_10331.56.pdf"
+      }
+    ],
+    "rithm": [
+      {
+        "title": "Rithm Capital Corp Form 10-K fiscal 2025 (387 pages)",
+        "href": "files/uwm/shellpoint/defendants/rithm/Rithm_Capital_10-K_FY2025.pdf"
+      },
+      {
+        "title": "Rithm Capital Corp Form 10-Q Q3 2026 (209 pages)",
+        "href": "files/uwm/shellpoint/defendants/rithm/Rithm_Capital_10-Q_Q3_2026.pdf"
+      }
+    ],
+    "flic": [],
+    "first_lien": [
+      {
+        "title": "Form D \u2014 First Lien Capital LP \u2014 April 21, 2021 (CIK 0001857969)",
+        "href": "files/uwm/shellpoint/defendants/first-lien-capital/FormD_2021-04-21.html"
+      },
+      {
+        "title": "Form D/A amendment \u2014 April 26, 2021 (signed William Bymel, Manager of General Partner)",
+        "href": "files/uwm/shellpoint/defendants/first-lien-capital/FormD_Amendment_2021-04-26.html"
+      },
+      {
+        "title": "EDGAR submissions JSON \u2014 CIK 0001857969 (two filings, nothing else)",
+        "href": "files/uwm/shellpoint/defendants/first-lien-capital/EDGAR_CIK0001857969.json"
+      },
+      {
+        "title": "First Lien Capital investor deck \u2014 July 2024 (19 pages)",
+        "href": "files/uwm/shellpoint/defendants/first-lien-capital/FirstLienCapital_InvestorDeck_Jul2024.pdf"
+      },
+      {
+        "title": "First Lien Capital \u2014 largest scratch-and-dent portfolio \u2014 Oct 2022",
+        "href": "files/uwm/shellpoint/defendants/first-lien-capital/FirstLienCapital_ScratchAndDent_LargestPortfolio_Oct2022.pdf"
+      },
+      {
+        "title": "First Lien Capital \u2014 UCLS acquisition \u2014 Aug 2026",
+        "href": "files/uwm/shellpoint/defendants/first-lien-capital/FirstLienCapital_UCLS_Acquisition_Aug2026.pdf"
+      }
+    ],
+    "wilmington": [],
+    "bymel": [
+      {
+        "title": "NADP member profile \u2014 Bill Bymel, Founder & CEO, First Lien Capital",
+        "href": "files/uwm/shellpoint/defendants/first-lien-capital/Bymel_NADP_Profile.pdf"
+      },
+      {
+        "title": "Debt Doctor \u2014 Apple Podcasts page",
+        "href": "files/uwm/shellpoint/defendants/first-lien-capital/Bymel_DebtDoctor_ApplePodcasts.pdf"
+      },
+      {
+        "title": "Debt Doctor episode \u2014 Underground Goldmine (7 pages)",
+        "href": "files/uwm/shellpoint/defendants/first-lien-capital/Bymel_DebtDoctor_Episode_UndergroundGoldmine.pdf"
+      }
+    ]
+  }
 }

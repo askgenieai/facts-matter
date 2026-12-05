@@ -4949,3 +4949,70 @@ a.btn.fm-ecarousel-open:hover {
     grid-template-columns: 1fr;
   }
 }
+.fm-shell-counts {
+  margin: 0.6rem 0 1.1rem 1.1rem;
+  color: #e2c9a4;
+}
+.fm-shell-counts li {
+  margin: 0.25rem 0;
+}
+.fm-shell-defendant {
+  margin: 0 0 1.35rem;
+  padding: 0.85rem 0.95rem 0.4rem;
+  border: 1px solid #5a3a18;
+  background: #0a0e0b;
+}
+.fm-shell-defendant h3 {
+  margin: 0 0 0.45rem;
+  color: #fff;
+  font-size: 1.05rem;
+}
+.fm-shell-defendant p {
+  color: #e2c9a4;
+  margin: 0 0 0.7rem;
+}
+.fm-shell-timeline {
+  margin: 0.6rem 0 1.1rem 1.1rem;
+  color: #e2c9a4;
+}
+.fm-shell-timeline li {
+  margin: 0.45rem 0;
+}
+.fm-shell-ep {
+  margin: 0.35rem 0;
+  border: 1px solid #5a3a18;
+  background: #0a0e0b;
+  padding: 0.35rem 0.7rem;
+}
+.fm-shell-ep summary {
+  cursor: pointer;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.3rem 0;
+}
+.fm-shell-ep-id {
+  color: var(--hold);
+  letter-spacing: 0.08em;
+  margin-right: 0.35rem;
+}
+.fm-shell-ep-dur {
+  color: var(--hold);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+.fm-shell-vids .fm-shell-vid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.6rem;
+  align-items: start;
+}
+.fm-shell-vid-btns {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+@media (max-width: 720px) {
+  .fm-shell-vids .fm-shell-vid {
+    grid-template-columns: 1fr;
+  }
+}

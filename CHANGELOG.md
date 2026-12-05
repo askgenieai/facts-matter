@@ -20,6 +20,26 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-04 — Shellpoint lawsuit / eight defendants / Bymel / Served and Ran
+
+Extended the live `/uwm/shellpoint/` door. Four new Evidence blocks: THE LAWSUIT, THE DEFENDANTS (8), BILL BYMEL / Debt Doctor, THE WARNING TIMELINE — SERVED AND RAN.
+
+Dallas County Original Petition dated December 3, 2026 packed (19 pages, 10 counts, 8 defendants). Cause number is blank on the packed file — do not invent a docket number. Forensic exhibits A–D packed: Payment Trace Book (74 pages on disk; petition describes 69), Failure of Consideration (77 pages), Money Trace (22 pages), Transfer Notice & Batch Code Decode (6 pages).
+
+93 Debt Doctor MP3s packed (~3.2 GB, all under 100 MB). 140 YouTube auto-caption `.srt` packed. GitHub cannot host ~40 GB of video: 57 Debt Doctor channel MP4s + 26 of 43 Win-Win + 17/17 guest appearances stay on the preservation disk and are listed with YouTube URLs. Three Debt Doctor playlist items and 17 Win-Win items were bot-blocked at pull. Real Estate Lowdown RSS was empty. Auto-captions are not certified transcripts.
+
+First Lien Capital LP CIK 0001857969 — two Form Ds (Apr 21 and Apr 26, 2021) packed; EDGAR has nothing else. FLIC Residential Mortgage Loan Trust 1 has zero EDGAR hits. Bar grievances stay off this page.
+
+- `files/uwm/shellpoint/lawsuit/`, `warning/`, `defendants/`, `bymel/`
+- `content/bymel.json`, `content/shellpoint.json` lawsuit/warning/defendant_docs
+- Cache `command.css` / `site.css` / `shellpoint.js` `20261205a`
+- Entities **62** (added flic-trust, first-lien-capital, wilmington, bymel)
+
+### Do not
+- Git-add the 45 GB mill or the ~40 GB of Bymel MP4s. Run `load-wall.py`. Fake SENT. Mix CarolCorp IC3/TCR. Publish unfiled bar complaints. Invent a Dallas cause number. Put operator PII in site code. Commit `mirrors.yml`, `.env`, audit PDFs, or `additional-victims.json`. Claim 83 channel videos packed as files — they are listed, not hosted.
+
+---
+
 ## Session: 2026-12-04 — Shellpoint / NewRez public door
 
 New first-class door at `/uwm/shellpoint/` for NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013). Same live-dispatch / identity / kill-shots / Evidence+Watch tabs as UWM and Cenlar. Six evidence blocks: Who they are, enforcement ($23.15M settled), class actions, 39,918 dirty instruments, 7,908 clean, the transfer file, regulatory complaints.

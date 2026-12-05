@@ -2385,7 +2385,7 @@
     "id": "shellpoint",
     "entity": "NewRez LLC d/b/a Shellpoint Mortgage Servicing",
     "kicker": "LIVE DISPATCH",
-    "headline": "Sending evidence — Shellpoint / NewRez (NMLS 3013)",
+    "headline": "Sending evidence \u2014 Shellpoint / NewRez (NMLS 3013)",
     "sub": "Named desks. County clerks. 39,918 dirty instruments. The feed does not stop.",
     "counties": [
       {
@@ -2488,7 +2488,7 @@
       {
         "kind": "send",
         "desk": "nydfs",
-        "text": "48-state $15.5M NYDFS / CSBS consent order (Aug 12, 2026) packed — Mosness signature copy on this shelf...",
+        "text": "48-state $15.5M NYDFS / CSBS consent order (Aug 12, 2026) packed \u2014 Mosness signature copy on this shelf...",
         "status": "QUEUED"
       },
       {
@@ -2500,13 +2500,13 @@
       {
         "kind": "send",
         "desk": "padobs",
-        "text": "Pennsylvania DoBS Docket 260028 joined the $15.5M order Aug 2026 — named docket, separate PDF not packed...",
+        "text": "Pennsylvania DoBS Docket 260028 joined the $15.5M order Aug 2026 \u2014 named docket, separate PDF not packed...",
         "status": "QUEUED"
       },
       {
         "kind": "send",
         "desk": "cfpb",
-        "text": "CFPB complaint database: 13,913 Shellpoint Partners, LLC complaints Jan 1, 2022–Dec 2, 2026...",
+        "text": "CFPB complaint database: 13,913 Shellpoint Partners, LLC complaints Jan 1, 2022\u2013Dec 2, 2026...",
         "status": "QUEUED"
       },
       {
@@ -2523,7 +2523,7 @@
       },
       {
         "kind": "scan",
-        "text": "Scanning 47,826 classified clerk instruments — 39,918 dirty / 7,908 clean...",
+        "text": "Scanning 47,826 classified clerk instruments \u2014 39,918 dirty / 7,908 clean...",
         "status": "SCANNING"
       },
       {
@@ -2559,7 +2559,7 @@
       {
         "kind": "found",
         "count": "dallas",
-        "text": "Dallas County: 132 dirty / 2 clean — all packed"
+        "text": "Dallas County: 132 dirty / 2 clean \u2014 all packed"
       },
       {
         "kind": "total",
@@ -2569,7 +2569,7 @@
       {
         "kind": "total",
         "total": "clean",
-        "text": "{n} clean instruments — they know how to do it right"
+        "text": "{n} clean instruments \u2014 they know how to do it right"
       },
       {
         "kind": "total",
@@ -2582,11 +2582,23 @@
         "text": "{n} CFPB complaints naming Shellpoint Partners, LLC"
       }
     ],
-    "kills_kicker": "Shellpoint / NewRez — Kill Shots",
+    "kills_kicker": "Shellpoint / NewRez \u2014 Kill Shots",
     "kills_lede": "These hit first. The mill below does not end.",
     "kills": [
       {
-        "title": "48-state $15.5M consent order — Mosness signature (Aug 12, 2026)",
+        "title": "Dallas County Original Petition \u2014 December 3, 2026 (19 pages, 10 counts, 8 defendants)",
+        "href": "files/uwm/shellpoint/lawsuit/Dallas_County_Original_Petition_2026-12-03.pdf"
+      },
+      {
+        "title": "Served and Ran",
+        "href": "files/uwm/shellpoint/warning/Served_and_Ran_v2.pdf"
+      },
+      {
+        "title": "Exhibit A \u2014 Payment Trace Book",
+        "href": "files/uwm/shellpoint/lawsuit/Exhibit_A_Payment_Trace_Book.pdf"
+      },
+      {
+        "title": "48-state $15.5M consent order \u2014 Mosness signature (Aug 12, 2026)",
         "href": "files/uwm/shellpoint/enforcement/A08_NewRez_Shellpoint_15.5M_Multistate_Settlement_08-12-2026.pdf"
       },
       {
@@ -2594,31 +2606,31 @@
         "href": "files/uwm/shellpoint/enforcement/NYDFS_ConsentOrder_Aug2026_15.5M.pdf"
       },
       {
-        "title": "Washington DFI Statement of Charges — $4.175M (Apr 2026)",
+        "title": "Washington DFI Statement of Charges \u2014 $4.175M (Apr 2026)",
         "href": "files/uwm/shellpoint/enforcement/WA_DFI_StatementOfCharges_Apr2026_4.175M.pdf"
       },
       {
-        "title": "Washington DFI consent order — $3M (Nov 2026)",
+        "title": "Washington DFI consent order \u2014 $3M (Nov 2026)",
         "href": "files/uwm/shellpoint/enforcement/WA_DFI_ConsentOrder_Nov2026_3M.pdf"
       },
       {
-        "title": "Nov 27, 2026 statement — $10,331.56",
+        "title": "Nov 27, 2026 statement \u2014 $10,331.56",
         "href": "files/uwm/shellpoint/transfer-file/Statement_Nov27_2026_10331.56.pdf"
       },
       {
-        "title": "Welcome letter Nov 25, 2026 — barcode 811",
+        "title": "Welcome letter Nov 25, 2026 \u2014 barcode 811",
         "href": "files/uwm/shellpoint/transfer-file/Welcome_Letter_Nov25_2026_811.pdf"
       },
       {
-        "title": "Oct 30, 2026 transfer notice — batch 4-836-JJD94",
+        "title": "Oct 30, 2026 transfer notice \u2014 batch 4-836-JJD94",
         "href": "files/uwm/shellpoint/transfer-file/Transfer_Notice_Oct30_2026_836.pdf"
       },
       {
-        "title": "UPS proof of delivery — EVANS, Greenville SC, Nov 16, 2026",
+        "title": "UPS proof of delivery \u2014 EVANS, Greenville SC, Nov 16, 2026",
         "href": "files/uwm/shellpoint/transfer-file/UPS_Proof_of_Delivery_Evans_Nov16_2026.pdf"
       },
       {
-        "title": "Warning emails Nov 9–13, 2026",
+        "title": "Warning emails Nov 9\u201313, 2026",
         "href": "files/uwm/shellpoint/transfer-file/WarningEmails_Combined_Nov9-13_2026.pdf"
       },
       {
@@ -2626,11 +2638,11 @@
         "href": "files/uwm/shellpoint/transfer-file/Failure_of_Consideration_6pg.pdf"
       },
       {
-        "title": "CFPB — 13,913 Shellpoint Partners, LLC complaints",
+        "title": "CFPB \u2014 13,913 Shellpoint Partners, LLC complaints",
         "href": "files/uwm/shellpoint/regulatory/CFPB_Shellpoint_Complaints_Overview_Screenshot.png"
       },
       {
-        "title": "Tammy B. denial letter — Oct 23, 2026",
+        "title": "Tammy B. denial letter \u2014 Oct 23, 2026",
         "href": "files/uwm/shellpoint/transfer-file/Denial_Tammy_B_Oct23_2026.pdf"
       }
     ]

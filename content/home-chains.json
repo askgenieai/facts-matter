@@ -84,12 +84,12 @@
     {
       "id": "icm",
       "name": "ICM CAPITAL MARKETS, INC.",
-      "role": "Recorded face — Church Road chain"
+      "role": "Recorded face \u2014 Church Road chain"
     },
     {
       "id": "sayre",
       "name": "AMY SAYRE",
-      "role": "TX Notary, Garland — The Bridge"
+      "role": "TX Notary, Garland \u2014 The Bridge"
     },
     {
       "id": "ussery",
@@ -121,7 +121,7 @@
     {
       "id": null,
       "name": "UNITED SHORE FINANCIAL SERVICES, LLC",
-      "role": "Prior legal name — CFPB 2,535 complaints",
+      "role": "Prior legal name \u2014 CFPB 2,535 complaints",
       "href": "uwm/"
     },
     {
@@ -139,7 +139,7 @@
     {
       "id": "cenlar",
       "name": "CENLAR FSB (FEDERAL SAVINGS BANK)",
-      "role": "Sub-servicer — payments / OCC AA-ENF-2021-45"
+      "role": "Sub-servicer \u2014 payments / OCC AA-ENF-2021-45"
     },
     {
       "id": "schneider",
@@ -189,21 +189,54 @@
     {
       "id": null,
       "name": "OCC CONSENT ORDER EA-2021-043",
-      "role": "Federal probation 2021–2026 (terminated — AA-ENF-2026-20)",
+      "role": "Federal probation 2021\u20132026 (terminated \u2014 AA-ENF-2026-20)",
       "href": "uwm/regulatory-actions/"
     }
   ],
   "shellpoint": [
     {
+      "id": "uwm",
+      "name": "UNITED WHOLESALE MORTGAGE, LLC",
+      "role": "Originator who ran"
+    },
+    {
+      "id": "cenlar",
+      "name": "CENLAR FSB",
+      "role": "Subservicer \u2014 ghost codes"
+    },
+    {
       "id": "shellpoint",
       "name": "NEWREZ LLC D/B/A SHELLPOINT MORTGAGE SERVICING",
-      "role": "Servicer — NMLS 3013"
+      "role": "Collector who was warned"
     },
     {
       "id": "rithm",
       "name": "RITHM CAPITAL CORP (NYSE: RITM)",
-      "role": "Public parent",
-      "href": "uwm/shellpoint/"
+      "role": "Public parent"
+    },
+    {
+      "id": "flic-trust",
+      "name": "FLIC RESIDENTIAL MORTGAGE LOAN TRUST 1",
+      "role": "Unregistered trust",
+      "href": "uwm/shellpoint/#defendant-flic"
+    },
+    {
+      "id": "first-lien-capital",
+      "name": "FIRST LIEN CAPITAL LP",
+      "role": "Two Form Ds on EDGAR",
+      "href": "uwm/shellpoint/#defendant-first-lien"
+    },
+    {
+      "id": "wilmington",
+      "name": "WILMINGTON SAVINGS FUND SOCIETY FSB",
+      "role": "Trustee",
+      "href": "uwm/shellpoint/#defendant-wilmington"
+    },
+    {
+      "id": "bymel",
+      "name": "BILL BYMEL",
+      "role": "The Debt Doctor",
+      "href": "uwm/shellpoint/#bymel"
     },
     {
       "id": "mosness",
@@ -216,11 +249,6 @@
       "name": "JESSICA JULIA",
       "role": "General Counsel",
       "href": "uwm/shellpoint/"
-    },
-    {
-      "id": "uwm",
-      "name": "UNITED WHOLESALE MORTGAGE, LLC",
-      "role": "Transferor on the Oct 30 notice"
     }
   ]
 }

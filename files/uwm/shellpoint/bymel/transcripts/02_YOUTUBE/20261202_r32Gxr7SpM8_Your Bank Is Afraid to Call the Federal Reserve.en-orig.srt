@@ -1,0 +1,9365 @@
+1
+00:00:00,200 --> 00:00:02,190
+
+It had been understood since the 19th
+
+2
+00:00:02,190 --> 00:00:02,200
+It had been understood since the 19th
+ 
+
+3
+00:00:02,200 --> 00:00:04,089
+It had been understood since the 19th
+century that you can't make a bank more
+
+4
+00:00:04,089 --> 00:00:04,099
+century that you can't make a bank more
+ 
+
+5
+00:00:04,099 --> 00:00:05,790
+century that you can't make a bank more
+liquid by requiring it to hold liquid
+
+6
+00:00:05,790 --> 00:00:05,800
+liquid by requiring it to hold liquid
+ 
+
+7
+00:00:05,800 --> 00:00:07,790
+liquid by requiring it to hold liquid
+assets because if it uses the liquid
+
+8
+00:00:07,790 --> 00:00:07,800
+assets because if it uses the liquid
+ 
+
+9
+00:00:07,800 --> 00:00:09,990
+assets because if it uses the liquid
+assets, it violates the requirement.
+
+10
+00:00:09,990 --> 00:00:10,000
+assets, it violates the requirement.
+ 
+
+11
+00:00:10,000 --> 00:00:12,790
+assets, it violates the requirement.
+There wasn't much the Fed could do. And
+
+12
+00:00:12,790 --> 00:00:12,800
+There wasn't much the Fed could do. And
+ 
+
+13
+00:00:12,800 --> 00:00:14,889
+There wasn't much the Fed could do. And
+if inflation starts to fall and your
+
+14
+00:00:14,889 --> 00:00:14,899
+if inflation starts to fall and your
+ 
+
+15
+00:00:14,899 --> 00:00:17,090
+if inflation starts to fall and your
+interest rate is at zero, real rates are
+
+16
+00:00:17,090 --> 00:00:17,100
+interest rate is at zero, real rates are
+ 
+
+17
+00:00:17,100 --> 00:00:18,789
+interest rate is at zero, real rates are
+going up. You're actually slowing the
+
+18
+00:00:18,789 --> 00:00:18,799
+going up. You're actually slowing the
+ 
+
+19
+00:00:18,799 --> 00:00:21,889
+going up. You're actually slowing the
+economy. But as we saw with SVB
+
+20
+00:00:21,889 --> 00:00:21,899
+economy. But as we saw with SVB
+ 
+
+21
+00:00:21,899 --> 00:00:24,590
+economy. But as we saw with SVB
+and Signature Bank in March 2023, they
+
+22
+00:00:24,590 --> 00:00:24,600
+and Signature Bank in March 2023, they
+ 
+
+23
+00:00:24,600 --> 00:00:26,590
+and Signature Bank in March 2023, they
+had a ton of liquid assets, but they
+
+24
+00:00:26,590 --> 00:00:26,600
+had a ton of liquid assets, but they
+ 
+
+25
+00:00:26,600 --> 00:00:27,490
+had a ton of liquid assets, but they
+weren't ready to borrow from the
+
+26
+00:00:27,490 --> 00:00:27,500
+weren't ready to borrow from the
+ 
+
+27
+00:00:27,500 --> 00:00:28,889
+weren't ready to borrow from the
+discount.
+
+28
+00:00:28,889 --> 00:00:28,899
+discount.
+ 
+
+29
+00:00:28,899 --> 00:00:30,889
+discount.
+And and they failed in a disorderly way.
+
+30
+00:00:30,889 --> 00:00:30,899
+And and they failed in a disorderly way.
+ 
+
+31
+00:00:30,899 --> 00:00:32,589
+And and they failed in a disorderly way.
+The government had to intervene in a in
+
+32
+00:00:32,589 --> 00:00:32,599
+The government had to intervene in a in
+ 
+
+33
+00:00:32,599 --> 00:00:34,390
+The government had to intervene in a in
+a massive way. And and I'm very
+
+34
+00:00:34,390 --> 00:00:34,400
+a massive way. And and I'm very
+ 
+
+35
+00:00:34,400 --> 00:00:36,390
+a massive way. And and I'm very
+concerned about fiscal sustainability.
+
+36
+00:00:36,390 --> 00:00:36,400
+concerned about fiscal sustainability.
+ 
+
+37
+00:00:36,400 --> 00:00:38,789
+concerned about fiscal sustainability.
+We're borrowing at levels that normally
+
+38
+00:00:38,789 --> 00:00:38,799
+We're borrowing at levels that normally
+ 
+
+39
+00:00:38,799 --> 00:00:40,390
+We're borrowing at levels that normally
+we've only borrowed during wartime in
+
+40
+00:00:40,390 --> 00:00:40,400
+we've only borrowed during wartime in
+ 
+
+41
+00:00:40,400 --> 00:00:42,190
+we've only borrowed during wartime in
+the past. And at least according to the
+
+42
+00:00:42,190 --> 00:00:42,200
+the past. And at least according to the
+ 
+
+43
+00:00:42,200 --> 00:00:43,789
+the past. And at least according to the
+minutes, not one of the FOMC
+
+44
+00:00:43,789 --> 00:00:43,799
+minutes, not one of the FOMC
+ 
+
+45
+00:00:43,799 --> 00:00:45,589
+minutes, not one of the FOMC
+participants mentioned fiscal
+
+46
+00:00:45,589 --> 00:00:45,599
+participants mentioned fiscal
+ 
+
+47
+00:00:45,599 --> 00:00:48,190
+participants mentioned fiscal
+sustainability as a problem. And my
+
+48
+00:00:48,190 --> 00:00:48,200
+sustainability as a problem. And my
+ 
+
+49
+00:00:48,200 --> 00:00:50,390
+sustainability as a problem. And my
+suspicion is not that nobody mentioned
+
+50
+00:00:50,390 --> 00:00:50,400
+suspicion is not that nobody mentioned
+ 
+
+51
+00:00:50,400 --> 00:00:52,890
+suspicion is not that nobody mentioned
+it, but rather that they just decided it
+
+52
+00:00:52,890 --> 00:00:52,900
+it, but rather that they just decided it
+ 
+
+53
+00:00:52,900 --> 00:00:56,320
+it, but rather that they just decided it
+wasn't a comfortable thing to bring up.
+
+54
+00:00:56,320 --> 00:00:56,330
+wasn't a comfortable thing to bring up.
+ 
+
+55
+00:00:56,330 --> 00:01:01,560
+wasn't a comfortable thing to bring up.
+[music]
+
+56
+00:01:01,560 --> 00:01:01,570
+
+ 
+
+57
+00:01:01,570 --> 00:01:05,188
+
+[music]
+
+58
+00:01:05,188 --> 00:01:05,198
+
+ 
+
+59
+00:01:05,198 --> 00:01:08,490
+
+>> Welcome to the Debt Doctor Podcast
+
+60
+00:01:08,490 --> 00:01:08,500
+>> Welcome to the Debt Doctor Podcast
+ 
+
+61
+00:01:08,500 --> 00:01:10,390
+>> Welcome to the Debt Doctor Podcast
+where we deliver the definitive
+
+62
+00:01:10,390 --> 00:01:10,400
+where we deliver the definitive
+ 
+
+63
+00:01:10,400 --> 00:01:12,990
+where we deliver the definitive
+prescription for navigating distressed
+
+64
+00:01:12,990 --> 00:01:13,000
+prescription for navigating distressed
+ 
+
+65
+00:01:13,000 --> 00:01:14,890
+prescription for navigating distressed
+real estate debt.
+
+66
+00:01:14,890 --> 00:01:14,900
+real estate debt.
+ 
+
+67
+00:01:14,900 --> 00:01:17,290
+real estate debt.
+I'm your host and America's most
+
+68
+00:01:17,290 --> 00:01:17,300
+I'm your host and America's most
+ 
+
+69
+00:01:17,300 --> 00:01:21,189
+I'm your host and America's most
+qualified debt doctor, Bill Bymel.
+
+70
+00:01:21,189 --> 00:01:21,199
+qualified debt doctor, Bill Bymel.
+ 
+
+71
+00:01:21,199 --> 00:01:23,990
+qualified debt doctor, Bill Bymel.
+I've spent my career investing in
+
+72
+00:01:23,990 --> 00:01:24,000
+I've spent my career investing in
+ 
+
+73
+00:01:24,000 --> 00:01:27,589
+I've spent my career investing in
+diagnosing and reviving thousands of
+
+74
+00:01:27,589 --> 00:01:27,599
+diagnosing and reviving thousands of
+ 
+
+75
+00:01:27,599 --> 00:01:30,790
+diagnosing and reviving thousands of
+distressed real estate situations.
+
+76
+00:01:30,790 --> 00:01:30,800
+distressed real estate situations.
+ 
+
+77
+00:01:30,800 --> 00:01:33,390
+distressed real estate situations.
+The Debt Doctor prescribes proprietary
+
+78
+00:01:33,390 --> 00:01:33,400
+The Debt Doctor prescribes proprietary
+ 
+
+79
+00:01:33,400 --> 00:01:37,189
+The Debt Doctor prescribes proprietary
+remedies to help you identify, acquire,
+
+80
+00:01:37,189 --> 00:01:37,199
+remedies to help you identify, acquire,
+ 
+
+81
+00:01:37,199 --> 00:01:39,890
+remedies to help you identify, acquire,
+and monetize undervalued real estate
+
+82
+00:01:39,890 --> 00:01:39,900
+and monetize undervalued real estate
+ 
+
+83
+00:01:39,900 --> 00:01:43,490
+and monetize undervalued real estate
+assets. Each episode gives you insider
+
+84
+00:01:43,490 --> 00:01:43,500
+assets. Each episode gives you insider
+ 
+
+85
+00:01:43,500 --> 00:01:46,689
+assets. Each episode gives you insider
+access to the strategies top cohorts use
+
+86
+00:01:46,689 --> 00:01:46,699
+access to the strategies top cohorts use
+ 
+
+87
+00:01:46,699 --> 00:01:50,189
+access to the strategies top cohorts use
+to transform market volatility into
+
+88
+00:01:50,189 --> 00:01:50,199
+to transform market volatility into
+ 
+
+89
+00:01:50,199 --> 00:01:53,589
+to transform market volatility into
+double-digit returns.
+
+90
+00:01:53,589 --> 00:01:53,599
+double-digit returns.
+ 
+
+91
+00:01:53,599 --> 00:01:55,390
+double-digit returns.
+If you enjoy what you hear today, hit
+
+92
+00:01:55,390 --> 00:01:55,400
+If you enjoy what you hear today, hit
+ 
+
+93
+00:01:55,400 --> 00:01:57,790
+If you enjoy what you hear today, hit
+the follow button, subscribe so you
+
+94
+00:01:57,790 --> 00:01:57,800
+the follow button, subscribe so you
+ 
+
+95
+00:01:57,800 --> 00:02:00,382
+the follow button, subscribe so you
+don't miss an episode. And please your
+
+96
+00:02:00,382 --> 00:02:00,392
+don't miss an episode. And please your
+ 
+
+97
+00:02:00,392 --> 00:02:02,682
+don't miss an episode. And please your
+support with a quick review. You can
+
+98
+00:02:02,682 --> 00:02:02,692
+support with a quick review. You can
+ 
+
+99
+00:02:02,692 --> 00:02:06,082
+support with a quick review. You can
+find me on the web at billbymel.com.
+
+100
+00:02:06,082 --> 00:02:06,092
+find me on the web at billbymel.com.
+ 
+
+101
+00:02:06,092 --> 00:02:09,182
+find me on the web at billbymel.com.
+Thanks for joining this episode of the
+
+102
+00:02:09,182 --> 00:02:09,192
+Thanks for joining this episode of the
+ 
+
+103
+00:02:09,192 --> 00:02:12,301
+Thanks for joining this episode of the
+Debt Doctor.
+
+104
+00:02:12,301 --> 00:02:12,311
+
+ 
+
+105
+00:02:12,311 --> 00:02:14,782
+
+[music]
+
+106
+00:02:14,782 --> 00:02:14,792
+
+ 
+
+107
+00:02:14,792 --> 00:02:17,682
+
+I am very fortunate today
+
+108
+00:02:17,682 --> 00:02:17,692
+I am very fortunate today
+ 
+
+109
+00:02:17,692 --> 00:02:20,782
+I am very fortunate today
+to have be able to spend a few minutes
+
+110
+00:02:20,782 --> 00:02:20,792
+to have be able to spend a few minutes
+ 
+
+111
+00:02:20,792 --> 00:02:22,882
+to have be able to spend a few minutes
+on other sides of the Atlantic with my
+
+112
+00:02:22,882 --> 00:02:22,892
+on other sides of the Atlantic with my
+ 
+
+113
+00:02:22,892 --> 00:02:25,882
+on other sides of the Atlantic with my
+traveling friend, the other Bill in the
+
+114
+00:02:25,882 --> 00:02:25,892
+traveling friend, the other Bill in the
+ 
+
+115
+00:02:25,892 --> 00:02:28,982
+traveling friend, the other Bill in the
+world of finance. Bill Nelson, welcome
+
+116
+00:02:28,982 --> 00:02:28,992
+world of finance. Bill Nelson, welcome
+ 
+
+117
+00:02:28,992 --> 00:02:30,582
+world of finance. Bill Nelson, welcome
+to the Debt Doc.
+
+118
+00:02:30,582 --> 00:02:30,592
+to the Debt Doc.
+ 
+
+119
+00:02:30,592 --> 00:02:32,182
+to the Debt Doc.
+>> Thank you. It's a pleasure to be here,
+
+120
+00:02:32,182 --> 00:02:32,192
+>> Thank you. It's a pleasure to be here,
+ 
+
+121
+00:02:32,192 --> 00:02:33,582
+>> Thank you. It's a pleasure to be here,
+Bill.
+
+122
+00:02:33,582 --> 00:02:33,592
+Bill.
+ 
+
+123
+00:02:33,592 --> 00:02:36,582
+Bill.
+>> I am so excited because you're not often
+
+124
+00:02:36,582 --> 00:02:36,592
+>> I am so excited because you're not often
+ 
+
+125
+00:02:36,592 --> 00:02:40,282
+>> I am so excited because you're not often
+in public appearances and I got to know
+
+126
+00:02:40,282 --> 00:02:40,292
+in public appearances and I got to know
+ 
+
+127
+00:02:40,292 --> 00:02:41,882
+in public appearances and I got to know
+you
+
+128
+00:02:41,882 --> 00:02:41,892
+you
+ 
+
+129
+00:02:41,892 --> 00:02:43,782
+you
+this year pretty well this summer. We
+
+130
+00:02:43,782 --> 00:02:43,792
+this year pretty well this summer. We
+ 
+
+131
+00:02:43,792 --> 00:02:45,282
+this year pretty well this summer. We
+spent some time together. We can say we
+
+132
+00:02:45,282 --> 00:02:45,292
+spent some time together. We can say we
+ 
+
+133
+00:02:45,292 --> 00:02:47,671
+spent some time together. We can say we
+lived together, right?
+
+134
+00:02:47,671 --> 00:02:47,681
+lived together, right?
+ 
+
+135
+00:02:47,681 --> 00:02:49,636
+lived together, right?
+[laughter]
+
+136
+00:02:49,636 --> 00:02:49,646
+[laughter]
+ 
+
+137
+00:02:49,646 --> 00:02:51,482
+[laughter]
+[gasps] And
+
+138
+00:02:51,482 --> 00:02:51,492
+[gasps] And
+ 
+
+139
+00:02:51,492 --> 00:02:53,482
+[gasps] And
+you know, you have such a fascinating
+
+140
+00:02:53,482 --> 00:02:53,492
+you know, you have such a fascinating
+ 
+
+141
+00:02:53,492 --> 00:02:56,082
+you know, you have such a fascinating
+history. Not only are you a very
+
+142
+00:02:56,082 --> 00:02:56,092
+history. Not only are you a very
+ 
+
+143
+00:02:56,092 --> 00:02:59,882
+history. Not only are you a very
+well-respected person today, well, you
+
+144
+00:02:59,882 --> 00:02:59,892
+well-respected person today, well, you
+ 
+
+145
+00:02:59,892 --> 00:03:02,082
+well-respected person today, well, you
+know, you always have been, but just to
+
+146
+00:03:02,082 --> 00:03:02,092
+know, you always have been, but just to
+ 
+
+147
+00:03:02,092 --> 00:03:03,682
+know, you always have been, but just to
+give some background on you and then
+
+148
+00:03:03,682 --> 00:03:03,692
+give some background on you and then
+ 
+
+149
+00:03:03,692 --> 00:03:05,982
+give some background on you and then
+we'll get into it. You are the Chief
+
+150
+00:03:05,982 --> 00:03:05,992
+we'll get into it. You are the Chief
+ 
+
+151
+00:03:05,992 --> 00:03:09,482
+we'll get into it. You are the Chief
+Research Officer and Chief Economist at
+
+152
+00:03:09,482 --> 00:03:09,492
+Research Officer and Chief Economist at
+ 
+
+153
+00:03:09,492 --> 00:03:12,982
+Research Officer and Chief Economist at
+the Bank Policy Institute Institute. And
+
+154
+00:03:12,982 --> 00:03:12,992
+the Bank Policy Institute Institute. And
+ 
+
+155
+00:03:12,992 --> 00:03:14,382
+the Bank Policy Institute Institute. And
+you're an adjunct professor at
+
+156
+00:03:14,382 --> 00:03:14,392
+you're an adjunct professor at
+ 
+
+157
+00:03:14,392 --> 00:03:16,382
+you're an adjunct professor at
+Georgetown University.
+
+158
+00:03:16,382 --> 00:03:16,392
+Georgetown University.
+ 
+
+159
+00:03:16,392 --> 00:03:18,782
+Georgetown University.
+What I'm excited about is the more than
+
+160
+00:03:18,782 --> 00:03:18,792
+What I'm excited about is the more than
+ 
+
+161
+00:03:18,792 --> 00:03:21,182
+What I'm excited about is the more than
+two decades that you spent at the
+
+162
+00:03:21,182 --> 00:03:21,192
+two decades that you spent at the
+ 
+
+163
+00:03:21,192 --> 00:03:23,482
+two decades that you spent at the
+Federal Reserve Board.
+
+164
+00:03:23,482 --> 00:03:23,492
+Federal Reserve Board.
+ 
+
+165
+00:03:23,492 --> 00:03:26,082
+Federal Reserve Board.
+You were you rose to the level of Deputy
+
+166
+00:03:26,082 --> 00:03:26,092
+You were you rose to the level of Deputy
+ 
+
+167
+00:03:26,092 --> 00:03:28,482
+You were you rose to the level of Deputy
+Director of the Division of Monetary
+
+168
+00:03:28,482 --> 00:03:28,492
+Director of the Division of Monetary
+ 
+
+169
+00:03:28,492 --> 00:03:29,982
+Director of the Division of Monetary
+Affairs.
+
+170
+00:03:29,982 --> 00:03:29,992
+Affairs.
+ 
+
+171
+00:03:29,992 --> 00:03:32,682
+Affairs.
+And you worked your work covered
+
+172
+00:03:32,682 --> 00:03:32,692
+And you worked your work covered
+ 
+
+173
+00:03:32,692 --> 00:03:35,182
+And you worked your work covered
+monetary policy during that time, the
+
+174
+00:03:35,182 --> 00:03:35,192
+monetary policy during that time, the
+ 
+
+175
+00:03:35,192 --> 00:03:39,182
+monetary policy during that time, the
+discount window, bank supervision.
+
+176
+00:03:39,182 --> 00:03:39,192
+discount window, bank supervision.
+ 
+
+177
+00:03:39,192 --> 00:03:41,782
+discount window, bank supervision.
+You know, before the GFC, you were the
+
+178
+00:03:41,782 --> 00:03:41,792
+You know, before the GFC, you were the
+ 
+
+179
+00:03:41,792 --> 00:03:43,982
+You know, before the GFC, you were the
+founding chief of the Fed's Monetary and
+
+180
+00:03:43,982 --> 00:03:43,992
+founding chief of the Fed's Monetary and
+ 
+
+181
+00:03:43,992 --> 00:03:46,182
+founding chief of the Fed's Monetary and
+Financial Stability Section. I want to
+
+182
+00:03:46,182 --> 00:03:46,192
+Financial Stability Section. I want to
+ 
+
+183
+00:03:46,192 --> 00:03:47,982
+Financial Stability Section. I want to
+hear about all this stuff today. So
+
+184
+00:03:47,982 --> 00:03:47,992
+hear about all this stuff today. So
+ 
+
+185
+00:03:47,992 --> 00:03:50,182
+hear about all this stuff today. So
+while we are going to talk about modern
+
+186
+00:03:50,182 --> 00:03:50,192
+while we are going to talk about modern
+ 
+
+187
+00:03:50,192 --> 00:03:53,682
+while we are going to talk about modern
+day, what's really valuable to me is
+
+188
+00:03:53,682 --> 00:03:53,692
+day, what's really valuable to me is
+ 
+
+189
+00:03:53,692 --> 00:03:56,082
+day, what's really valuable to me is
+sharing your story.
+
+190
+00:03:56,082 --> 00:03:56,092
+sharing your story.
+ 
+
+191
+00:03:56,092 --> 00:03:57,782
+sharing your story.
+When you know, some of the stuff that
+
+192
+00:03:57,782 --> 00:03:57,792
+When you know, some of the stuff that
+ 
+
+193
+00:03:57,792 --> 00:04:00,082
+When you know, some of the stuff that
+you were literally, I'd like to say you
+
+194
+00:04:00,082 --> 00:04:00,092
+you were literally, I'd like to say you
+ 
+
+195
+00:04:00,092 --> 00:04:02,484
+you were literally, I'd like to say you
+were in the room where happened,
+
+196
+00:04:02,484 --> 00:04:02,494
+were in the room where happened,
+ 
+
+197
+00:04:02,494 --> 00:04:04,684
+were in the room where happened,
+uh, back in 2008.
+
+198
+00:04:04,684 --> 00:04:04,694
+uh, back in 2008.
+ 
+
+199
+00:04:04,694 --> 00:04:07,084
+uh, back in 2008.
+And, uh, you've seen some, you've been
+
+200
+00:04:07,084 --> 00:04:07,094
+And, uh, you've seen some, you've been
+ 
+
+201
+00:04:07,094 --> 00:04:09,484
+And, uh, you've seen some, you've been
+in some very important positions, making
+
+202
+00:04:09,484 --> 00:04:09,494
+in some very important positions, making
+ 
+
+203
+00:04:09,494 --> 00:04:11,884
+in some very important positions, making
+some very key decisions,
+
+204
+00:04:11,884 --> 00:04:11,894
+some very key decisions,
+ 
+
+205
+00:04:11,894 --> 00:04:13,784
+some very key decisions,
+uh, that affect, uh, the United States
+
+206
+00:04:13,784 --> 00:04:13,794
+uh, that affect, uh, the United States
+ 
+
+207
+00:04:13,794 --> 00:04:15,984
+uh, that affect, uh, the United States
+economy and the world economy. So, what
+
+208
+00:04:15,984 --> 00:04:15,994
+economy and the world economy. So, what
+ 
+
+209
+00:04:15,994 --> 00:04:17,407
+economy and the world economy. So, what
+do you have to say about that?
+
+210
+00:04:17,407 --> 00:04:17,417
+do you have to say about that?
+ 
+
+211
+00:04:17,417 --> 00:04:19,184
+do you have to say about that?
+[laughter]
+
+212
+00:04:19,184 --> 00:04:19,194
+[laughter]
+ 
+
+213
+00:04:19,194 --> 00:04:20,884
+[laughter]
+>> Well, I I've been very fortunate to have
+
+214
+00:04:20,884 --> 00:04:20,894
+>> Well, I I've been very fortunate to have
+ 
+
+215
+00:04:20,894 --> 00:04:23,384
+>> Well, I I've been very fortunate to have
+a interesting and and rewarding career.
+
+216
+00:04:23,384 --> 00:04:23,394
+a interesting and and rewarding career.
+ 
+
+217
+00:04:23,394 --> 00:04:27,384
+a interesting and and rewarding career.
+I kind of feel for my entire career, uh,
+
+218
+00:04:27,384 --> 00:04:27,394
+I kind of feel for my entire career, uh,
+ 
+
+219
+00:04:27,394 --> 00:04:28,784
+I kind of feel for my entire career, uh,
+they I would I would have paid them to
+
+220
+00:04:28,784 --> 00:04:28,794
+they I would I would have paid them to
+ 
+
+221
+00:04:28,794 --> 00:04:30,184
+they I would I would have paid them to
+allow me to do it, so getting paid for
+
+222
+00:04:30,184 --> 00:04:30,194
+allow me to do it, so getting paid for
+ 
+
+223
+00:04:30,194 --> 00:04:32,384
+allow me to do it, so getting paid for
+it was like getting paid twice. Uh,
+
+224
+00:04:32,384 --> 00:04:32,394
+it was like getting paid twice. Uh,
+ 
+
+225
+00:04:32,394 --> 00:04:33,984
+it was like getting paid twice. Uh,
+but I also just want to say, yeah, it
+
+226
+00:04:33,984 --> 00:04:33,994
+but I also just want to say, yeah, it
+ 
+
+227
+00:04:33,994 --> 00:04:36,584
+but I also just want to say, yeah, it
+was great. Bill and I, uh, met on a
+
+228
+00:04:36,584 --> 00:04:36,594
+was great. Bill and I, uh, met on a
+ 
+
+229
+00:04:36,594 --> 00:04:38,684
+was great. Bill and I, uh, met on a
+fishing expedition. I didn't fish. I I
+
+230
+00:04:38,684 --> 00:04:38,694
+fishing expedition. I didn't fish. I I
+ 
+
+231
+00:04:38,694 --> 00:04:41,384
+fishing expedition. I didn't fish. I I
+didn't know these folks, but, uh,
+
+232
+00:04:41,384 --> 00:04:41,394
+didn't know these folks, but, uh,
+ 
+
+233
+00:04:41,394 --> 00:04:43,884
+didn't know these folks, but, uh,
+I I'd been invited several times, so I I
+
+234
+00:04:43,884 --> 00:04:43,894
+I I'd been invited several times, so I I
+ 
+
+235
+00:04:43,894 --> 00:04:45,884
+I I'd been invited several times, so I I
+I came along and, uh, what a great group
+
+236
+00:04:45,884 --> 00:04:45,894
+I came along and, uh, what a great group
+ 
+
+237
+00:04:45,894 --> 00:04:47,984
+I came along and, uh, what a great group
+of people and a very different window
+
+238
+00:04:47,984 --> 00:04:47,994
+of people and a very different window
+ 
+
+239
+00:04:47,994 --> 00:04:49,484
+of people and a very different window
+into the world because everybody there
+
+240
+00:04:49,484 --> 00:04:49,494
+into the world because everybody there
+ 
+
+241
+00:04:49,494 --> 00:04:51,384
+into the world because everybody there
+was kind of an entrepreneur.
+
+242
+00:04:51,384 --> 00:04:51,394
+was kind of an entrepreneur.
+ 
+
+243
+00:04:51,394 --> 00:04:52,184
+was kind of an entrepreneur.
+>> Yeah.
+
+244
+00:04:52,184 --> 00:04:52,194
+>> Yeah.
+ 
+
+245
+00:04:52,194 --> 00:04:53,584
+>> Yeah.
+>> I've been always an
+
+246
+00:04:53,584 --> 00:04:53,594
+>> I've been always an
+ 
+
+247
+00:04:53,594 --> 00:04:55,284
+>> I've been always an
+uh, either a government or or, you know,
+
+248
+00:04:55,284 --> 00:04:55,294
+uh, either a government or or, you know,
+ 
+
+249
+00:04:55,294 --> 00:04:57,684
+uh, either a government or or, you know,
+largely an institutional kind of guy.
+
+250
+00:04:57,684 --> 00:04:57,694
+largely an institutional kind of guy.
+ 
+
+251
+00:04:57,694 --> 00:04:58,984
+largely an institutional kind of guy.
+Uh, so I admire
+
+252
+00:04:58,984 --> 00:04:58,994
+Uh, so I admire
+ 
+
+253
+00:04:58,994 --> 00:05:00,884
+Uh, so I admire
+>> Yeah, that's interesting. Yeah, no, now
+
+254
+00:05:00,884 --> 00:05:00,894
+>> Yeah, that's interesting. Yeah, no, now
+ 
+
+255
+00:05:00,894 --> 00:05:02,984
+>> Yeah, that's interesting. Yeah, no, now
+that you mentioned that, that is true.
+
+256
+00:05:02,984 --> 00:05:02,994
+that you mentioned that, that is true.
+ 
+
+257
+00:05:02,994 --> 00:05:05,184
+that you mentioned that, that is true.
+You know, you had the brains, you and
+
+258
+00:05:05,184 --> 00:05:05,194
+You know, you had the brains, you and
+ 
+
+259
+00:05:05,194 --> 00:05:07,584
+You know, you had the brains, you and
+Chris, you know, the the brains of the
+
+260
+00:05:07,584 --> 00:05:07,594
+Chris, you know, the the brains of the
+ 
+
+261
+00:05:07,594 --> 00:05:09,984
+Chris, you know, the the brains of the
+operation, you know, that have been and
+
+262
+00:05:09,984 --> 00:05:09,994
+operation, you know, that have been and
+ 
+
+263
+00:05:09,994 --> 00:05:12,184
+operation, you know, that have been and
+then a couple of us that have built
+
+264
+00:05:12,184 --> 00:05:12,194
+then a couple of us that have built
+ 
+
+265
+00:05:12,194 --> 00:05:14,784
+then a couple of us that have built
+companies or, you know, entrepreneurial.
+
+266
+00:05:14,784 --> 00:05:14,794
+companies or, you know, entrepreneurial.
+ 
+
+267
+00:05:14,794 --> 00:05:18,184
+companies or, you know, entrepreneurial.
+It was a really eclectic group. Um, and
+
+268
+00:05:18,184 --> 00:05:18,194
+It was a really eclectic group. Um, and
+ 
+
+269
+00:05:18,194 --> 00:05:20,684
+It was a really eclectic group. Um, and
+it was my first time ever in Maine.
+
+270
+00:05:20,684 --> 00:05:20,694
+it was my first time ever in Maine.
+ 
+
+271
+00:05:20,694 --> 00:05:22,884
+it was my first time ever in Maine.
+Well, I've flown through Maine, but I
+
+272
+00:05:22,884 --> 00:05:22,894
+Well, I've flown through Maine, but I
+ 
+
+273
+00:05:22,894 --> 00:05:26,084
+Well, I've flown through Maine, but I
+never really left the airport one, uh,
+
+274
+00:05:26,084 --> 00:05:26,094
+never really left the airport one, uh,
+ 
+
+275
+00:05:26,094 --> 00:05:29,284
+never really left the airport one, uh,
+and what a beautiful beautiful state
+
+276
+00:05:29,284 --> 00:05:29,294
+and what a beautiful beautiful state
+ 
+
+277
+00:05:29,294 --> 00:05:30,784
+and what a beautiful beautiful state
+that what do they call the state of the
+
+278
+00:05:30,784 --> 00:05:30,794
+that what do they call the state of the
+ 
+
+279
+00:05:30,794 --> 00:05:32,184
+that what do they call the state of the
+lakes? I did not realize how many how
+
+280
+00:05:32,184 --> 00:05:32,194
+lakes? I did not realize how many how
+ 
+
+281
+00:05:32,194 --> 00:05:35,284
+lakes? I did not realize how many how
+much how many small bodies of water,
+
+282
+00:05:35,284 --> 00:05:35,294
+much how many small bodies of water,
+ 
+
+283
+00:05:35,294 --> 00:05:37,584
+much how many small bodies of water,
+uh, Maine had. That was that was quite
+
+284
+00:05:37,584 --> 00:05:37,594
+uh, Maine had. That was that was quite
+ 
+
+285
+00:05:37,594 --> 00:05:39,584
+uh, Maine had. That was that was quite
+the experience. I enjoyed the fishing,
+
+286
+00:05:39,584 --> 00:05:39,594
+the experience. I enjoyed the fishing,
+ 
+
+287
+00:05:39,594 --> 00:05:41,884
+the experience. I enjoyed the fishing,
+but it was just the the conversations
+
+288
+00:05:41,884 --> 00:05:41,894
+but it was just the the conversations
+ 
+
+289
+00:05:41,894 --> 00:05:44,084
+but it was just the the conversations
+that we had on the boat and, you know,
+
+290
+00:05:44,084 --> 00:05:44,094
+that we had on the boat and, you know,
+ 
+
+291
+00:05:44,094 --> 00:05:46,684
+that we had on the boat and, you know,
+the views and uh, that was just really
+
+292
+00:05:46,684 --> 00:05:46,694
+the views and uh, that was just really
+ 
+
+293
+00:05:46,694 --> 00:05:47,884
+the views and uh, that was just really
+awesome.
+
+294
+00:05:47,884 --> 00:05:47,894
+awesome.
+ 
+
+295
+00:05:47,894 --> 00:05:49,484
+awesome.
+We got to do that again.
+
+296
+00:05:49,484 --> 00:05:49,494
+We got to do that again.
+ 
+
+297
+00:05:49,494 --> 00:05:51,084
+We got to do that again.
+>> Well, thanks for having me on. Uh,
+
+298
+00:05:51,084 --> 00:05:51,094
+>> Well, thanks for having me on. Uh,
+ 
+
+299
+00:05:51,094 --> 00:05:53,484
+>> Well, thanks for having me on. Uh,
+>> Yeah, yeah, yeah, yeah. I want to really
+
+300
+00:05:53,484 --> 00:05:53,494
+>> Yeah, yeah, yeah, yeah. I want to really
+ 
+
+301
+00:05:53,494 --> 00:05:56,684
+>> Yeah, yeah, yeah, yeah. I want to really
+dig into this is you you know, you are a
+
+302
+00:05:56,684 --> 00:05:56,694
+dig into this is you you know, you are a
+ 
+
+303
+00:05:56,694 --> 00:06:00,584
+dig into this is you you know, you are a
+historic person in in my world. As I
+
+304
+00:06:00,584 --> 00:06:00,594
+historic person in in my world. As I
+ 
+
+305
+00:06:00,594 --> 00:06:04,684
+historic person in in my world. As I
+started to, um, unwrap the onion of your
+
+306
+00:06:04,684 --> 00:06:04,694
+started to, um, unwrap the onion of your
+ 
+
+307
+00:06:04,694 --> 00:06:07,085
+started to, um, unwrap the onion of your
+career, it, you know, for someone like
+
+308
+00:06:07,085 --> 00:06:07,095
+career, it, you know, for someone like
+ 
+
+309
+00:06:07,095 --> 00:06:10,485
+career, it, you know, for someone like
+myself who is a history buff and who
+
+310
+00:06:10,485 --> 00:06:10,495
+myself who is a history buff and who
+ 
+
+311
+00:06:10,495 --> 00:06:13,085
+myself who is a history buff and who
+really looks to the past as a guidance
+
+312
+00:06:13,085 --> 00:06:13,095
+really looks to the past as a guidance
+ 
+
+313
+00:06:13,095 --> 00:06:16,485
+really looks to the past as a guidance
+for what might be coming in the future,
+
+314
+00:06:16,485 --> 00:06:16,495
+for what might be coming in the future,
+ 
+
+315
+00:06:16,495 --> 00:06:18,685
+for what might be coming in the future,
+you know, it was just so fascinating to
+
+316
+00:06:18,685 --> 00:06:18,695
+you know, it was just so fascinating to
+ 
+
+317
+00:06:18,695 --> 00:06:19,885
+you know, it was just so fascinating to
+hear some of his stories. So let's get
+
+318
+00:06:19,885 --> 00:06:19,895
+hear some of his stories. So let's get
+ 
+
+319
+00:06:19,895 --> 00:06:21,585
+hear some of his stories. So let's get
+into it.
+
+320
+00:06:21,585 --> 00:06:21,595
+into it.
+ 
+
+321
+00:06:21,595 --> 00:06:23,885
+into it.
+You were at the Bank of International
+
+322
+00:06:23,885 --> 00:06:23,895
+You were at the Bank of International
+ 
+
+323
+00:06:23,895 --> 00:06:26,685
+You were at the Bank of International
+National Settlements in Basel back
+
+324
+00:06:26,685 --> 00:06:26,695
+National Settlements in Basel back
+ 
+
+325
+00:06:26,695 --> 00:06:29,085
+National Settlements in Basel back
+before the Great Financial Crisis as I
+
+326
+00:06:29,085 --> 00:06:29,095
+before the Great Financial Crisis as I
+ 
+
+327
+00:06:29,095 --> 00:06:31,485
+before the Great Financial Crisis as I
+recall, right? You and kind of watching
+
+328
+00:06:31,485 --> 00:06:31,495
+recall, right? You and kind of watching
+ 
+
+329
+00:06:31,495 --> 00:06:32,985
+recall, right? You and kind of watching
+how central
+
+330
+00:06:32,985 --> 00:06:32,995
+how central
+ 
+
+331
+00:06:32,995 --> 00:06:36,485
+how central
+banks were responding to the crisis as
+
+332
+00:06:36,485 --> 00:06:36,495
+banks were responding to the crisis as
+ 
+
+333
+00:06:36,495 --> 00:06:38,885
+banks were responding to the crisis as
+it was building and then came back to
+
+334
+00:06:38,885 --> 00:06:38,895
+it was building and then came back to
+ 
+
+335
+00:06:38,895 --> 00:06:42,385
+it was building and then came back to
+the Fed right in 2008.
+
+336
+00:06:42,385 --> 00:06:42,395
+the Fed right in 2008.
+ 
+
+337
+00:06:42,395 --> 00:06:45,085
+the Fed right in 2008.
+Walk us through that period of time,
+
+338
+00:06:45,085 --> 00:06:45,095
+Walk us through that period of time,
+ 
+
+339
+00:06:45,095 --> 00:06:48,385
+Walk us through that period of time,
+what you walked into and then what came
+
+340
+00:06:48,385 --> 00:06:48,395
+what you walked into and then what came
+ 
+
+341
+00:06:48,395 --> 00:06:49,985
+what you walked into and then what came
+out of that.
+
+342
+00:06:49,985 --> 00:06:49,995
+out of that.
+ 
+
+343
+00:06:49,995 --> 00:06:51,685
+out of that.
+>> Sure. And maybe just to take it a little
+
+344
+00:06:51,685 --> 00:06:51,695
+>> Sure. And maybe just to take it a little
+ 
+
+345
+00:06:51,695 --> 00:06:53,385
+>> Sure. And maybe just to take it a little
+bit before that. So I was I was at the
+
+346
+00:06:53,385 --> 00:06:53,395
+bit before that. So I was I was at the
+ 
+
+347
+00:06:53,395 --> 00:06:55,485
+bit before that. So I was I was at the
+BIS for a year and a half on secondment
+
+348
+00:06:55,485 --> 00:06:55,495
+BIS for a year and a half on secondment
+ 
+
+349
+00:06:55,495 --> 00:06:57,585
+BIS for a year and a half on secondment
+from the Fed.
+
+350
+00:06:57,585 --> 00:06:57,595
+from the Fed.
+ 
+
+351
+00:06:57,595 --> 00:07:00,185
+from the Fed.
+I joined the Fed in
+
+352
+00:07:00,185 --> 00:07:00,195
+I joined the Fed in
+ 
+
+353
+00:07:00,195 --> 00:07:02,485
+I joined the Fed in
+1993
+
+354
+00:07:02,485 --> 00:07:02,495
+1993
+ 
+
+355
+00:07:02,495 --> 00:07:04,585
+1993
+and worked my way up. Started in the
+
+356
+00:07:04,585 --> 00:07:04,595
+and worked my way up. Started in the
+ 
+
+357
+00:07:04,595 --> 00:07:06,885
+and worked my way up. Started in the
+banking group. I'm an economist.
+
+358
+00:07:06,885 --> 00:07:06,895
+banking group. I'm an economist.
+ 
+
+359
+00:07:06,895 --> 00:07:08,785
+banking group. I'm an economist.
+And then my training is in finance, so I
+
+360
+00:07:08,785 --> 00:07:08,795
+And then my training is in finance, so I
+ 
+
+361
+00:07:08,795 --> 00:07:10,485
+And then my training is in finance, so I
+ended up doing switched to a more
+
+362
+00:07:10,485 --> 00:07:10,495
+ended up doing switched to a more
+ 
+
+363
+00:07:10,495 --> 00:07:12,385
+ended up doing switched to a more
+financial group
+
+364
+00:07:12,385 --> 00:07:12,395
+financial group
+ 
+
+365
+00:07:12,395 --> 00:07:13,785
+financial group
+and then took over responsibility for
+
+366
+00:07:13,785 --> 00:07:13,795
+and then took over responsibility for
+ 
+
+367
+00:07:13,795 --> 00:07:15,685
+and then took over responsibility for
+the discount window
+
+368
+00:07:15,685 --> 00:07:15,695
+the discount window
+ 
+
+369
+00:07:15,695 --> 00:07:16,885
+the discount window
+ultimately,
+
+370
+00:07:16,885 --> 00:07:16,895
+ultimately,
+ 
+
+371
+00:07:16,895 --> 00:07:18,885
+ultimately,
+which is the lending arm of the Federal
+
+372
+00:07:18,885 --> 00:07:18,895
+which is the lending arm of the Federal
+ 
+
+373
+00:07:18,895 --> 00:07:21,085
+which is the lending arm of the Federal
+Reserve. The Federal Reserve does lend
+
+374
+00:07:21,085 --> 00:07:21,095
+Reserve. The Federal Reserve does lend
+ 
+
+375
+00:07:21,095 --> 00:07:23,185
+Reserve. The Federal Reserve does lend
+directly to banks and in emergencies and
+
+376
+00:07:23,185 --> 00:07:23,195
+directly to banks and in emergencies and
+ 
+
+377
+00:07:23,195 --> 00:07:24,785
+directly to banks and in emergencies and
+to non-banks.
+
+378
+00:07:24,785 --> 00:07:24,795
+to non-banks.
+ 
+
+379
+00:07:24,795 --> 00:07:26,985
+to non-banks.
+And my responsibility I worked in that
+
+380
+00:07:26,985 --> 00:07:26,995
+And my responsibility I worked in that
+ 
+
+381
+00:07:26,995 --> 00:07:28,885
+And my responsibility I worked in that
+area and then ultimately sort of oversaw
+
+382
+00:07:28,885 --> 00:07:28,895
+area and then ultimately sort of oversaw
+ 
+
+383
+00:07:28,895 --> 00:07:30,885
+area and then ultimately sort of oversaw
+that area.
+
+384
+00:07:30,885 --> 00:07:30,895
+that area.
+ 
+
+385
+00:07:30,895 --> 00:07:33,685
+that area.
+But leveraging that,
+
+386
+00:07:33,685 --> 00:07:33,695
+But leveraging that,
+ 
+
+387
+00:07:33,695 --> 00:07:35,885
+But leveraging that,
+you know, my division director wanting
+
+388
+00:07:35,885 --> 00:07:35,895
+you know, my division director wanting
+ 
+
+389
+00:07:35,895 --> 00:07:38,485
+you know, my division director wanting
+to find me some something to be promoted
+
+390
+00:07:38,485 --> 00:07:38,495
+to find me some something to be promoted
+ 
+
+391
+00:07:38,495 --> 00:07:40,285
+to find me some something to be promoted
+into as it were
+
+392
+00:07:40,285 --> 00:07:40,295
+into as it were
+ 
+
+393
+00:07:40,295 --> 00:07:41,785
+into as it were
+allowed me to create a financial
+
+394
+00:07:41,785 --> 00:07:41,795
+allowed me to create a financial
+ 
+
+395
+00:07:41,795 --> 00:07:42,985
+allowed me to create a financial
+stability group. It was the first
+
+396
+00:07:42,985 --> 00:07:42,995
+stability group. It was the first
+ 
+
+397
+00:07:42,995 --> 00:07:45,185
+stability group. It was the first
+financial stability group at the Fed.
+
+398
+00:07:45,185 --> 00:07:45,195
+financial stability group at the Fed.
+ 
+
+399
+00:07:45,195 --> 00:07:46,585
+financial stability group at the Fed.
+But we're just talking about six or
+
+400
+00:07:46,585 --> 00:07:46,595
+But we're just talking about six or
+ 
+
+401
+00:07:46,595 --> 00:07:47,885
+But we're just talking about six or
+eight people and it was a pretty small
+
+402
+00:07:47,885 --> 00:07:47,895
+eight people and it was a pretty small
+ 
+
+403
+00:07:47,895 --> 00:07:50,985
+eight people and it was a pretty small
+group. But the idea being in the end,
+
+404
+00:07:50,985 --> 00:07:50,995
+group. But the idea being in the end,
+ 
+
+405
+00:07:50,995 --> 00:07:52,285
+group. But the idea being in the end,
+there isn't a lot that a central bank
+
+406
+00:07:52,285 --> 00:07:52,295
+there isn't a lot that a central bank
+ 
+
+407
+00:07:52,295 --> 00:07:54,685
+there isn't a lot that a central bank
+can do in response to a crisis other
+
+408
+00:07:54,685 --> 00:07:54,695
+can do in response to a crisis other
+ 
+
+409
+00:07:54,695 --> 00:07:57,185
+can do in response to a crisis other
+than lend money. So the discount window
+
+410
+00:07:57,185 --> 00:07:57,195
+than lend money. So the discount window
+ 
+
+411
+00:07:57,195 --> 00:08:00,785
+than lend money. So the discount window
+responsibility was sort of a good fit.
+
+412
+00:08:00,785 --> 00:08:00,795
+responsibility was sort of a good fit.
+ 
+
+413
+00:08:00,795 --> 00:08:02,485
+responsibility was sort of a good fit.
+And we had to figure out what a
+
+414
+00:08:02,485 --> 00:08:02,495
+And we had to figure out what a
+ 
+
+415
+00:08:02,495 --> 00:08:05,285
+And we had to figure out what a
+financial stability team does there and
+
+416
+00:08:05,285 --> 00:08:05,295
+financial stability team does there and
+ 
+
+417
+00:08:05,295 --> 00:08:08,287
+financial stability team does there and
+worked that out in a variety of ways.
+
+418
+00:08:08,287 --> 00:08:08,297
+worked that out in a variety of ways.
+ 
+
+419
+00:08:08,297 --> 00:08:09,187
+worked that out in a variety of ways.
+Um,
+
+420
+00:08:09,187 --> 00:08:09,197
+Um,
+ 
+
+421
+00:08:09,197 --> 00:08:11,287
+Um,
+I then visited the
+
+422
+00:08:11,287 --> 00:08:11,297
+I then visited the
+ 
+
+423
+00:08:11,297 --> 00:08:13,287
+I then visited the
+the BIS for a year and a half and I
+
+424
+00:08:13,287 --> 00:08:13,297
+the BIS for a year and a half and I
+ 
+
+425
+00:08:13,297 --> 00:08:17,287
+the BIS for a year and a half and I
+started in the beginning of 2007.
+
+426
+00:08:17,287 --> 00:08:17,297
+started in the beginning of 2007.
+ 
+
+427
+00:08:17,297 --> 00:08:20,687
+started in the beginning of 2007.
+Saw the crisis begin from over there in
+
+428
+00:08:20,687 --> 00:08:20,697
+Saw the crisis begin from over there in
+ 
+
+429
+00:08:20,697 --> 00:08:22,287
+Saw the crisis begin from over there in
+you know, August
+
+430
+00:08:22,287 --> 00:08:22,297
+you know, August
+ 
+
+431
+00:08:22,297 --> 00:08:25,687
+you know, August
+2007 really. And I kind of felt like boy
+
+432
+00:08:25,687 --> 00:08:25,697
+2007 really. And I kind of felt like boy
+ 
+
+433
+00:08:25,697 --> 00:08:27,487
+2007 really. And I kind of felt like boy
+I was oversleeping my event at the
+
+434
+00:08:27,487 --> 00:08:27,497
+I was oversleeping my event at the
+ 
+
+435
+00:08:27,497 --> 00:08:28,787
+I was oversleeping my event at the
+Olympics. If you're in the financial
+
+436
+00:08:28,787 --> 00:08:28,797
+Olympics. If you're in the financial
+ 
+
+437
+00:08:28,797 --> 00:08:30,287
+Olympics. If you're in the financial
+stability business,
+
+438
+00:08:30,287 --> 00:08:30,297
+stability business,
+ 
+
+439
+00:08:30,297 --> 00:08:31,587
+stability business,
+at least back then there weren't that
+
+440
+00:08:31,587 --> 00:08:31,597
+at least back then there weren't that
+ 
+
+441
+00:08:31,597 --> 00:08:33,987
+at least back then there weren't that
+many financial crises and
+
+442
+00:08:33,987 --> 00:08:33,997
+many financial crises and
+ 
+
+443
+00:08:33,997 --> 00:08:35,587
+many financial crises and
+I was missing mine.
+
+444
+00:08:35,587 --> 00:08:35,597
+I was missing mine.
+ 
+
+445
+00:08:35,597 --> 00:08:37,987
+I was missing mine.
+But I got back to the Fed in
+
+446
+00:08:37,987 --> 00:08:37,997
+But I got back to the Fed in
+ 
+
+447
+00:08:37,997 --> 00:08:40,787
+But I got back to the Fed in
+August, late August 2008.
+
+448
+00:08:40,787 --> 00:08:40,797
+August, late August 2008.
+ 
+
+449
+00:08:40,797 --> 00:08:41,886
+August, late August 2008.
+And it turned out there was plenty of
+
+450
+00:08:41,886 --> 00:08:41,896
+And it turned out there was plenty of
+ 
+
+451
+00:08:41,896 --> 00:08:43,995
+And it turned out there was plenty of
+financial crisis left left to go.
+
+452
+00:08:43,995 --> 00:08:44,005
+financial crisis left left to go.
+ 
+
+453
+00:08:44,005 --> 00:08:46,087
+financial crisis left left to go.
+[laughter]
+
+454
+00:08:46,087 --> 00:08:46,097
+
+ 
+
+455
+00:08:46,097 --> 00:08:49,087
+
+Sort of walked into the teeth of it.
+
+456
+00:08:49,087 --> 00:08:49,097
+Sort of walked into the teeth of it.
+ 
+
+457
+00:08:49,097 --> 00:08:50,987
+Sort of walked into the teeth of it.
+And
+
+458
+00:08:50,987 --> 00:08:50,997
+And
+ 
+
+459
+00:08:50,997 --> 00:08:53,887
+And
+pretty quickly was involved in
+
+460
+00:08:53,887 --> 00:08:53,897
+pretty quickly was involved in
+ 
+
+461
+00:08:53,897 --> 00:08:55,287
+pretty quickly was involved in
+making the helping with the
+
+462
+00:08:55,287 --> 00:08:55,297
+making the helping with the
+ 
+
+463
+00:08:55,297 --> 00:08:57,087
+making the helping with the
+determination of whether or not the Fed
+
+464
+00:08:57,087 --> 00:08:57,097
+determination of whether or not the Fed
+ 
+
+465
+00:08:57,097 --> 00:09:00,487
+determination of whether or not the Fed
+should lend to AIG.
+
+466
+00:09:00,487 --> 00:09:00,497
+should lend to AIG.
+ 
+
+467
+00:09:00,497 --> 00:09:02,787
+should lend to AIG.
+Lehman was had failed. The there were
+
+468
+00:09:02,787 --> 00:09:02,797
+Lehman was had failed. The there were
+ 
+
+469
+00:09:02,797 --> 00:09:04,787
+Lehman was had failed. The there were
+crisis was spreading.
+
+470
+00:09:04,787 --> 00:09:04,797
+crisis was spreading.
+ 
+
+471
+00:09:04,797 --> 00:09:07,187
+crisis was spreading.
+We was worried about that was also
+
+472
+00:09:07,187 --> 00:09:07,197
+We was worried about that was also
+ 
+
+473
+00:09:07,197 --> 00:09:09,787
+We was worried about that was also
+helped design
+
+474
+00:09:09,787 --> 00:09:09,797
+helped design
+ 
+
+475
+00:09:09,797 --> 00:09:12,587
+helped design
+the liquidity facility that was stood up
+
+476
+00:09:12,587 --> 00:09:12,597
+the liquidity facility that was stood up
+ 
+
+477
+00:09:12,597 --> 00:09:14,087
+the liquidity facility that was stood up
+over the weekend
+
+478
+00:09:14,087 --> 00:09:14,097
+over the weekend
+ 
+
+479
+00:09:14,097 --> 00:09:15,987
+over the weekend
+to provide liquidity to money market
+
+480
+00:09:15,987 --> 00:09:15,997
+to provide liquidity to money market
+ 
+
+481
+00:09:15,997 --> 00:09:17,987
+to provide liquidity to money market
+mutual funds who experienced a massive
+
+482
+00:09:17,987 --> 00:09:17,997
+mutual funds who experienced a massive
+ 
+
+483
+00:09:17,997 --> 00:09:19,387
+mutual funds who experienced a massive
+run if you remember.
+
+484
+00:09:19,387 --> 00:09:19,397
+run if you remember.
+ 
+
+485
+00:09:19,397 --> 00:09:22,287
+run if you remember.
+>> Wow, yeah. Take us back to some of those
+
+486
+00:09:22,287 --> 00:09:22,297
+>> Wow, yeah. Take us back to some of those
+ 
+
+487
+00:09:22,297 --> 00:09:26,287
+>> Wow, yeah. Take us back to some of those
+specific days, because I, you know,
+
+488
+00:09:26,287 --> 00:09:26,297
+specific days, because I, you know,
+ 
+
+489
+00:09:26,297 --> 00:09:28,087
+specific days, because I, you know,
+there... Was a, I think a,
+
+490
+00:09:28,087 --> 00:09:28,097
+there... Was a, I think a,
+ 
+
+491
+00:09:28,097 --> 00:09:30,187
+there... Was a, I think a,
+an HBO movie called "in the Band Played
+
+492
+00:09:30,187 --> 00:09:30,197
+an HBO movie called "in the Band Played
+ 
+
+493
+00:09:30,197 --> 00:09:32,487
+an HBO movie called "in the Band Played
+On," or... Something, I think, where
+
+494
+00:09:32,487 --> 00:09:32,497
+On," or... Something, I think, where
+ 
+
+495
+00:09:32,497 --> 00:09:34,487
+On," or... Something, I think, where
+you know, the where they they they
+
+496
+00:09:34,487 --> 00:09:34,497
+you know, the where they they they
+ 
+
+497
+00:09:34,497 --> 00:09:37,187
+you know, the where they they they
+really talk about
+
+498
+00:09:37,187 --> 00:09:37,197
+really talk about
+ 
+
+499
+00:09:37,197 --> 00:09:39,587
+really talk about
+the brink of [clears throat]
+
+500
+00:09:39,587 --> 00:09:39,597
+the brink of [clears throat]
+ 
+
+501
+00:09:39,597 --> 00:09:41,387
+the brink of [clears throat]
+you know, that the that the economy went
+
+502
+00:09:41,387 --> 00:09:41,397
+you know, that the that the economy went
+ 
+
+503
+00:09:41,397 --> 00:09:43,887
+you know, that the that the economy went
+to the brink. And it's hard for any of
+
+504
+00:09:43,887 --> 00:09:43,897
+to the brink. And it's hard for any of
+ 
+
+505
+00:09:43,897 --> 00:09:46,687
+to the brink. And it's hard for any of
+us you know, laymen in the world to
+
+506
+00:09:46,687 --> 00:09:46,697
+us you know, laymen in the world to
+ 
+
+507
+00:09:46,697 --> 00:09:49,587
+us you know, laymen in the world to
+really understand what that means. And
+
+508
+00:09:49,587 --> 00:09:49,597
+really understand what that means. And
+ 
+
+509
+00:09:49,597 --> 00:09:51,987
+really understand what that means. And
+maybe you can provide some perspective
+
+510
+00:09:51,987 --> 00:09:51,997
+maybe you can provide some perspective
+ 
+
+511
+00:09:51,997 --> 00:09:54,187
+maybe you can provide some perspective
+on it. But I remember you telling me you
+
+512
+00:09:54,187 --> 00:09:54,197
+on it. But I remember you telling me you
+ 
+
+513
+00:09:54,197 --> 00:09:56,687
+on it. But I remember you telling me you
+were literally like Bernanke was it
+
+514
+00:09:56,687 --> 00:09:56,697
+were literally like Bernanke was it
+ 
+
+515
+00:09:56,697 --> 00:09:58,387
+were literally like Bernanke was it
+Bernanke or who came to you literally
+
+516
+00:09:58,387 --> 00:09:58,397
+Bernanke or who came to you literally
+ 
+
+517
+00:09:58,397 --> 00:10:01,187
+Bernanke or who came to you literally
+like fix this and you know, walk through
+
+518
+00:10:01,187 --> 00:10:01,197
+like fix this and you know, walk through
+ 
+
+519
+00:10:01,197 --> 00:10:03,387
+like fix this and you know, walk through
+kind of like what that was going
+
+520
+00:10:03,387 --> 00:10:03,397
+kind of like what that was going
+ 
+
+521
+00:10:03,397 --> 00:10:05,687
+kind of like what that was going
+through you know, walking into that
+
+522
+00:10:05,687 --> 00:10:05,697
+through you know, walking into that
+ 
+
+523
+00:10:05,697 --> 00:10:09,088
+through you know, walking into that
+situation, making those really serious
+
+524
+00:10:09,088 --> 00:10:09,098
+situation, making those really serious
+ 
+
+525
+00:10:09,098 --> 00:10:09,688
+situation, making those really serious
+uh
+
+526
+00:10:09,688 --> 00:10:09,698
+uh
+ 
+
+527
+00:10:09,698 --> 00:10:10,688
+uh
+uh
+
+528
+00:10:10,688 --> 00:10:10,698
+uh
+ 
+
+529
+00:10:10,698 --> 00:10:13,288
+uh
+uh decisions kind of on the fly.
+
+530
+00:10:13,288 --> 00:10:13,298
+uh decisions kind of on the fly.
+ 
+
+531
+00:10:13,298 --> 00:10:17,088
+uh decisions kind of on the fly.
+>> Sure. So uh I mean if I told you uh
+
+532
+00:10:17,088 --> 00:10:17,098
+>> Sure. So uh I mean if I told you uh
+ 
+
+533
+00:10:17,098 --> 00:10:18,288
+>> Sure. So uh I mean if I told you uh
+you know Ben Bernanke came to me and
+
+534
+00:10:18,288 --> 00:10:18,298
+you know Ben Bernanke came to me and
+ 
+
+535
+00:10:18,298 --> 00:10:19,888
+you know Ben Bernanke came to me and
+said Bill I need you to fix this that
+
+536
+00:10:19,888 --> 00:10:19,898
+said Bill I need you to fix this that
+ 
+
+537
+00:10:19,898 --> 00:10:21,188
+said Bill I need you to fix this that
+that was the kind of fishing stories
+
+538
+00:10:21,188 --> 00:10:21,198
+that was the kind of fishing stories
+ 
+
+539
+00:10:21,198 --> 00:10:22,902
+that was the kind of fishing stories
+that one tells out fishing.
+
+540
+00:10:22,902 --> 00:10:22,912
+that one tells out fishing.
+ 
+
+541
+00:10:22,912 --> 00:10:23,988
+that one tells out fishing.
+[laughter] But
+
+542
+00:10:23,988 --> 00:10:23,998
+[laughter] But
+ 
+
+543
+00:10:23,998 --> 00:10:24,988
+[laughter] But
+I was
+
+544
+00:10:24,988 --> 00:10:24,998
+I was
+ 
+
+545
+00:10:24,998 --> 00:10:27,288
+I was
+>> Maybe I that was after I had drank and I
+
+546
+00:10:27,288 --> 00:10:27,298
+>> Maybe I that was after I had drank and I
+ 
+
+547
+00:10:27,298 --> 00:10:28,797
+>> Maybe I that was after I had drank and I
+I just imagined it.
+
+548
+00:10:28,797 --> 00:10:28,807
+I just imagined it.
+ 
+
+549
+00:10:28,807 --> 00:10:28,988
+I just imagined it.
+[laughter]
+
+550
+00:10:28,988 --> 00:10:28,998
+[laughter]
+ 
+
+551
+00:10:28,998 --> 00:10:31,488
+[laughter]
+>> And that was the sort of the maybe was
+
+552
+00:10:31,488 --> 00:10:31,498
+>> And that was the sort of the maybe was
+ 
+
+553
+00:10:31,498 --> 00:10:33,488
+>> And that was the sort of the maybe was
+one of the sort of dramatic moments for
+
+554
+00:10:33,488 --> 00:10:33,498
+one of the sort of dramatic moments for
+ 
+
+555
+00:10:33,498 --> 00:10:37,588
+one of the sort of dramatic moments for
+me. Um I I did end up being over all the
+
+556
+00:10:37,588 --> 00:10:37,598
+me. Um I I did end up being over all the
+ 
+
+557
+00:10:37,598 --> 00:10:40,688
+me. Um I I did end up being over all the
+post Lehman alphabet soup of facilities
+
+558
+00:10:40,688 --> 00:10:40,698
+post Lehman alphabet soup of facilities
+ 
+
+559
+00:10:40,698 --> 00:10:41,188
+post Lehman alphabet soup of facilities
+>> Right.
+
+560
+00:10:41,188 --> 00:10:41,198
+>> Right.
+ 
+
+561
+00:10:41,198 --> 00:10:42,888
+>> Right.
+>> from the board's perspective the board
+
+562
+00:10:42,888 --> 00:10:42,898
+>> from the board's perspective the board
+ 
+
+563
+00:10:42,898 --> 00:10:45,788
+>> from the board's perspective the board
+staff side. Uh there were big teams of
+
+564
+00:10:45,788 --> 00:10:45,798
+staff side. Uh there were big teams of
+ 
+
+565
+00:10:45,798 --> 00:10:47,888
+staff side. Uh there were big teams of
+people that I had working on these
+
+566
+00:10:47,888 --> 00:10:47,898
+people that I had working on these
+ 
+
+567
+00:10:47,898 --> 00:10:51,188
+people that I had working on these
+things uh and and contributed to. Um,
+
+568
+00:10:51,188 --> 00:10:51,198
+things uh and and contributed to. Um,
+ 
+
+569
+00:10:51,198 --> 00:10:52,888
+things uh and and contributed to. Um,
+one of those things was called the TALF,
+
+570
+00:10:52,888 --> 00:10:52,898
+one of those things was called the TALF,
+ 
+
+571
+00:10:52,898 --> 00:10:55,388
+one of those things was called the TALF,
+the Term asset backed Securities Loan
+
+572
+00:10:55,388 --> 00:10:55,398
+the Term asset backed Securities Loan
+ 
+
+573
+00:10:55,398 --> 00:10:58,688
+the Term asset backed Securities Loan
+Facility uh, and it was set up to sort
+
+574
+00:10:58,688 --> 00:10:58,698
+Facility uh, and it was set up to sort
+ 
+
+575
+00:10:58,698 --> 00:11:00,588
+Facility uh, and it was set up to sort
+of [the] asset backed securities market;
+
+576
+00:11:00,588 --> 00:11:00,598
+of [the] asset backed securities market;
+ 
+
+577
+00:11:00,598 --> 00:11:02,688
+of [the] asset backed securities market;
+funds, like a third of the loans to
+
+578
+00:11:02,688 --> 00:11:02,698
+funds, like a third of the loans to
+ 
+
+579
+00:11:02,698 --> 00:11:04,388
+funds, like a third of the loans to
+businesses and households,
+
+580
+00:11:04,388 --> 00:11:04,398
+businesses and households,
+ 
+
+581
+00:11:04,398 --> 00:11:07,588
+businesses and households,
+and it had just dried up uh.
+
+582
+00:11:07,588 --> 00:11:07,598
+and it had just dried up uh.
+ 
+
+583
+00:11:07,598 --> 00:11:10,988
+and it had just dried up uh.
+And so, this program was set up to try
+
+584
+00:11:10,988 --> 00:11:10,998
+And so, this program was set up to try
+ 
+
+585
+00:11:10,998 --> 00:11:12,188
+And so, this program was set up to try
+to
+
+586
+00:11:12,188 --> 00:11:12,198
+to
+ 
+
+587
+00:11:12,198 --> 00:11:15,188
+to
+get leverage behind those assets and try
+
+588
+00:11:15,188 --> 00:11:15,198
+get leverage behind those assets and try
+ 
+
+589
+00:11:15,198 --> 00:11:16,988
+get leverage behind those assets and try
+to get hedge funds to invest in them by
+
+590
+00:11:16,988 --> 00:11:16,998
+to get hedge funds to invest in them by
+ 
+
+591
+00:11:16,998 --> 00:11:18,988
+to get hedge funds to invest in them by
+providing leverage and, and some
+
+592
+00:11:18,988 --> 00:11:18,998
+providing leverage and, and some
+ 
+
+593
+00:11:18,998 --> 00:11:22,288
+providing leverage and, and some
+downside protection. Um
+
+594
+00:11:22,288 --> 00:11:22,298
+downside protection. Um
+ 
+
+595
+00:11:22,298 --> 00:11:24,388
+downside protection. Um
+uh also and
+
+596
+00:11:24,388 --> 00:11:24,398
+uh also and
+ 
+
+597
+00:11:24,398 --> 00:11:25,888
+uh also and
+it was very complicated. There's lots of
+
+598
+00:11:25,888 --> 00:11:25,898
+it was very complicated. There's lots of
+ 
+
+599
+00:11:25,898 --> 00:11:27,488
+it was very complicated. There's lots of
+different types of securities. We were
+
+600
+00:11:27,488 --> 00:11:27,498
+different types of securities. We were
+ 
+
+601
+00:11:27,498 --> 00:11:29,788
+different types of securities. We were
+trying to get to take uh
+
+602
+00:11:29,788 --> 00:11:29,798
+trying to get to take uh
+ 
+
+603
+00:11:29,798 --> 00:11:31,988
+trying to get to take uh
+private mortgage backed securities team
+
+604
+00:11:31,988 --> 00:11:31,998
+private mortgage backed securities team
+ 
+
+605
+00:11:31,998 --> 00:11:34,388
+private mortgage backed securities team
+as well. I had teams set up to figure
+
+606
+00:11:34,388 --> 00:11:34,398
+as well. I had teams set up to figure
+ 
+
+607
+00:11:34,398 --> 00:11:36,788
+as well. I had teams set up to figure
+out whether or not there was a haircut
+
+608
+00:11:36,788 --> 00:11:36,798
+out whether or not there was a haircut
+ 
+
+609
+00:11:36,798 --> 00:11:38,788
+out whether or not there was a haircut
+that we could apply that was
+
+610
+00:11:38,788 --> 00:11:38,798
+that we could apply that was
+ 
+
+611
+00:11:38,798 --> 00:11:40,288
+that we could apply that was
+big enough to make us safe but not so
+
+612
+00:11:40,288 --> 00:11:40,298
+big enough to make us safe but not so
+ 
+
+613
+00:11:40,298 --> 00:11:42,688
+big enough to make us safe but not so
+big that it wasn't useless uh
+
+614
+00:11:42,688 --> 00:11:42,698
+big that it wasn't useless uh
+ 
+
+615
+00:11:42,698 --> 00:11:44,288
+big that it wasn't useless uh
+for all of these different asset classes
+
+616
+00:11:44,288 --> 00:11:44,298
+for all of these different asset classes
+ 
+
+617
+00:11:44,298 --> 00:11:46,188
+for all of these different asset classes
+and it was just taking time.
+
+618
+00:11:46,188 --> 00:11:46,198
+and it was just taking time.
+ 
+
+619
+00:11:46,198 --> 00:11:48,588
+and it was just taking time.
+and I went uh with Chairman Bernanke
+
+620
+00:11:48,588 --> 00:11:48,598
+and I went uh with Chairman Bernanke
+ 
+
+621
+00:11:48,598 --> 00:11:50,788
+and I went uh with Chairman Bernanke
+over to Treasury and Tim Geithner and
+
+622
+00:11:50,788 --> 00:11:50,798
+over to Treasury and Tim Geithner and
+ 
+
+623
+00:11:50,798 --> 00:11:51,788
+over to Treasury and Tim Geithner and
+this and they made this big
+
+624
+00:11:51,788 --> 00:11:51,798
+this and they made this big
+ 
+
+625
+00:11:51,798 --> 00:11:53,088
+this and they made this big
+announcement.
+
+626
+00:11:53,088 --> 00:11:53,098
+announcement.
+ 
+
+627
+00:11:53,098 --> 00:11:54,588
+announcement.
+They they had like a trillion dollar
+
+628
+00:11:54,588 --> 00:11:54,598
+They they had like a trillion dollar
+ 
+
+629
+00:11:54,598 --> 00:11:56,988
+They they had like a trillion dollar
+program or they were going to it was the
+
+630
+00:11:56,988 --> 00:11:56,998
+program or they were going to it was the
+ 
+
+631
+00:11:56,998 --> 00:11:59,888
+program or they were going to it was the
+big cannon sort of uh we're going to
+
+632
+00:11:59,888 --> 00:11:59,898
+big cannon sort of uh we're going to
+ 
+
+633
+00:11:59,898 --> 00:12:00,988
+big cannon sort of uh we're going to
+we're going to hit this all with three
+
+634
+00:12:00,988 --> 00:12:00,998
+we're going to hit this all with three
+ 
+
+635
+00:12:00,998 --> 00:12:02,288
+we're going to hit this all with three
+trillion dollars. I forget what it was
+
+636
+00:12:02,288 --> 00:12:02,298
+trillion dollars. I forget what it was
+ 
+
+637
+00:12:02,298 --> 00:12:04,488
+trillion dollars. I forget what it was
+exactly but one trillion dollars of that
+
+638
+00:12:04,488 --> 00:12:04,498
+exactly but one trillion dollars of that
+ 
+
+639
+00:12:04,498 --> 00:12:06,388
+exactly but one trillion dollars of that
+was supposed to be TALF. As we were
+
+640
+00:12:06,388 --> 00:12:06,398
+was supposed to be TALF. As we were
+ 
+
+641
+00:12:06,398 --> 00:12:08,288
+was supposed to be TALF. As we were
+driving back and I this is one of the
+
+642
+00:12:08,288 --> 00:12:08,298
+driving back and I this is one of the
+ 
+
+643
+00:12:08,298 --> 00:12:10,788
+driving back and I this is one of the
+few times I was in the in the chairman's
+
+644
+00:12:10,788 --> 00:12:10,798
+few times I was in the in the chairman's
+ 
+
+645
+00:12:10,798 --> 00:12:12,688
+few times I was in the in the chairman's
+car with the sort of the Secret Service
+
+646
+00:12:12,688 --> 00:12:12,698
+car with the sort of the Secret Service
+ 
+
+647
+00:12:12,698 --> 00:12:14,089
+car with the sort of the Secret Service
+details it were.
+
+648
+00:12:14,089 --> 00:12:14,099
+details it were.
+ 
+
+649
+00:12:14,099 --> 00:12:15,289
+details it were.
+And he's like, well, how long is this
+
+650
+00:12:15,289 --> 00:12:15,299
+And he's like, well, how long is this
+ 
+
+651
+00:12:15,299 --> 00:12:18,289
+And he's like, well, how long is this
+going to take? Uh, how's it going? And I
+
+652
+00:12:18,289 --> 00:12:18,299
+going to take? Uh, how's it going? And I
+ 
+
+653
+00:12:18,299 --> 00:12:19,489
+going to take? Uh, how's it going? And I
+said, well, you know, we want to be
+
+654
+00:12:19,489 --> 00:12:19,499
+said, well, you know, we want to be
+ 
+
+655
+00:12:19,499 --> 00:12:21,289
+said, well, you know, we want to be
+careful. We don't want to lose money for
+
+656
+00:12:21,289 --> 00:12:21,299
+careful. We don't want to lose money for
+ 
+
+657
+00:12:21,299 --> 00:12:24,089
+careful. We don't want to lose money for
+the the Fed to lose any money and uh
+
+658
+00:12:24,089 --> 00:12:24,099
+the the Fed to lose any money and uh
+ 
+
+659
+00:12:24,099 --> 00:12:25,189
+the the Fed to lose any money and uh
+we're working through it, but it's going
+
+660
+00:12:25,189 --> 00:12:25,199
+we're working through it, but it's going
+ 
+
+661
+00:12:25,199 --> 00:12:27,189
+we're working through it, but it's going
+to be another, you know, four weeks or
+
+662
+00:12:27,189 --> 00:12:27,199
+to be another, you know, four weeks or
+ 
+
+663
+00:12:27,199 --> 00:12:30,289
+to be another, you know, four weeks or
+so. And he said, listen, you this is the
+
+664
+00:12:30,289 --> 00:12:30,299
+so. And he said, listen, you this is the
+ 
+
+665
+00:12:30,299 --> 00:12:32,589
+so. And he said, listen, you this is the
+only game in town. You you have to get
+
+666
+00:12:32,589 --> 00:12:32,599
+only game in town. You you have to get
+ 
+
+667
+00:12:32,599 --> 00:12:34,289
+only game in town. You you have to get
+this up much faster. And that was the
+
+668
+00:12:34,289 --> 00:12:34,299
+this up much faster. And that was the
+ 
+
+669
+00:12:34,299 --> 00:12:36,689
+this up much faster. And that was the
+point where we all sort of stopped
+
+670
+00:12:36,689 --> 00:12:36,699
+point where we all sort of stopped
+ 
+
+671
+00:12:36,699 --> 00:12:38,488
+point where we all sort of stopped
+sleeping and, you know, not seeing
+
+672
+00:12:38,488 --> 00:12:38,498
+sleeping and, you know, not seeing
+ 
+
+673
+00:12:38,498 --> 00:12:39,189
+sleeping and, you know, not seeing
+[laughter]
+
+674
+00:12:39,189 --> 00:12:39,199
+[laughter]
+ 
+
+675
+00:12:39,199 --> 00:12:41,389
+[laughter]
+>> What would have happened if if you had
+
+676
+00:12:41,389 --> 00:12:41,399
+>> What would have happened if if you had
+ 
+
+677
+00:12:41,399 --> 00:12:43,089
+>> What would have happened if if you had
+failed? I mean, what what were the what
+
+678
+00:12:43,089 --> 00:12:43,099
+failed? I mean, what what were the what
+ 
+
+679
+00:12:43,099 --> 00:12:45,189
+failed? I mean, what what were the what
+were what was being predicted? I mean,
+
+680
+00:12:45,189 --> 00:12:45,199
+were what was being predicted? I mean,
+ 
+
+681
+00:12:45,199 --> 00:12:46,989
+were what was being predicted? I mean,
+what could have happened if
+
+682
+00:12:46,989 --> 00:12:46,999
+what could have happened if
+ 
+
+683
+00:12:46,999 --> 00:12:49,789
+what could have happened if
+>> So so the Talf helped, but but it was by
+
+684
+00:12:49,789 --> 00:12:49,799
+>> So so the Talf helped, but but it was by
+ 
+
+685
+00:12:49,799 --> 00:12:52,289
+>> So so the Talf helped, but but it was by
+no means the most important thing that
+
+686
+00:12:52,289 --> 00:12:52,299
+no means the most important thing that
+ 
+
+687
+00:12:52,299 --> 00:12:54,289
+no means the most important thing that
+happened. Um
+
+688
+00:12:54,289 --> 00:12:54,299
+happened. Um
+ 
+
+689
+00:12:54,299 --> 00:12:57,389
+happened. Um
+uh the that that weekend facility that I
+
+690
+00:12:57,389 --> 00:12:57,399
+uh the that that weekend facility that I
+ 
+
+691
+00:12:57,399 --> 00:12:59,689
+uh the that that weekend facility that I
+described that was to get liquidity to
+
+692
+00:12:59,689 --> 00:12:59,699
+described that was to get liquidity to
+ 
+
+693
+00:12:59,699 --> 00:13:01,889
+described that was to get liquidity to
+money funds, that was really critical.
+
+694
+00:13:01,889 --> 00:13:01,899
+money funds, that was really critical.
+ 
+
+695
+00:13:01,899 --> 00:13:03,889
+money funds, that was really critical.
+The the the prime money funds were being
+
+696
+00:13:03,889 --> 00:13:03,899
+The the the prime money funds were being
+ 
+
+697
+00:13:03,899 --> 00:13:06,189
+The the the prime money funds were being
+run on because that the prime fund had
+
+698
+00:13:06,189 --> 00:13:06,199
+run on because that the prime fund had
+ 
+
+699
+00:13:06,199 --> 00:13:09,689
+run on because that the prime fund had
+broken the buck and uh $500 billion
+
+700
+00:13:09,689 --> 00:13:09,699
+broken the buck and uh $500 billion
+ 
+
+701
+00:13:09,699 --> 00:13:11,789
+broken the buck and uh $500 billion
+flowed out or something like that. And
+
+702
+00:13:11,789 --> 00:13:11,799
+flowed out or something like that. And
+ 
+
+703
+00:13:11,799 --> 00:13:12,889
+flowed out or something like that. And
+then
+
+704
+00:13:12,889 --> 00:13:12,899
+then
+ 
+
+705
+00:13:12,899 --> 00:13:15,489
+then
+the CPFF was another facility I was
+
+706
+00:13:15,489 --> 00:13:15,499
+the CPFF was another facility I was
+ 
+
+707
+00:13:15,499 --> 00:13:17,589
+the CPFF was another facility I was
+involved with which helped get liquidity
+
+708
+00:13:17,589 --> 00:13:17,599
+involved with which helped get liquidity
+ 
+
+709
+00:13:17,599 --> 00:13:19,989
+involved with which helped get liquidity
+through the um to the commercial paper
+
+710
+00:13:19,989 --> 00:13:19,999
+through the um to the commercial paper
+ 
+
+711
+00:13:19,999 --> 00:13:22,189
+through the um to the commercial paper
+market. Um and then there were things
+
+712
+00:13:22,189 --> 00:13:22,199
+market. Um and then there were things
+ 
+
+713
+00:13:22,199 --> 00:13:24,589
+market. Um and then there were things
+done on the monetary policy side. I was
+
+714
+00:13:24,589 --> 00:13:24,599
+done on the monetary policy side. I was
+ 
+
+715
+00:13:24,599 --> 00:13:25,989
+done on the monetary policy side. I was
+involved. I was sort of in the room when
+
+716
+00:13:25,989 --> 00:13:25,999
+involved. I was sort of in the room when
+ 
+
+717
+00:13:25,999 --> 00:13:27,589
+involved. I was sort of in the room when
+these things were discussed, but I that
+
+718
+00:13:27,589 --> 00:13:27,599
+these things were discussed, but I that
+ 
+
+719
+00:13:27,599 --> 00:13:29,589
+these things were discussed, but I that
+wasn't where... I wasn't leading any of
+
+720
+00:13:29,589 --> 00:13:29,599
+wasn't where... I wasn't leading any of
+ 
+
+721
+00:13:29,599 --> 00:13:32,289
+wasn't where... I wasn't leading any of
+those efforts. But, um, you know, the QE
+
+722
+00:13:32,289 --> 00:13:32,299
+those efforts. But, um, you know, the QE
+ 
+
+723
+00:13:32,299 --> 00:13:34,589
+those efforts. But, um, you know, the QE
+and, uh, forward guidance firm, very
+
+724
+00:13:34,589 --> 00:13:34,599
+and, uh, forward guidance firm, very
+ 
+
+725
+00:13:34,599 --> 00:13:36,289
+and, uh, forward guidance firm, very
+firm forward guidance all of those
+
+726
+00:13:36,289 --> 00:13:36,299
+firm forward guidance all of those
+ 
+
+727
+00:13:36,299 --> 00:13:38,089
+firm forward guidance all of those
+things were, were really important
+
+728
+00:13:38,089 --> 00:13:38,099
+things were, were really important
+ 
+
+729
+00:13:38,099 --> 00:13:39,989
+things were, were really important
+because, as, as you, as interest rates
+
+730
+00:13:39,989 --> 00:13:39,999
+because, as, as you, as interest rates
+ 
+
+731
+00:13:39,999 --> 00:13:42,289
+because, as, as you, as interest rates
+got down close to zero, there wasn't
+
+732
+00:13:42,289 --> 00:13:42,299
+got down close to zero, there wasn't
+ 
+
+733
+00:13:42,299 --> 00:13:44,089
+got down close to zero, there wasn't
+much the Fed could do.
+
+734
+00:13:44,089 --> 00:13:44,099
+much the Fed could do.
+ 
+
+735
+00:13:44,099 --> 00:13:46,889
+much the Fed could do.
+And if inflation starts to fall and your
+
+736
+00:13:46,889 --> 00:13:46,899
+And if inflation starts to fall and your
+ 
+
+737
+00:13:46,899 --> 00:13:49,389
+And if inflation starts to fall and your
+interest rate is at zero, real rates are
+
+738
+00:13:49,389 --> 00:13:49,399
+interest rate is at zero, real rates are
+ 
+
+739
+00:13:49,399 --> 00:13:50,989
+interest rate is at zero, real rates are
+going up. You're actually slowing the
+
+740
+00:13:50,989 --> 00:13:50,999
+going up. You're actually slowing the
+ 
+
+741
+00:13:50,999 --> 00:13:53,789
+going up. You're actually slowing the
+economy. So there was a really sort of
+
+742
+00:13:53,789 --> 00:13:53,799
+economy. So there was a really sort of
+ 
+
+743
+00:13:53,799 --> 00:13:57,089
+economy. So there was a really sort of
+all out full alert to try to find ways
+
+744
+00:13:57,089 --> 00:13:57,099
+all out full alert to try to find ways
+ 
+
+745
+00:13:57,099 --> 00:13:58,489
+all out full alert to try to find ways
+to to fix the economy.
+
+746
+00:13:58,489 --> 00:13:58,499
+to to fix the economy.
+ 
+
+747
+00:13:58,499 --> 00:14:00,489
+to to fix the economy.
+>> As I told you, my favorite teacher in
+
+748
+00:14:00,489 --> 00:14:00,499
+>> As I told you, my favorite teacher in
+ 
+
+749
+00:14:00,499 --> 00:14:02,889
+>> As I told you, my favorite teacher in
+school was an economist uh and my
+
+750
+00:14:02,889 --> 00:14:02,899
+school was an economist uh and my
+ 
+
+751
+00:14:02,899 --> 00:14:04,689
+school was an economist uh and my
+favorite class in school actually was
+
+752
+00:14:04,689 --> 00:14:04,699
+favorite class in school actually was
+ 
+
+753
+00:14:04,699 --> 00:14:08,289
+favorite class in school actually was
+economics. Um and uh but it's it's a one
+
+754
+00:14:08,289 --> 00:14:08,299
+economics. Um and uh but it's it's a one
+ 
+
+755
+00:14:08,299 --> 00:14:09,989
+economics. Um and uh but it's it's a one
+of the things that I I describe
+
+756
+00:14:09,989 --> 00:14:09,999
+of the things that I I describe
+ 
+
+757
+00:14:09,999 --> 00:14:12,789
+of the things that I I describe
+economists says is that they tend to get
+
+758
+00:14:12,789 --> 00:14:12,799
+economists says is that they tend to get
+ 
+
+759
+00:14:12,799 --> 00:14:14,391
+economists says is that they tend to get
+things right whenever they're looking at
+
+760
+00:14:14,391 --> 00:14:14,401
+things right whenever they're looking at
+ 
+
+761
+00:14:14,401 --> 00:14:16,691
+things right whenever they're looking at
+the past. [laughter]
+
+762
+00:14:16,691 --> 00:14:16,701
+the past. [laughter]
+ 
+
+763
+00:14:16,701 --> 00:14:19,491
+the past. [laughter]
+>> Wow, that's really true.
+
+764
+00:14:19,491 --> 00:14:19,501
+>> Wow, that's really true.
+ 
+
+765
+00:14:19,501 --> 00:14:21,891
+>> Wow, that's really true.
+I I'm a firm believer in
+
+766
+00:14:21,891 --> 00:14:21,901
+I I'm a firm believer in
+ 
+
+767
+00:14:21,901 --> 00:14:23,691
+I I'm a firm believer in
+uh in learning from the past.
+
+768
+00:14:23,691 --> 00:14:23,701
+uh in learning from the past.
+ 
+
+769
+00:14:23,701 --> 00:14:25,191
+uh in learning from the past.
+>> That's right. [laughter] That's right.
+
+770
+00:14:25,191 --> 00:14:25,201
+>> That's right. [laughter] That's right.
+ 
+
+771
+00:14:25,201 --> 00:14:27,291
+>> That's right. [laughter] That's right.
+>> sort of a characteristic I've acquired
+
+772
+00:14:27,291 --> 00:14:27,301
+>> sort of a characteristic I've acquired
+ 
+
+773
+00:14:27,301 --> 00:14:29,091
+>> sort of a characteristic I've acquired
+more over the last decade than maybe
+
+774
+00:14:29,091 --> 00:14:29,101
+more over the last decade than maybe
+ 
+
+775
+00:14:29,101 --> 00:14:30,691
+more over the last decade than maybe
+when I was younger
+
+776
+00:14:30,691 --> 00:14:30,701
+when I was younger
+ 
+
+777
+00:14:30,701 --> 00:14:32,591
+when I was younger
+uh in my work now for the Bank Policy
+
+778
+00:14:32,591 --> 00:14:32,601
+uh in my work now for the Bank Policy
+ 
+
+779
+00:14:32,601 --> 00:14:35,591
+uh in my work now for the Bank Policy
+Institute. And I am endlessly
+
+780
+00:14:35,591 --> 00:14:35,601
+Institute. And I am endlessly
+ 
+
+781
+00:14:35,601 --> 00:14:36,691
+Institute. And I am endlessly
+uh going back and looking at Fed
+
+782
+00:14:36,691 --> 00:14:36,701
+uh going back and looking at Fed
+ 
+
+783
+00:14:36,701 --> 00:14:38,291
+uh going back and looking at Fed
+history, looking at the mistakes people
+
+784
+00:14:38,291 --> 00:14:38,301
+history, looking at the mistakes people
+ 
+
+785
+00:14:38,301 --> 00:14:39,491
+history, looking at the mistakes people
+made or the things that they learned
+
+786
+00:14:39,491 --> 00:14:39,501
+made or the things that they learned
+ 
+
+787
+00:14:39,501 --> 00:14:41,691
+made or the things that they learned
+before. And I wish I'd known those
+
+788
+00:14:41,691 --> 00:14:41,701
+before. And I wish I'd known those
+ 
+
+789
+00:14:41,701 --> 00:14:42,891
+before. And I wish I'd known those
+things
+
+790
+00:14:42,891 --> 00:14:42,901
+things
+ 
+
+791
+00:14:42,901 --> 00:14:44,891
+things
+for the last 30 years.
+
+792
+00:14:44,891 --> 00:14:44,901
+for the last 30 years.
+ 
+
+793
+00:14:44,901 --> 00:14:47,291
+for the last 30 years.
+Uh I I would have been done a better job
+
+794
+00:14:47,291 --> 00:14:47,301
+Uh I I would have been done a better job
+ 
+
+795
+00:14:47,301 --> 00:14:48,491
+Uh I I would have been done a better job
+uh with the things that I've learned
+
+796
+00:14:48,491 --> 00:14:48,501
+uh with the things that I've learned
+ 
+
+797
+00:14:48,501 --> 00:14:49,891
+uh with the things that I've learned
+now. But I think that that's just part
+
+798
+00:14:49,891 --> 00:14:49,901
+now. But I think that that's just part
+ 
+
+799
+00:14:49,901 --> 00:14:50,791
+now. But I think that that's just part
+of
+
+800
+00:14:50,791 --> 00:14:50,801
+of
+ 
+
+801
+00:14:50,801 --> 00:14:52,091
+of
+of growing old, right? I mean, I
+
+802
+00:14:52,091 --> 00:14:52,101
+of growing old, right? I mean, I
+ 
+
+803
+00:14:52,101 --> 00:14:53,191
+of growing old, right? I mean, I
+probably
+
+804
+00:14:53,191 --> 00:14:53,201
+probably
+ 
+
+805
+00:14:53,201 --> 00:14:54,591
+probably
+everybody kind of
+
+806
+00:14:54,591 --> 00:14:54,601
+everybody kind of
+ 
+
+807
+00:14:54,601 --> 00:14:56,791
+everybody kind of
+life isn't understood except, you know,
+
+808
+00:14:56,791 --> 00:14:56,801
+life isn't understood except, you know,
+ 
+
+809
+00:14:56,801 --> 00:14:58,791
+life isn't understood except, you know,
+when lived backwards as it were.
+
+810
+00:14:58,791 --> 00:14:58,801
+when lived backwards as it were.
+ 
+
+811
+00:14:58,801 --> 00:15:01,491
+when lived backwards as it were.
+>> That's right. That's right. So
+
+812
+00:15:01,491 --> 00:15:01,501
+>> That's right. That's right. So
+ 
+
+813
+00:15:01,501 --> 00:15:04,291
+>> That's right. That's right. So
+you know, you you kind of like in 2008
+
+814
+00:15:04,291 --> 00:15:04,301
+you know, you you kind of like in 2008
+ 
+
+815
+00:15:04,301 --> 00:15:06,891
+you know, you you kind of like in 2008
+that was kind of a move I mean, in terms
+
+816
+00:15:06,891 --> 00:15:06,901
+that was kind of a move I mean, in terms
+ 
+
+817
+00:15:06,901 --> 00:15:09,891
+that was kind of a move I mean, in terms
+of building the financial stability
+
+818
+00:15:09,891 --> 00:15:09,901
+of building the financial stability
+ 
+
+819
+00:15:09,901 --> 00:15:12,491
+of building the financial stability
+section at the Fed in many ways I mean,
+
+820
+00:15:12,491 --> 00:15:12,501
+section at the Fed in many ways I mean,
+ 
+
+821
+00:15:12,501 --> 00:15:14,391
+section at the Fed in many ways I mean,
+that was actions and real things that
+
+822
+00:15:14,391 --> 00:15:14,401
+that was actions and real things that
+ 
+
+823
+00:15:14,401 --> 00:15:17,291
+that was actions and real things that
+you were doing, but um but you actually
+
+824
+00:15:17,291 --> 00:15:17,301
+you were doing, but um but you actually
+ 
+
+825
+00:15:17,301 --> 00:15:20,691
+you were doing, but um but you actually
+had a chance now in '08 '09 post GFC to
+
+826
+00:15:20,691 --> 00:15:20,701
+had a chance now in '08 '09 post GFC to
+ 
+
+827
+00:15:20,701 --> 00:15:23,591
+had a chance now in '08 '09 post GFC to
+actually put those what was more
+
+828
+00:15:23,591 --> 00:15:23,601
+actually put those what was more
+ 
+
+829
+00:15:23,601 --> 00:15:25,391
+actually put those what was more
+theoretical
+
+830
+00:15:25,391 --> 00:15:25,401
+theoretical
+ 
+
+831
+00:15:25,401 --> 00:15:27,291
+theoretical
+into actual like, you know, kind of
+
+832
+00:15:27,291 --> 00:15:27,301
+into actual like, you know, kind of
+ 
+
+833
+00:15:27,301 --> 00:15:29,791
+into actual like, you know, kind of
+building the train as you're as you're
+
+834
+00:15:29,791 --> 00:15:29,801
+building the train as you're as you're
+ 
+
+835
+00:15:29,801 --> 00:15:31,891
+building the train as you're as you're
+moving it down the track.
+
+836
+00:15:31,891 --> 00:15:31,901
+moving it down the track.
+ 
+
+837
+00:15:31,901 --> 00:15:35,791
+moving it down the track.
+Um you know, what what was what what in
+
+838
+00:15:35,791 --> 00:15:35,801
+Um you know, what what was what what in
+ 
+
+839
+00:15:35,801 --> 00:15:37,891
+Um you know, what what was what what in
+theory worked? What was already in the
+
+840
+00:15:37,891 --> 00:15:37,901
+theory worked? What was already in the
+ 
+
+841
+00:15:37,901 --> 00:15:40,391
+theory worked? What was already in the
+financial stability plan that helped
+
+842
+00:15:40,391 --> 00:15:40,401
+financial stability plan that helped
+ 
+
+843
+00:15:40,401 --> 00:15:42,891
+financial stability plan that helped
+you? And what is it that, you know, you
+
+844
+00:15:42,891 --> 00:15:42,901
+you? And what is it that, you know, you
+ 
+
+845
+00:15:42,901 --> 00:15:44,991
+you? And what is it that, you know, you
+kind of made up along the way that
+
+846
+00:15:44,991 --> 00:15:45,001
+kind of made up along the way that
+ 
+
+847
+00:15:45,001 --> 00:15:46,591
+kind of made up along the way that
+worked and what didn't?
+
+848
+00:15:46,591 --> 00:15:46,601
+worked and what didn't?
+ 
+
+849
+00:15:46,601 --> 00:15:47,891
+worked and what didn't?
+>> You know, it's funny Bill, so I just
+
+850
+00:15:47,891 --> 00:15:47,901
+>> You know, it's funny Bill, so I just
+ 
+
+851
+00:15:47,901 --> 00:15:49,791
+>> You know, it's funny Bill, so I just
+came from the Philippines where I was
+
+852
+00:15:49,791 --> 00:15:49,801
+came from the Philippines where I was
+ 
+
+853
+00:15:49,801 --> 00:15:51,991
+came from the Philippines where I was
+kind of wrapping up a the the Central
+
+854
+00:15:51,991 --> 00:15:52,001
+kind of wrapping up a the the Central
+ 
+
+855
+00:15:52,001 --> 00:15:53,891
+kind of wrapping up a the the Central
+Bank uh hired me to review their
+
+856
+00:15:53,891 --> 00:15:53,901
+Bank uh hired me to review their
+ 
+
+857
+00:15:53,901 --> 00:15:56,191
+Bank uh hired me to review their
+emergency liquidity assistance plan.
+
+858
+00:15:56,191 --> 00:15:56,201
+emergency liquidity assistance plan.
+ 
+
+859
+00:15:56,201 --> 00:15:56,891
+emergency liquidity assistance plan.
+>> Mhm.
+
+860
+00:15:56,891 --> 00:15:56,901
+>> Mhm.
+ 
+
+861
+00:15:56,901 --> 00:15:59,091
+>> Mhm.
+>> And you know, a lot of the advice that I
+
+862
+00:15:59,091 --> 00:15:59,101
+>> And you know, a lot of the advice that I
+ 
+
+863
+00:15:59,101 --> 00:16:01,191
+>> And you know, a lot of the advice that I
+gave was you know, they're very they
+
+864
+00:16:01,191 --> 00:16:01,201
+gave was you know, they're very they
+ 
+
+865
+00:16:01,201 --> 00:16:02,891
+gave was you know, they're very they
+work they're very good, they're very
+
+866
+00:16:02,891 --> 00:16:02,901
+work they're very good, they're very
+ 
+
+867
+00:16:02,901 --> 00:16:04,891
+work they're very good, they're very
+talented, they're very hard working. And
+
+868
+00:16:04,891 --> 00:16:04,901
+talented, they're very hard working. And
+ 
+
+869
+00:16:04,901 --> 00:16:07,391
+talented, they're very hard working. And
+you give the, you give folks, you know,
+
+870
+00:16:07,391 --> 00:16:07,401
+you give the, you give folks, you know,
+ 
+
+871
+00:16:07,401 --> 00:16:08,691
+you give the, you give folks, you know,
+we, you need a plan, they come up with a
+
+872
+00:16:08,691 --> 00:16:08,701
+we, you need a plan, they come up with a
+ 
+
+873
+00:16:08,701 --> 00:16:11,791
+we, you need a plan, they come up with a
+plan and it, it had, you know,
+
+874
+00:16:11,791 --> 00:16:11,801
+plan and it, it had, you know,
+ 
+
+875
+00:16:11,801 --> 00:16:13,391
+plan and it, it had, you know,
+all these forms that needed to be filled
+
+876
+00:16:13,391 --> 00:16:13,401
+all these forms that needed to be filled
+ 
+
+877
+00:16:13,401 --> 00:16:14,791
+all these forms that needed to be filled
+out and all these things, and it just
+
+878
+00:16:14,791 --> 00:16:14,801
+out and all these things, and it just
+ 
+
+879
+00:16:14,801 --> 00:16:16,291
+out and all these things, and it just
+brings me back to,
+
+880
+00:16:16,291 --> 00:16:16,301
+brings me back to,
+ 
+
+881
+00:16:16,301 --> 00:16:16,891
+brings me back to,
+you, you
+
+882
+00:16:16,891 --> 00:16:16,901
+you, you
+ 
+
+883
+00:16:16,901 --> 00:16:18,391
+you, you
+uh Bear Stearns coming in to the New
+
+884
+00:16:18,391 --> 00:16:18,401
+uh Bear Stearns coming in to the New
+ 
+
+885
+00:16:18,401 --> 00:16:20,192
+uh Bear Stearns coming in to the New
+York Fed on Thursday evening and saying
+
+886
+00:16:20,192 --> 00:16:20,202
+York Fed on Thursday evening and saying
+ 
+
+887
+00:16:20,202 --> 00:16:22,292
+York Fed on Thursday evening and saying
+if you don't lend to us tomorrow,
+
+888
+00:16:22,292 --> 00:16:22,302
+if you don't lend to us tomorrow,
+ 
+
+889
+00:16:22,302 --> 00:16:23,692
+if you don't lend to us tomorrow,
+uh you know, we're going to default on
+
+890
+00:16:23,692 --> 00:16:23,702
+uh you know, we're going to default on
+ 
+
+891
+00:16:23,702 --> 00:16:25,792
+uh you know, we're going to default on
+our repos. And
+
+892
+00:16:25,792 --> 00:16:25,802
+our repos. And
+ 
+
+893
+00:16:25,802 --> 00:16:28,792
+our repos. And
+a lot of times uh the the best advice is
+
+894
+00:16:28,792 --> 00:16:28,802
+a lot of times uh the the best advice is
+ 
+
+895
+00:16:28,802 --> 00:16:30,992
+a lot of times uh the the best advice is
+um or the best is is Mike Tyson's
+
+896
+00:16:30,992 --> 00:16:31,002
+um or the best is is Mike Tyson's
+ 
+
+897
+00:16:31,002 --> 00:16:32,492
+um or the best is is Mike Tyson's
+comment, you know, about everybody has a
+
+898
+00:16:32,492 --> 00:16:32,502
+comment, you know, about everybody has a
+ 
+
+899
+00:16:32,502 --> 00:16:34,292
+comment, you know, about everybody has a
+plan until they get punched in the face.
+
+900
+00:16:34,292 --> 00:16:34,302
+plan until they get punched in the face.
+ 
+
+901
+00:16:34,302 --> 00:16:35,792
+plan until they get punched in the face.
+>> Right.
+
+902
+00:16:35,792 --> 00:16:35,802
+>> Right.
+ 
+
+903
+00:16:35,802 --> 00:16:37,592
+>> Right.
+>> It does require a fair amount of of
+
+904
+00:16:37,592 --> 00:16:37,602
+>> It does require a fair amount of of
+ 
+
+905
+00:16:37,602 --> 00:16:40,892
+>> It does require a fair amount of of
+innovation uh on the fly.
+
+906
+00:16:40,892 --> 00:16:40,902
+innovation uh on the fly.
+ 
+
+907
+00:16:40,902 --> 00:16:42,392
+innovation uh on the fly.
+But it also is important to be
+
+908
+00:16:42,392 --> 00:16:42,402
+But it also is important to be
+ 
+
+909
+00:16:42,402 --> 00:16:44,892
+But it also is important to be
+transparent. I just want to clarify that
+
+910
+00:16:44,892 --> 00:16:44,902
+transparent. I just want to clarify that
+ 
+
+911
+00:16:44,902 --> 00:16:46,892
+transparent. I just want to clarify that
+by the time I got back from the BIS, the
+
+912
+00:16:46,892 --> 00:16:46,902
+by the time I got back from the BIS, the
+ 
+
+913
+00:16:46,902 --> 00:16:47,992
+by the time I got back from the BIS, the
+sort of the
+
+914
+00:16:47,992 --> 00:16:48,002
+sort of the
+ 
+
+915
+00:16:48,002 --> 00:16:50,492
+sort of the
+financial stability had grown to a whole
+
+916
+00:16:50,492 --> 00:16:50,502
+financial stability had grown to a whole
+ 
+
+917
+00:16:50,502 --> 00:16:52,592
+financial stability had grown to a whole
+division practically, which Nellie Liang
+
+918
+00:16:52,592 --> 00:16:52,602
+division practically, which Nellie Liang
+ 
+
+919
+00:16:52,602 --> 00:16:55,492
+division practically, which Nellie Liang
+designed. She ended up being the deputy
+
+920
+00:16:55,492 --> 00:16:55,502
+designed. She ended up being the deputy
+ 
+
+921
+00:16:55,502 --> 00:16:57,392
+designed. She ended up being the deputy
+uh Treasury Secretary, incredibly
+
+922
+00:16:57,392 --> 00:16:57,402
+uh Treasury Secretary, incredibly
+ 
+
+923
+00:16:57,402 --> 00:16:59,792
+uh Treasury Secretary, incredibly
+talented uh individual. So I don't want
+
+924
+00:16:59,792 --> 00:16:59,802
+talented uh individual. So I don't want
+ 
+
+925
+00:16:59,802 --> 00:17:00,492
+talented uh individual. So I don't want
+it to sound like
+
+926
+00:17:00,492 --> 00:17:00,502
+it to sound like
+ 
+
+927
+00:17:00,502 --> 00:17:02,592
+it to sound like
+>> I love how you you love to not take
+
+928
+00:17:02,592 --> 00:17:02,602
+>> I love how you you love to not take
+ 
+
+929
+00:17:02,602 --> 00:17:03,991
+>> I love how you you love to not take
+credit for things. I love
+
+930
+00:17:03,991 --> 00:17:04,001
+credit for things. I love
+ 
+
+931
+00:17:04,001 --> 00:17:05,292
+credit for things. I love
+>> a lot of things I cannot take credit
+
+932
+00:17:05,292 --> 00:17:05,302
+>> a lot of things I cannot take credit
+ 
+
+933
+00:17:05,302 --> 00:17:07,092
+>> a lot of things I cannot take credit
+for. [laughter]
+
+934
+00:17:07,092 --> 00:17:07,102
+for. [laughter]
+ 
+
+935
+00:17:07,102 --> 00:17:08,991
+for. [laughter]
+After the crisis, there was there was
+
+936
+00:17:08,991 --> 00:17:09,001
+After the crisis, there was there was
+ 
+
+937
+00:17:09,001 --> 00:17:12,092
+After the crisis, there was there was
+this sense that there was uh a a huge
+
+938
+00:17:12,092 --> 00:17:12,102
+this sense that there was uh a a huge
+ 
+
+939
+00:17:12,102 --> 00:17:13,991
+this sense that there was uh a a huge
+supervisory failure and they wanted to
+
+940
+00:17:13,991 --> 00:17:14,001
+supervisory failure and they wanted to
+ 
+
+941
+00:17:14,001 --> 00:17:16,192
+supervisory failure and they wanted to
+redo how it was done and they wanted to
+
+942
+00:17:16,192 --> 00:17:16,202
+redo how it was done and they wanted to
+ 
+
+943
+00:17:16,202 --> 00:17:18,292
+redo how it was done and they wanted to
+bring in more people from the research
+
+944
+00:17:18,292 --> 00:17:18,302
+bring in more people from the research
+ 
+
+945
+00:17:18,302 --> 00:17:18,892
+bring in more people from the research
+divisions.
+
+946
+00:17:18,892 --> 00:17:18,902
+divisions.
+ 
+
+947
+00:17:18,902 --> 00:17:19,491
+divisions.
+>> Mhm.
+
+948
+00:17:19,491 --> 00:17:19,501
+>> Mhm.
+ 
+
+949
+00:17:19,501 --> 00:17:21,392
+>> Mhm.
+>> And I was the uh
+
+950
+00:17:21,392 --> 00:17:21,402
+>> And I was the uh
+ 
+
+951
+00:17:21,402 --> 00:17:24,192
+>> And I was the uh
+I was the the liaison from monetary
+
+952
+00:17:24,192 --> 00:17:24,202
+I was the the liaison from monetary
+ 
+
+953
+00:17:24,202 --> 00:17:26,991
+I was the the liaison from monetary
+policy. So up to that point, my work had
+
+954
+00:17:26,991 --> 00:17:27,001
+policy. So up to that point, my work had
+ 
+
+955
+00:17:27,001 --> 00:17:29,192
+policy. So up to that point, my work had
+been in monetary policy uh designing
+
+956
+00:17:29,192 --> 00:17:29,202
+been in monetary policy uh designing
+ 
+
+957
+00:17:29,202 --> 00:17:31,092
+been in monetary policy uh designing
+communications uh
+
+958
+00:17:31,092 --> 00:17:31,102
+communications uh
+ 
+
+959
+00:17:31,102 --> 00:17:34,492
+communications uh
+uh choice of the I mean I I I was
+
+960
+00:17:34,492 --> 00:17:34,502
+uh choice of the I mean I I I was
+ 
+
+961
+00:17:34,502 --> 00:17:36,392
+uh choice of the I mean I I I was
+as a senior officer, I was involved in
+
+962
+00:17:36,392 --> 00:17:36,402
+as a senior officer, I was involved in
+ 
+
+963
+00:17:36,402 --> 00:17:37,992
+as a senior officer, I was involved in
+all those decisions, attended all the
+
+964
+00:17:37,992 --> 00:17:38,002
+all those decisions, attended all the
+ 
+
+965
+00:17:38,002 --> 00:17:40,492
+all those decisions, attended all the
+FOMC meetings. But then I started to get
+
+966
+00:17:40,492 --> 00:17:40,502
+FOMC meetings. But then I started to get
+ 
+
+967
+00:17:40,502 --> 00:17:41,992
+FOMC meetings. But then I started to get
+involved in
+
+968
+00:17:41,992 --> 00:17:42,002
+involved in
+ 
+
+969
+00:17:42,002 --> 00:17:44,692
+involved in
+the the the supervision of the largest
+
+970
+00:17:44,692 --> 00:17:44,702
+the the the supervision of the largest
+ 
+
+971
+00:17:44,702 --> 00:17:48,092
+the the the supervision of the largest
+banks as well as the design of liquidity
+
+972
+00:17:48,092 --> 00:17:48,102
+banks as well as the design of liquidity
+ 
+
+973
+00:17:48,102 --> 00:17:50,292
+banks as well as the design of liquidity
+requirements. Uh, ended up spending a
+
+974
+00:17:50,292 --> 00:17:50,302
+requirements. Uh, ended up spending a
+ 
+
+975
+00:17:50,302 --> 00:17:51,692
+requirements. Uh, ended up spending a
+lot of time
+
+976
+00:17:51,692 --> 00:17:51,702
+lot of time
+ 
+
+977
+00:17:51,702 --> 00:17:54,192
+lot of time
+in Basel again, but this time, uh,
+
+978
+00:17:54,192 --> 00:17:54,202
+in Basel again, but this time, uh,
+ 
+
+979
+00:17:54,202 --> 00:17:55,792
+in Basel again, but this time, uh,
+working with the the the people that
+
+980
+00:17:55,792 --> 00:17:55,802
+working with the the the people that
+ 
+
+981
+00:17:55,802 --> 00:17:57,492
+working with the the the people that
+developed the international standards
+
+982
+00:17:57,492 --> 00:17:57,502
+developed the international standards
+ 
+
+983
+00:17:57,502 --> 00:17:58,992
+developed the international standards
+for bank regulation,
+
+984
+00:17:58,992 --> 00:17:59,002
+for bank regulation,
+ 
+
+985
+00:17:59,002 --> 00:18:00,392
+for bank regulation,
+particularly liquidity requirements,
+
+986
+00:18:00,392 --> 00:18:00,402
+particularly liquidity requirements,
+ 
+
+987
+00:18:00,402 --> 00:18:02,192
+particularly liquidity requirements,
+which is basically
+
+988
+00:18:02,192 --> 00:18:02,202
+which is basically
+ 
+
+989
+00:18:02,202 --> 00:18:04,592
+which is basically
+requirements that are designed not to
+
+990
+00:18:04,592 --> 00:18:04,602
+requirements that are designed not to
+ 
+
+991
+00:18:04,602 --> 00:18:05,892
+requirements that are designed not to
+make sure that a bank won't fail, but to
+
+992
+00:18:05,892 --> 00:18:05,902
+make sure that a bank won't fail, but to
+ 
+
+993
+00:18:05,902 --> 00:18:07,192
+make sure that a bank won't fail, but to
+make sure that a bank has the money it
+
+994
+00:18:07,192 --> 00:18:07,202
+make sure that a bank has the money it
+ 
+
+995
+00:18:07,202 --> 00:18:10,392
+make sure that a bank has the money it
+needs, or the or the funding it needs,
+
+996
+00:18:10,392 --> 00:18:10,402
+needs, or the or the funding it needs,
+ 
+
+997
+00:18:10,402 --> 00:18:13,792
+needs, or the or the funding it needs,
+to uh meet its its its demands on its
+
+998
+00:18:13,792 --> 00:18:13,802
+to uh meet its its its demands on its
+ 
+
+999
+00:18:13,802 --> 00:18:15,792
+to uh meet its its its demands on its
+funds, deposit outflows, draws on lines
+
+1000
+00:18:15,792 --> 00:18:15,802
+funds, deposit outflows, draws on lines
+ 
+
+1001
+00:18:15,802 --> 00:18:16,892
+funds, deposit outflows, draws on lines
+of.
+
+1002
+00:18:16,892 --> 00:18:16,902
+of.
+ 
+
+1003
+00:18:16,902 --> 00:18:18,792
+of.
+And and if you think about it, my
+
+1004
+00:18:18,792 --> 00:18:18,802
+And and if you think about it, my
+ 
+
+1005
+00:18:18,802 --> 00:18:20,692
+And and if you think about it, my
+responsibility had up to then had been
+
+1006
+00:18:20,692 --> 00:18:20,702
+responsibility had up to then had been
+ 
+
+1007
+00:18:20,702 --> 00:18:22,293
+responsibility had up to then had been
+lender, being responsible for being a
+
+1008
+00:18:22,293 --> 00:18:22,303
+lender, being responsible for being a
+ 
+
+1009
+00:18:22,303 --> 00:18:24,193
+lender, being responsible for being a
+lender of last resort.
+
+1010
+00:18:24,193 --> 00:18:24,203
+lender of last resort.
+ 
+
+1011
+00:18:24,203 --> 00:18:25,693
+lender of last resort.
+Uh, liquidity requirements are kind of
+
+1012
+00:18:25,693 --> 00:18:25,703
+Uh, liquidity requirements are kind of
+ 
+
+1013
+00:18:25,703 --> 00:18:28,693
+Uh, liquidity requirements are kind of
+the flip side of that, right? Uh, one is
+
+1014
+00:18:28,693 --> 00:18:28,703
+the flip side of that, right? Uh, one is
+ 
+
+1015
+00:18:28,703 --> 00:18:30,493
+the flip side of that, right? Uh, one is
+the central bank lending to to banks in
+
+1016
+00:18:30,493 --> 00:18:30,503
+the central bank lending to to banks in
+ 
+
+1017
+00:18:30,503 --> 00:18:32,093
+the central bank lending to to banks in
+distress. The other is making sure the
+
+1018
+00:18:32,093 --> 00:18:32,103
+distress. The other is making sure the
+ 
+
+1019
+00:18:32,103 --> 00:18:34,993
+distress. The other is making sure the
+banks have the resources in most times
+
+1020
+00:18:34,993 --> 00:18:35,003
+banks have the resources in most times
+ 
+
+1021
+00:18:35,003 --> 00:18:37,393
+banks have the resources in most times
+to be able to make it through uh
+
+1022
+00:18:37,393 --> 00:18:37,403
+to be able to make it through uh
+ 
+
+1023
+00:18:37,403 --> 00:18:41,093
+to be able to make it through uh
+parts of stress. And uh that combination
+
+1024
+00:18:41,093 --> 00:18:41,103
+parts of stress. And uh that combination
+ 
+
+1025
+00:18:41,103 --> 00:18:42,793
+parts of stress. And uh that combination
+of monetary policy and liquidity
+
+1026
+00:18:42,793 --> 00:18:42,803
+of monetary policy and liquidity
+ 
+
+1027
+00:18:42,803 --> 00:18:44,793
+of monetary policy and liquidity
+requirements is still what I do to this
+
+1028
+00:18:44,793 --> 00:18:44,803
+requirements is still what I do to this
+ 
+
+1029
+00:18:44,803 --> 00:18:46,293
+requirements is still what I do to this
+day.
+
+1030
+00:18:46,293 --> 00:18:46,303
+day.
+ 
+
+1031
+00:18:46,303 --> 00:18:48,493
+day.
+Uh, it's what I mean the the supervisory
+
+1032
+00:18:48,493 --> 00:18:48,503
+Uh, it's what I mean the the supervisory
+ 
+
+1033
+00:18:48,503 --> 00:18:50,893
+Uh, it's what I mean the the supervisory
+regulatory side is sort of what made me
+
+1034
+00:18:50,893 --> 00:18:50,903
+regulatory side is sort of what made me
+ 
+
+1035
+00:18:50,903 --> 00:18:52,693
+regulatory side is sort of what made me
+attractive to the Bank Policy Institute,
+
+1036
+00:18:52,693 --> 00:18:52,703
+attractive to the Bank Policy Institute,
+ 
+
+1037
+00:18:52,703 --> 00:18:55,293
+attractive to the Bank Policy Institute,
+how I ended up going there. BPI is a
+
+1038
+00:18:55,293 --> 00:18:55,303
+how I ended up going there. BPI is a
+ 
+
+1039
+00:18:55,303 --> 00:18:57,193
+how I ended up going there. BPI is a
+trade group for the 40 largest banks,
+
+1040
+00:18:57,193 --> 00:18:57,203
+trade group for the 40 largest banks,
+ 
+
+1041
+00:18:57,203 --> 00:18:58,693
+trade group for the 40 largest banks,
+but it's a very research-focused trade
+
+1042
+00:18:58,693 --> 00:18:58,703
+but it's a very research-focused trade
+ 
+
+1043
+00:18:58,703 --> 00:19:00,693
+but it's a very research-focused trade
+group. We try to make our arguments
+
+1044
+00:19:00,693 --> 00:19:00,703
+group. We try to make our arguments
+ 
+
+1045
+00:19:00,703 --> 00:19:02,793
+group. We try to make our arguments
+based on sound reasoning. We want to be
+
+1046
+00:19:02,793 --> 00:19:02,803
+based on sound reasoning. We want to be
+ 
+
+1047
+00:19:02,803 --> 00:19:04,993
+based on sound reasoning. We want to be
+compelling, not just, you know, the sky
+
+1048
+00:19:04,993 --> 00:19:05,003
+compelling, not just, you know, the sky
+ 
+
+1049
+00:19:05,003 --> 00:19:07,393
+compelling, not just, you know, the sky
+is falling, so ease our requirements.
+
+1050
+00:19:07,393 --> 00:19:07,403
+is falling, so ease our requirements.
+ 
+
+1051
+00:19:07,403 --> 00:19:10,193
+is falling, so ease our requirements.
+And the the the the the conjuncture
+
+1052
+00:19:10,193 --> 00:19:10,203
+And the the the the the conjuncture
+ 
+
+1053
+00:19:10,203 --> 00:19:12,793
+And the the the the the conjuncture
+between central bank balance sheets and
+
+1054
+00:19:12,793 --> 00:19:12,803
+between central bank balance sheets and
+ 
+
+1055
+00:19:12,803 --> 00:19:15,293
+between central bank balance sheets and
+liquidity and capital has actually been
+
+1056
+00:19:15,293 --> 00:19:15,303
+liquidity and capital has actually been
+ 
+
+1057
+00:19:15,303 --> 00:19:17,393
+liquidity and capital has actually been
+a really rich uh
+
+1058
+00:19:17,393 --> 00:19:17,403
+a really rich uh
+ 
+
+1059
+00:19:17,403 --> 00:19:19,493
+a really rich uh
+vein to work in. Uh,
+
+1060
+00:19:19,493 --> 00:19:19,503
+vein to work in. Uh,
+ 
+
+1061
+00:19:19,503 --> 00:19:21,193
+vein to work in. Uh,
+so as you know, I continue to be very
+
+1062
+00:19:21,193 --> 00:19:21,203
+so as you know, I continue to be very
+ 
+
+1063
+00:19:21,203 --> 00:19:23,193
+so as you know, I continue to be very
+active in monetary policy and uh I'm
+
+1064
+00:19:23,193 --> 00:19:23,203
+active in monetary policy and uh I'm
+ 
+
+1065
+00:19:23,203 --> 00:19:24,893
+active in monetary policy and uh I'm
+over here now
+
+1066
+00:19:24,893 --> 00:19:24,903
+over here now
+ 
+
+1067
+00:19:24,903 --> 00:19:26,893
+over here now
+uh in Frankfurt getting ready to attend
+
+1068
+00:19:26,893 --> 00:19:26,903
+uh in Frankfurt getting ready to attend
+ 
+
+1069
+00:19:26,903 --> 00:19:29,293
+uh in Frankfurt getting ready to attend
+the ECB's money markets conference,
+
+1070
+00:19:29,293 --> 00:19:29,303
+the ECB's money markets conference,
+ 
+
+1071
+00:19:29,303 --> 00:19:31,393
+the ECB's money markets conference,
+which I'm really excited to attend, just
+
+1072
+00:19:31,393 --> 00:19:31,403
+which I'm really excited to attend, just
+ 
+
+1073
+00:19:31,403 --> 00:19:32,093
+which I'm really excited to attend, just
+incredibly
+
+1074
+00:19:32,093 --> 00:19:32,103
+incredibly
+ 
+
+1075
+00:19:32,103 --> 00:19:33,693
+incredibly
+>> It's amazing. You still get to be in the
+
+1076
+00:19:33,693 --> 00:19:33,703
+>> It's amazing. You still get to be in the
+ 
+
+1077
+00:19:33,703 --> 00:19:35,193
+>> It's amazing. You still get to be in the
+room where it happens.
+
+1078
+00:19:35,193 --> 00:19:35,203
+room where it happens.
+ 
+
+1079
+00:19:35,203 --> 00:19:37,038
+room where it happens.
+>> Well, this is a conference, but uh
+
+1080
+00:19:37,038 --> 00:19:37,048
+>> Well, this is a conference, but uh
+ 
+
+1081
+00:19:37,048 --> 00:19:37,793
+>> Well, this is a conference, but uh
+[laughter]
+
+1082
+00:19:37,793 --> 00:19:37,803
+[laughter]
+ 
+
+1083
+00:19:37,803 --> 00:19:40,893
+[laughter]
+I still do get to I have I mean
+
+1084
+00:19:40,893 --> 00:19:40,903
+I still do get to I have I mean
+ 
+
+1085
+00:19:40,903 --> 00:19:42,993
+I still do get to I have I mean
+at this point I'm a Rolodex. I I know a
+
+1086
+00:19:42,993 --> 00:19:43,003
+at this point I'm a Rolodex. I I know a
+ 
+
+1087
+00:19:43,003 --> 00:19:45,693
+at this point I'm a Rolodex. I I know a
+lot of people and uh
+
+1088
+00:19:45,693 --> 00:19:45,703
+lot of people and uh
+ 
+
+1089
+00:19:45,703 --> 00:19:46,493
+lot of people and uh
+>> They know you.
+
+1090
+00:19:46,493 --> 00:19:46,503
+>> They know you.
+ 
+
+1091
+00:19:46,503 --> 00:19:48,793
+>> They know you.
+>> founded great people and that point.
+
+1092
+00:19:48,793 --> 00:19:48,803
+>> founded great people and that point.
+ 
+
+1093
+00:19:48,803 --> 00:19:50,693
+>> founded great people and that point.
+>> me ask you a really dumb layman's
+
+1094
+00:19:50,693 --> 00:19:50,703
+>> me ask you a really dumb layman's
+ 
+
+1095
+00:19:50,703 --> 00:19:53,393
+>> me ask you a really dumb layman's
+question. When the Fed decides to create
+
+1096
+00:19:53,393 --> 00:19:53,403
+question. When the Fed decides to create
+ 
+
+1097
+00:19:53,403 --> 00:19:56,193
+question. When the Fed decides to create
+a facility, because, you know, I like to
+
+1098
+00:19:56,193 --> 00:19:56,203
+a facility, because, you know, I like to
+ 
+
+1099
+00:19:56,203 --> 00:19:57,593
+a facility, because, you know, I like to
+try to lay
+
+1100
+00:19:57,593 --> 00:19:57,603
+try to lay
+ 
+
+1101
+00:19:57,603 --> 00:19:59,093
+try to lay
+some of this stuff, like I'm not going
+
+1102
+00:19:59,093 --> 00:19:59,103
+some of this stuff, like I'm not going
+ 
+
+1103
+00:19:59,103 --> 00:20:01,593
+some of this stuff, like I'm not going
+to ask you about Basel III because that
+
+1104
+00:20:01,593 --> 00:20:01,603
+to ask you about Basel III because that
+ 
+
+1105
+00:20:01,603 --> 00:20:03,593
+to ask you about Basel III because that
+is like way above my pay grade. It's
+
+1106
+00:20:03,593 --> 00:20:03,603
+is like way above my pay grade. It's
+ 
+
+1107
+00:20:03,603 --> 00:20:04,893
+is like way above my pay grade. It's
+probably something you talk about every
+
+1108
+00:20:04,893 --> 00:20:04,903
+probably something you talk about every
+ 
+
+1109
+00:20:04,903 --> 00:20:08,693
+probably something you talk about every
+day. Um, but like when the very basic
+
+1110
+00:20:08,693 --> 00:20:08,703
+day. Um, but like when the very basic
+ 
+
+1111
+00:20:08,703 --> 00:20:11,293
+day. Um, but like when the very basic
+question when when the Fed or
+
+1112
+00:20:11,293 --> 00:20:11,303
+question when when the Fed or
+ 
+
+1113
+00:20:11,303 --> 00:20:13,693
+question when when the Fed or
+where would create a facility to give to
+
+1114
+00:20:13,693 --> 00:20:13,703
+where would create a facility to give to
+ 
+
+1115
+00:20:13,703 --> 00:20:16,493
+where would create a facility to give to
+banks to lend to people, are they just
+
+1116
+00:20:16,493 --> 00:20:16,503
+banks to lend to people, are they just
+ 
+
+1117
+00:20:16,503 --> 00:20:19,293
+banks to lend to people, are they just
+printing money out of nowhere?
+
+1118
+00:20:19,293 --> 00:20:19,303
+printing money out of nowhere?
+ 
+
+1119
+00:20:19,303 --> 00:20:20,493
+printing money out of nowhere?
+How does that work?
+
+1120
+00:20:20,493 --> 00:20:20,503
+How does that work?
+ 
+
+1121
+00:20:20,503 --> 00:20:23,193
+How does that work?
+>> Well, in in sense they are. Not physical
+
+1122
+00:20:23,193 --> 00:20:23,203
+>> Well, in in sense they are. Not physical
+ 
+
+1123
+00:20:23,203 --> 00:20:25,295
+>> Well, in in sense they are. Not physical
+cash, but you know, the Fed's balance
+
+1124
+00:20:25,295 --> 00:20:25,305
+cash, but you know, the Fed's balance
+ 
+
+1125
+00:20:25,305 --> 00:20:27,695
+cash, but you know, the Fed's balance
+sheet, their assets consists of
+
+1126
+00:20:27,695 --> 00:20:27,705
+sheet, their assets consists of
+ 
+
+1127
+00:20:27,705 --> 00:20:29,995
+sheet, their assets consists of
+Treasury securities, agency MBS, and
+
+1128
+00:20:29,995 --> 00:20:30,005
+Treasury securities, agency MBS, and
+ 
+
+1129
+00:20:30,005 --> 00:20:31,695
+Treasury securities, agency MBS, and
+sometimes loans.
+
+1130
+00:20:31,695 --> 00:20:31,705
+sometimes loans.
+ 
+
+1131
+00:20:31,705 --> 00:20:34,395
+sometimes loans.
+Their liabilities are basically currency
+
+1132
+00:20:34,395 --> 00:20:34,405
+Their liabilities are basically currency
+ 
+
+1133
+00:20:34,405 --> 00:20:36,495
+Their liabilities are basically currency
+and the deposits of banks, what are
+
+1134
+00:20:36,495 --> 00:20:36,505
+and the deposits of banks, what are
+ 
+
+1135
+00:20:36,505 --> 00:20:38,495
+and the deposits of banks, what are
+called reserve balances.
+
+1136
+00:20:38,495 --> 00:20:38,505
+called reserve balances.
+ 
+
+1137
+00:20:38,505 --> 00:20:38,795
+called reserve balances.
+>> Mhm.
+
+1138
+00:20:38,795 --> 00:20:38,805
+>> Mhm.
+ 
+
+1139
+00:20:38,805 --> 00:20:41,395
+>> Mhm.
+>> so if the Fed buys something or makes a
+
+1140
+00:20:41,395 --> 00:20:41,405
+>> so if the Fed buys something or makes a
+ 
+
+1141
+00:20:41,405 --> 00:20:44,595
+>> so if the Fed buys something or makes a
+loan, it's sort of self-financing
+
+1142
+00:20:44,595 --> 00:20:44,605
+loan, it's sort of self-financing
+ 
+
+1143
+00:20:44,605 --> 00:20:46,895
+loan, it's sort of self-financing
+with those deposits at banks. Just like
+
+1144
+00:20:46,895 --> 00:20:46,905
+with those deposits at banks. Just like
+ 
+
+1145
+00:20:46,905 --> 00:20:48,495
+with those deposits at banks. Just like
+it's self-financing when a bank makes
+
+1146
+00:20:48,495 --> 00:20:48,505
+it's self-financing when a bank makes
+ 
+
+1147
+00:20:48,505 --> 00:20:50,295
+it's self-financing when a bank makes
+you a loan, it basically gives you it
+
+1148
+00:20:50,295 --> 00:20:50,305
+you a loan, it basically gives you it
+ 
+
+1149
+00:20:50,305 --> 00:20:52,695
+you a loan, it basically gives you it
+creates a deposit. It's largely the same
+
+1150
+00:20:52,695 --> 00:20:52,705
+creates a deposit. It's largely the same
+ 
+
+1151
+00:20:52,705 --> 00:20:54,695
+creates a deposit. It's largely the same
+thing. But those reserve balances are
+
+1152
+00:20:54,695 --> 00:20:54,705
+thing. But those reserve balances are
+ 
+
+1153
+00:20:54,705 --> 00:20:57,395
+thing. But those reserve balances are
+also key to how monetary policy is
+
+1154
+00:20:57,395 --> 00:20:57,405
+also key to how monetary policy is
+ 
+
+1155
+00:20:57,405 --> 00:21:00,295
+also key to how monetary policy is
+conducted. It's their quantity and the
+
+1156
+00:21:00,295 --> 00:21:00,305
+conducted. It's their quantity and the
+ 
+
+1157
+00:21:00,305 --> 00:21:02,395
+conducted. It's their quantity and the
+amount the central bank charges on loans
+
+1158
+00:21:02,395 --> 00:21:02,405
+amount the central bank charges on loans
+ 
+
+1159
+00:21:02,405 --> 00:21:04,995
+amount the central bank charges on loans
+and pays for deposits that are that's
+
+1160
+00:21:04,995 --> 00:21:05,005
+and pays for deposits that are that's
+ 
+
+1161
+00:21:05,005 --> 00:21:06,495
+and pays for deposits that are that's
+how interest rates are moved to where
+
+1162
+00:21:06,495 --> 00:21:06,505
+how interest rates are moved to where
+ 
+
+1163
+00:21:06,505 --> 00:21:07,995
+how interest rates are moved to where
+they need to be
+
+1164
+00:21:07,995 --> 00:21:08,005
+they need to be
+ 
+
+1165
+00:21:08,005 --> 00:21:10,995
+they need to be
+to reduce inflation or keep the economy
+
+1166
+00:21:10,995 --> 00:21:11,005
+to reduce inflation or keep the economy
+ 
+
+1167
+00:21:11,005 --> 00:21:11,995
+to reduce inflation or keep the economy
+growing.
+
+1168
+00:21:11,995 --> 00:21:12,005
+growing.
+ 
+
+1169
+00:21:12,005 --> 00:21:13,495
+growing.
+>> Would you say that the liquidity
+
+1170
+00:21:13,495 --> 00:21:13,505
+>> Would you say that the liquidity
+ 
+
+1171
+00:21:13,505 --> 00:21:17,095
+>> Would you say that the liquidity
+requirements of banks today in general
+
+1172
+00:21:17,095 --> 00:21:17,105
+requirements of banks today in general
+ 
+
+1173
+00:21:17,105 --> 00:21:20,695
+requirements of banks today in general
+here in the US is greater, the same,
+
+1174
+00:21:20,695 --> 00:21:20,705
+here in the US is greater, the same,
+ 
+
+1175
+00:21:20,705 --> 00:21:23,795
+here in the US is greater, the same,
+different than it was 20 years ago?
+
+1176
+00:21:23,795 --> 00:21:23,805
+different than it was 20 years ago?
+ 
+
+1177
+00:21:23,805 --> 00:21:24,695
+different than it was 20 years ago?
+How does that
+
+1178
+00:21:24,695 --> 00:21:24,705
+How does that
+ 
+
+1179
+00:21:24,705 --> 00:21:27,495
+How does that
+>> Well, it's really different. Um before
+
+1180
+00:21:27,495 --> 00:21:27,505
+>> Well, it's really different. Um before
+ 
+
+1181
+00:21:27,505 --> 00:21:30,695
+>> Well, it's really different. Um before
+the global financial crisis, it had been
+
+1182
+00:21:30,695 --> 00:21:30,705
+the global financial crisis, it had been
+ 
+
+1183
+00:21:30,705 --> 00:21:33,795
+the global financial crisis, it had been
+uh the liquidity was judged by a bank's
+
+1184
+00:21:33,795 --> 00:21:33,805
+uh the liquidity was judged by a bank's
+ 
+
+1185
+00:21:33,805 --> 00:21:36,095
+uh the liquidity was judged by a bank's
+capacity to contingency funding,
+
+1186
+00:21:36,095 --> 00:21:36,105
+capacity to contingency funding,
+ 
+
+1187
+00:21:36,105 --> 00:21:38,995
+capacity to contingency funding,
+reliable funding. Uh nobody expected a
+
+1188
+00:21:38,995 --> 00:21:39,005
+reliable funding. Uh nobody expected a
+ 
+
+1189
+00:21:39,005 --> 00:21:40,795
+reliable funding. Uh nobody expected a
+bank to meet their liquidity needs on
+
+1190
+00:21:40,795 --> 00:21:40,805
+bank to meet their liquidity needs on
+ 
+
+1191
+00:21:40,805 --> 00:21:42,495
+bank to meet their liquidity needs on
+the asset side of their balance sheet.
+
+1192
+00:21:42,495 --> 00:21:42,505
+the asset side of their balance sheet.
+ 
+
+1193
+00:21:42,505 --> 00:21:43,995
+the asset side of their balance sheet.
+That was something that
+
+1194
+00:21:43,995 --> 00:21:44,005
+That was something that
+ 
+
+1195
+00:21:44,005 --> 00:21:46,195
+That was something that
+that like a small, unsophisticated bank
+
+1196
+00:21:46,195 --> 00:21:46,205
+that like a small, unsophisticated bank
+ 
+
+1197
+00:21:46,205 --> 00:21:47,295
+that like a small, unsophisticated bank
+would do
+
+1198
+00:21:47,295 --> 00:21:47,305
+would do
+ 
+
+1199
+00:21:47,305 --> 00:21:48,195
+would do
+and would probably and would be
+
+1200
+00:21:48,195 --> 00:21:48,205
+and would probably and would be
+ 
+
+1201
+00:21:48,205 --> 00:21:49,895
+and would probably and would be
+criticized for it by their supervisor
+
+1202
+00:21:49,895 --> 00:21:49,905
+criticized for it by their supervisor
+ 
+
+1203
+00:21:49,905 --> 00:21:51,495
+criticized for it by their supervisor
+because it was like they they weren't
+
+1204
+00:21:51,495 --> 00:21:51,505
+because it was like they they weren't
+ 
+
+1205
+00:21:51,505 --> 00:21:53,495
+because it was like they they weren't
+making enough money.
+
+1206
+00:21:53,495 --> 00:21:53,505
+making enough money.
+ 
+
+1207
+00:21:53,505 --> 00:21:57,095
+making enough money.
+But after the crisis, uh the regulations
+
+1208
+00:21:57,095 --> 00:21:57,105
+But after the crisis, uh the regulations
+ 
+
+1209
+00:21:57,105 --> 00:22:00,195
+But after the crisis, uh the regulations
+really focused on making each bank a
+
+1210
+00:22:00,195 --> 00:22:00,205
+really focused on making each bank a
+ 
+
+1211
+00:22:00,205 --> 00:22:02,395
+really focused on making each bank a
+you know a fortress that can solve all
+
+1212
+00:22:02,395 --> 00:22:02,405
+you know a fortress that can solve all
+ 
+
+1213
+00:22:02,405 --> 00:22:03,695
+you know a fortress that can solve all
+of its own problems, wasn't
+
+1214
+00:22:03,695 --> 00:22:03,705
+of its own problems, wasn't
+ 
+
+1215
+00:22:03,705 --> 00:22:06,695
+of its own problems, wasn't
+interconnected. Uh and so the focus was
+
+1216
+00:22:06,695 --> 00:22:06,705
+interconnected. Uh and so the focus was
+ 
+
+1217
+00:22:06,705 --> 00:22:09,395
+interconnected. Uh and so the focus was
+on requiring the banks to hold a lot of
+
+1218
+00:22:09,395 --> 00:22:09,405
+on requiring the banks to hold a lot of
+ 
+
+1219
+00:22:09,405 --> 00:22:11,195
+on requiring the banks to hold a lot of
+liquid assets, including reserve
+
+1220
+00:22:11,195 --> 00:22:11,205
+liquid assets, including reserve
+ 
+
+1221
+00:22:11,205 --> 00:22:13,495
+liquid assets, including reserve
+balances at the central bank to meet
+
+1222
+00:22:13,495 --> 00:22:13,505
+balances at the central bank to meet
+ 
+
+1223
+00:22:13,505 --> 00:22:15,795
+balances at the central bank to meet
+their funding needs. But this is an area
+
+1224
+00:22:15,795 --> 00:22:15,805
+their funding needs. But this is an area
+ 
+
+1225
+00:22:15,805 --> 00:22:17,595
+their funding needs. But this is an area
+where I really wish I'd known my history
+
+1226
+00:22:17,595 --> 00:22:17,605
+where I really wish I'd known my history
+ 
+
+1227
+00:22:17,605 --> 00:22:19,895
+where I really wish I'd known my history
+because it had been understood since the
+
+1228
+00:22:19,895 --> 00:22:19,905
+because it had been understood since the
+ 
+
+1229
+00:22:19,905 --> 00:22:22,395
+because it had been understood since the
+19th century that you can't make a bank
+
+1230
+00:22:22,395 --> 00:22:22,405
+19th century that you can't make a bank
+ 
+
+1231
+00:22:22,405 --> 00:22:23,895
+19th century that you can't make a bank
+more liquid by requiring it to hold
+
+1232
+00:22:23,895 --> 00:22:23,905
+more liquid by requiring it to hold
+ 
+
+1233
+00:22:23,905 --> 00:22:26,096
+more liquid by requiring it to hold
+liquid assets because if it uses the
+
+1234
+00:22:26,096 --> 00:22:26,106
+liquid assets because if it uses the
+ 
+
+1235
+00:22:26,106 --> 00:22:27,996
+liquid assets because if it uses the
+liquid assets, it violates the
+
+1236
+00:22:27,996 --> 00:22:28,006
+liquid assets, it violates the
+ 
+
+1237
+00:22:28,006 --> 00:22:29,396
+liquid assets, it violates the
+requirement.
+
+1238
+00:22:29,396 --> 00:22:29,406
+requirement.
+ 
+
+1239
+00:22:29,406 --> 00:22:32,696
+requirement.
+Uh and so I I do think that the So banks
+
+1240
+00:22:32,696 --> 00:22:32,706
+Uh and so I I do think that the So banks
+ 
+
+1241
+00:22:32,706 --> 00:22:34,396
+Uh and so I I do think that the So banks
+hold a lot more liquid assets. They're
+
+1242
+00:22:34,396 --> 00:22:34,406
+hold a lot more liquid assets. They're
+ 
+
+1243
+00:22:34,406 --> 00:22:35,896
+hold a lot more liquid assets. They're
+required to.
+
+1244
+00:22:35,896 --> 00:22:35,906
+required to.
+ 
+
+1245
+00:22:35,906 --> 00:22:38,796
+required to.
+Uh but as we saw with SVB uh and
+
+1246
+00:22:38,796 --> 00:22:38,806
+Uh but as we saw with SVB uh and
+ 
+
+1247
+00:22:38,806 --> 00:22:41,696
+Uh but as we saw with SVB uh and
+Signature Bank in March 2023, they had a
+
+1248
+00:22:41,696 --> 00:22:41,706
+Signature Bank in March 2023, they had a
+ 
+
+1249
+00:22:41,706 --> 00:22:43,696
+Signature Bank in March 2023, they had a
+ton of liquid assets, but they weren't
+
+1250
+00:22:43,696 --> 00:22:43,706
+ton of liquid assets, but they weren't
+ 
+
+1251
+00:22:43,706 --> 00:22:45,696
+ton of liquid assets, but they weren't
+ready to borrow from the discount.
+
+1252
+00:22:45,696 --> 00:22:45,706
+ready to borrow from the discount.
+ 
+
+1253
+00:22:45,706 --> 00:22:47,896
+ready to borrow from the discount.
+Uh and and and they failed in a
+
+1254
+00:22:47,896 --> 00:22:47,906
+Uh and and and they failed in a
+ 
+
+1255
+00:22:47,906 --> 00:22:49,396
+Uh and and and they failed in a
+disorderly way. The government had to
+
+1256
+00:22:49,396 --> 00:22:49,406
+disorderly way. The government had to
+ 
+
+1257
+00:22:49,406 --> 00:22:51,796
+disorderly way. The government had to
+intervene in a in a massive way. It was
+
+1258
+00:22:51,796 --> 00:22:51,806
+intervene in a in a massive way. It was
+ 
+
+1259
+00:22:51,806 --> 00:22:53,296
+intervene in a in a massive way. It was
+really kind of tragic cuz that was what
+
+1260
+00:22:53,296 --> 00:22:53,306
+really kind of tragic cuz that was what
+ 
+
+1261
+00:22:53,306 --> 00:22:54,996
+really kind of tragic cuz that was what
+was supposed to be avoided.
+
+1262
+00:22:54,996 --> 00:22:55,006
+was supposed to be avoided.
+ 
+
+1263
+00:22:55,006 --> 00:22:56,496
+was supposed to be avoided.
+>> Was that an ego thing, by the way?
+
+1264
+00:22:56,496 --> 00:22:56,506
+>> Was that an ego thing, by the way?
+ 
+
+1265
+00:22:56,506 --> 00:22:57,796
+>> Was that an ego thing, by the way?
+Because that's that was going to be my
+
+1266
+00:22:57,796 --> 00:22:57,806
+Because that's that was going to be my
+ 
+
+1267
+00:22:57,806 --> 00:23:01,296
+Because that's that was going to be my
+next question. It It seems by borrowing
+
+1268
+00:23:01,296 --> 00:23:01,306
+next question. It It seems by borrowing
+ 
+
+1269
+00:23:01,306 --> 00:23:03,396
+next question. It It seems by borrowing
+from the discount window are I guess
+
+1270
+00:23:03,396 --> 00:23:03,406
+from the discount window are I guess
+ 
+
+1271
+00:23:03,406 --> 00:23:06,296
+from the discount window are I guess
+banks think that they're signaling uh
+
+1272
+00:23:06,296 --> 00:23:06,306
+banks think that they're signaling uh
+ 
+
+1273
+00:23:06,306 --> 00:23:08,396
+banks think that they're signaling uh
+issue that they have issues, right?
+
+1274
+00:23:08,396 --> 00:23:08,406
+issue that they have issues, right?
+ 
+
+1275
+00:23:08,406 --> 00:23:08,796
+issue that they have issues, right?
+>> that's right.
+
+1276
+00:23:08,796 --> 00:23:08,806
+>> that's right.
+ 
+
+1277
+00:23:08,806 --> 00:23:12,196
+>> that's right.
+>> So so um how do you get them to take
+
+1278
+00:23:12,196 --> 00:23:12,206
+>> So so um how do you get them to take
+ 
+
+1279
+00:23:12,206 --> 00:23:15,096
+>> So so um how do you get them to take
+money before it's too late or do you see
+
+1280
+00:23:15,096 --> 00:23:15,106
+money before it's too late or do you see
+ 
+
+1281
+00:23:15,106 --> 00:23:18,496
+money before it's too late or do you see
+more banks possibly having that Oh,
+
+1282
+00:23:18,496 --> 00:23:18,506
+more banks possibly having that Oh,
+ 
+
+1283
+00:23:18,506 --> 00:23:19,496
+more banks possibly having that Oh,
+we're good enough.
+
+1284
+00:23:19,496 --> 00:23:19,506
+we're good enough.
+ 
+
+1285
+00:23:19,506 --> 00:23:20,896
+we're good enough.
+>> You know, the stigma has been around
+
+1286
+00:23:20,896 --> 00:23:20,906
+>> You know, the stigma has been around
+ 
+
+1287
+00:23:20,906 --> 00:23:23,496
+>> You know, the stigma has been around
+since the 1920s. It's kind of embedded
+
+1288
+00:23:23,496 --> 00:23:23,506
+since the 1920s. It's kind of embedded
+ 
+
+1289
+00:23:23,506 --> 00:23:26,096
+since the 1920s. It's kind of embedded
+in the Fed's uh
+
+1290
+00:23:26,096 --> 00:23:26,106
+in the Fed's uh
+ 
+
+1291
+00:23:26,106 --> 00:23:27,896
+in the Fed's uh
+uh come hither, stay away view towards
+
+1292
+00:23:27,896 --> 00:23:27,906
+uh come hither, stay away view towards
+ 
+
+1293
+00:23:27,906 --> 00:23:29,896
+uh come hither, stay away view towards
+lending to banks. They they they want
+
+1294
+00:23:29,896 --> 00:23:29,906
+lending to banks. They they they want
+ 
+
+1295
+00:23:29,906 --> 00:23:31,196
+lending to banks. They they they want
+banks to come in and borrow when it's
+
+1296
+00:23:31,196 --> 00:23:31,206
+banks to come in and borrow when it's
+ 
+
+1297
+00:23:31,206 --> 00:23:32,396
+banks to come in and borrow when it's
+appropriate from them to do so, but they
+
+1298
+00:23:32,396 --> 00:23:32,406
+appropriate from them to do so, but they
+ 
+
+1299
+00:23:32,406 --> 00:23:33,296
+appropriate from them to do so, but they
+don't want to come in and borrow too
+
+1300
+00:23:33,296 --> 00:23:33,306
+don't want to come in and borrow too
+ 
+
+1301
+00:23:33,306 --> 00:23:34,696
+don't want to come in and borrow too
+much.
+
+1302
+00:23:34,696 --> 00:23:34,706
+much.
+ 
+
+1303
+00:23:34,706 --> 00:23:37,396
+much.
+And they bounced between that over the
+
+1304
+00:23:37,396 --> 00:23:37,406
+And they bounced between that over the
+ 
+
+1305
+00:23:37,406 --> 00:23:40,296
+And they bounced between that over the
+uh over the decades. And uh there is no
+
+1306
+00:23:40,296 --> 00:23:40,306
+uh over the decades. And uh there is no
+ 
+
+1307
+00:23:40,306 --> 00:23:43,396
+uh over the decades. And uh there is no
+simple solution to it. Uh but you know,
+
+1308
+00:23:43,396 --> 00:23:43,406
+simple solution to it. Uh but you know,
+ 
+
+1309
+00:23:43,406 --> 00:23:45,096
+simple solution to it. Uh but you know,
+we one of the one of the cool projects I
+
+1310
+00:23:45,096 --> 00:23:45,106
+we one of the one of the cool projects I
+ 
+
+1311
+00:23:45,106 --> 00:23:47,796
+we one of the one of the cool projects I
+was in involved in was in 2003 we
+
+1312
+00:23:47,796 --> 00:23:47,806
+was in involved in was in 2003 we
+ 
+
+1313
+00:23:47,806 --> 00:23:49,696
+was in involved in was in 2003 we
+totally redid how the discount window
+
+1314
+00:23:49,696 --> 00:23:49,706
+totally redid how the discount window
+ 
+
+1315
+00:23:49,706 --> 00:23:52,696
+totally redid how the discount window
+was done. Uh and we got rid of a lot of
+
+1316
+00:23:52,696 --> 00:23:52,706
+was done. Uh and we got rid of a lot of
+ 
+
+1317
+00:23:52,706 --> 00:23:54,896
+was done. Uh and we got rid of a lot of
+the rules. We wanted it to be just based
+
+1318
+00:23:54,896 --> 00:23:54,906
+the rules. We wanted it to be just based
+ 
+
+1319
+00:23:54,906 --> 00:23:57,096
+the rules. We wanted it to be just based
+on an elevated rate uh
+
+1320
+00:23:57,096 --> 00:23:57,106
+on an elevated rate uh
+ 
+
+1321
+00:23:57,106 --> 00:23:59,596
+on an elevated rate uh
+and uh rather than rules. You would just
+
+1322
+00:23:59,596 --> 00:23:59,606
+and uh rather than rules. You would just
+ 
+
+1323
+00:23:59,606 --> 00:24:02,296
+and uh rather than rules. You would just
+choose to come in uh if you if it was
+
+1324
+00:24:02,296 --> 00:24:02,306
+choose to come in uh if you if it was
+ 
+
+1325
+00:24:02,306 --> 00:24:05,196
+choose to come in uh if you if it was
+the right thing to do. But um
+
+1326
+00:24:05,196 --> 00:24:05,206
+the right thing to do. But um
+ 
+
+1327
+00:24:05,206 --> 00:24:07,696
+the right thing to do. But um
+uh and it was slowly working.
+
+1328
+00:24:07,696 --> 00:24:07,706
+uh and it was slowly working.
+ 
+
+1329
+00:24:07,706 --> 00:24:09,696
+uh and it was slowly working.
+Uh it was slowly we were seeing banks
+
+1330
+00:24:09,696 --> 00:24:09,706
+Uh it was slowly we were seeing banks
+ 
+
+1331
+00:24:09,706 --> 00:24:12,396
+Uh it was slowly we were seeing banks
+more willing to use it. Uh but then, you
+
+1332
+00:24:12,396 --> 00:24:12,406
+more willing to use it. Uh but then, you
+ 
+
+1333
+00:24:12,406 --> 00:24:14,196
+more willing to use it. Uh but then, you
+know, in the crisis Congress and others
+
+1334
+00:24:14,196 --> 00:24:14,206
+know, in the crisis Congress and others
+ 
+
+1335
+00:24:14,206 --> 00:24:16,296
+know, in the crisis Congress and others
+really uh criticized banks for
+
+1336
+00:24:16,296 --> 00:24:16,306
+really uh criticized banks for
+ 
+
+1337
+00:24:16,306 --> 00:24:18,096
+really uh criticized banks for
+borrowing. Borrowing was seen as a
+
+1338
+00:24:18,096 --> 00:24:18,106
+borrowing. Borrowing was seen as a
+ 
+
+1339
+00:24:18,106 --> 00:24:22,196
+borrowing. Borrowing was seen as a
+bailout. Uh and that just led to uh a
+
+1340
+00:24:22,196 --> 00:24:22,206
+bailout. Uh and that just led to uh a
+ 
+
+1341
+00:24:22,206 --> 00:24:24,996
+bailout. Uh and that just led to uh a
+much a horrible increase in stigma. And
+
+1342
+00:24:24,996 --> 00:24:25,006
+much a horrible increase in stigma. And
+ 
+
+1343
+00:24:25,006 --> 00:24:26,296
+much a horrible increase in stigma. And
+then that was made even worse by the
+
+1344
+00:24:26,296 --> 00:24:26,306
+then that was made even worse by the
+ 
+
+1345
+00:24:26,306 --> 00:24:28,396
+then that was made even worse by the
+fact that the Fed is now conducting
+
+1346
+00:24:28,396 --> 00:24:28,406
+fact that the Fed is now conducting
+ 
+
+1347
+00:24:28,406 --> 00:24:30,297
+fact that the Fed is now conducting
+policy by having a giant balance sheet.
+
+1348
+00:24:30,297 --> 00:24:30,307
+policy by having a giant balance sheet.
+ 
+
+1349
+00:24:30,307 --> 00:24:32,097
+policy by having a giant balance sheet.
+There's a lot of reserves. Nobody ever
+
+1350
+00:24:32,097 --> 00:24:32,107
+There's a lot of reserves. Nobody ever
+ 
+
+1351
+00:24:32,107 --> 00:24:34,797
+There's a lot of reserves. Nobody ever
+really comes into the window unless they
+
+1352
+00:24:34,797 --> 00:24:34,807
+really comes into the window unless they
+ 
+
+1353
+00:24:34,807 --> 00:24:37,697
+really comes into the window unless they
+have trouble. So it's and that so that's
+
+1354
+00:24:37,697 --> 00:24:37,707
+have trouble. So it's and that so that's
+ 
+
+1355
+00:24:37,707 --> 00:24:39,797
+have trouble. So it's and that so that's
+just part of the problem. The Fed is
+
+1356
+00:24:39,797 --> 00:24:39,807
+just part of the problem. The Fed is
+ 
+
+1357
+00:24:39,807 --> 00:24:42,397
+just part of the problem. The Fed is
+>> image is the truth. The the impression
+
+1358
+00:24:42,397 --> 00:24:42,407
+>> image is the truth. The the impression
+ 
+
+1359
+00:24:42,407 --> 00:24:45,197
+>> image is the truth. The the impression
+that people have, the stigma is is a
+
+1360
+00:24:45,197 --> 00:24:45,207
+that people have, the stigma is is a
+ 
+
+1361
+00:24:45,207 --> 00:24:47,897
+that people have, the stigma is is a
+reality now. That that that you're all
+
+1362
+00:24:47,897 --> 00:24:47,907
+reality now. That that that you're all
+ 
+
+1363
+00:24:47,907 --> 00:24:49,897
+reality now. That that that you're all
+that that people the banks will only
+
+1364
+00:24:49,897 --> 00:24:49,907
+that that people the banks will only
+ 
+
+1365
+00:24:49,907 --> 00:24:52,497
+that that people the banks will only
+come to the discount window when they're
+
+1366
+00:24:52,497 --> 00:24:52,507
+come to the discount window when they're
+ 
+
+1367
+00:24:52,507 --> 00:24:55,397
+come to the discount window when they're
+even um in in extreme trouble. And then
+
+1368
+00:24:55,397 --> 00:24:55,407
+even um in in extreme trouble. And then
+ 
+
+1369
+00:24:55,407 --> 00:24:57,897
+even um in in extreme trouble. And then
+there's the folks like SBB who like you
+
+1370
+00:24:57,897 --> 00:24:57,907
+there's the folks like SBB who like you
+ 
+
+1371
+00:24:57,907 --> 00:24:59,397
+there's the folks like SBB who like you
+know they may just lose it. They they
+
+1372
+00:24:59,397 --> 00:24:59,407
+know they may just lose it. They they
+ 
+
+1373
+00:24:59,407 --> 00:25:01,997
+know they may just lose it. They they
+refuse to to to pull the trigger soon
+
+1374
+00:25:01,997 --> 00:25:02,007
+refuse to to to pull the trigger soon
+ 
+
+1375
+00:25:02,007 --> 00:25:02,997
+refuse to to to pull the trigger soon
+enough
+
+1376
+00:25:02,997 --> 00:25:03,007
+enough
+ 
+
+1377
+00:25:03,007 --> 00:25:03,897
+enough
+and go down.
+
+1378
+00:25:03,897 --> 00:25:03,907
+and go down.
+ 
+
+1379
+00:25:03,907 --> 00:25:05,097
+and go down.
+>> One of the reasons they weren't prepared
+
+1380
+00:25:05,097 --> 00:25:05,107
+>> One of the reasons they weren't prepared
+ 
+
+1381
+00:25:05,107 --> 00:25:06,397
+>> One of the reasons they weren't prepared
+from the discount window is they just
+
+1382
+00:25:06,397 --> 00:25:06,407
+from the discount window is they just
+ 
+
+1383
+00:25:06,407 --> 00:25:08,197
+from the discount window is they just
+said well nobody does nobody uses the
+
+1384
+00:25:08,197 --> 00:25:08,207
+said well nobody does nobody uses the
+ 
+
+1385
+00:25:08,207 --> 00:25:09,597
+said well nobody does nobody uses the
+discount window.
+
+1386
+00:25:09,597 --> 00:25:09,607
+discount window.
+ 
+
+1387
+00:25:09,607 --> 00:25:11,097
+discount window.
+But they also weren't prepared to use
+
+1388
+00:25:11,097 --> 00:25:11,107
+But they also weren't prepared to use
+ 
+
+1389
+00:25:11,107 --> 00:25:12,897
+But they also weren't prepared to use
+this Fed the Fed's standing repo
+
+1390
+00:25:12,897 --> 00:25:12,907
+this Fed the Fed's standing repo
+ 
+
+1391
+00:25:12,907 --> 00:25:15,497
+this Fed the Fed's standing repo
+facilities uh and that was because they
+
+1392
+00:25:15,497 --> 00:25:15,507
+facilities uh and that was because they
+ 
+
+1393
+00:25:15,507 --> 00:25:16,997
+facilities uh and that was because they
+weren't going to be given any regulatory
+
+1394
+00:25:16,997 --> 00:25:17,007
+weren't going to be given any regulatory
+ 
+
+1395
+00:25:17,007 --> 00:25:18,997
+weren't going to be given any regulatory
+credit for that capacity.
+
+1396
+00:25:18,997 --> 00:25:19,007
+credit for that capacity.
+ 
+
+1397
+00:25:19,007 --> 00:25:20,997
+credit for that capacity.
+Uh it wasn't it wasn't in their
+
+1398
+00:25:20,997 --> 00:25:21,007
+Uh it wasn't it wasn't in their
+ 
+
+1399
+00:25:21,007 --> 00:25:23,497
+Uh it wasn't it wasn't in their
+interests to establish the the the repo
+
+1400
+00:25:23,497 --> 00:25:23,507
+interests to establish the the the repo
+ 
+
+1401
+00:25:23,507 --> 00:25:24,997
+interests to establish the the the repo
+capacity. They didn't fund themselves
+
+1402
+00:25:24,997 --> 00:25:25,007
+capacity. They didn't fund themselves
+ 
+
+1403
+00:25:25,007 --> 00:25:27,697
+capacity. They didn't fund themselves
+with repo. Uh but and they were having
+
+1404
+00:25:27,697 --> 00:25:27,707
+with repo. Uh but and they were having
+ 
+
+1405
+00:25:27,707 --> 00:25:29,397
+with repo. Uh but and they were having
+trouble passing these liquidity
+
+1406
+00:25:29,397 --> 00:25:29,407
+trouble passing these liquidity
+ 
+
+1407
+00:25:29,407 --> 00:25:31,297
+trouble passing these liquidity
+requirements that they were facing,
+
+1408
+00:25:31,297 --> 00:25:31,307
+requirements that they were facing,
+ 
+
+1409
+00:25:31,307 --> 00:25:33,197
+requirements that they were facing,
+particularly about being able to turn
+
+1410
+00:25:33,197 --> 00:25:33,207
+particularly about being able to turn
+ 
+
+1411
+00:25:33,207 --> 00:25:35,897
+particularly about being able to turn
+their assets into cash. Uh and so they
+
+1412
+00:25:35,897 --> 00:25:35,907
+their assets into cash. Uh and so they
+ 
+
+1413
+00:25:35,907 --> 00:25:38,097
+their assets into cash. Uh and so they
+asked the Fed could we if we signed up
+
+1414
+00:25:38,097 --> 00:25:38,107
+asked the Fed could we if we signed up
+ 
+
+1415
+00:25:38,107 --> 00:25:39,397
+asked the Fed could we if we signed up
+for this would would that allow us to
+
+1416
+00:25:39,397 --> 00:25:39,407
+for this would would that allow us to
+ 
+
+1417
+00:25:39,407 --> 00:25:41,697
+for this would would that allow us to
+pass the test? And the Fed said no.
+
+1418
+00:25:41,697 --> 00:25:41,707
+pass the test? And the Fed said no.
+ 
+
+1419
+00:25:41,707 --> 00:25:43,597
+pass the test? And the Fed said no.
+Uh which is a real flaw in how these
+
+1420
+00:25:43,597 --> 00:25:43,607
+Uh which is a real flaw in how these
+ 
+
+1421
+00:25:43,607 --> 00:25:45,397
+Uh which is a real flaw in how these
+regulations were designed. But to the
+
+1422
+00:25:45,397 --> 00:25:45,407
+regulations were designed. But to the
+ 
+
+1423
+00:25:45,407 --> 00:25:48,397
+regulations were designed. But to the
+Fed's credit they fixed that uh that
+
+1424
+00:25:48,397 --> 00:25:48,407
+Fed's credit they fixed that uh that
+ 
+
+1425
+00:25:48,407 --> 00:25:50,397
+Fed's credit they fixed that uh that
+that part of it about a year later. They
+
+1426
+00:25:50,397 --> 00:25:50,407
+that part of it about a year later. They
+ 
+
+1427
+00:25:50,407 --> 00:25:52,997
+that part of it about a year later. They
+said yeah. Now you can point to the
+
+1428
+00:25:52,997 --> 00:25:53,007
+said yeah. Now you can point to the
+ 
+
+1429
+00:25:53,007 --> 00:25:54,397
+said yeah. Now you can point to the
+discount window or standing repo
+
+1430
+00:25:54,397 --> 00:25:54,407
+discount window or standing repo
+ 
+
+1431
+00:25:54,407 --> 00:25:55,797
+discount window or standing repo
+facility as the way you're going to
+
+1432
+00:25:55,797 --> 00:25:55,807
+facility as the way you're going to
+ 
+
+1433
+00:25:55,807 --> 00:25:57,097
+facility as the way you're going to
+convert your
+
+1434
+00:25:57,097 --> 00:25:57,107
+convert your
+ 
+
+1435
+00:25:57,107 --> 00:25:59,097
+convert your
+liquid assets into cash. But there's a
+
+1436
+00:25:59,097 --> 00:25:59,107
+liquid assets into cash. But there's a
+ 
+
+1437
+00:25:59,107 --> 00:26:01,197
+liquid assets into cash. But there's a
+lot more work to be done. That's kind of
+
+1438
+00:26:01,197 --> 00:26:01,207
+lot more work to be done. That's kind of
+ 
+
+1439
+00:26:01,207 --> 00:26:03,697
+lot more work to be done. That's kind of
+a big part of what I do.
+
+1440
+00:26:03,697 --> 00:26:03,707
+a big part of what I do.
+ 
+
+1441
+00:26:03,707 --> 00:26:06,497
+a big part of what I do.
+>> It is such a great great role you have
+
+1442
+00:26:06,497 --> 00:26:06,507
+>> It is such a great great role you have
+ 
+
+1443
+00:26:06,507 --> 00:26:08,897
+>> It is such a great great role you have
+and it it actually does move the needle
+
+1444
+00:26:08,897 --> 00:26:08,907
+and it it actually does move the needle
+ 
+
+1445
+00:26:08,907 --> 00:26:10,697
+and it it actually does move the needle
+on the future which is and I really
+
+1446
+00:26:10,697 --> 00:26:10,707
+on the future which is and I really
+ 
+
+1447
+00:26:10,707 --> 00:26:12,897
+on the future which is and I really
+appreciate you coming and talking to us.
+
+1448
+00:26:12,897 --> 00:26:12,907
+appreciate you coming and talking to us.
+ 
+
+1449
+00:26:12,907 --> 00:26:15,497
+appreciate you coming and talking to us.
+I hope that you will join me again once
+
+1450
+00:26:15,497 --> 00:26:15,507
+I hope that you will join me again once
+ 
+
+1451
+00:26:15,507 --> 00:26:17,997
+I hope that you will join me again once
+a year at least besides the fishing but
+
+1452
+00:26:17,997 --> 00:26:18,007
+a year at least besides the fishing but
+ 
+
+1453
+00:26:18,007 --> 00:26:20,697
+a year at least besides the fishing but
+here to talk and and
+
+1454
+00:26:20,697 --> 00:26:20,707
+here to talk and and
+ 
+
+1455
+00:26:20,707 --> 00:26:23,697
+here to talk and and
+share. Let's just take one before we go
+
+1456
+00:26:23,697 --> 00:26:23,707
+share. Let's just take one before we go
+ 
+
+1457
+00:26:23,707 --> 00:26:25,697
+share. Let's just take one before we go
+I wanted to look at today because we
+
+1458
+00:26:25,697 --> 00:26:25,707
+I wanted to look at today because we
+ 
+
+1459
+00:26:25,707 --> 00:26:27,997
+I wanted to look at today because we
+talked a lot about the history. We've
+
+1460
+00:26:27,997 --> 00:26:28,007
+talked a lot about the history. We've
+ 
+
+1461
+00:26:28,007 --> 00:26:29,797
+talked a lot about the history. We've
+talked a little bit about your role at
+
+1462
+00:26:29,797 --> 00:26:29,807
+talked a little bit about your role at
+ 
+
+1463
+00:26:29,807 --> 00:26:31,799
+talked a little bit about your role at
+Bank Policy Institute. obviously a very
+
+1464
+00:26:31,799 --> 00:26:31,809
+Bank Policy Institute. obviously a very
+ 
+
+1465
+00:26:31,809 --> 00:26:34,099
+Bank Policy Institute. obviously a very
+influential role. When you're talking
+
+1466
+00:26:34,099 --> 00:26:34,109
+influential role. When you're talking
+ 
+
+1467
+00:26:34,109 --> 00:26:36,499
+influential role. When you're talking
+about your client, your your
+
+1468
+00:26:36,499 --> 00:26:36,509
+about your client, your your
+ 
+
+1469
+00:26:36,509 --> 00:26:36,799
+about your client, your your
+>> Yeah.
+
+1470
+00:26:36,799 --> 00:26:36,809
+>> Yeah.
+ 
+
+1471
+00:26:36,809 --> 00:26:38,499
+>> Yeah.
+>> Yeah, your members being the 40 largest
+
+1472
+00:26:38,499 --> 00:26:38,509
+>> Yeah, your members being the 40 largest
+ 
+
+1473
+00:26:38,509 --> 00:26:40,199
+>> Yeah, your members being the 40 largest
+banks you means you're in the room with
+
+1474
+00:26:40,199 --> 00:26:40,209
+banks you means you're in the room with
+ 
+
+1475
+00:26:40,209 --> 00:26:42,099
+banks you means you're in the room with
+guys like Jamie Dimon quite often,
+
+1476
+00:26:42,099 --> 00:26:42,109
+guys like Jamie Dimon quite often,
+ 
+
+1477
+00:26:42,109 --> 00:26:45,099
+guys like Jamie Dimon quite often,
+right? You know. So, um very very
+
+1478
+00:26:45,099 --> 00:26:45,109
+right? You know. So, um very very
+ 
+
+1479
+00:26:45,109 --> 00:26:47,999
+right? You know. So, um very very
+important. Where do you see
+
+1480
+00:26:47,999 --> 00:26:48,009
+important. Where do you see
+ 
+
+1481
+00:26:48,009 --> 00:26:50,399
+important. Where do you see
+uh the risk these days? Is there I mean
+
+1482
+00:26:50,399 --> 00:26:50,409
+uh the risk these days? Is there I mean
+ 
+
+1483
+00:26:50,409 --> 00:26:52,299
+uh the risk these days? Is there I mean
+I I I don't know how much you can get it
+
+1484
+00:26:52,299 --> 00:26:52,309
+I I I don't know how much you can get it
+ 
+
+1485
+00:26:52,309 --> 00:26:54,499
+I I I don't know how much you can get it
+and I and again you can also say that I
+
+1486
+00:26:54,499 --> 00:26:54,509
+and I and again you can also say that I
+ 
+
+1487
+00:26:54,509 --> 00:26:56,899
+and I and again you can also say that I
+know you're speaking as you Bill Nelson,
+
+1488
+00:26:56,899 --> 00:26:56,909
+know you're speaking as you Bill Nelson,
+ 
+
+1489
+00:26:56,909 --> 00:27:00,299
+know you're speaking as you Bill Nelson,
+not as a um you know on behalf of BPI
+
+1490
+00:27:00,299 --> 00:27:00,309
+not as a um you know on behalf of BPI
+ 
+
+1491
+00:27:00,309 --> 00:27:02,499
+not as a um you know on behalf of BPI
+here. But do you
+
+1492
+00:27:02,499 --> 00:27:02,509
+here. But do you
+ 
+
+1493
+00:27:02,509 --> 00:27:03,799
+here. But do you
+where do you see or do you have
+
+1494
+00:27:03,799 --> 00:27:03,809
+where do you see or do you have
+ 
+
+1495
+00:27:03,809 --> 00:27:06,599
+where do you see or do you have
+concerns? I mean I have a bunch, but I
+
+1496
+00:27:06,599 --> 00:27:06,609
+concerns? I mean I have a bunch, but I
+ 
+
+1497
+00:27:06,609 --> 00:27:07,099
+concerns? I mean I have a bunch, but I
+my opinion
+
+1498
+00:27:07,099 --> 00:27:07,109
+my opinion
+ 
+
+1499
+00:27:07,109 --> 00:27:08,099
+my opinion
+>> they have the same concerns that
+
+1500
+00:27:08,099 --> 00:27:08,109
+>> they have the same concerns that
+ 
+
+1501
+00:27:08,109 --> 00:27:09,999
+>> they have the same concerns that
+everyone else has. Uh
+
+1502
+00:27:09,999 --> 00:27:10,009
+everyone else has. Uh
+ 
+
+1503
+00:27:10,009 --> 00:27:12,699
+everyone else has. Uh
+I'm I'm worried that the AI
+
+1504
+00:27:12,699 --> 00:27:12,709
+I'm I'm worried that the AI
+ 
+
+1505
+00:27:12,709 --> 00:27:15,199
+I'm I'm worried that the AI
+uh asset pricing is is all sort of based
+
+1506
+00:27:15,199 --> 00:27:15,209
+uh asset pricing is is all sort of based
+ 
+
+1507
+00:27:15,209 --> 00:27:17,299
+uh asset pricing is is all sort of based
+on all of these different folks winning
+
+1508
+00:27:17,299 --> 00:27:17,309
+on all of these different folks winning
+ 
+
+1509
+00:27:17,309 --> 00:27:18,599
+on all of these different folks winning
+the same race that they're in and
+
+1510
+00:27:18,599 --> 00:27:18,609
+the same race that they're in and
+ 
+
+1511
+00:27:18,609 --> 00:27:19,699
+the same race that they're in and
+they're not going to all win the race
+
+1512
+00:27:19,699 --> 00:27:19,709
+they're not going to all win the race
+ 
+
+1513
+00:27:19,709 --> 00:27:21,499
+they're not going to all win the race
+that they're in and how that's going to
+
+1514
+00:27:21,499 --> 00:27:21,509
+that they're in and how that's going to
+ 
+
+1515
+00:27:21,509 --> 00:27:23,499
+that they're in and how that's going to
+play out and and I'm very concerned
+
+1516
+00:27:23,499 --> 00:27:23,509
+play out and and I'm very concerned
+ 
+
+1517
+00:27:23,509 --> 00:27:25,499
+play out and and I'm very concerned
+about fiscal sustainability.
+
+1518
+00:27:25,499 --> 00:27:25,509
+about fiscal sustainability.
+ 
+
+1519
+00:27:25,509 --> 00:27:27,699
+about fiscal sustainability.
+Uh you know around the world but but
+
+1520
+00:27:27,699 --> 00:27:27,709
+Uh you know around the world but but
+ 
+
+1521
+00:27:27,709 --> 00:27:30,399
+Uh you know around the world but but
+here in the US as well the ability to
+
+1522
+00:27:30,399 --> 00:27:30,409
+here in the US as well the ability to
+ 
+
+1523
+00:27:30,409 --> 00:27:32,199
+here in the US as well the ability to
+uh we're borrowing at levels that
+
+1524
+00:27:32,199 --> 00:27:32,209
+uh we're borrowing at levels that
+ 
+
+1525
+00:27:32,209 --> 00:27:33,999
+uh we're borrowing at levels that
+normally we've only borrowed during
+
+1526
+00:27:33,999 --> 00:27:34,009
+normally we've only borrowed during
+ 
+
+1527
+00:27:34,009 --> 00:27:35,999
+normally we've only borrowed during
+wartime in the past and
+
+1528
+00:27:35,999 --> 00:27:36,009
+wartime in the past and
+ 
+
+1529
+00:27:36,009 --> 00:27:36,699
+wartime in the past and
+uh
+
+1530
+00:27:36,699 --> 00:27:36,709
+uh
+ 
+
+1531
+00:27:36,709 --> 00:27:38,599
+uh
+you know that that
+
+1532
+00:27:38,599 --> 00:27:38,609
+you know that that
+ 
+
+1533
+00:27:38,609 --> 00:27:40,499
+you know that that
+you know something has to give to
+
+1534
+00:27:40,499 --> 00:27:40,509
+you know something has to give to
+ 
+
+1535
+00:27:40,509 --> 00:27:41,899
+you know something has to give to
+>> They has to give.
+
+1536
+00:27:41,899 --> 00:27:41,909
+>> They has to give.
+ 
+
+1537
+00:27:41,909 --> 00:27:42,399
+>> They has to give.
+>> Yeah.
+
+1538
+00:27:42,399 --> 00:27:42,409
+>> Yeah.
+ 
+
+1539
+00:27:42,409 --> 00:27:44,499
+>> Yeah.
+>> I remember in my
+
+1540
+00:27:44,499 --> 00:27:44,509
+>> I remember in my
+ 
+
+1541
+00:27:44,509 --> 00:27:48,099
+>> I remember in my
+economics 101 was you know okay if you
+
+1542
+00:27:48,099 --> 00:27:48,109
+economics 101 was you know okay if you
+ 
+
+1543
+00:27:48,109 --> 00:27:50,199
+economics 101 was you know okay if you
+if you borrow as a country and you know
+
+1544
+00:27:50,199 --> 00:27:50,209
+if you borrow as a country and you know
+ 
+
+1545
+00:27:50,209 --> 00:27:51,799
+if you borrow as a country and you know
+the whole idea of the national debt and
+
+1546
+00:27:51,799 --> 00:27:51,809
+the whole idea of the national debt and
+ 
+
+1547
+00:27:51,809 --> 00:27:54,099
+the whole idea of the national debt and
+by the way when I was in economics 101
+
+1548
+00:27:54,099 --> 00:27:54,109
+by the way when I was in economics 101
+ 
+
+1549
+00:27:54,109 --> 00:27:56,799
+by the way when I was in economics 101
+that was when the debt first crossed
+
+1550
+00:27:56,799 --> 00:27:56,809
+that was when the debt first crossed
+ 
+
+1551
+00:27:56,809 --> 00:27:58,299
+that was when the debt first crossed
+1 trillion.
+
+1552
+00:27:58,299 --> 00:27:58,309
+1 trillion.
+ 
+
+1553
+00:27:58,309 --> 00:28:00,999
+1 trillion.
+And and and so [laughter]
+
+1554
+00:28:00,999 --> 00:28:01,009
+And and and so [laughter]
+ 
+
+1555
+00:28:01,009 --> 00:28:02,999
+And and and so [laughter]
+at the time like my economics teacher
+
+1556
+00:28:02,999 --> 00:28:03,009
+at the time like my economics teacher
+ 
+
+1557
+00:28:03,009 --> 00:28:05,299
+at the time like my economics teacher
+was like holding a vigil. He's like this
+
+1558
+00:28:05,299 --> 00:28:05,309
+was like holding a vigil. He's like this
+ 
+
+1559
+00:28:05,309 --> 00:28:07,289
+was like holding a vigil. He's like this
+is the end of the world.
+
+1560
+00:28:07,289 --> 00:28:07,299
+is the end of the world.
+ 
+
+1561
+00:28:07,299 --> 00:28:08,599
+is the end of the world.
+[laughter]
+
+1562
+00:28:08,599 --> 00:28:08,609
+[laughter]
+ 
+
+1563
+00:28:08,609 --> 00:28:10,899
+[laughter]
+[gasps] But you know, you taught that
+
+1564
+00:28:10,899 --> 00:28:10,909
+[gasps] But you know, you taught that
+ 
+
+1565
+00:28:10,909 --> 00:28:13,499
+[gasps] But you know, you taught that
+the idea behind running a government
+
+1566
+00:28:13,499 --> 00:28:13,509
+the idea behind running a government
+ 
+
+1567
+00:28:13,509 --> 00:28:16,199
+the idea behind running a government
+just or any businesses okay, you borrow
+
+1568
+00:28:16,199 --> 00:28:16,209
+just or any businesses okay, you borrow
+ 
+
+1569
+00:28:16,209 --> 00:28:17,899
+just or any businesses okay, you borrow
+when times are lean and you need
+
+1570
+00:28:17,899 --> 00:28:17,909
+when times are lean and you need
+ 
+
+1571
+00:28:17,909 --> 00:28:20,199
+when times are lean and you need
+liquidity. But when you're... when
+
+1572
+00:28:20,199 --> 00:28:20,209
+liquidity. But when you're... when
+ 
+
+1573
+00:28:20,209 --> 00:28:22,099
+liquidity. But when you're... when
+things are good and the economy is
+
+1574
+00:28:22,099 --> 00:28:22,109
+things are good and the economy is
+ 
+
+1575
+00:28:22,109 --> 00:28:25,599
+things are good and the economy is
+running at full, full octane, the way
+
+1576
+00:28:25,599 --> 00:28:25,609
+running at full, full octane, the way
+ 
+
+1577
+00:28:25,609 --> 00:28:27,999
+running at full, full octane, the way
+basically it was, you know post, COVID
+
+1578
+00:28:27,999 --> 00:28:28,009
+basically it was, you know post, COVID
+ 
+
+1579
+00:28:28,009 --> 00:28:30,199
+basically it was, you know post, COVID
+really, uh, you should be paying down
+
+1580
+00:28:30,199 --> 00:28:30,209
+really, uh, you should be paying down
+ 
+
+1581
+00:28:30,209 --> 00:28:31,999
+really, uh, you should be paying down
+those debts. Yeah.
+
+1582
+00:28:31,999 --> 00:28:32,009
+those debts. Yeah.
+ 
+
+1583
+00:28:32,009 --> 00:28:34,300
+those debts. Yeah.
+>> We obviously have somehow gotten off
+
+1584
+00:28:34,300 --> 00:28:34,310
+>> We obviously have somehow gotten off
+ 
+
+1585
+00:28:34,310 --> 00:28:35,700
+>> We obviously have somehow gotten off
+that rail.
+
+1586
+00:28:35,700 --> 00:28:35,710
+that rail.
+ 
+
+1587
+00:28:35,710 --> 00:28:38,400
+that rail.
+Uh is that one of our biggest risks is a
+
+1588
+00:28:38,400 --> 00:28:38,410
+Uh is that one of our biggest risks is a
+ 
+
+1589
+00:28:38,410 --> 00:28:40,700
+Uh is that one of our biggest risks is a
+country or do you I mean how do you get
+
+1590
+00:28:40,700 --> 00:28:40,710
+country or do you I mean how do you get
+ 
+
+1591
+00:28:40,710 --> 00:28:40,800
+country or do you I mean how do you get
+on?
+
+1592
+00:28:40,800 --> 00:28:40,810
+on?
+ 
+
+1593
+00:28:40,810 --> 00:28:43,600
+on?
+>> I see it as a very big risk. I I do.
+
+1594
+00:28:43,600 --> 00:28:43,610
+>> I see it as a very big risk. I I do.
+ 
+
+1595
+00:28:43,610 --> 00:28:45,100
+>> I see it as a very big risk. I I do.
+And um
+
+1596
+00:28:45,100 --> 00:28:45,110
+And um
+ 
+
+1597
+00:28:45,110 --> 00:28:45,400
+And um
+yeah
+
+1598
+00:28:45,400 --> 00:28:45,410
+yeah
+ 
+
+1599
+00:28:45,410 --> 00:28:46,600
+yeah
+>> How do you change it? How do you change
+
+1600
+00:28:46,600 --> 00:28:46,610
+>> How do you change it? How do you change
+ 
+
+1601
+00:28:46,610 --> 00:28:48,200
+>> How do you change it? How do you change
+people's minds about that? Because no
+
+1602
+00:28:48,200 --> 00:28:48,210
+people's minds about that? Because no
+ 
+
+1603
+00:28:48,210 --> 00:28:51,500
+people's minds about that? Because no
+one wants to hear austerity, right? And
+
+1604
+00:28:51,500 --> 00:28:51,510
+one wants to hear austerity, right? And
+ 
+
+1605
+00:28:51,510 --> 00:28:55,000
+one wants to hear austerity, right? And
+no senator or or president or
+
+1606
+00:28:55,000 --> 00:28:55,010
+no senator or or president or
+ 
+
+1607
+00:28:55,010 --> 00:28:58,200
+no senator or or president or
+congressman is going to cut their budget
+
+1608
+00:28:58,200 --> 00:28:58,210
+congressman is going to cut their budget
+ 
+
+1609
+00:28:58,210 --> 00:29:01,600
+congressman is going to cut their budget
+to their local towns, right? So I mean
+
+1610
+00:29:01,600 --> 00:29:01,610
+to their local towns, right? So I mean
+ 
+
+1611
+00:29:01,610 --> 00:29:03,600
+to their local towns, right? So I mean
+is the BPI doing anything about this? I
+
+1612
+00:29:03,600 --> 00:29:03,610
+is the BPI doing anything about this? I
+ 
+
+1613
+00:29:03,610 --> 00:29:05,700
+is the BPI doing anything about this? I
+don't know. [laughter]
+
+1614
+00:29:05,700 --> 00:29:05,710
+don't know. [laughter]
+ 
+
+1615
+00:29:05,710 --> 00:29:06,600
+don't know. [laughter]
+>> Um
+
+1616
+00:29:06,600 --> 00:29:06,610
+>> Um
+ 
+
+1617
+00:29:06,610 --> 00:29:09,900
+>> Um
+uh well uh that's outside of our remit
+
+1618
+00:29:09,900 --> 00:29:09,910
+uh well uh that's outside of our remit
+ 
+
+1619
+00:29:09,910 --> 00:29:11,200
+uh well uh that's outside of our remit
+certainly.
+
+1620
+00:29:11,200 --> 00:29:11,210
+certainly.
+ 
+
+1621
+00:29:11,210 --> 00:29:13,200
+certainly.
+We don't get involved in in that kind of
+
+1622
+00:29:13,200 --> 00:29:13,210
+We don't get involved in in that kind of
+ 
+
+1623
+00:29:13,210 --> 00:29:14,600
+We don't get involved in in that kind of
+uh work.
+
+1624
+00:29:14,600 --> 00:29:14,610
+uh work.
+ 
+
+1625
+00:29:14,610 --> 00:29:15,800
+uh work.
+Um
+
+1626
+00:29:15,800 --> 00:29:15,810
+Um
+ 
+
+1627
+00:29:15,810 --> 00:29:18,400
+Um
+I will tell you another story. So one of
+
+1628
+00:29:18,400 --> 00:29:18,410
+I will tell you another story. So one of
+ 
+
+1629
+00:29:18,410 --> 00:29:20,100
+I will tell you another story. So one of
+the other cool projects I got to work on
+
+1630
+00:29:20,100 --> 00:29:20,110
+the other cool projects I got to work on
+ 
+
+1631
+00:29:20,110 --> 00:29:22,500
+the other cool projects I got to work on
+was if you remember in the in the late
+
+1632
+00:29:22,500 --> 00:29:22,510
+was if you remember in the in the late
+ 
+
+1633
+00:29:22,510 --> 00:29:26,700
+was if you remember in the in the late
+very late 1990s um the we were running
+
+1634
+00:29:26,700 --> 00:29:26,710
+very late 1990s um the we were running
+ 
+
+1635
+00:29:26,710 --> 00:29:28,100
+very late 1990s um the we were running
+surpluses
+
+1636
+00:29:28,100 --> 00:29:28,110
+surpluses
+ 
+
+1637
+00:29:28,110 --> 00:29:29,300
+surpluses
+uh in the
+
+1638
+00:29:29,300 --> 00:29:29,310
+uh in the
+ 
+
+1639
+00:29:29,310 --> 00:29:31,700
+uh in the
+administration and projections were all
+
+1640
+00:29:31,700 --> 00:29:31,710
+administration and projections were all
+ 
+
+1641
+00:29:31,710 --> 00:29:33,300
+administration and projections were all
+that we were were entirely that we were
+
+1642
+00:29:33,300 --> 00:29:33,310
+that we were were entirely that we were
+ 
+
+1643
+00:29:33,310 --> 00:29:34,700
+that we were were entirely that we were
+going to repay the debt.
+
+1644
+00:29:34,700 --> 00:29:34,710
+going to repay the debt.
+ 
+
+1645
+00:29:34,710 --> 00:29:36,500
+going to repay the debt.
+And that was that was and these were
+
+1646
+00:29:36,500 --> 00:29:36,510
+And that was that was and these were
+ 
+
+1647
+00:29:36,510 --> 00:29:38,500
+And that was that was and these were
+projections by very serious sober
+
+1648
+00:29:38,500 --> 00:29:38,510
+projections by very serious sober
+ 
+
+1649
+00:29:38,510 --> 00:29:40,000
+projections by very serious sober
+people. They weren't
+
+1650
+00:29:40,000 --> 00:29:40,010
+people. They weren't
+ 
+
+1651
+00:29:40,010 --> 00:29:41,700
+people. They weren't
+they were they were accurate
+
+1652
+00:29:41,700 --> 00:29:41,710
+they were they were accurate
+ 
+
+1653
+00:29:41,710 --> 00:29:43,700
+they were they were accurate
+projections, but they would prove to be
+
+1654
+00:29:43,700 --> 00:29:43,710
+projections, but they would prove to be
+ 
+
+1655
+00:29:43,710 --> 00:29:44,700
+projections, but they would prove to be
+wrong.
+
+1656
+00:29:44,700 --> 00:29:44,710
+wrong.
+ 
+
+1657
+00:29:44,710 --> 00:29:48,000
+wrong.
+Uh but the Fed basically buys Treasury
+
+1658
+00:29:48,000 --> 00:29:48,010
+Uh but the Fed basically buys Treasury
+ 
+
+1659
+00:29:48,010 --> 00:29:49,700
+Uh but the Fed basically buys Treasury
+securities. That's how they that's the
+
+1660
+00:29:49,700 --> 00:29:49,710
+securities. That's how they that's the
+ 
+
+1661
+00:29:49,710 --> 00:29:52,000
+securities. That's how they that's the
+asset that they hold against currency.
+
+1662
+00:29:52,000 --> 00:29:52,010
+asset that they hold against currency.
+ 
+
+1663
+00:29:52,010 --> 00:29:53,500
+asset that they hold against currency.
+Currency's a liability. They have to
+
+1664
+00:29:53,500 --> 00:29:53,510
+Currency's a liability. They have to
+ 
+
+1665
+00:29:53,510 --> 00:29:54,900
+Currency's a liability. They have to
+have an asset.
+
+1666
+00:29:54,900 --> 00:29:54,910
+have an asset.
+ 
+
+1667
+00:29:54,910 --> 00:29:56,400
+have an asset.
+If there were no Treasury securities to
+
+1668
+00:29:56,400 --> 00:29:56,410
+If there were no Treasury securities to
+ 
+
+1669
+00:29:56,410 --> 00:29:57,800
+If there were no Treasury securities to
+buy,
+
+1670
+00:29:57,800 --> 00:29:57,810
+buy,
+ 
+
+1671
+00:29:57,810 --> 00:29:59,800
+buy,
+then they had to figure out what else to
+
+1672
+00:29:59,800 --> 00:29:59,810
+then they had to figure out what else to
+ 
+
+1673
+00:29:59,810 --> 00:30:02,400
+then they had to figure out what else to
+buy or or going to make loans. So that
+
+1674
+00:30:02,400 --> 00:30:02,410
+buy or or going to make loans. So that
+ 
+
+1675
+00:30:02,410 --> 00:30:04,600
+buy or or going to make loans. So that
+kind of a that I I was involved in in
+
+1676
+00:30:04,600 --> 00:30:04,610
+kind of a that I I was involved in in
+ 
+
+1677
+00:30:04,610 --> 00:30:06,900
+kind of a that I I was involved in in
+that was a big system project uh
+
+1678
+00:30:06,900 --> 00:30:06,910
+that was a big system project uh
+ 
+
+1679
+00:30:06,910 --> 00:30:09,700
+that was a big system project uh
+uh and these kind of fun it was so
+
+1680
+00:30:09,700 --> 00:30:09,710
+uh and these kind of fun it was so
+ 
+
+1681
+00:30:09,710 --> 00:30:11,300
+uh and these kind of fun it was so
+wonderful to be involved in these kind
+
+1682
+00:30:11,300 --> 00:30:11,310
+wonderful to be involved in these kind
+ 
+
+1683
+00:30:11,310 --> 00:30:13,600
+wonderful to be involved in these kind
+of fundamental questions uh that I've
+
+1684
+00:30:13,600 --> 00:30:13,610
+of fundamental questions uh that I've
+ 
+
+1685
+00:30:13,610 --> 00:30:16,000
+of fundamental questions uh that I've
+gotten to be involved in. But
+
+1686
+00:30:16,000 --> 00:30:16,010
+gotten to be involved in. But
+ 
+
+1687
+00:30:16,010 --> 00:30:18,700
+gotten to be involved in. But
+you know it was really striking uh and
+
+1688
+00:30:18,700 --> 00:30:18,710
+you know it was really striking uh and
+ 
+
+1689
+00:30:18,710 --> 00:30:20,700
+you know it was really striking uh and
+you know I'll I'll tell your listeners
+
+1690
+00:30:20,700 --> 00:30:20,710
+you know I'll I'll tell your listeners
+ 
+
+1691
+00:30:20,710 --> 00:30:22,800
+you know I'll I'll tell your listeners
+uh I do send out emails on monetary
+
+1692
+00:30:22,800 --> 00:30:22,810
+uh I do send out emails on monetary
+ 
+
+1693
+00:30:22,810 --> 00:30:25,200
+uh I do send out emails on monetary
+policy. They're all about communications
+
+1694
+00:30:25,200 --> 00:30:25,210
+policy. They're all about communications
+ 
+
+1695
+00:30:25,210 --> 00:30:26,600
+policy. They're all about communications
+and plumbing and I only send them out
+
+1696
+00:30:26,600 --> 00:30:26,610
+and plumbing and I only send them out
+ 
+
+1697
+00:30:26,610 --> 00:30:28,600
+and plumbing and I only send them out
+when I have something to say. So haven't
+
+1698
+00:30:28,600 --> 00:30:28,610
+when I have something to say. So haven't
+ 
+
+1699
+00:30:28,610 --> 00:30:30,100
+when I have something to say. So haven't
+sent one out for a few weeks. Sometimes
+
+1700
+00:30:30,100 --> 00:30:30,110
+sent one out for a few weeks. Sometimes
+ 
+
+1701
+00:30:30,110 --> 00:30:32,100
+sent one out for a few weeks. Sometimes
+I send out two in a week. Uh and they're
+
+1702
+00:30:32,100 --> 00:30:32,110
+I send out two in a week. Uh and they're
+ 
+
+1703
+00:30:32,110 --> 00:30:34,700
+I send out two in a week. Uh and they're
+free. All you need to do is email me.
+
+1704
+00:30:34,700 --> 00:30:34,710
+free. All you need to do is email me.
+ 
+
+1705
+00:30:34,710 --> 00:30:37,000
+free. All you need to do is email me.
+bill.nelson@bpi.com.
+
+1706
+00:30:37,000 --> 00:30:37,010
+bill.nelson@bpi.com.
+ 
+
+1707
+00:30:37,010 --> 00:30:38,901
+bill.nelson@bpi.com.
+I'd be happy to add you to the list.
+
+1708
+00:30:38,901 --> 00:30:38,911
+I'd be happy to add you to the list.
+ 
+
+1709
+00:30:38,911 --> 00:30:40,101
+I'd be happy to add you to the list.
+>> By the way, you said you were adding me
+
+1710
+00:30:40,101 --> 00:30:40,111
+>> By the way, you said you were adding me
+ 
+
+1711
+00:30:40,111 --> 00:30:42,202
+>> By the way, you said you were adding me
+to that list and I only got the first
+
+1712
+00:30:42,202 --> 00:30:42,212
+to that list and I only got the first
+ 
+
+1713
+00:30:42,212 --> 00:30:44,401
+to that list and I only got the first
+one and I never got another one. Maybe I
+
+1714
+00:30:44,401 --> 00:30:44,411
+one and I never got another one. Maybe I
+ 
+
+1715
+00:30:44,411 --> 00:30:44,501
+one and I never got another one. Maybe I
+I
+
+1716
+00:30:44,501 --> 00:30:44,511
+I
+ 
+
+1717
+00:30:44,511 --> 00:30:46,202
+I
+>> We had a bit of a hiccup. I'm I'm
+
+1718
+00:30:46,202 --> 00:30:46,212
+>> We had a bit of a hiccup. I'm I'm
+ 
+
+1719
+00:30:46,212 --> 00:30:47,111
+>> We had a bit of a hiccup. I'm I'm
+>> good.
+
+1720
+00:30:47,111 --> 00:30:47,121
+>> good.
+ 
+
+1721
+00:30:47,121 --> 00:30:48,001
+>> good.
+[laughter]
+
+1722
+00:30:48,001 --> 00:30:48,011
+[laughter]
+ 
+
+1723
+00:30:48,011 --> 00:30:50,202
+[laughter]
+>> We had about 1,200 people on that list.
+
+1724
+00:30:50,202 --> 00:30:50,212
+>> We had about 1,200 people on that list.
+ 
+
+1725
+00:30:50,212 --> 00:30:52,401
+>> We had about 1,200 people on that list.
+But the one of the ones I wrote recently
+
+1726
+00:30:52,401 --> 00:30:52,411
+But the one of the ones I wrote recently
+ 
+
+1727
+00:30:52,411 --> 00:30:54,601
+But the one of the ones I wrote recently
+was after they released the minutes, the
+
+1728
+00:30:54,601 --> 00:30:54,611
+was after they released the minutes, the
+ 
+
+1729
+00:30:54,611 --> 00:30:56,901
+was after they released the minutes, the
+last set of minutes, and there was
+
+1730
+00:30:56,901 --> 00:30:56,911
+last set of minutes, and there was
+ 
+
+1731
+00:30:56,911 --> 00:30:58,702
+last set of minutes, and there was
+supposedly a lot of discussion about why
+
+1732
+00:30:58,702 --> 00:30:58,712
+supposedly a lot of discussion about why
+ 
+
+1733
+00:30:58,712 --> 00:31:00,501
+supposedly a lot of discussion about why
+interest rates about what was going on
+
+1734
+00:31:00,501 --> 00:31:00,511
+interest rates about what was going on
+ 
+
+1735
+00:31:00,511 --> 00:31:02,001
+interest rates about what was going on
+with long-term rates.
+
+1736
+00:31:02,001 --> 00:31:02,011
+with long-term rates.
+ 
+
+1737
+00:31:02,011 --> 00:31:04,202
+with long-term rates.
+And at least according to the minutes,
+
+1738
+00:31:04,202 --> 00:31:04,212
+And at least according to the minutes,
+ 
+
+1739
+00:31:04,212 --> 00:31:05,802
+And at least according to the minutes,
+not a one not one of the FOMC
+
+1740
+00:31:05,802 --> 00:31:05,812
+not a one not one of the FOMC
+ 
+
+1741
+00:31:05,812 --> 00:31:07,601
+not a one not one of the FOMC
+participants mentioned fiscal
+
+1742
+00:31:07,601 --> 00:31:07,611
+participants mentioned fiscal
+ 
+
+1743
+00:31:07,611 --> 00:31:10,702
+participants mentioned fiscal
+sustainability as as a problem. And my
+
+1744
+00:31:10,702 --> 00:31:10,712
+sustainability as as a problem. And my
+ 
+
+1745
+00:31:10,712 --> 00:31:13,101
+sustainability as as a problem. And my
+suspicion is not that nobody mentioned
+
+1746
+00:31:13,101 --> 00:31:13,111
+suspicion is not that nobody mentioned
+ 
+
+1747
+00:31:13,111 --> 00:31:15,202
+suspicion is not that nobody mentioned
+it, but rather that, you know, they just
+
+1748
+00:31:15,202 --> 00:31:15,212
+it, but rather that, you know, they just
+ 
+
+1749
+00:31:15,212 --> 00:31:16,901
+it, but rather that, you know, they just
+decided it wasn't a comfortable thing to
+
+1750
+00:31:16,901 --> 00:31:16,911
+decided it wasn't a comfortable thing to
+ 
+
+1751
+00:31:16,911 --> 00:31:17,601
+decided it wasn't a comfortable thing to
+bring up.
+
+1752
+00:31:17,601 --> 00:31:17,611
+bring up.
+ 
+
+1753
+00:31:17,611 --> 00:31:19,302
+bring up.
+>> When they were off when they were off
+
+1754
+00:31:19,302 --> 00:31:19,312
+>> When they were off when they were off
+ 
+
+1755
+00:31:19,312 --> 00:31:21,901
+>> When they were off when they were off
+the record, it was certainly discussed
+
+1756
+00:31:21,901 --> 00:31:21,911
+the record, it was certainly discussed
+ 
+
+1757
+00:31:21,911 --> 00:31:23,702
+the record, it was certainly discussed
+maybe, but not so much.
+
+1758
+00:31:23,702 --> 00:31:23,712
+maybe, but not so much.
+ 
+
+1759
+00:31:23,712 --> 00:31:25,601
+maybe, but not so much.
+>> minutes are a summary and so you have to
+
+1760
+00:31:25,601 --> 00:31:25,611
+>> minutes are a summary and so you have to
+ 
+
+1761
+00:31:25,611 --> 00:31:26,802
+>> minutes are a summary and so you have to
+I wrote I've written a lot of minutes
+
+1762
+00:31:26,802 --> 00:31:26,812
+I wrote I've written a lot of minutes
+ 
+
+1763
+00:31:26,812 --> 00:31:27,702
+I wrote I've written a lot of minutes
+and
+
+1764
+00:31:27,702 --> 00:31:27,712
+and
+ 
+
+1765
+00:31:27,712 --> 00:31:28,702
+and
+you know, so you have you you make
+
+1766
+00:31:28,702 --> 00:31:28,712
+you know, so you have you you make
+ 
+
+1767
+00:31:28,712 --> 00:31:29,901
+you know, so you have you you make
+choices about what goes in and what
+
+1768
+00:31:29,901 --> 00:31:29,911
+choices about what goes in and what
+ 
+
+1769
+00:31:29,911 --> 00:31:31,401
+choices about what goes in and what
+doesn't go in.
+
+1770
+00:31:31,401 --> 00:31:31,411
+doesn't go in.
+ 
+
+1771
+00:31:31,411 --> 00:31:33,101
+doesn't go in.
+>> Okay. So that's right.
+
+1772
+00:31:33,101 --> 00:31:33,111
+>> Okay. So that's right.
+ 
+
+1773
+00:31:33,111 --> 00:31:34,901
+>> Okay. So that's right.
+>> transcripts are after five years.
+
+1774
+00:31:34,901 --> 00:31:34,911
+>> transcripts are after five years.
+ 
+
+1775
+00:31:34,911 --> 00:31:37,302
+>> transcripts are after five years.
+>> Bold predictions. I always end every
+
+1776
+00:31:37,302 --> 00:31:37,312
+>> Bold predictions. I always end every
+ 
+
+1777
+00:31:37,312 --> 00:31:40,101
+>> Bold predictions. I always end every
+conversation with something. What do you
+
+1778
+00:31:40,101 --> 00:31:40,111
+conversation with something. What do you
+ 
+
+1779
+00:31:40,111 --> 00:31:43,901
+conversation with something. What do you
+see anything bold that will happen
+
+1780
+00:31:43,901 --> 00:31:43,911
+see anything bold that will happen
+ 
+
+1781
+00:31:43,911 --> 00:31:47,601
+see anything bold that will happen
+either fiscally or monetarily or
+
+1782
+00:31:47,601 --> 00:31:47,611
+either fiscally or monetarily or
+ 
+
+1783
+00:31:47,611 --> 00:31:49,901
+either fiscally or monetarily or
+geopolitically in the next six to 12
+
+1784
+00:31:49,901 --> 00:31:49,911
+geopolitically in the next six to 12
+ 
+
+1785
+00:31:49,911 --> 00:31:52,101
+geopolitically in the next six to 12
+months? Is anything interesting?
+
+1786
+00:31:52,101 --> 00:31:52,111
+months? Is anything interesting?
+ 
+
+1787
+00:31:52,111 --> 00:31:53,401
+months? Is anything interesting?
+>> Well, I do think that there will be a
+
+1788
+00:31:53,401 --> 00:31:53,411
+>> Well, I do think that there will be a
+ 
+
+1789
+00:31:53,411 --> 00:31:56,001
+>> Well, I do think that there will be a
+sharp correction in in in AI. That's not
+
+1790
+00:31:56,001 --> 00:31:56,011
+sharp correction in in in AI. That's not
+ 
+
+1791
+00:31:56,011 --> 00:31:59,001
+sharp correction in in in AI. That's not
+my expertise, but if I want to be bold,
+
+1792
+00:31:59,001 --> 00:31:59,011
+my expertise, but if I want to be bold,
+ 
+
+1793
+00:31:59,011 --> 00:32:01,601
+my expertise, but if I want to be bold,
+seems very likely. I I was I mean, Bob
+
+1794
+00:32:01,601 --> 00:32:01,611
+seems very likely. I I was I mean, Bob
+ 
+
+1795
+00:32:01,611 --> 00:32:03,302
+seems very likely. I I was I mean, Bob
+Shiller was one of my dissertation
+
+1796
+00:32:03,302 --> 00:32:03,312
+Shiller was one of my dissertation
+ 
+
+1797
+00:32:03,312 --> 00:32:04,901
+Shiller was one of my dissertation
+advisors and
+
+1798
+00:32:04,901 --> 00:32:04,911
+advisors and
+ 
+
+1799
+00:32:04,911 --> 00:32:07,101
+advisors and
+you know, his his he's an expert. He's
+
+1800
+00:32:07,101 --> 00:32:07,111
+you know, his his he's an expert. He's
+ 
+
+1801
+00:32:07,111 --> 00:32:09,202
+you know, his his he's an expert. He's
+he's got a Nobel Prize in like asset
+
+1802
+00:32:09,202 --> 00:32:09,212
+he's got a Nobel Prize in like asset
+ 
+
+1803
+00:32:09,212 --> 00:32:11,202
+he's got a Nobel Prize in like asset
+bubbles and and he points out that
+
+1804
+00:32:11,202 --> 00:32:11,212
+bubbles and and he points out that
+ 
+
+1805
+00:32:11,212 --> 00:32:12,401
+bubbles and and he points out that
+they've always in the past been
+
+1806
+00:32:12,401 --> 00:32:12,411
+they've always in the past been
+ 
+
+1807
+00:32:12,411 --> 00:32:13,901
+they've always in the past been
+associated with
+
+1808
+00:32:13,901 --> 00:32:13,911
+associated with
+ 
+
+1809
+00:32:13,911 --> 00:32:16,101
+associated with
+changes in technology that leads people
+
+1810
+00:32:16,101 --> 00:32:16,111
+changes in technology that leads people
+ 
+
+1811
+00:32:16,111 --> 00:32:19,202
+changes in technology that leads people
+to sort of extrapolate wonderful
+
+1812
+00:32:19,202 --> 00:32:19,212
+to sort of extrapolate wonderful
+ 
+
+1813
+00:32:19,212 --> 00:32:21,001
+to sort of extrapolate wonderful
+growth and and and earnings in the
+
+1814
+00:32:21,001 --> 00:32:21,011
+growth and and and earnings in the
+ 
+
+1815
+00:32:21,011 --> 00:32:22,802
+growth and and and earnings in the
+future that lead to asset prices running
+
+1816
+00:32:22,802 --> 00:32:22,812
+future that lead to asset prices running
+ 
+
+1817
+00:32:22,812 --> 00:32:25,601
+future that lead to asset prices running
+up. And then things do
+
+1818
+00:32:25,601 --> 00:32:25,611
+up. And then things do
+ 
+
+1819
+00:32:25,611 --> 00:32:28,702
+up. And then things do
+growth materializes, but it's not
+
+1820
+00:32:28,702 --> 00:32:28,712
+growth materializes, but it's not
+ 
+
+1821
+00:32:28,712 --> 00:32:30,401
+growth materializes, but it's not
+what was expected and there's a lot of a
+
+1822
+00:32:30,401 --> 00:32:30,411
+what was expected and there's a lot of a
+ 
+
+1823
+00:32:30,411 --> 00:32:31,901
+what was expected and there's a lot of a
+shake up, you know.
+
+1824
+00:32:31,901 --> 00:32:31,911
+shake up, you know.
+ 
+
+1825
+00:32:31,911 --> 00:32:33,802
+shake up, you know.
+So I I actually think at this point the
+
+1826
+00:32:33,802 --> 00:32:33,812
+So I I actually think at this point the
+ 
+
+1827
+00:32:33,812 --> 00:32:35,302
+So I I actually think at this point the
+Fed will maybe will tighten a little bit
+
+1828
+00:32:35,302 --> 00:32:35,312
+Fed will maybe will tighten a little bit
+ 
+
+1829
+00:32:35,312 --> 00:32:36,601
+Fed will maybe will tighten a little bit
+more, but then I think they'll hang out
+
+1830
+00:32:36,601 --> 00:32:36,611
+more, but then I think they'll hang out
+ 
+
+1831
+00:32:36,611 --> 00:32:38,503
+more, but then I think they'll hang out
+for quite a long time
+
+1832
+00:32:38,503 --> 00:32:38,513
+for quite a long time
+ 
+
+1833
+00:32:38,513 --> 00:32:39,101
+for quite a long time
+Uh,
+
+1834
+00:32:39,101 --> 00:32:39,111
+Uh,
+ 
+
+1835
+00:32:39,111 --> 00:32:41,303
+Uh,
+and just to see if the economy slows,
+
+1836
+00:32:41,303 --> 00:32:41,313
+and just to see if the economy slows,
+ 
+
+1837
+00:32:41,313 --> 00:32:44,357
+and just to see if the economy slows,
+pulling pulling inflation down. So.
+
+1838
+00:32:44,357 --> 00:32:44,367
+pulling pulling inflation down. So.
+ 
+
+1839
+00:32:44,367 --> 00:32:47,203
+pulling pulling inflation down. So.
+[music]
+
+1840
+00:32:47,203 --> 00:32:47,213
+
+ 
+
+1841
+00:32:47,213 --> 00:32:50,003
+
+>> That's a wrap of today's episode of Debt
+
+1842
+00:32:50,003 --> 00:32:50,013
+>> That's a wrap of today's episode of Debt
+ 
+
+1843
+00:32:50,013 --> 00:32:51,303
+>> That's a wrap of today's episode of Debt
+Doctor.
+
+1844
+00:32:51,303 --> 00:32:51,313
+Doctor.
+ 
+
+1845
+00:32:51,313 --> 00:32:53,603
+Doctor.
+I enjoy bringing this [music] content to
+
+1846
+00:32:53,603 --> 00:32:53,613
+I enjoy bringing this [music] content to
+ 
+
+1847
+00:32:53,613 --> 00:32:56,203
+I enjoy bringing this [music] content to
+you each and every week, and I really
+
+1848
+00:32:56,203 --> 00:32:56,213
+you each and every week, and I really
+ 
+
+1849
+00:32:56,213 --> 00:32:58,703
+you each and every week, and I really
+appreciate you tuning in.
+
+1850
+00:32:58,703 --> 00:32:58,713
+appreciate you tuning in.
+ 
+
+1851
+00:32:58,713 --> 00:33:00,703
+appreciate you tuning in.
+Remember to follow us so you get
+
+1852
+00:33:00,703 --> 00:33:00,713
+Remember to follow us so you get
+ 
+
+1853
+00:33:00,713 --> 00:33:04,403
+Remember to follow us so you get
+notified whenever new episodes release.
+
+1854
+00:33:04,403 --> 00:33:04,413
+notified whenever new episodes release.
+ 
+
+1855
+00:33:04,413 --> 00:33:06,903
+notified whenever new episodes release.
+If you haven't already done so, please
+
+1856
+00:33:06,903 --> 00:33:06,913
+If you haven't already done so, please
+ 
+
+1857
+00:33:06,913 --> 00:33:09,403
+If you haven't already done so, please
+share one of your favorite episodes with
+
+1858
+00:33:09,403 --> 00:33:09,413
+share one of your favorite episodes with
+ 
+
+1859
+00:33:09,413 --> 00:33:11,703
+share one of your favorite episodes with
+a friend, family, or colleagues. [music]
+
+1860
+00:33:11,703 --> 00:33:11,713
+a friend, family, or colleagues. [music]
+ 
+
+1861
+00:33:11,713 --> 00:33:13,303
+a friend, family, or colleagues. [music]
+And if you don't mind, leave us a
+
+1862
+00:33:13,303 --> 00:33:13,313
+And if you don't mind, leave us a
+ 
+
+1863
+00:33:13,313 --> 00:33:16,203
+And if you don't mind, leave us a
+positive review on Apple, Spotify, or
+
+1864
+00:33:16,203 --> 00:33:16,213
+positive review on Apple, Spotify, or
+ 
+
+1865
+00:33:16,213 --> 00:33:17,903
+positive review on Apple, Spotify, or
+whatever your favorite listening [music]
+
+1866
+00:33:17,903 --> 00:33:17,913
+whatever your favorite listening [music]
+ 
+
+1867
+00:33:17,913 --> 00:33:20,103
+whatever your favorite listening [music]
+platform might be.
+
+1868
+00:33:20,103 --> 00:33:20,113
+platform might be.
+ 
+
+1869
+00:33:20,113 --> 00:33:23,658
+platform might be.
+Until next time, thank you for investing
+
+1870
+00:33:23,658 --> 00:33:23,668
+Until next time, thank you for investing
+ 
+
+1871
+00:33:23,668 --> 00:33:26,503
+Until next time, thank you for investing
+[music] your time with us on The Debt
+
+1872
+00:33:26,503 --> 00:33:26,513
+[music] your time with us on The Debt
+ 
+
+1873
+00:33:26,513 --> 00:33:29,213
+[music] your time with us on The Debt
+Doctor.
+

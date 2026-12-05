@@ -172,7 +172,31 @@
       "id": "shellpoint",
       "name": "Shellpoint / NewRez",
       "aliases": ["shellpoint", "newrez", "newrez llc", "rithm", "rithm capital", "nmls 3013", "mosness", "jessica julia"],
-      "answer": "NewRez LLC d/b/a Shellpoint Mortgage Servicing, NMLS 3013, Fort Washington PA and Greenville SC. Parent is Rithm Capital Corp, NYSE: RITM. Spencer Mosness is Chief Legal / Audit / Risk Officer. Jessica Julia is General Counsel. The packed file has the 48-state $15.5M consent order from August 12, 2026, the Washington DFI $4.175M charges and $3M consent, 39,918 dirty clerk instruments and 7,908 clean ones, and the boarding file with the 811 barcode and the $10,331.56 statement. Open /uwm/shellpoint/."
+      "answer": "NewRez LLC d/b/a Shellpoint Mortgage Servicing, NMLS 3013, Fort Washington PA and Greenville SC. Parent is Rithm Capital Corp, NYSE: RITM. Spencer Mosness is Chief Legal / Audit / Risk Officer. Jessica Julia is General Counsel. The packed file has the Dallas County Original Petition dated December 3, 2026 — 19 pages, 10 counts, 8 defendants — the 48-state $15.5M consent order from August 12, 2026, the Washington DFI $4.175M charges and $3M consent, 39,918 dirty clerk instruments and 7,908 clean ones, and the boarding file with the 811 barcode and the $10,331.56 statement. Open /uwm/shellpoint/."
+    },
+    {
+      "id": "bymel",
+      "name": "Bill Bymel",
+      "aliases": ["bymel", "bill bymel", "william bymel", "debt doctor", "the debt doctor"],
+      "answer": "Bill Bymel is named individually on the December 3, 2026 Dallas County Original Petition. He hosts the Debt Doctor podcast — 93 episodes packed as MP3 on the Shellpoint door. He is CEO and CIO of First Lien Capital LP and signed the April 26, 2021 Form D/A as Manager of General Partner. Open /uwm/shellpoint/#bymel."
+    },
+    {
+      "id": "flic-trust",
+      "name": "FLIC Residential Mortgage Loan Trust 1",
+      "aliases": ["flic", "flic trust", "flic residential", "flic residential mortgage loan trust"],
+      "answer": "FLIC Residential Mortgage Loan Trust 1 is an unregistered trust. EDGAR returns zero hits on that name. Wilmington Savings Fund Society, FSB appears as owner trustee on clerk instruments in the Shellpoint mill. Open /uwm/shellpoint/#defendant-flic."
+    },
+    {
+      "id": "first-lien-capital",
+      "name": "First Lien Capital LP",
+      "aliases": ["first lien capital", "first lien", "first lien capital lp"],
+      "answer": "First Lien Capital LP is CIK 0001857969. Two Form Ds on EDGAR — April 21, 2021 and an amendment April 26, 2021 signed by William Bymel — and nothing else. Open /uwm/shellpoint/#defendant-first-lien."
+    },
+    {
+      "id": "wilmington",
+      "name": "Wilmington Savings Fund Society, FSB",
+      "aliases": ["wilmington", "wsfs", "wilmington savings", "wilmington savings fund society"],
+      "answer": "Wilmington Savings Fund Society, FSB is named as owner trustee of FLIC Residential Mortgage Loan Trust 1 on clerk instruments in the Shellpoint mill. Open /uwm/shellpoint/#defendant-wilmington."
     },
     {
       "id": "forethought",

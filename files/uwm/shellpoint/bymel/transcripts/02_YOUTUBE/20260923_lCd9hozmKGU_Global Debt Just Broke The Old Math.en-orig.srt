@@ -1,0 +1,5295 @@
+1
+00:00:00,000 --> 00:00:03,190
+
+Government bond market liquidity can
+
+2
+00:00:03,190 --> 00:00:03,200
+Government bond market liquidity can
+ 
+
+3
+00:00:03,200 --> 00:00:07,030
+Government bond market liquidity can
+seem ample for long periods, then vanish
+
+4
+00:00:07,030 --> 00:00:07,040
+seem ample for long periods, then vanish
+ 
+
+5
+00:00:07,040 --> 00:00:10,230
+seem ample for long periods, then vanish
+abruptly, driving up borrowing costs and
+
+6
+00:00:10,230 --> 00:00:10,240
+abruptly, driving up borrowing costs and
+ 
+
+7
+00:00:10,240 --> 00:00:14,549
+abruptly, driving up borrowing costs and
+fiscal space can shrink well before debt
+
+8
+00:00:14,549 --> 00:00:14,559
+fiscal space can shrink well before debt
+ 
+
+9
+00:00:14,559 --> 00:00:17,269
+fiscal space can shrink well before debt
+reaches any theoretical limit.
+
+10
+00:00:17,269 --> 00:00:17,279
+reaches any theoretical limit.
+ 
+
+11
+00:00:17,279 --> 00:00:19,189
+reaches any theoretical limit.
+Translation: The market could be fine,
+
+12
+00:00:19,189 --> 00:00:19,199
+Translation: The market could be fine,
+ 
+
+13
+00:00:19,199 --> 00:00:21,269
+Translation: The market could be fine,
+fine, fine, and then broken in a week.
+
+14
+00:00:21,269 --> 00:00:21,279
+fine, fine, and then broken in a week.
+ 
+
+15
+00:00:21,279 --> 00:00:24,550
+fine, fine, and then broken in a week.
+That's the BIS warning us of this. So,
+
+16
+00:00:24,550 --> 00:00:24,560
+That's the BIS warning us of this. So,
+ 
+
+17
+00:00:24,560 --> 00:00:27,189
+That's the BIS warning us of this. So,
+as a workout guy, I have a name for a
+
+18
+00:00:27,189 --> 00:00:27,199
+as a workout guy, I have a name for a
+ 
+
+19
+00:00:27,199 --> 00:00:29,269
+as a workout guy, I have a name for a
+borrower like that. That's a distressed
+
+20
+00:00:29,269 --> 00:00:29,279
+borrower like that. That's a distressed
+ 
+
+21
+00:00:29,279 --> 00:00:31,509
+borrower like that. That's a distressed
+borrower. And we're talking about major
+
+22
+00:00:31,509 --> 00:00:31,519
+borrower. And we're talking about major
+ 
+
+23
+00:00:31,519 --> 00:00:34,790
+borrower. And we're talking about major
+countries including the USA. When your
+
+24
+00:00:34,790 --> 00:00:34,800
+countries including the USA. When your
+ 
+
+25
+00:00:34,800 --> 00:00:37,190
+countries including the USA. When your
+new borrowing mostly services existing
+
+26
+00:00:37,190 --> 00:00:37,200
+new borrowing mostly services existing
+ 
+
+27
+00:00:37,200 --> 00:00:39,350
+new borrowing mostly services existing
+obligations, you're not financing
+
+28
+00:00:39,350 --> 00:00:39,360
+obligations, you're not financing
+ 
+
+29
+00:00:39,360 --> 00:00:41,990
+obligations, you're not financing
+growth. Population is aging, defense
+
+30
+00:00:41,990 --> 00:00:42,000
+growth. Population is aging, defense
+ 
+
+31
+00:00:42,000 --> 00:00:44,790
+growth. Population is aging, defense
+spending is up, and climate change is an
+
+32
+00:00:44,790 --> 00:00:44,800
+spending is up, and climate change is an
+ 
+
+33
+00:00:44,800 --> 00:00:47,510
+spending is up, and climate change is an
+issue. They flag, in their own words,
+
+34
+00:00:47,510 --> 00:00:47,520
+issue. They flag, in their own words,
+ 
+
+35
+00:00:47,520 --> 00:00:50,950
+issue. They flag, in their own words,
+the fiscal burden of natural disasters,
+
+36
+00:00:50,950 --> 00:00:50,960
+the fiscal burden of natural disasters,
+ 
+
+37
+00:00:50,960 --> 00:00:54,150
+the fiscal burden of natural disasters,
+which may intensify in the future due to
+
+38
+00:00:54,150 --> 00:00:54,160
+which may intensify in the future due to
+ 
+
+39
+00:00:54,160 --> 00:00:56,389
+which may intensify in the future due to
+climate change. That's the central bank
+
+40
+00:00:56,389 --> 00:00:56,399
+climate change. That's the central bank
+ 
+
+41
+00:00:56,399 --> 00:00:59,029
+climate change. That's the central bank
+of central banks stating plainly that
+
+42
+00:00:59,029 --> 00:00:59,039
+of central banks stating plainly that
+ 
+
+43
+00:00:59,039 --> 00:01:03,349
+of central banks stating plainly that
+climate is now a fiscal stability issue.
+
+44
+00:01:03,349 --> 00:01:03,359
+climate is now a fiscal stability issue.
+ 
+
+45
+00:01:03,359 --> 00:01:07,270
+climate is now a fiscal stability issue.
+Resilience is not robustness. Resilience
+
+46
+00:01:07,270 --> 00:01:07,280
+Resilience is not robustness. Resilience
+ 
+
+47
+00:01:07,280 --> 00:01:10,469
+Resilience is not robustness. Resilience
+is surviving the last storm. Looking at
+
+48
+00:01:10,469 --> 00:01:10,479
+is surviving the last storm. Looking at
+ 
+
+49
+00:01:10,479 --> 00:01:13,670
+is surviving the last storm. Looking at
+the past, right? Robustness is being
+
+50
+00:01:13,670 --> 00:01:13,680
+the past, right? Robustness is being
+ 
+
+51
+00:01:13,680 --> 00:01:16,550
+the past, right? Robustness is being
+ready for the next one. and on debt, on
+
+52
+00:01:16,550 --> 00:01:16,560
+ready for the next one. and on debt, on
+ 
+
+53
+00:01:16,560 --> 00:01:18,950
+ready for the next one. and on debt, on
+the plumbing, on climate. The central
+
+54
+00:01:18,950 --> 00:01:18,960
+the plumbing, on climate. The central
+ 
+
+55
+00:01:18,960 --> 00:01:22,390
+the plumbing, on climate. The central
+bank of central banks is quietly telling
+
+56
+00:01:22,390 --> 00:01:22,400
+bank of central banks is quietly telling
+ 
+
+57
+00:01:22,400 --> 00:01:26,310
+bank of central banks is quietly telling
+us that the next one, the next big one
+
+58
+00:01:26,310 --> 00:01:26,320
+us that the next one, the next big one
+ 
+
+59
+00:01:26,320 --> 00:01:29,725
+us that the next one, the next big one
+is loading up right now.
+
+60
+00:01:29,725 --> 00:01:29,735
+is loading up right now.
+ 
+
+61
+00:01:29,735 --> 00:01:34,966
+is loading up right now.
+[music]
+
+62
+00:01:34,966 --> 00:01:34,976
+
+ 
+
+63
+00:01:34,976 --> 00:01:38,710
+
+[music]
+
+64
+00:01:38,710 --> 00:01:38,720
+
+ 
+
+65
+00:01:38,720 --> 00:01:42,230
+
+Welcome to the debt doctor podcast where
+
+66
+00:01:42,230 --> 00:01:42,240
+Welcome to the debt doctor podcast where
+ 
+
+67
+00:01:42,240 --> 00:01:44,950
+Welcome to the debt doctor podcast where
+we deliver the definitive prescription
+
+68
+00:01:44,950 --> 00:01:44,960
+we deliver the definitive prescription
+ 
+
+69
+00:01:44,960 --> 00:01:46,950
+we deliver the definitive prescription
+for navigating distressed real estate
+
+70
+00:01:46,950 --> 00:01:46,960
+for navigating distressed real estate
+ 
+
+71
+00:01:46,960 --> 00:01:50,870
+for navigating distressed real estate
+debt. I'm your host and America's most
+
+72
+00:01:50,870 --> 00:01:50,880
+debt. I'm your host and America's most
+ 
+
+73
+00:01:50,880 --> 00:01:54,870
+debt. I'm your host and America's most
+qualified debt doctor, Bill By Mel. I've
+
+74
+00:01:54,870 --> 00:01:54,880
+qualified debt doctor, Bill By Mel. I've
+ 
+
+75
+00:01:54,880 --> 00:01:57,510
+qualified debt doctor, Bill By Mel. I've
+spent my career investing in,
+
+76
+00:01:57,510 --> 00:01:57,520
+spent my career investing in,
+ 
+
+77
+00:01:57,520 --> 00:02:01,109
+spent my career investing in,
+diagnosing, and reviving thousands of
+
+78
+00:02:01,109 --> 00:02:01,119
+diagnosing, and reviving thousands of
+ 
+
+79
+00:02:01,119 --> 00:02:04,149
+diagnosing, and reviving thousands of
+distressed real estate situations.
+
+80
+00:02:04,149 --> 00:02:04,159
+distressed real estate situations.
+ 
+
+81
+00:02:04,159 --> 00:02:06,950
+distressed real estate situations.
+The debt doctor prescribes proprietary
+
+82
+00:02:06,950 --> 00:02:06,960
+The debt doctor prescribes proprietary
+ 
+
+83
+00:02:06,960 --> 00:02:10,630
+The debt doctor prescribes proprietary
+remedies to help you identify, acquire,
+
+84
+00:02:10,630 --> 00:02:10,640
+remedies to help you identify, acquire,
+ 
+
+85
+00:02:10,640 --> 00:02:13,350
+remedies to help you identify, acquire,
+and monetize undervalued real estate
+
+86
+00:02:13,350 --> 00:02:13,360
+and monetize undervalued real estate
+ 
+
+87
+00:02:13,360 --> 00:02:16,949
+and monetize undervalued real estate
+assets. Each episode gives you insider
+
+88
+00:02:16,949 --> 00:02:16,959
+assets. Each episode gives you insider
+ 
+
+89
+00:02:16,959 --> 00:02:20,150
+assets. Each episode gives you insider
+access to the strategies top cohorts use
+
+90
+00:02:20,150 --> 00:02:20,160
+access to the strategies top cohorts use
+ 
+
+91
+00:02:20,160 --> 00:02:23,750
+access to the strategies top cohorts use
+to transform market volatility into
+
+92
+00:02:23,750 --> 00:02:23,760
+to transform market volatility into
+ 
+
+93
+00:02:23,760 --> 00:02:26,949
+to transform market volatility into
+doubledigit returns.
+
+94
+00:02:26,949 --> 00:02:26,959
+doubledigit returns.
+ 
+
+95
+00:02:26,959 --> 00:02:28,949
+doubledigit returns.
+If you enjoy what you hear today, hit
+
+96
+00:02:28,949 --> 00:02:28,959
+If you enjoy what you hear today, hit
+ 
+
+97
+00:02:28,959 --> 00:02:31,350
+If you enjoy what you hear today, hit
+the follow button, subscribe so you
+
+98
+00:02:31,350 --> 00:02:31,360
+the follow button, subscribe so you
+ 
+
+99
+00:02:31,360 --> 00:02:33,670
+the follow button, subscribe so you
+don't miss an episode, and please share
+
+100
+00:02:33,670 --> 00:02:33,680
+don't miss an episode, and please share
+ 
+
+101
+00:02:33,680 --> 00:02:36,070
+don't miss an episode, and please share
+your support with a quick review. You
+
+102
+00:02:36,070 --> 00:02:36,080
+your support with a quick review. You
+ 
+
+103
+00:02:36,080 --> 00:02:37,430
+your support with a quick review. You
+can find me on the web at
+
+104
+00:02:37,430 --> 00:02:37,440
+can find me on the web at
+ 
+
+105
+00:02:37,440 --> 00:02:39,589
+can find me on the web at
+billbymail.com.
+
+106
+00:02:39,589 --> 00:02:39,599
+billbymail.com.
+ 
+
+107
+00:02:39,599 --> 00:02:42,790
+billbymail.com.
+Thanks for joining this episode of The
+
+108
+00:02:42,790 --> 00:02:42,800
+Thanks for joining this episode of The
+ 
+
+109
+00:02:42,800 --> 00:02:45,706
+Thanks for joining this episode of The
+Debt Doctor.
+
+110
+00:02:45,706 --> 00:02:45,716
+Debt Doctor.
+ 
+
+111
+00:02:45,716 --> 00:02:49,750
+Debt Doctor.
+[music]
+
+112
+00:02:49,750 --> 00:02:49,760
+
+ 
+
+113
+00:02:49,760 --> 00:02:52,869
+
+Every June, a bank you've probably never
+
+114
+00:02:52,869 --> 00:02:52,879
+Every June, a bank you've probably never
+ 
+
+115
+00:02:52,879 --> 00:02:55,670
+Every June, a bank you've probably never
+heard of publishes a report that almost
+
+116
+00:02:55,670 --> 00:02:55,680
+heard of publishes a report that almost
+ 
+
+117
+00:02:55,680 --> 00:02:57,750
+heard of publishes a report that almost
+nobody reads.
+
+118
+00:02:57,750 --> 00:02:57,760
+nobody reads.
+ 
+
+119
+00:02:57,760 --> 00:03:00,470
+nobody reads.
+And that's a shame because this
+
+120
+00:03:00,470 --> 00:03:00,480
+And that's a shame because this
+ 
+
+121
+00:03:00,480 --> 00:03:03,670
+And that's a shame because this
+particular bank has one of the best
+
+122
+00:03:03,670 --> 00:03:03,680
+particular bank has one of the best
+ 
+
+123
+00:03:03,680 --> 00:03:07,190
+particular bank has one of the best
+track records in the world for spotting
+
+124
+00:03:07,190 --> 00:03:07,200
+track records in the world for spotting
+ 
+
+125
+00:03:07,200 --> 00:03:10,470
+track records in the world for spotting
+trouble before it arrives.
+
+126
+00:03:10,470 --> 00:03:10,480
+trouble before it arrives.
+ 
+
+127
+00:03:10,480 --> 00:03:13,270
+trouble before it arrives.
+They were ra waving red flags about the
+
+128
+00:03:13,270 --> 00:03:13,280
+They were ra waving red flags about the
+ 
+
+129
+00:03:13,280 --> 00:03:18,710
+They were ra waving red flags about the
+credit and housing crisis years before
+
+130
+00:03:18,710 --> 00:03:18,720
+credit and housing crisis years before
+ 
+
+131
+00:03:18,720 --> 00:03:21,990
+credit and housing crisis years before
+2008 and almost nobody listened then
+
+132
+00:03:21,990 --> 00:03:22,000
+2008 and almost nobody listened then
+ 
+
+133
+00:03:22,000 --> 00:03:23,670
+2008 and almost nobody listened then
+either.
+
+134
+00:03:23,670 --> 00:03:23,680
+either.
+ 
+
+135
+00:03:23,680 --> 00:03:27,589
+either.
+This bank is called the BIS,
+
+136
+00:03:27,589 --> 00:03:27,599
+This bank is called the BIS,
+ 
+
+137
+00:03:27,599 --> 00:03:31,670
+This bank is called the BIS,
+the Bank for International Settlements,
+
+138
+00:03:31,670 --> 00:03:31,680
+the Bank for International Settlements,
+ 
+
+139
+00:03:31,680 --> 00:03:35,509
+the Bank for International Settlements,
+and their June 2026 annual economic
+
+140
+00:03:35,509 --> 00:03:35,519
+and their June 2026 annual economic
+ 
+
+141
+00:03:35,519 --> 00:03:38,869
+and their June 2026 annual economic
+report uh landed on my desk a few weeks
+
+142
+00:03:38,869 --> 00:03:38,879
+report uh landed on my desk a few weeks
+ 
+
+143
+00:03:38,879 --> 00:03:42,630
+report uh landed on my desk a few weeks
+ago. I read most of it so you don't have
+
+144
+00:03:42,630 --> 00:03:42,640
+ago. I read most of it so you don't have
+ 
+
+145
+00:03:42,640 --> 00:03:45,830
+ago. I read most of it so you don't have
+to. Folks, buried in this polite,
+
+146
+00:03:45,830 --> 00:03:45,840
+to. Folks, buried in this polite,
+ 
+
+147
+00:03:45,840 --> 00:03:49,430
+to. Folks, buried in this polite,
+careful central banker language uh are
+
+148
+00:03:49,430 --> 00:03:49,440
+careful central banker language uh are
+ 
+
+149
+00:03:49,440 --> 00:03:52,550
+careful central banker language uh are
+some pretty sobering statements and some
+
+150
+00:03:52,550 --> 00:03:52,560
+some pretty sobering statements and some
+ 
+
+151
+00:03:52,560 --> 00:03:55,110
+some pretty sobering statements and some
+of the most sobering I've seen in an
+
+152
+00:03:55,110 --> 00:03:55,120
+of the most sobering I've seen in an
+ 
+
+153
+00:03:55,120 --> 00:03:58,869
+of the most sobering I've seen in an
+official publication in years. Sobering
+
+154
+00:03:58,869 --> 00:03:58,879
+official publication in years. Sobering
+ 
+
+155
+00:03:58,879 --> 00:04:01,350
+official publication in years. Sobering
+statements about government debt, about
+
+156
+00:04:01,350 --> 00:04:01,360
+statements about government debt, about
+ 
+
+157
+00:04:01,360 --> 00:04:04,550
+statements about government debt, about
+the plumbing of the bond market, about
+
+158
+00:04:04,550 --> 00:04:04,560
+the plumbing of the bond market, about
+ 
+
+159
+00:04:04,560 --> 00:04:07,990
+the plumbing of the bond market, about
+private credit, and yes, even about
+
+160
+00:04:07,990 --> 00:04:08,000
+private credit, and yes, even about
+ 
+
+161
+00:04:08,000 --> 00:04:10,149
+private credit, and yes, even about
+climate.
+
+162
+00:04:10,149 --> 00:04:10,159
+climate.
+ 
+
+163
+00:04:10,159 --> 00:04:13,030
+climate.
+I'm Bill Bymell. This is the debt doctor
+
+164
+00:04:13,030 --> 00:04:13,040
+I'm Bill Bymell. This is the debt doctor
+ 
+
+165
+00:04:13,040 --> 00:04:15,670
+I'm Bill Bymell. This is the debt doctor
+podcast. Good morning, good afternoon,
+
+166
+00:04:15,670 --> 00:04:15,680
+podcast. Good morning, good afternoon,
+ 
+
+167
+00:04:15,680 --> 00:04:18,469
+podcast. Good morning, good afternoon,
+or good evening wherever in the world
+
+168
+00:04:18,469 --> 00:04:18,479
+or good evening wherever in the world
+ 
+
+169
+00:04:18,479 --> 00:04:21,590
+or good evening wherever in the world
+you are joining me from today. I hope
+
+170
+00:04:21,590 --> 00:04:21,600
+you are joining me from today. I hope
+ 
+
+171
+00:04:21,600 --> 00:04:23,990
+you are joining me from today. I hope
+you enjoy what you hear. Please
+
+172
+00:04:23,990 --> 00:04:24,000
+you enjoy what you hear. Please
+ 
+
+173
+00:04:24,000 --> 00:04:27,510
+you enjoy what you hear. Please
+subscribe if so. I manage a fund that
+
+174
+00:04:27,510 --> 00:04:27,520
+subscribe if so. I manage a fund that
+ 
+
+175
+00:04:27,520 --> 00:04:29,670
+subscribe if so. I manage a fund that
+buys mortgages and real estate all over
+
+176
+00:04:29,670 --> 00:04:29,680
+buys mortgages and real estate all over
+ 
+
+177
+00:04:29,680 --> 00:04:32,469
+buys mortgages and real estate all over
+the country. I have a team. I'm working
+
+178
+00:04:32,469 --> 00:04:32,479
+the country. I have a team. I'm working
+ 
+
+179
+00:04:32,479 --> 00:04:35,909
+the country. I have a team. I'm working
+daytoday. I'm a single dad and uh
+
+180
+00:04:35,909 --> 00:04:35,919
+daytoday. I'm a single dad and uh
+ 
+
+181
+00:04:35,919 --> 00:04:38,310
+daytoday. I'm a single dad and uh
+somewhere inside of that I find a hour
+
+182
+00:04:38,310 --> 00:04:38,320
+somewhere inside of that I find a hour
+ 
+
+183
+00:04:38,320 --> 00:04:42,629
+somewhere inside of that I find a hour
+or two a week to share with you um my
+
+184
+00:04:42,629 --> 00:04:42,639
+or two a week to share with you um my
+ 
+
+185
+00:04:42,639 --> 00:04:46,150
+or two a week to share with you um my
+thoughts and my contacts in the world of
+
+186
+00:04:46,150 --> 00:04:46,160
+thoughts and my contacts in the world of
+ 
+
+187
+00:04:46,160 --> 00:04:47,909
+thoughts and my contacts in the world of
+real estate. We're going to have some
+
+188
+00:04:47,909 --> 00:04:47,919
+real estate. We're going to have some
+ 
+
+189
+00:04:47,919 --> 00:04:49,909
+real estate. We're going to have some
+very interesting
+
+190
+00:04:49,909 --> 00:04:49,919
+very interesting
+ 
+
+191
+00:04:49,919 --> 00:04:53,749
+very interesting
+uh guests lining up coming up soon that
+
+192
+00:04:53,749 --> 00:04:53,759
+uh guests lining up coming up soon that
+ 
+
+193
+00:04:53,759 --> 00:04:55,990
+uh guests lining up coming up soon that
+aren't even within the normal debt
+
+194
+00:04:55,990 --> 00:04:56,000
+aren't even within the normal debt
+ 
+
+195
+00:04:56,000 --> 00:04:58,550
+aren't even within the normal debt
+doctor world, but you'll be fascinated
+
+196
+00:04:58,550 --> 00:04:58,560
+doctor world, but you'll be fascinated
+ 
+
+197
+00:04:58,560 --> 00:05:01,510
+doctor world, but you'll be fascinated
+to see those conversations.
+
+198
+00:05:01,510 --> 00:05:01,520
+to see those conversations.
+ 
+
+199
+00:05:01,520 --> 00:05:04,790
+to see those conversations.
+So let's talk about the BIS today. Um
+
+200
+00:05:04,790 --> 00:05:04,800
+So let's talk about the BIS today. Um
+ 
+
+201
+00:05:04,800 --> 00:05:11,189
+So let's talk about the BIS today. Um
+who who is because it matters um why you
+
+202
+00:05:11,189 --> 00:05:11,199
+who who is because it matters um why you
+ 
+
+203
+00:05:11,199 --> 00:05:13,990
+who who is because it matters um why you
+should care. The Bank of International
+
+204
+00:05:13,990 --> 00:05:14,000
+should care. The Bank of International
+ 
+
+205
+00:05:14,000 --> 00:05:16,710
+should care. The Bank of International
+Settlements they sit on a tower in
+
+206
+00:05:16,710 --> 00:05:16,720
+Settlements they sit on a tower in
+ 
+
+207
+00:05:16,720 --> 00:05:19,270
+Settlements they sit on a tower in
+Basil, Switzerland. It was founded in
+
+208
+00:05:19,270 --> 00:05:19,280
+Basil, Switzerland. It was founded in
+ 
+
+209
+00:05:19,280 --> 00:05:22,629
+Basil, Switzerland. It was founded in
+1930. It is the oldest international
+
+210
+00:05:22,629 --> 00:05:22,639
+1930. It is the oldest international
+ 
+
+211
+00:05:22,639 --> 00:05:26,230
+1930. It is the oldest international
+financial institution in the world. It
+
+212
+00:05:26,230 --> 00:05:26,240
+financial institution in the world. It
+ 
+
+213
+00:05:26,240 --> 00:05:28,950
+financial institution in the world. It
+was originally set up to handle German
+
+214
+00:05:28,950 --> 00:05:28,960
+was originally set up to handle German
+ 
+
+215
+00:05:28,960 --> 00:05:31,830
+was originally set up to handle German
+reparation payments after World War I,
+
+216
+00:05:31,830 --> 00:05:31,840
+reparation payments after World War I,
+ 
+
+217
+00:05:31,840 --> 00:05:34,870
+reparation payments after World War I,
+but it evolved into something much more
+
+218
+00:05:34,870 --> 00:05:34,880
+but it evolved into something much more
+ 
+
+219
+00:05:34,880 --> 00:05:38,950
+but it evolved into something much more
+important. It is the central bank for
+
+220
+00:05:38,950 --> 00:05:38,960
+important. It is the central bank for
+ 
+
+221
+00:05:38,960 --> 00:05:41,430
+important. It is the central bank for
+central banks. Think about it this way.
+
+222
+00:05:41,430 --> 00:05:41,440
+central banks. Think about it this way.
+ 
+
+223
+00:05:41,440 --> 00:05:44,550
+central banks. Think about it this way.
+You and I bank at commercial banks here
+
+224
+00:05:44,550 --> 00:05:44,560
+You and I bank at commercial banks here
+ 
+
+225
+00:05:44,560 --> 00:05:47,590
+You and I bank at commercial banks here
+in America. Those banks bank at the
+
+226
+00:05:47,590 --> 00:05:47,600
+in America. Those banks bank at the
+ 
+
+227
+00:05:47,600 --> 00:05:50,070
+in America. Those banks bank at the
+Federal Reserve here in the US. And the
+
+228
+00:05:50,070 --> 00:05:50,080
+Federal Reserve here in the US. And the
+ 
+
+229
+00:05:50,080 --> 00:05:53,110
+Federal Reserve here in the US. And the
+Fed is called the Fed Fed is the what we
+
+230
+00:05:53,110 --> 00:05:53,120
+Fed is called the Fed Fed is the what we
+ 
+
+231
+00:05:53,120 --> 00:05:55,430
+Fed is called the Fed Fed is the what we
+call the Federal Reserve. If you're in
+
+232
+00:05:55,430 --> 00:05:55,440
+call the Federal Reserve. If you're in
+ 
+
+233
+00:05:55,440 --> 00:05:58,629
+call the Federal Reserve. If you're in
+Europe, you have the European Central
+
+234
+00:05:58,629 --> 00:05:58,639
+Europe, you have the European Central
+ 
+
+235
+00:05:58,639 --> 00:06:03,029
+Europe, you have the European Central
+Bank or ECB. If you're in Japan, your
+
+236
+00:06:03,029 --> 00:06:03,039
+Bank or ECB. If you're in Japan, your
+ 
+
+237
+00:06:03,039 --> 00:06:05,749
+Bank or ECB. If you're in Japan, your
+your central bank is the Bank of Japan,
+
+238
+00:06:05,749 --> 00:06:05,759
+your central bank is the Bank of Japan,
+ 
+
+239
+00:06:05,759 --> 00:06:08,150
+your central bank is the Bank of Japan,
+the Bank of England, and so on. There
+
+240
+00:06:08,150 --> 00:06:08,160
+the Bank of England, and so on. There
+ 
+
+241
+00:06:08,160 --> 00:06:11,430
+the Bank of England, and so on. There
+are 60 plus central banks that are
+
+242
+00:06:11,430 --> 00:06:11,440
+are 60 plus central banks that are
+ 
+
+243
+00:06:11,440 --> 00:06:13,990
+are 60 plus central banks that are
+coordinating through the Bank of
+
+244
+00:06:13,990 --> 00:06:14,000
+coordinating through the Bank of
+ 
+
+245
+00:06:14,000 --> 00:06:16,550
+coordinating through the Bank of
+International Settlements. And every
+
+246
+00:06:16,550 --> 00:06:16,560
+International Settlements. And every
+ 
+
+247
+00:06:16,560 --> 00:06:17,990
+International Settlements. And every
+couple of months, the world's top
+
+248
+00:06:17,990 --> 00:06:18,000
+couple of months, the world's top
+ 
+
+249
+00:06:18,000 --> 00:06:21,110
+couple of months, the world's top
+central bankers fly to Basil and sit in
+
+250
+00:06:21,110 --> 00:06:21,120
+central bankers fly to Basil and sit in
+ 
+
+251
+00:06:21,120 --> 00:06:24,070
+central bankers fly to Basil and sit in
+a room together. Uh, the BIS is the
+
+252
+00:06:24,070 --> 00:06:24,080
+a room together. Uh, the BIS is the
+ 
+
+253
+00:06:24,080 --> 00:06:26,790
+a room together. Uh, the BIS is the
+host, you the referee, and the research
+
+254
+00:06:26,790 --> 00:06:26,800
+host, you the referee, and the research
+ 
+
+255
+00:06:26,800 --> 00:06:29,590
+host, you the referee, and the research
+department for the entire global
+
+256
+00:06:29,590 --> 00:06:29,600
+department for the entire global
+ 
+
+257
+00:06:29,600 --> 00:06:31,909
+department for the entire global
+monetary system.
+
+258
+00:06:31,909 --> 00:06:31,919
+monetary system.
+ 
+
+259
+00:06:31,919 --> 00:06:33,510
+monetary system.
+If you've ever heard of the Basil
+
+260
+00:06:33,510 --> 00:06:33,520
+If you've ever heard of the Basil
+ 
+
+261
+00:06:33,520 --> 00:06:37,189
+If you've ever heard of the Basil
+Accords, Basil 1, Basil 2, Basil 3, I
+
+262
+00:06:37,189 --> 00:06:37,199
+Accords, Basil 1, Basil 2, Basil 3, I
+ 
+
+263
+00:06:37,199 --> 00:06:41,270
+Accords, Basil 1, Basil 2, Basil 3, I
+hear these Basil 3 mentioned quite often
+
+264
+00:06:41,270 --> 00:06:41,280
+hear these Basil 3 mentioned quite often
+ 
+
+265
+00:06:41,280 --> 00:06:44,390
+hear these Basil 3 mentioned quite often
+online and in conferences. Well, the
+
+266
+00:06:44,390 --> 00:06:44,400
+online and in conferences. Well, the
+ 
+
+267
+00:06:44,400 --> 00:06:46,390
+online and in conferences. Well, the
+rules that determine how much capital
+
+268
+00:06:46,390 --> 00:06:46,400
+rules that determine how much capital
+ 
+
+269
+00:06:46,400 --> 00:06:49,350
+rules that determine how much capital
+your bank holds in its loans against its
+
+270
+00:06:49,350 --> 00:06:49,360
+your bank holds in its loans against its
+ 
+
+271
+00:06:49,360 --> 00:06:52,309
+your bank holds in its loans against its
+loans. That's this is the institution
+
+272
+00:06:52,309 --> 00:06:52,319
+loans. That's this is the institution
+ 
+
+273
+00:06:52,319 --> 00:06:55,670
+loans. That's this is the institution
+and there is the committee at the BIS
+
+274
+00:06:55,670 --> 00:06:55,680
+and there is the committee at the BIS
+ 
+
+275
+00:06:55,680 --> 00:06:58,550
+and there is the committee at the BIS
+that uh is headquartered here that wrote
+
+276
+00:06:58,550 --> 00:06:58,560
+that uh is headquartered here that wrote
+ 
+
+277
+00:06:58,560 --> 00:07:01,430
+that uh is headquartered here that wrote
+all of these rules. So, [clears throat]
+
+278
+00:07:01,430 --> 00:07:01,440
+all of these rules. So, [clears throat]
+ 
+
+279
+00:07:01,440 --> 00:07:04,309
+all of these rules. So, [clears throat]
+this is why we should take their annual
+
+280
+00:07:04,309 --> 00:07:04,319
+this is why we should take their annual
+ 
+
+281
+00:07:04,319 --> 00:07:07,670
+this is why we should take their annual
+report seriously. The BIS is no BS. In
+
+282
+00:07:07,670 --> 00:07:07,680
+report seriously. The BIS is no BS. In
+ 
+
+283
+00:07:07,680 --> 00:07:10,309
+report seriously. The BIS is no BS. In
+other words, the BIS doesn't answer to
+
+284
+00:07:10,309 --> 00:07:10,319
+other words, the BIS doesn't answer to
+ 
+
+285
+00:07:10,319 --> 00:07:12,870
+other words, the BIS doesn't answer to
+voters. It doesn't have to sell you on
+
+286
+00:07:12,870 --> 00:07:12,880
+voters. It doesn't have to sell you on
+ 
+
+287
+00:07:12,880 --> 00:07:16,150
+voters. It doesn't have to sell you on
+some soft landing to win an election and
+
+288
+00:07:16,150 --> 00:07:16,160
+some soft landing to win an election and
+ 
+
+289
+00:07:16,160 --> 00:07:19,029
+some soft landing to win an election and
+it's not talking up its own book like a
+
+290
+00:07:19,029 --> 00:07:19,039
+it's not talking up its own book like a
+ 
+
+291
+00:07:19,039 --> 00:07:21,350
+it's not talking up its own book like a
+Wall Street uh private equity
+
+292
+00:07:21,350 --> 00:07:21,360
+Wall Street uh private equity
+ 
+
+293
+00:07:21,360 --> 00:07:24,230
+Wall Street uh private equity
+strategist. Uh its audience is the
+
+294
+00:07:24,230 --> 00:07:24,240
+strategist. Uh its audience is the
+ 
+
+295
+00:07:24,240 --> 00:07:26,870
+strategist. Uh its audience is the
+central bankers themselves. So when the
+
+296
+00:07:26,870 --> 00:07:26,880
+central bankers themselves. So when the
+ 
+
+297
+00:07:26,880 --> 00:07:29,189
+central bankers themselves. So when the
+BIS says something uncomfortable, it's
+
+298
+00:07:29,189 --> 00:07:29,199
+BIS says something uncomfortable, it's
+ 
+
+299
+00:07:29,199 --> 00:07:33,029
+BIS says something uncomfortable, it's
+usually because their people believe it.
+
+300
+00:07:33,029 --> 00:07:33,039
+usually because their people believe it.
+ 
+
+301
+00:07:33,039 --> 00:07:35,670
+usually because their people believe it.
+In the mid 2000s, BIS economists were
+
+302
+00:07:35,670 --> 00:07:35,680
+In the mid 2000s, BIS economists were
+ 
+
+303
+00:07:35,680 --> 00:07:38,870
+In the mid 2000s, BIS economists were
+among the very few official voices
+
+304
+00:07:38,870 --> 00:07:38,880
+among the very few official voices
+ 
+
+305
+00:07:38,880 --> 00:07:41,909
+among the very few official voices
+warning that the credit boom and easy
+
+306
+00:07:41,909 --> 00:07:41,919
+warning that the credit boom and easy
+ 
+
+307
+00:07:41,919 --> 00:07:45,029
+warning that the credit boom and easy
+lending of those days was going to end
+
+308
+00:07:45,029 --> 00:07:45,039
+lending of those days was going to end
+ 
+
+309
+00:07:45,039 --> 00:07:47,749
+lending of those days was going to end
+badly. They were early. They were
+
+310
+00:07:47,749 --> 00:07:47,759
+badly. They were early. They were
+ 
+
+311
+00:07:47,759 --> 00:07:50,790
+badly. They were early. They were
+ignored. And yet they were right. So
+
+312
+00:07:50,790 --> 00:07:50,800
+ignored. And yet they were right. So
+ 
+
+313
+00:07:50,800 --> 00:07:52,710
+ignored. And yet they were right. So
+when this institution publishes the
+
+314
+00:07:52,710 --> 00:07:52,720
+when this institution publishes the
+ 
+
+315
+00:07:52,720 --> 00:07:55,589
+when this institution publishes the
+flagship report this June,
+
+316
+00:07:55,589 --> 00:07:55,599
+flagship report this June,
+ 
+
+317
+00:07:55,599 --> 00:07:59,270
+flagship report this June,
+um this is why I pay attention. This
+
+318
+00:07:59,270 --> 00:07:59,280
+um this is why I pay attention. This
+ 
+
+319
+00:07:59,280 --> 00:08:02,550
+um this is why I pay attention. This
+year's letter is titled from resilience
+
+320
+00:08:02,550 --> 00:08:02,560
+year's letter is titled from resilience
+ 
+
+321
+00:08:02,560 --> 00:08:04,869
+year's letter is titled from resilience
+to ro robustness
+
+322
+00:08:04,869 --> 00:08:04,879
+to ro robustness
+ 
+
+323
+00:08:04,879 --> 00:08:07,270
+to ro robustness
+with a question mark
+
+324
+00:08:07,270 --> 00:08:07,280
+with a question mark
+ 
+
+325
+00:08:07,280 --> 00:08:11,350
+with a question mark
+h
+
+326
+00:08:11,350 --> 00:08:11,360
+
+ 
+
+327
+00:08:11,360 --> 00:08:14,950
+
+with a question mark. So um well let me
+
+328
+00:08:14,950 --> 00:08:14,960
+with a question mark. So um well let me
+ 
+
+329
+00:08:14,960 --> 00:08:17,909
+with a question mark. So um well let me
+set this table here in 2025
+
+330
+00:08:17,909 --> 00:08:17,919
+set this table here in 2025
+ 
+
+331
+00:08:17,919 --> 00:08:21,589
+set this table here in 2025
+in the BIS's words was surprisingly
+
+332
+00:08:21,589 --> 00:08:21,599
+in the BIS's words was surprisingly
+ 
+
+333
+00:08:21,599 --> 00:08:23,110
+in the BIS's words was surprisingly
+resilient. So that's where the
+
+334
+00:08:23,110 --> 00:08:23,120
+resilient. So that's where the
+ 
+
+335
+00:08:23,120 --> 00:08:25,749
+resilient. So that's where the
+resilience comes from. The everyone
+
+336
+00:08:25,749 --> 00:08:25,759
+resilience comes from. The everyone
+ 
+
+337
+00:08:25,759 --> 00:08:27,830
+resilience comes from. The everyone
+believes that 2025 banking was
+
+338
+00:08:27,830 --> 00:08:27,840
+believes that 2025 banking was
+ 
+
+339
+00:08:27,840 --> 00:08:30,550
+believes that 2025 banking was
+resilient. The economy absorbed huge
+
+340
+00:08:30,550 --> 00:08:30,560
+resilient. The economy absorbed huge
+ 
+
+341
+00:08:30,560 --> 00:08:32,550
+resilient. The economy absorbed huge
+tariff shocks.
+
+342
+00:08:32,550 --> 00:08:32,560
+tariff shocks.
+ 
+
+343
+00:08:32,560 --> 00:08:35,350
+tariff shocks.
+Growth still held up. Even then there
+
+344
+00:08:35,350 --> 00:08:35,360
+Growth still held up. Even then there
+ 
+
+345
+00:08:35,360 --> 00:08:37,990
+Growth still held up. Even then there
+was a massive wave of AI investment.
+
+346
+00:08:37,990 --> 00:08:38,000
+was a massive wave of AI investment.
+ 
+
+347
+00:08:38,000 --> 00:08:39,750
+was a massive wave of AI investment.
+Everything looked good. The party let
+
+348
+00:08:39,750 --> 00:08:39,760
+Everything looked good. The party let
+ 
+
+349
+00:08:39,760 --> 00:08:42,630
+Everything looked good. The party let
+was kept going and financial markets
+
+350
+00:08:42,630 --> 00:08:42,640
+was kept going and financial markets
+ 
+
+351
+00:08:42,640 --> 00:08:45,110
+was kept going and financial markets
+were euphoric most of last year. But
+
+352
+00:08:45,110 --> 00:08:45,120
+were euphoric most of last year. But
+ 
+
+353
+00:08:45,120 --> 00:08:48,790
+were euphoric most of last year. But
+then came February of this year 2026.
+
+354
+00:08:48,790 --> 00:08:48,800
+then came February of this year 2026.
+ 
+
+355
+00:08:48,800 --> 00:08:50,710
+then came February of this year 2026.
+The conflict in the Middle East, the
+
+356
+00:08:50,710 --> 00:08:50,720
+The conflict in the Middle East, the
+ 
+
+357
+00:08:50,720 --> 00:08:53,590
+The conflict in the Middle East, the
+closure of the state of Hormuz. The BIS
+
+358
+00:08:53,590 --> 00:08:53,600
+closure of the state of Hormuz. The BIS
+ 
+
+359
+00:08:53,600 --> 00:08:55,750
+closure of the state of Hormuz. The BIS
+calls it a major shock to the global
+
+360
+00:08:55,750 --> 00:08:55,760
+calls it a major shock to the global
+ 
+
+361
+00:08:55,760 --> 00:08:59,190
+calls it a major shock to the global
+energy supplies and that oil will be
+
+362
+00:08:59,190 --> 00:08:59,200
+energy supplies and that oil will be
+ 
+
+363
+00:08:59,200 --> 00:09:02,150
+energy supplies and that oil will be
+disrupted. Uh we haven't felt it yet,
+
+364
+00:09:02,150 --> 00:09:02,160
+disrupted. Uh we haven't felt it yet,
+ 
+
+365
+00:09:02,160 --> 00:09:04,550
+disrupted. Uh we haven't felt it yet,
+right? So it's hard to believe. Brent
+
+366
+00:09:04,550 --> 00:09:04,560
+right? So it's hard to believe. Brent
+ 
+
+367
+00:09:04,560 --> 00:09:08,150
+right? So it's hard to believe. Brent
+crude did spike up to as high as $120 a
+
+368
+00:09:08,150 --> 00:09:08,160
+crude did spike up to as high as $120 a
+ 
+
+369
+00:09:08,160 --> 00:09:10,870
+crude did spike up to as high as $120 a
+barrel. It's down, you know, in the 80s
+
+370
+00:09:10,870 --> 00:09:10,880
+barrel. It's down, you know, in the 80s
+ 
+
+371
+00:09:10,880 --> 00:09:13,509
+barrel. It's down, you know, in the 80s
+as of this recording. You know, it's
+
+372
+00:09:13,509 --> 00:09:13,519
+as of this recording. You know, it's
+ 
+
+373
+00:09:13,519 --> 00:09:15,750
+as of this recording. You know, it's
+very volatile. But what's interesting
+
+374
+00:09:15,750 --> 00:09:15,760
+very volatile. But what's interesting
+ 
+
+375
+00:09:15,760 --> 00:09:18,790
+very volatile. But what's interesting
+about it is what you see as this even
+
+376
+00:09:18,790 --> 00:09:18,800
+about it is what you see as this even
+ 
+
+377
+00:09:18,800 --> 00:09:22,470
+about it is what you see as this even
+this $100 price or $90 price. If you
+
+378
+00:09:22,470 --> 00:09:22,480
+this $100 price or $90 price. If you
+ 
+
+379
+00:09:22,480 --> 00:09:25,430
+this $100 price or $90 price. If you
+speak to people on the ground, the fact
+
+380
+00:09:25,430 --> 00:09:25,440
+speak to people on the ground, the fact
+ 
+
+381
+00:09:25,440 --> 00:09:27,509
+speak to people on the ground, the fact
+is you can't actually get a barrel of
+
+382
+00:09:27,509 --> 00:09:27,519
+is you can't actually get a barrel of
+ 
+
+383
+00:09:27,519 --> 00:09:31,590
+is you can't actually get a barrel of
+that oil for under $200 a barrel. And
+
+384
+00:09:31,590 --> 00:09:31,600
+that oil for under $200 a barrel. And
+ 
+
+385
+00:09:31,600 --> 00:09:33,670
+that oil for under $200 a barrel. And
+that affects
+
+386
+00:09:33,670 --> 00:09:33,680
+that affects
+ 
+
+387
+00:09:33,680 --> 00:09:37,910
+that affects
+the subgroups, the actual manufacturers
+
+388
+00:09:37,910 --> 00:09:37,920
+the subgroups, the actual manufacturers
+ 
+
+389
+00:09:37,920 --> 00:09:42,470
+the subgroups, the actual manufacturers
+of plastics and of fertilizers.
+
+390
+00:09:42,470 --> 00:09:42,480
+of plastics and of fertilizers.
+ 
+
+391
+00:09:42,480 --> 00:09:47,110
+of plastics and of fertilizers.
+And so I'm those manufacturers are
+
+392
+00:09:47,110 --> 00:09:47,120
+And so I'm those manufacturers are
+ 
+
+393
+00:09:47,120 --> 00:09:51,030
+And so I'm those manufacturers are
+looking at costs jumping as much as 30
+
+394
+00:09:51,030 --> 00:09:51,040
+looking at costs jumping as much as 30
+ 
+
+395
+00:09:51,040 --> 00:09:55,910
+looking at costs jumping as much as 30
+to 50% above what the market is saying
+
+396
+00:09:55,910 --> 00:09:55,920
+to 50% above what the market is saying
+ 
+
+397
+00:09:55,920 --> 00:09:59,269
+to 50% above what the market is saying
+to investors. So global inflation has
+
+398
+00:09:59,269 --> 00:09:59,279
+to investors. So global inflation has
+ 
+
+399
+00:09:59,279 --> 00:10:02,230
+to investors. So global inflation has
+already had its day,
+
+400
+00:10:02,230 --> 00:10:02,240
+already had its day,
+ 
+
+401
+00:10:02,240 --> 00:10:04,949
+already had its day,
+you know, and the BAS warns that these
+
+402
+00:10:04,949 --> 00:10:04,959
+you know, and the BAS warns that these
+ 
+
+403
+00:10:04,959 --> 00:10:06,710
+you know, and the BAS warns that these
+cost increases are still working their
+
+404
+00:10:06,710 --> 00:10:06,720
+cost increases are still working their
+ 
+
+405
+00:10:06,720 --> 00:10:09,910
+cost increases are still working their
+way through supply chains, meaning that
+
+406
+00:10:09,910 --> 00:10:09,920
+way through supply chains, meaning that
+ 
+
+407
+00:10:09,920 --> 00:10:13,110
+way through supply chains, meaning that
+inflation pressure will keep on building
+
+408
+00:10:13,110 --> 00:10:13,120
+inflation pressure will keep on building
+ 
+
+409
+00:10:13,120 --> 00:10:16,550
+inflation pressure will keep on building
+even after oil prices calm down if they
+
+410
+00:10:16,550 --> 00:10:16,560
+even after oil prices calm down if they
+ 
+
+411
+00:10:16,560 --> 00:10:19,269
+even after oil prices calm down if they
+do. So if this sounds familiar, it
+
+412
+00:10:19,269 --> 00:10:19,279
+do. So if this sounds familiar, it
+ 
+
+413
+00:10:19,279 --> 00:10:24,150
+do. So if this sounds familiar, it
+should. The BIS explicitly compares this
+
+414
+00:10:24,150 --> 00:10:24,160
+should. The BIS explicitly compares this
+ 
+
+415
+00:10:24,160 --> 00:10:27,110
+should. The BIS explicitly compares this
+uh to the postcoavid inflation surge of
+
+416
+00:10:27,110 --> 00:10:27,120
+uh to the postcoavid inflation surge of
+ 
+
+417
+00:10:27,120 --> 00:10:31,750
+uh to the postcoavid inflation surge of
+2021 to 23 and their worry is this is
+
+418
+00:10:31,750 --> 00:10:31,760
+2021 to 23 and their worry is this is
+ 
+
+419
+00:10:31,760 --> 00:10:33,750
+2021 to 23 and their worry is this is
+the first preion statement that I want
+
+420
+00:10:33,750 --> 00:10:33,760
+the first preion statement that I want
+ 
+
+421
+00:10:33,760 --> 00:10:36,710
+the first preion statement that I want
+to flag is that the inflation
+
+422
+00:10:36,710 --> 00:10:36,720
+to flag is that the inflation
+ 
+
+423
+00:10:36,720 --> 00:10:40,150
+to flag is that the inflation
+expectations could quote deanker more
+
+424
+00:10:40,150 --> 00:10:40,160
+expectations could quote deanker more
+ 
+
+425
+00:10:40,160 --> 00:10:43,110
+expectations could quote deanker more
+quickly than in the past and that's
+
+426
+00:10:43,110 --> 00:10:43,120
+quickly than in the past and that's
+ 
+
+427
+00:10:43,120 --> 00:10:44,870
+quickly than in the past and that's
+because households in just businesses
+
+428
+00:10:44,870 --> 00:10:44,880
+because households in just businesses
+ 
+
+429
+00:10:44,880 --> 00:10:47,509
+because households in just businesses
+just live through an inflation shock and
+
+430
+00:10:47,509 --> 00:10:47,519
+just live through an inflation shock and
+ 
+
+431
+00:10:47,519 --> 00:10:50,790
+just live through an inflation shock and
+maybe their memories are fresh. So, why
+
+432
+00:10:50,790 --> 00:10:50,800
+maybe their memories are fresh. So, why
+ 
+
+433
+00:10:50,800 --> 00:10:53,350
+maybe their memories are fresh. So, why
+does this debt doctor care about oil and
+
+434
+00:10:53,350 --> 00:10:53,360
+does this debt doctor care about oil and
+ 
+
+435
+00:10:53,360 --> 00:10:55,829
+does this debt doctor care about oil and
+fertilizer? I'll tell you one thing.
+
+436
+00:10:55,829 --> 00:10:55,839
+fertilizer? I'll tell you one thing.
+ 
+
+437
+00:10:55,839 --> 00:10:59,269
+fertilizer? I'll tell you one thing.
+Rates. If inflation comes back, central
+
+438
+00:10:59,269 --> 00:10:59,279
+Rates. If inflation comes back, central
+ 
+
+439
+00:10:59,279 --> 00:11:02,790
+Rates. If inflation comes back, central
+banks can't cut. Okay? They may have to
+
+440
+00:11:02,790 --> 00:11:02,800
+banks can't cut. Okay? They may have to
+ 
+
+441
+00:11:02,800 --> 00:11:05,910
+banks can't cut. Okay? They may have to
+hike. Um, and you know what? The market
+
+442
+00:11:05,910 --> 00:11:05,920
+hike. Um, and you know what? The market
+ 
+
+443
+00:11:05,920 --> 00:11:08,230
+hike. Um, and you know what? The market
+may speak to itself. The bond market may
+
+444
+00:11:08,230 --> 00:11:08,240
+may speak to itself. The bond market may
+ 
+
+445
+00:11:08,240 --> 00:11:12,069
+may speak to itself. The bond market may
+price American debt at a higher level in
+
+446
+00:11:12,069 --> 00:11:12,079
+price American debt at a higher level in
+ 
+
+447
+00:11:12,079 --> 00:11:14,790
+price American debt at a higher level in
+general. So everything else on this
+
+448
+00:11:14,790 --> 00:11:14,800
+general. So everything else on this
+ 
+
+449
+00:11:14,800 --> 00:11:16,470
+general. So everything else on this
+report, the debt, the real estate math,
+
+450
+00:11:16,470 --> 00:11:16,480
+report, the debt, the real estate math,
+ 
+
+451
+00:11:16,480 --> 00:11:18,150
+report, the debt, the real estate math,
+the market plumbing, you know, it flows
+
+452
+00:11:18,150 --> 00:11:18,160
+the market plumbing, you know, it flows
+ 
+
+453
+00:11:18,160 --> 00:11:20,949
+the market plumbing, you know, it flows
+from all of that. Now the heart of the
+
+454
+00:11:20,949 --> 00:11:20,959
+from all of that. Now the heart of the
+ 
+
+455
+00:11:20,959 --> 00:11:24,470
+from all of that. Now the heart of the
+report, the heart of this show is titled
+
+456
+00:11:24,470 --> 00:11:24,480
+report, the heart of this show is titled
+ 
+
+457
+00:11:24,480 --> 00:11:27,110
+report, the heart of this show is titled
+high public debt and shifting financial
+
+458
+00:11:27,110 --> 00:11:27,120
+high public debt and shifting financial
+ 
+
+459
+00:11:27,120 --> 00:11:30,310
+high public debt and shifting financial
+markets challenges for central banks.
+
+460
+00:11:30,310 --> 00:11:30,320
+markets challenges for central banks.
+ 
+
+461
+00:11:30,320 --> 00:11:32,230
+markets challenges for central banks.
+And let me give you the numbers from the
+
+462
+00:11:32,230 --> 00:11:32,240
+And let me give you the numbers from the
+ 
+
+463
+00:11:32,240 --> 00:11:34,550
+And let me give you the numbers from the
+report. Public debt in advanced
+
+464
+00:11:34,550 --> 00:11:34,560
+report. Public debt in advanced
+ 
+
+465
+00:11:34,560 --> 00:11:37,750
+report. Public debt in advanced
+economies is near post World War II
+
+466
+00:11:37,750 --> 00:11:37,760
+economies is near post World War II
+ 
+
+467
+00:11:37,760 --> 00:11:41,110
+economies is near post World War II
+highs, not 2008 highs, World War II
+
+468
+00:11:41,110 --> 00:11:41,120
+highs, not 2008 highs, World War II
+ 
+
+469
+00:11:41,120 --> 00:11:43,670
+highs, not 2008 highs, World War II
+highs. Okay, so governments have been
+
+470
+00:11:43,670 --> 00:11:43,680
+highs. Okay, so governments have been
+ 
+
+471
+00:11:43,680 --> 00:11:46,790
+highs. Okay, so governments have been
+haven't been fixing the roof while the
+
+472
+00:11:46,790 --> 00:11:46,800
+haven't been fixing the roof while the
+ 
+
+473
+00:11:46,800 --> 00:11:49,030
+haven't been fixing the roof while the
+sun was shining here. We've had all
+
+474
+00:11:49,030 --> 00:11:49,040
+sun was shining here. We've had all
+ 
+
+475
+00:11:49,040 --> 00:11:51,350
+sun was shining here. We've had all
+these supposedly great years and yet
+
+476
+00:11:51,350 --> 00:11:51,360
+these supposedly great years and yet
+ 
+
+477
+00:11:51,360 --> 00:11:54,150
+these supposedly great years and yet
+we're still running huge deficits.
+
+478
+00:11:54,150 --> 00:11:54,160
+we're still running huge deficits.
+ 
+
+479
+00:11:54,160 --> 00:11:56,230
+we're still running huge deficits.
+Advanced economies have run structural
+
+480
+00:11:56,230 --> 00:11:56,240
+Advanced economies have run structural
+ 
+
+481
+00:11:56,240 --> 00:12:00,630
+Advanced economies have run structural
+primary deficits averaging 1.9% of GDP,
+
+482
+00:12:00,630 --> 00:12:00,640
+primary deficits averaging 1.9% of GDP,
+ 
+
+483
+00:12:00,640 --> 00:12:02,949
+primary deficits averaging 1.9% of GDP,
+nearly double the average of the
+
+484
+00:12:02,949 --> 00:12:02,959
+nearly double the average of the
+ 
+
+485
+00:12:02,959 --> 00:12:05,030
+nearly double the average of the
+previous two decades. Supposedly when
+
+486
+00:12:05,030 --> 00:12:05,040
+previous two decades. Supposedly when
+ 
+
+487
+00:12:05,040 --> 00:12:07,829
+previous two decades. Supposedly when
+things are good. So it seems a little
+
+488
+00:12:07,829 --> 00:12:07,839
+things are good. So it seems a little
+ 
+
+489
+00:12:07,839 --> 00:12:10,710
+things are good. So it seems a little
+Ponzi scheme to me. um and they are
+
+490
+00:12:10,710 --> 00:12:10,720
+Ponzi scheme to me. um and they are
+ 
+
+491
+00:12:10,720 --> 00:12:12,949
+Ponzi scheme to me. um and they are
+supposed to be at record levels again
+
+492
+00:12:12,949 --> 00:12:12,959
+supposed to be at record levels again
+ 
+
+493
+00:12:12,959 --> 00:12:15,190
+supposed to be at record levels again
+this year. There's no consolidating.
+
+494
+00:12:15,190 --> 00:12:15,200
+this year. There's no consolidating.
+ 
+
+495
+00:12:15,200 --> 00:12:18,069
+this year. There's no consolidating.
+There's no smart uh discipline inside
+
+496
+00:12:18,069 --> 00:12:18,079
+There's no smart uh discipline inside
+ 
+
+497
+00:12:18,079 --> 00:12:20,550
+There's no smart uh discipline inside
+our government. Um but here's the
+
+498
+00:12:20,550 --> 00:12:20,560
+our government. Um but here's the
+ 
+
+499
+00:12:20,560 --> 00:12:22,629
+our government. Um but here's the
+statement I would put on the billboard.
+
+500
+00:12:22,629 --> 00:12:22,639
+statement I would put on the billboard.
+ 
+
+501
+00:12:22,639 --> 00:12:25,829
+statement I would put on the billboard.
+Uh for years the free lunch crowd argued
+
+502
+00:12:25,829 --> 00:12:25,839
+Uh for years the free lunch crowd argued
+ 
+
+503
+00:12:25,839 --> 00:12:27,110
+Uh for years the free lunch crowd argued
+that debt didn't matter because
+
+504
+00:12:27,110 --> 00:12:27,120
+that debt didn't matter because
+ 
+
+505
+00:12:27,120 --> 00:12:30,150
+that debt didn't matter because
+economies grew faster than they interest
+
+506
+00:12:30,150 --> 00:12:30,160
+economies grew faster than they interest
+ 
+
+507
+00:12:30,160 --> 00:12:32,470
+economies grew faster than they interest
+could pay they paid. But that has
+
+508
+00:12:32,470 --> 00:12:32,480
+could pay they paid. But that has
+ 
+
+509
+00:12:32,480 --> 00:12:36,389
+could pay they paid. But that has
+completely reversed. The BIS now says
+
+510
+00:12:36,389 --> 00:12:36,399
+completely reversed. The BIS now says
+ 
+
+511
+00:12:36,399 --> 00:12:39,350
+completely reversed. The BIS now says
+that gap the quote has reversed and
+
+512
+00:12:39,350 --> 00:12:39,360
+that gap the quote has reversed and
+ 
+
+513
+00:12:39,360 --> 00:12:41,590
+that gap the quote has reversed and
+turned positive in many countries. So
+
+514
+00:12:41,590 --> 00:12:41,600
+turned positive in many countries. So
+ 
+
+515
+00:12:41,600 --> 00:12:43,750
+turned positive in many countries. So
+countries can no longer count on nominal
+
+516
+00:12:43,750 --> 00:12:43,760
+countries can no longer count on nominal
+ 
+
+517
+00:12:43,760 --> 00:12:46,470
+countries can no longer count on nominal
+growth to stabilize debt dynamics. And
+
+518
+00:12:46,470 --> 00:12:46,480
+growth to stabilize debt dynamics. And
+ 
+
+519
+00:12:46,480 --> 00:12:47,910
+growth to stabilize debt dynamics. And
+these are economists. These are the
+
+520
+00:12:47,910 --> 00:12:47,920
+these are economists. These are the
+ 
+
+521
+00:12:47,920 --> 00:12:50,150
+these are economists. These are the
+world's top economists saying this. They
+
+522
+00:12:50,150 --> 00:12:50,160
+world's top economists saying this. They
+ 
+
+523
+00:12:50,160 --> 00:12:52,790
+world's top economists saying this. They
+now must run primary surpluses or
+
+524
+00:12:52,790 --> 00:12:52,800
+now must run primary surpluses or
+ 
+
+525
+00:12:52,800 --> 00:12:55,190
+now must run primary surpluses or
+significantly smaller deficits just to
+
+526
+00:12:55,190 --> 00:12:55,200
+significantly smaller deficits just to
+ 
+
+527
+00:12:55,200 --> 00:12:59,670
+significantly smaller deficits just to
+keep the ratio stable.
+
+528
+00:12:59,670 --> 00:12:59,680
+
+ 
+
+529
+00:12:59,680 --> 00:13:01,509
+
+math that justified a decade of
+
+530
+00:13:01,509 --> 00:13:01,519
+math that justified a decade of
+ 
+
+531
+00:13:01,519 --> 00:13:04,310
+math that justified a decade of
+borrowing has flipped and politically
+
+532
+00:13:04,310 --> 00:13:04,320
+borrowing has flipped and politically
+ 
+
+533
+00:13:04,320 --> 00:13:05,509
+borrowing has flipped and politically
+what do you think is going to happen? No
+
+534
+00:13:05,509 --> 00:13:05,519
+what do you think is going to happen? No
+ 
+
+535
+00:13:05,519 --> 00:13:07,509
+what do you think is going to happen? No
+one's going to do anything right. So the
+
+536
+00:13:07,509 --> 00:13:07,519
+one's going to do anything right. So the
+ 
+
+537
+00:13:07,519 --> 00:13:09,829
+one's going to do anything right. So the
+result is that interest payments are
+
+538
+00:13:09,829 --> 00:13:09,839
+result is that interest payments are
+ 
+
+539
+00:13:09,839 --> 00:13:12,389
+result is that interest payments are
+becoming one of the largest line items
+
+540
+00:13:12,389 --> 00:13:12,399
+becoming one of the largest line items
+ 
+
+541
+00:13:12,399 --> 00:13:14,870
+becoming one of the largest line items
+in government budgets including the
+
+542
+00:13:14,870 --> 00:13:14,880
+in government budgets including the
+ 
+
+543
+00:13:14,880 --> 00:13:17,110
+in government budgets including the
+United States of America. The report
+
+544
+00:13:17,110 --> 00:13:17,120
+United States of America. The report
+ 
+
+545
+00:13:17,120 --> 00:13:19,430
+United States of America. The report
+cites IMF projections that interest
+
+546
+00:13:19,430 --> 00:13:19,440
+cites IMF projections that interest
+ 
+
+547
+00:13:19,440 --> 00:13:21,990
+cites IMF projections that interest
+payments will account for more than half
+
+548
+00:13:21,990 --> 00:13:22,000
+payments will account for more than half
+ 
+
+549
+00:13:22,000 --> 00:13:24,949
+payments will account for more than half
+of the rise in nominal debt in advanced
+
+550
+00:13:24,949 --> 00:13:24,959
+of the rise in nominal debt in advanced
+ 
+
+551
+00:13:24,959 --> 00:13:28,150
+of the rise in nominal debt in advanced
+and emerging economies from 2025 until
+
+552
+00:13:28,150 --> 00:13:28,160
+and emerging economies from 2025 until
+ 
+
+553
+00:13:28,160 --> 00:13:32,069
+and emerging economies from 2025 until
+2030. More than half of new debt, more
+
+554
+00:13:32,069 --> 00:13:32,079
+2030. More than half of new debt, more
+ 
+
+555
+00:13:32,079 --> 00:13:35,990
+2030. More than half of new debt, more
+than half of new debt is just paying for
+
+556
+00:13:35,990 --> 00:13:36,000
+than half of new debt is just paying for
+ 
+
+557
+00:13:36,000 --> 00:13:37,910
+than half of new debt is just paying for
+the old debt.
+
+558
+00:13:37,910 --> 00:13:37,920
+the old debt.
+ 
+
+559
+00:13:37,920 --> 00:13:40,629
+the old debt.
+So, as a workout guy, I have a name for
+
+560
+00:13:40,629 --> 00:13:40,639
+So, as a workout guy, I have a name for
+ 
+
+561
+00:13:40,639 --> 00:13:42,470
+So, as a workout guy, I have a name for
+a borrower like that. That's a
+
+562
+00:13:42,470 --> 00:13:42,480
+a borrower like that. That's a
+ 
+
+563
+00:13:42,480 --> 00:13:44,230
+a borrower like that. That's a
+distressed borrower. And we're talking
+
+564
+00:13:44,230 --> 00:13:44,240
+distressed borrower. And we're talking
+ 
+
+565
+00:13:44,240 --> 00:13:47,590
+distressed borrower. And we're talking
+about major countries, including the
+
+566
+00:13:47,590 --> 00:13:47,600
+about major countries, including the
+ 
+
+567
+00:13:47,600 --> 00:13:50,150
+about major countries, including the
+USA. When your new borrowing mostly
+
+568
+00:13:50,150 --> 00:13:50,160
+USA. When your new borrowing mostly
+ 
+
+569
+00:13:50,160 --> 00:13:52,629
+USA. When your new borrowing mostly
+services existing obligations, you're
+
+570
+00:13:52,629 --> 00:13:52,639
+services existing obligations, you're
+ 
+
+571
+00:13:52,639 --> 00:13:55,030
+services existing obligations, you're
+not financing growth, you're financing
+
+572
+00:13:55,030 --> 00:13:55,040
+not financing growth, you're financing
+ 
+
+573
+00:13:55,040 --> 00:13:57,430
+not financing growth, you're financing
+the past.
+
+574
+00:13:57,430 --> 00:13:57,440
+the past.
+ 
+
+575
+00:13:57,440 --> 00:14:00,069
+the past.
+So the BIS names the spending pressures
+
+576
+00:14:00,069 --> 00:14:00,079
+So the BIS names the spending pressures
+ 
+
+577
+00:14:00,079 --> 00:14:03,189
+So the BIS names the spending pressures
+that make this ratchet permanent. Um and
+
+578
+00:14:03,189 --> 00:14:03,199
+that make this ratchet permanent. Um and
+ 
+
+579
+00:14:03,199 --> 00:14:06,949
+that make this ratchet permanent. Um and
+here is the climate connection. Uh
+
+580
+00:14:06,949 --> 00:14:06,959
+here is the climate connection. Uh
+ 
+
+581
+00:14:06,959 --> 00:14:10,069
+here is the climate connection. Uh
+population is aging, defense spending is
+
+582
+00:14:10,069 --> 00:14:10,079
+population is aging, defense spending is
+ 
+
+583
+00:14:10,079 --> 00:14:13,910
+population is aging, defense spending is
+up and climate change is an issue. They
+
+584
+00:14:13,910 --> 00:14:13,920
+up and climate change is an issue. They
+ 
+
+585
+00:14:13,920 --> 00:14:16,389
+up and climate change is an issue. They
+flag in their own words the fiscal
+
+586
+00:14:16,389 --> 00:14:16,399
+flag in their own words the fiscal
+ 
+
+587
+00:14:16,399 --> 00:14:19,269
+flag in their own words the fiscal
+burden of natural disasters
+
+588
+00:14:19,269 --> 00:14:19,279
+burden of natural disasters
+ 
+
+589
+00:14:19,279 --> 00:14:22,629
+burden of natural disasters
+which may intensify in the future due to
+
+590
+00:14:22,629 --> 00:14:22,639
+which may intensify in the future due to
+ 
+
+591
+00:14:22,639 --> 00:14:25,110
+which may intensify in the future due to
+climate change. That's the central bank
+
+592
+00:14:25,110 --> 00:14:25,120
+climate change. That's the central bank
+ 
+
+593
+00:14:25,120 --> 00:14:27,990
+climate change. That's the central bank
+of central banks stating plainly that
+
+594
+00:14:27,990 --> 00:14:28,000
+of central banks stating plainly that
+ 
+
+595
+00:14:28,000 --> 00:14:32,550
+of central banks stating plainly that
+climate is now a fiscal stability issue.
+
+596
+00:14:32,550 --> 00:14:32,560
+climate is now a fiscal stability issue.
+ 
+
+597
+00:14:32,560 --> 00:14:34,870
+climate is now a fiscal stability issue.
+It's not a green activist saying it.
+
+598
+00:14:34,870 --> 00:14:34,880
+It's not a green activist saying it.
+ 
+
+599
+00:14:34,880 --> 00:14:37,670
+It's not a green activist saying it.
+It's basil. Right? That's what my book
+
+600
+00:14:37,670 --> 00:14:37,680
+It's basil. Right? That's what my book
+ 
+
+601
+00:14:37,680 --> 00:14:41,430
+It's basil. Right? That's what my book
+the storm is actually meant to be about
+
+602
+00:14:41,430 --> 00:14:41,440
+the storm is actually meant to be about
+ 
+
+603
+00:14:41,440 --> 00:14:43,670
+the storm is actually meant to be about
+is to is to call that kind of attention
+
+604
+00:14:43,670 --> 00:14:43,680
+is to is to call that kind of attention
+ 
+
+605
+00:14:43,680 --> 00:14:45,750
+is to is to call that kind of attention
+out. Right? every hurricane, every
+
+606
+00:14:45,750 --> 00:14:45,760
+out. Right? every hurricane, every
+ 
+
+607
+00:14:45,760 --> 00:14:49,829
+out. Right? every hurricane, every
+wildfire, every flood is now a line item
+
+608
+00:14:49,829 --> 00:14:49,839
+wildfire, every flood is now a line item
+ 
+
+609
+00:14:49,839 --> 00:14:52,389
+wildfire, every flood is now a line item
+pushing against a balance sheet that's
+
+610
+00:14:52,389 --> 00:14:52,399
+pushing against a balance sheet that's
+ 
+
+611
+00:14:52,399 --> 00:14:55,110
+pushing against a balance sheet that's
+already maxed out. And whether that
+
+612
+00:14:55,110 --> 00:14:55,120
+already maxed out. And whether that
+ 
+
+613
+00:14:55,120 --> 00:14:57,509
+already maxed out. And whether that
+means private balance sheets or the
+
+614
+00:14:57,509 --> 00:14:57,519
+means private balance sheets or the
+ 
+
+615
+00:14:57,519 --> 00:14:59,509
+means private balance sheets or the
+federal government,
+
+616
+00:14:59,509 --> 00:14:59,519
+federal government,
+ 
+
+617
+00:14:59,519 --> 00:15:02,310
+federal government,
+you know, FEMA gets funded and if we're
+
+618
+00:15:02,310 --> 00:15:02,320
+you know, FEMA gets funded and if we're
+ 
+
+619
+00:15:02,320 --> 00:15:05,269
+you know, FEMA gets funded and if we're
+borrowing to pay for that, it's still
+
+620
+00:15:05,269 --> 00:15:05,279
+borrowing to pay for that, it's still
+ 
+
+621
+00:15:05,279 --> 00:15:09,269
+borrowing to pay for that, it's still
+costing us more money and there's never
+
+622
+00:15:09,269 --> 00:15:09,279
+costing us more money and there's never
+ 
+
+623
+00:15:09,279 --> 00:15:11,750
+costing us more money and there's never
+a reconciliation. So that's exactly the
+
+624
+00:15:11,750 --> 00:15:11,760
+a reconciliation. So that's exactly the
+ 
+
+625
+00:15:11,760 --> 00:15:14,069
+a reconciliation. So that's exactly the
+collision that I wrote about in the
+
+626
+00:15:14,069 --> 00:15:14,079
+collision that I wrote about in the
+ 
+
+627
+00:15:14,079 --> 00:15:16,470
+collision that I wrote about in the
+book, The Storm, Markets Meets Mother
+
+628
+00:15:16,470 --> 00:15:16,480
+book, The Storm, Markets Meets Mother
+ 
+
+629
+00:15:16,480 --> 00:15:20,310
+book, The Storm, Markets Meets Mother
+Nature, and it's showing up in the BIS
+
+630
+00:15:20,310 --> 00:15:20,320
+Nature, and it's showing up in the BIS
+ 
+
+631
+00:15:20,320 --> 00:15:24,230
+Nature, and it's showing up in the BIS
+document of all things. Okay, so debt is
+
+632
+00:15:24,230 --> 00:15:24,240
+document of all things. Okay, so debt is
+ 
+
+633
+00:15:24,240 --> 00:15:27,350
+document of all things. Okay, so debt is
+high. You knew that. What's new in this
+
+634
+00:15:27,350 --> 00:15:27,360
+high. You knew that. What's new in this
+ 
+
+635
+00:15:27,360 --> 00:15:29,990
+high. You knew that. What's new in this
+report is the BIS's warning about who
+
+636
+00:15:29,990 --> 00:15:30,000
+report is the BIS's warning about who
+ 
+
+637
+00:15:30,000 --> 00:15:32,230
+report is the BIS's warning about who
+holds that debt and what they call the
+
+638
+00:15:32,230 --> 00:15:32,240
+holds that debt and what they call the
+ 
+
+639
+00:15:32,240 --> 00:15:35,189
+holds that debt and what they call the
+new fiscal financial stability nexus.
+
+640
+00:15:35,189 --> 00:15:35,199
+new fiscal financial stability nexus.
+ 
+
+641
+00:15:35,199 --> 00:15:37,030
+new fiscal financial stability nexus.
+Okay, stay with me because this is part
+
+642
+00:15:37,030 --> 00:15:37,040
+Okay, stay with me because this is part
+ 
+
+643
+00:15:37,040 --> 00:15:40,470
+Okay, stay with me because this is part
+of people miss and it's the part that
+
+644
+00:15:40,470 --> 00:15:40,480
+of people miss and it's the part that
+ 
+
+645
+00:15:40,480 --> 00:15:44,150
+of people miss and it's the part that
+determines how fast a crisis just comes
+
+646
+00:15:44,150 --> 00:15:44,160
+determines how fast a crisis just comes
+ 
+
+647
+00:15:44,160 --> 00:15:46,550
+determines how fast a crisis just comes
+about. Right? Used to be that
+
+648
+00:15:46,550 --> 00:15:46,560
+about. Right? Used to be that
+ 
+
+649
+00:15:46,560 --> 00:15:48,389
+about. Right? Used to be that
+governments would sell bonds mostly to
+
+650
+00:15:48,389 --> 00:15:48,399
+governments would sell bonds mostly to
+ 
+
+651
+00:15:48,399 --> 00:15:50,389
+governments would sell bonds mostly to
+banks, pension funds, central banks,
+
+652
+00:15:50,389 --> 00:15:50,399
+banks, pension funds, central banks,
+ 
+
+653
+00:15:50,399 --> 00:15:53,350
+banks, pension funds, central banks,
+patient money, right? Today, non-bank
+
+654
+00:15:53,350 --> 00:15:53,360
+patient money, right? Today, non-bank
+ 
+
+655
+00:15:53,360 --> 00:15:55,110
+patient money, right? Today, non-bank
+financial institutions, that's hedge
+
+656
+00:15:55,110 --> 00:15:55,120
+financial institutions, that's hedge
+ 
+
+657
+00:15:55,120 --> 00:15:57,430
+financial institutions, that's hedge
+funds, money market funds, private
+
+658
+00:15:57,430 --> 00:15:57,440
+funds, money market funds, private
+ 
+
+659
+00:15:57,440 --> 00:16:01,350
+funds, money market funds, private
+credit funds, um are the largest holders
+
+660
+00:16:01,350 --> 00:16:01,360
+credit funds, um are the largest holders
+ 
+
+661
+00:16:01,360 --> 00:16:04,629
+credit funds, um are the largest holders
+of advanced economy sovereign debt.
+
+662
+00:16:04,629 --> 00:16:04,639
+of advanced economy sovereign debt.
+ 
+
+663
+00:16:04,639 --> 00:16:07,990
+of advanced economy sovereign debt.
+their share went from 44%
+
+664
+00:16:07,990 --> 00:16:08,000
+their share went from 44%
+ 
+
+665
+00:16:08,000 --> 00:16:09,990
+their share went from 44%
+to 53%
+
+666
+00:16:09,990 --> 00:16:10,000
+to 53%
+ 
+
+667
+00:16:10,000 --> 00:16:12,150
+to 53%
+just in the last four four years and
+
+668
+00:16:12,150 --> 00:16:12,160
+just in the last four four years and
+ 
+
+669
+00:16:12,160 --> 00:16:15,670
+just in the last four four years and
+that's on a n global scale. So meanwhile
+
+670
+00:16:15,670 --> 00:16:15,680
+that's on a n global scale. So meanwhile
+ 
+
+671
+00:16:15,680 --> 00:16:17,269
+that's on a n global scale. So meanwhile
+central banks through quantitative
+
+672
+00:16:17,269 --> 00:16:17,279
+central banks through quantitative
+ 
+
+673
+00:16:17,279 --> 00:16:20,310
+central banks through quantitative
+tightening have cut their share down to
+
+674
+00:16:20,310 --> 00:16:20,320
+tightening have cut their share down to
+ 
+
+675
+00:16:20,320 --> 00:16:23,910
+tightening have cut their share down to
+about 17%. So this the the central banks
+
+676
+00:16:23,910 --> 00:16:23,920
+about 17%. So this the the central banks
+ 
+
+677
+00:16:23,920 --> 00:16:25,990
+about 17%. So this the the central banks
+are not even banking on the countries
+
+678
+00:16:25,990 --> 00:16:26,000
+are not even banking on the countries
+ 
+
+679
+00:16:26,000 --> 00:16:29,269
+are not even banking on the countries
+that they bank for. So you know how
+
+680
+00:16:29,269 --> 00:16:29,279
+that they bank for. So you know how
+ 
+
+681
+00:16:29,279 --> 00:16:32,389
+that they bank for. So you know how
+leveraged are we? The BIS reports that
+
+682
+00:16:32,389 --> 00:16:32,399
+leveraged are we? The BIS reports that
+ 
+
+683
+00:16:32,399 --> 00:16:34,230
+leveraged are we? The BIS reports that
+hedge funds exposure to US government
+
+684
+00:16:34,230 --> 00:16:34,240
+hedge funds exposure to US government
+ 
+
+685
+00:16:34,240 --> 00:16:37,670
+hedge funds exposure to US government
+debt has more than doubled since 2022
+
+686
+00:16:37,670 --> 00:16:37,680
+debt has more than doubled since 2022
+ 
+
+687
+00:16:37,680 --> 00:16:40,230
+debt has more than doubled since 2022
+funded through um short-term repo
+
+688
+00:16:40,230 --> 00:16:40,240
+funded through um short-term repo
+ 
+
+689
+00:16:40,240 --> 00:16:44,629
+funded through um short-term repo
+borrowing. Um you know 70% of those are
+
+690
+00:16:44,629 --> 00:16:44,639
+borrowing. Um you know 70% of those are
+ 
+
+691
+00:16:44,639 --> 00:16:47,430
+borrowing. Um you know 70% of those are
+maybe haircut trades. It could be a yen
+
+692
+00:16:47,430 --> 00:16:47,440
+maybe haircut trades. It could be a yen
+ 
+
+693
+00:16:47,440 --> 00:16:50,389
+maybe haircut trades. It could be a yen
+carry trade involved. there could be a
+
+694
+00:16:50,389 --> 00:16:50,399
+carry trade involved. there could be a
+ 
+
+695
+00:16:50,399 --> 00:16:54,790
+carry trade involved. there could be a
+major deleveraging of US debt as a a as
+
+696
+00:16:54,790 --> 00:16:54,800
+major deleveraging of US debt as a a as
+ 
+
+697
+00:16:54,800 --> 00:16:57,829
+major deleveraging of US debt as a a as
+a result of it's just that's how quickly
+
+698
+00:16:57,829 --> 00:16:57,839
+a result of it's just that's how quickly
+ 
+
+699
+00:16:57,839 --> 00:17:00,710
+a result of it's just that's how quickly
+things could happen in today's world. So
+
+700
+00:17:00,710 --> 00:17:00,720
+things could happen in today's world. So
+ 
+
+701
+00:17:00,720 --> 00:17:03,990
+things could happen in today's world. So
+the BIS's warning is this. It's this is
+
+702
+00:17:03,990 --> 00:17:04,000
+the BIS's warning is this. It's this is
+ 
+
+703
+00:17:04,000 --> 00:17:06,230
+the BIS's warning is this. It's this is
+almost their exact words. Government
+
+704
+00:17:06,230 --> 00:17:06,240
+almost their exact words. Government
+ 
+
+705
+00:17:06,240 --> 00:17:10,309
+almost their exact words. Government
+bond market liquidity can seem ample for
+
+706
+00:17:10,309 --> 00:17:10,319
+bond market liquidity can seem ample for
+ 
+
+707
+00:17:10,319 --> 00:17:14,390
+bond market liquidity can seem ample for
+long periods, then vanish abruptly,
+
+708
+00:17:14,390 --> 00:17:14,400
+long periods, then vanish abruptly,
+ 
+
+709
+00:17:14,400 --> 00:17:17,510
+long periods, then vanish abruptly,
+driving up borrowing costs and fiscal
+
+710
+00:17:17,510 --> 00:17:17,520
+driving up borrowing costs and fiscal
+ 
+
+711
+00:17:17,520 --> 00:17:21,429
+driving up borrowing costs and fiscal
+space can shrink well before debt
+
+712
+00:17:21,429 --> 00:17:21,439
+space can shrink well before debt
+ 
+
+713
+00:17:21,439 --> 00:17:26,150
+space can shrink well before debt
+reaches any theoretical limit.
+
+714
+00:17:26,150 --> 00:17:26,160
+reaches any theoretical limit.
+ 
+
+715
+00:17:26,160 --> 00:17:27,909
+reaches any theoretical limit.
+Translation:
+
+716
+00:17:27,909 --> 00:17:27,919
+Translation:
+ 
+
+717
+00:17:27,919 --> 00:17:30,310
+Translation:
+The market could be fine, fine, fine,
+
+718
+00:17:30,310 --> 00:17:30,320
+The market could be fine, fine, fine,
+ 
+
+719
+00:17:30,320 --> 00:17:33,110
+The market could be fine, fine, fine,
+and then broken in a week. That's the
+
+720
+00:17:33,110 --> 00:17:33,120
+and then broken in a week. That's the
+ 
+
+721
+00:17:33,120 --> 00:17:37,430
+and then broken in a week. That's the
+BIS warning us of this. We got previews,
+
+722
+00:17:37,430 --> 00:17:37,440
+BIS warning us of this. We got previews,
+ 
+
+723
+00:17:37,440 --> 00:17:39,590
+BIS warning us of this. We got previews,
+but there was like a UK pension crisis
+
+724
+00:17:39,590 --> 00:17:39,600
+but there was like a UK pension crisis
+ 
+
+725
+00:17:39,600 --> 00:17:42,950
+but there was like a UK pension crisis
+in 22. There was the Treasury basis.
+
+726
+00:17:42,950 --> 00:17:42,960
+in 22. There was the Treasury basis.
+ 
+
+727
+00:17:42,960 --> 00:17:45,750
+in 22. There was the Treasury basis.
+There was an unwind of April in April of
+
+728
+00:17:45,750 --> 00:17:45,760
+There was an unwind of April in April of
+ 
+
+729
+00:17:45,760 --> 00:17:49,190
+There was an unwind of April in April of
+25. Um, we've seen some crazy stuff with
+
+730
+00:17:49,190 --> 00:17:49,200
+25. Um, we've seen some crazy stuff with
+ 
+
+731
+00:17:49,200 --> 00:17:52,070
+25. Um, we've seen some crazy stuff with
+the yen going on. And the BIS is telling
+
+732
+00:17:52,070 --> 00:17:52,080
+the yen going on. And the BIS is telling
+ 
+
+733
+00:17:52,080 --> 00:17:54,470
+the yen going on. And the BIS is telling
+us that the wiring for a bigger version
+
+734
+00:17:54,470 --> 00:17:54,480
+us that the wiring for a bigger version
+ 
+
+735
+00:17:54,480 --> 00:17:57,750
+us that the wiring for a bigger version
+of all of this is already installed.
+
+736
+00:17:57,750 --> 00:17:57,760
+of all of this is already installed.
+ 
+
+737
+00:17:57,760 --> 00:18:01,110
+of all of this is already installed.
+And then they had the kicker that um you
+
+738
+00:18:01,110 --> 00:18:01,120
+And then they had the kicker that um you
+ 
+
+739
+00:18:01,120 --> 00:18:03,830
+And then they had the kicker that um you
+know when these markets break break
+
+740
+00:18:03,830 --> 00:18:03,840
+know when these markets break break
+ 
+
+741
+00:18:03,840 --> 00:18:05,669
+know when these markets break break
+central banks have to step in and buy
+
+742
+00:18:05,669 --> 00:18:05,679
+central banks have to step in and buy
+ 
+
+743
+00:18:05,679 --> 00:18:08,789
+central banks have to step in and buy
+but every rescue teaches investors that
+
+744
+00:18:08,789 --> 00:18:08,799
+but every rescue teaches investors that
+ 
+
+745
+00:18:08,799 --> 00:18:11,750
+but every rescue teaches investors that
+it's okay to be taking this risk.
+
+746
+00:18:11,750 --> 00:18:11,760
+it's okay to be taking this risk.
+ 
+
+747
+00:18:11,760 --> 00:18:13,590
+it's okay to be taking this risk.
+Private credit I want to take one moment
+
+748
+00:18:13,590 --> 00:18:13,600
+Private credit I want to take one moment
+ 
+
+749
+00:18:13,600 --> 00:18:16,549
+Private credit I want to take one moment
+to talk about it. Um or actually two
+
+750
+00:18:16,549 --> 00:18:16,559
+to talk about it. Um or actually two
+ 
+
+751
+00:18:16,559 --> 00:18:20,390
+to talk about it. Um or actually two
+more flags quickly. First private credit
+
+752
+00:18:20,390 --> 00:18:20,400
+more flags quickly. First private credit
+ 
+
+753
+00:18:20,400 --> 00:18:21,830
+more flags quickly. First private credit
+subject we've covered on this show
+
+754
+00:18:21,830 --> 00:18:21,840
+subject we've covered on this show
+ 
+
+755
+00:18:21,840 --> 00:18:25,029
+subject we've covered on this show
+before. The BIS notes that signs of
+
+756
+00:18:25,029 --> 00:18:25,039
+before. The BIS notes that signs of
+ 
+
+757
+00:18:25,039 --> 00:18:27,909
+before. The BIS notes that signs of
+stress are quote already visible. Direct
+
+758
+00:18:27,909 --> 00:18:27,919
+stress are quote already visible. Direct
+ 
+
+759
+00:18:27,919 --> 00:18:29,669
+stress are quote already visible. Direct
+lending funds catering to retail
+
+760
+00:18:29,669 --> 00:18:29,679
+lending funds catering to retail
+ 
+
+761
+00:18:29,679 --> 00:18:31,190
+lending funds catering to retail
+investors have faced mounting
+
+762
+00:18:31,190 --> 00:18:31,200
+investors have faced mounting
+ 
+
+763
+00:18:31,200 --> 00:18:33,750
+investors have faced mounting
+redemptions forcing some to liquidate
+
+764
+00:18:33,750 --> 00:18:33,760
+redemptions forcing some to liquidate
+ 
+
+765
+00:18:33,760 --> 00:18:36,150
+redemptions forcing some to liquidate
+assets even when they had no contractual
+
+766
+00:18:36,150 --> 00:18:36,160
+assets even when they had no contractual
+ 
+
+767
+00:18:36,160 --> 00:18:38,950
+assets even when they had no contractual
+obligation to do so. They warned that a
+
+768
+00:18:38,950 --> 00:18:38,960
+obligation to do so. They warned that a
+ 
+
+769
+00:18:38,960 --> 00:18:40,710
+obligation to do so. They warned that a
+larger shock could trigger a more
+
+770
+00:18:40,710 --> 00:18:40,720
+larger shock could trigger a more
+ 
+
+771
+00:18:40,720 --> 00:18:43,430
+larger shock could trigger a more
+widespread credit crunch. And this is
+
+772
+00:18:43,430 --> 00:18:43,440
+widespread credit crunch. And this is
+ 
+
+773
+00:18:43,440 --> 00:18:46,470
+widespread credit crunch. And this is
+key because banks have growing and
+
+774
+00:18:46,470 --> 00:18:46,480
+key because banks have growing and
+ 
+
+775
+00:18:46,480 --> 00:18:50,230
+key because banks have growing and
+opaque exposure to private credit funds
+
+776
+00:18:50,230 --> 00:18:50,240
+opaque exposure to private credit funds
+ 
+
+777
+00:18:50,240 --> 00:18:52,710
+opaque exposure to private credit funds
+with insurance companies also layered on
+
+778
+00:18:52,710 --> 00:18:52,720
+with insurance companies also layered on
+ 
+
+779
+00:18:52,720 --> 00:18:55,270
+with insurance companies also layered on
+top. Listen, I I've been warning about
+
+780
+00:18:55,270 --> 00:18:55,280
+top. Listen, I I've been warning about
+ 
+
+781
+00:18:55,280 --> 00:18:58,310
+top. Listen, I I've been warning about
+this. We've talked about this. Um,
+
+782
+00:18:58,310 --> 00:18:58,320
+this. We've talked about this. Um,
+ 
+
+783
+00:18:58,320 --> 00:19:00,870
+this. We've talked about this. Um,
+non-depository financial institutions.
+
+784
+00:19:00,870 --> 00:19:00,880
+non-depository financial institutions.
+ 
+
+785
+00:19:00,880 --> 00:19:04,150
+non-depository financial institutions.
+Um, I am on the record as as warning
+
+786
+00:19:04,150 --> 00:19:04,160
+Um, I am on the record as as warning
+ 
+
+787
+00:19:04,160 --> 00:19:07,350
+Um, I am on the record as as warning
+that these are these are this is a whole
+
+788
+00:19:07,350 --> 00:19:07,360
+that these are these are this is a whole
+ 
+
+789
+00:19:07,360 --> 00:19:08,950
+that these are these are this is a whole
+opaque situation that could certainly
+
+790
+00:19:08,950 --> 00:19:08,960
+opaque situation that could certainly
+ 
+
+791
+00:19:08,960 --> 00:19:11,029
+opaque situation that could certainly
+affect the banks. The second thing, the
+
+792
+00:19:11,029 --> 00:19:11,039
+affect the banks. The second thing, the
+ 
+
+793
+00:19:11,039 --> 00:19:13,830
+affect the banks. The second thing, the
+AI boom that is holding up this economy.
+
+794
+00:19:13,830 --> 00:19:13,840
+AI boom that is holding up this economy.
+ 
+
+795
+00:19:13,840 --> 00:19:17,750
+AI boom that is holding up this economy.
+The BIS describes circular financing,
+
+796
+00:19:17,750 --> 00:19:17,760
+The BIS describes circular financing,
+ 
+
+797
+00:19:17,760 --> 00:19:20,150
+The BIS describes circular financing,
+chip makers and cloud giants taking
+
+798
+00:19:20,150 --> 00:19:20,160
+chip makers and cloud giants taking
+ 
+
+799
+00:19:20,160 --> 00:19:23,669
+chip makers and cloud giants taking
+equity stakes in AI labs who then turn
+
+800
+00:19:23,669 --> 00:19:23,679
+equity stakes in AI labs who then turn
+ 
+
+801
+00:19:23,679 --> 00:19:26,549
+equity stakes in AI labs who then turn
+around and buy chips and computing p
+
+802
+00:19:26,549 --> 00:19:26,559
+around and buy chips and computing p
+ 
+
+803
+00:19:26,559 --> 00:19:29,669
+around and buy chips and computing p
+power from their investors. So, it's
+
+804
+00:19:29,669 --> 00:19:29,679
+power from their investors. So, it's
+ 
+
+805
+00:19:29,679 --> 00:19:32,230
+power from their investors. So, it's
+like basically the capital is rechanled
+
+806
+00:19:32,230 --> 00:19:32,240
+like basically the capital is rechanled
+ 
+
+807
+00:19:32,240 --> 00:19:35,190
+like basically the capital is rechanled
+back as revenue with terms typically
+
+808
+00:19:35,190 --> 00:19:35,200
+back as revenue with terms typically
+ 
+
+809
+00:19:35,200 --> 00:19:39,190
+back as revenue with terms typically
+poorly disclosed and in the BIS's words,
+
+810
+00:19:39,190 --> 00:19:39,200
+poorly disclosed and in the BIS's words,
+ 
+
+811
+00:19:39,200 --> 00:19:42,150
+poorly disclosed and in the BIS's words,
+risks of the same asset being pledged
+
+812
+00:19:42,150 --> 00:19:42,160
+risks of the same asset being pledged
+ 
+
+813
+00:19:42,160 --> 00:19:44,470
+risks of the same asset being pledged
+multiple times.
+
+814
+00:19:44,470 --> 00:19:44,480
+multiple times.
+ 
+
+815
+00:19:44,480 --> 00:19:47,430
+multiple times.
+This is the BIS talking about major
+
+816
+00:19:47,430 --> 00:19:47,440
+This is the BIS talking about major
+ 
+
+817
+00:19:47,440 --> 00:19:50,870
+This is the BIS talking about major
+major tech firms maybe unknowingly
+
+818
+00:19:50,870 --> 00:19:50,880
+major tech firms maybe unknowingly
+ 
+
+819
+00:19:50,880 --> 00:19:52,630
+major tech firms maybe unknowingly
+creating the a Ponzi scheme for
+
+820
+00:19:52,630 --> 00:19:52,640
+creating the a Ponzi scheme for
+ 
+
+821
+00:19:52,640 --> 00:19:54,230
+creating the a Ponzi scheme for
+themselves
+
+822
+00:19:54,230 --> 00:19:54,240
+themselves
+ 
+
+823
+00:19:54,240 --> 00:19:55,990
+themselves
+and obviously that the amount of those
+
+824
+00:19:55,990 --> 00:19:56,000
+and obviously that the amount of those
+ 
+
+825
+00:19:56,000 --> 00:19:58,789
+and obviously that the amount of those
+funds has has quadrupled. Okay, so let
+
+826
+00:19:58,789 --> 00:19:58,799
+funds has has quadrupled. Okay, so let
+ 
+
+827
+00:19:58,799 --> 00:20:00,950
+funds has has quadrupled. Okay, so let
+me bring this home to debt and real
+
+828
+00:20:00,950 --> 00:20:00,960
+me bring this home to debt and real
+ 
+
+829
+00:20:00,960 --> 00:20:03,110
+me bring this home to debt and real
+estate, right? And thanks for sticking
+
+830
+00:20:03,110 --> 00:20:03,120
+estate, right? And thanks for sticking
+ 
+
+831
+00:20:03,120 --> 00:20:06,070
+estate, right? And thanks for sticking
+with me a little longer today. I I I did
+
+832
+00:20:06,070 --> 00:20:06,080
+with me a little longer today. I I I did
+ 
+
+833
+00:20:06,080 --> 00:20:08,310
+with me a little longer today. I I I did
+want to take some time and and highlight
+
+834
+00:20:08,310 --> 00:20:08,320
+want to take some time and and highlight
+ 
+
+835
+00:20:08,320 --> 00:20:11,430
+want to take some time and and highlight
+the the key fact, the key points of this
+
+836
+00:20:11,430 --> 00:20:11,440
+the the key fact, the key points of this
+ 
+
+837
+00:20:11,440 --> 00:20:14,150
+the the key fact, the key points of this
+BIS because this is a real authority
+
+838
+00:20:14,150 --> 00:20:14,160
+BIS because this is a real authority
+ 
+
+839
+00:20:14,160 --> 00:20:16,390
+BIS because this is a real authority
+that, you know, we don't we don't have
+
+840
+00:20:16,390 --> 00:20:16,400
+that, you know, we don't we don't have
+ 
+
+841
+00:20:16,400 --> 00:20:19,750
+that, you know, we don't we don't have
+to hyperbolize. One, the era of
+
+842
+00:20:19,750 --> 00:20:19,760
+to hyperbolize. One, the era of
+ 
+
+843
+00:20:19,760 --> 00:20:22,070
+to hyperbolize. One, the era of
+refinancing your way out of trouble is
+
+844
+00:20:22,070 --> 00:20:22,080
+refinancing your way out of trouble is
+ 
+
+845
+00:20:22,080 --> 00:20:25,270
+refinancing your way out of trouble is
+over. It stopped back in 23 when rates
+
+846
+00:20:25,270 --> 00:20:25,280
+over. It stopped back in 23 when rates
+ 
+
+847
+00:20:25,280 --> 00:20:28,149
+over. It stopped back in 23 when rates
+started up and also between inflation
+
+848
+00:20:28,149 --> 00:20:28,159
+started up and also between inflation
+ 
+
+849
+00:20:28,159 --> 00:20:32,070
+started up and also between inflation
+shocks, uh, government issuance, fragile
+
+850
+00:20:32,070 --> 00:20:32,080
+shocks, uh, government issuance, fragile
+ 
+
+851
+00:20:32,080 --> 00:20:34,630
+shocks, uh, government issuance, fragile
+bond market plumbing, the BIS is
+
+852
+00:20:34,630 --> 00:20:34,640
+bond market plumbing, the BIS is
+ 
+
+853
+00:20:34,640 --> 00:20:36,630
+bond market plumbing, the BIS is
+describing a world of structurally
+
+854
+00:20:36,630 --> 00:20:36,640
+describing a world of structurally
+ 
+
+855
+00:20:36,640 --> 00:20:41,110
+describing a world of structurally
+higher and more volatile long-term rates
+
+856
+00:20:41,110 --> 00:20:41,120
+higher and more volatile long-term rates
+ 
+
+857
+00:20:41,120 --> 00:20:43,430
+higher and more volatile long-term rates
+perom
+
+858
+00:20:43,430 --> 00:20:43,440
+perom
+ 
+
+859
+00:20:43,440 --> 00:20:46,789
+perom
+for a while.
+
+860
+00:20:46,789 --> 00:20:46,799
+for a while.
+ 
+
+861
+00:20:46,799 --> 00:20:49,909
+for a while.
+Okay. So, commercial real estate's going
+
+862
+00:20:49,909 --> 00:20:49,919
+Okay. So, commercial real estate's going
+ 
+
+863
+00:20:49,919 --> 00:20:51,190
+Okay. So, commercial real estate's going
+to roll into that. That's going to
+
+864
+00:20:51,190 --> 00:20:51,200
+to roll into that. That's going to
+ 
+
+865
+00:20:51,200 --> 00:20:53,750
+to roll into that. That's going to
+affect the value of of of commercial
+
+866
+00:20:53,750 --> 00:20:53,760
+affect the value of of of commercial
+ 
+
+867
+00:20:53,760 --> 00:20:56,789
+affect the value of of of commercial
+deals. Government refinance walls and
+
+868
+00:20:56,789 --> 00:20:56,799
+deals. Government refinance walls and
+ 
+
+869
+00:20:56,799 --> 00:20:59,510
+deals. Government refinance walls and
+your refinance walls are competing
+
+870
+00:20:59,510 --> 00:20:59,520
+your refinance walls are competing
+ 
+
+871
+00:20:59,520 --> 00:21:02,710
+your refinance walls are competing
+against the same capital and you know
+
+872
+00:21:02,710 --> 00:21:02,720
+against the same capital and you know
+ 
+
+873
+00:21:02,720 --> 00:21:06,070
+against the same capital and you know
+government will probably go first. Two,
+
+874
+00:21:06,070 --> 00:21:06,080
+government will probably go first. Two,
+ 
+
+875
+00:21:06,080 --> 00:21:07,990
+government will probably go first. Two,
+this whole liquidity thing like there's
+
+876
+00:21:07,990 --> 00:21:08,000
+this whole liquidity thing like there's
+ 
+
+877
+00:21:08,000 --> 00:21:10,710
+this whole liquidity thing like there's
+a ton of liquidity out there is a rumor.
+
+878
+00:21:10,710 --> 00:21:10,720
+a ton of liquidity out there is a rumor.
+ 
+
+879
+00:21:10,720 --> 00:21:12,470
+a ton of liquidity out there is a rumor.
+The single most important sentence in
+
+880
+00:21:12,470 --> 00:21:12,480
+The single most important sentence in
+ 
+
+881
+00:21:12,480 --> 00:21:15,350
+The single most important sentence in
+the report is that liquidity can vanish
+
+882
+00:21:15,350 --> 00:21:15,360
+the report is that liquidity can vanish
+ 
+
+883
+00:21:15,360 --> 00:21:18,470
+the report is that liquidity can vanish
+abruptly and fiscal space can shrink
+
+884
+00:21:18,470 --> 00:21:18,480
+abruptly and fiscal space can shrink
+ 
+
+885
+00:21:18,480 --> 00:21:22,549
+abruptly and fiscal space can shrink
+long before any theoretical debt limit.
+
+886
+00:21:22,549 --> 00:21:22,559
+long before any theoretical debt limit.
+ 
+
+887
+00:21:22,559 --> 00:21:25,750
+long before any theoretical debt limit.
+That applies to your market, too. If
+
+888
+00:21:25,750 --> 00:21:25,760
+That applies to your market, too. If
+ 
+
+889
+00:21:25,760 --> 00:21:28,390
+That applies to your market, too. If
+you're counting on a sale or a refi in
+
+890
+00:21:28,390 --> 00:21:28,400
+you're counting on a sale or a refi in
+ 
+
+891
+00:21:28,400 --> 00:21:30,630
+you're counting on a sale or a refi in
+the next 18 months from now, you're
+
+892
+00:21:30,630 --> 00:21:30,640
+the next 18 months from now, you're
+ 
+
+893
+00:21:30,640 --> 00:21:33,110
+the next 18 months from now, you're
+making a bet that BIS just told you not
+
+894
+00:21:33,110 --> 00:21:33,120
+making a bet that BIS just told you not
+ 
+
+895
+00:21:33,120 --> 00:21:36,070
+making a bet that BIS just told you not
+to make. So, in a workout, we solve for
+
+896
+00:21:36,070 --> 00:21:36,080
+to make. So, in a workout, we solve for
+ 
+
+897
+00:21:36,080 --> 00:21:38,470
+to make. So, in a workout, we solve for
+the borrower who can survive the bad
+
+898
+00:21:38,470 --> 00:21:38,480
+the borrower who can survive the bad
+ 
+
+899
+00:21:38,480 --> 00:21:41,510
+the borrower who can survive the bad
+week, not the average week. Um, I just
+
+900
+00:21:41,510 --> 00:21:41,520
+week, not the average week. Um, I just
+ 
+
+901
+00:21:41,520 --> 00:21:44,470
+week, not the average week. Um, I just
+would say it has been a volatile market.
+
+902
+00:21:44,470 --> 00:21:44,480
+would say it has been a volatile market.
+ 
+
+903
+00:21:44,480 --> 00:21:46,549
+would say it has been a volatile market.
+We've had certain real estate markets
+
+904
+00:21:46,549 --> 00:21:46,559
+We've had certain real estate markets
+ 
+
+905
+00:21:46,559 --> 00:21:49,590
+We've had certain real estate markets
+just dry up this summer. It's
+
+906
+00:21:49,590 --> 00:21:49,600
+just dry up this summer. It's
+ 
+
+907
+00:21:49,600 --> 00:21:51,909
+just dry up this summer. It's
+interesting. Can I say dry up? I'm in
+
+908
+00:21:51,909 --> 00:21:51,919
+interesting. Can I say dry up? I'm in
+ 
+
+909
+00:21:51,919 --> 00:21:53,909
+interesting. Can I say dry up? I'm in
+the desert.
+
+910
+00:21:53,909 --> 00:21:53,919
+the desert.
+ 
+
+911
+00:21:53,919 --> 00:21:56,549
+the desert.
+Wonder if it's like literal. Okay, so
+
+912
+00:21:56,549 --> 00:21:56,559
+Wonder if it's like literal. Okay, so
+ 
+
+913
+00:21:56,559 --> 00:21:58,950
+Wonder if it's like literal. Okay, so
+number three, most important. Well,
+
+914
+00:21:58,950 --> 00:21:58,960
+number three, most important. Well,
+ 
+
+915
+00:21:58,960 --> 00:22:01,990
+number three, most important. Well,
+climate is now on the balance sheet.
+
+916
+00:22:01,990 --> 00:22:02,000
+climate is now on the balance sheet.
+ 
+
+917
+00:22:02,000 --> 00:22:04,630
+climate is now on the balance sheet.
+People are starting to recognize this
+
+918
+00:22:04,630 --> 00:22:04,640
+People are starting to recognize this
+ 
+
+919
+00:22:04,640 --> 00:22:07,990
+People are starting to recognize this
+when Basil lists natural disasters as a
+
+920
+00:22:07,990 --> 00:22:08,000
+when Basil lists natural disasters as a
+ 
+
+921
+00:22:08,000 --> 00:22:11,430
+when Basil lists natural disasters as a
+contingent fiscal liability for banks.
+
+922
+00:22:11,430 --> 00:22:11,440
+contingent fiscal liability for banks.
+ 
+
+923
+00:22:11,440 --> 00:22:13,830
+contingent fiscal liability for banks.
+The downstream insurance costs, the tax
+
+924
+00:22:13,830 --> 00:22:13,840
+The downstream insurance costs, the tax
+ 
+
+925
+00:22:13,840 --> 00:22:16,789
+The downstream insurance costs, the tax
+burdens, eventually the collateral value
+
+926
+00:22:16,789 --> 00:22:16,799
+burdens, eventually the collateral value
+ 
+
+927
+00:22:16,799 --> 00:22:20,549
+burdens, eventually the collateral value
+uh is going to be, you know, an issue in
+
+928
+00:22:20,549 --> 00:22:20,559
+uh is going to be, you know, an issue in
+ 
+
+929
+00:22:20,559 --> 00:22:23,029
+uh is going to be, you know, an issue in
+these exposed markets. I have been
+
+930
+00:22:23,029 --> 00:22:23,039
+these exposed markets. I have been
+ 
+
+931
+00:22:23,039 --> 00:22:25,350
+these exposed markets. I have been
+saying this since I wrote the storm.
+
+932
+00:22:25,350 --> 00:22:25,360
+saying this since I wrote the storm.
+ 
+
+933
+00:22:25,360 --> 00:22:26,950
+saying this since I wrote the storm.
+Well, I've been saying it leading up to
+
+934
+00:22:26,950 --> 00:22:26,960
+Well, I've been saying it leading up to
+ 
+
+935
+00:22:26,960 --> 00:22:28,549
+Well, I've been saying it leading up to
+the storm because I was building up
+
+936
+00:22:28,549 --> 00:22:28,559
+the storm because I was building up
+ 
+
+937
+00:22:28,559 --> 00:22:32,310
+the storm because I was building up
+before the storm, but um
+
+938
+00:22:32,310 --> 00:22:32,320
+before the storm, but um
+ 
+
+939
+00:22:32,320 --> 00:22:34,390
+before the storm, but um
+you know, it's been showing up in our
+
+940
+00:22:34,390 --> 00:22:34,400
+you know, it's been showing up in our
+ 
+
+941
+00:22:34,400 --> 00:22:36,470
+you know, it's been showing up in our
+portfolio. So, we've been seeing this
+
+942
+00:22:36,470 --> 00:22:36,480
+portfolio. So, we've been seeing this
+ 
+
+943
+00:22:36,480 --> 00:22:38,310
+portfolio. So, we've been seeing this
+for a while. You know, as somebody who
+
+944
+00:22:38,310 --> 00:22:38,320
+for a while. You know, as somebody who
+ 
+
+945
+00:22:38,320 --> 00:22:40,310
+for a while. You know, as somebody who
+spends a lot of time near the beach
+
+946
+00:22:40,310 --> 00:22:40,320
+spends a lot of time near the beach
+ 
+
+947
+00:22:40,320 --> 00:22:42,230
+spends a lot of time near the beach
+four,
+
+948
+00:22:42,230 --> 00:22:42,240
+four,
+ 
+
+949
+00:22:42,240 --> 00:22:44,630
+four,
+watch this non-bank space. Private
+
+950
+00:22:44,630 --> 00:22:44,640
+watch this non-bank space. Private
+ 
+
+951
+00:22:44,640 --> 00:22:47,350
+watch this non-bank space. Private
+credit stress is no longer hypothetical.
+
+952
+00:22:47,350 --> 00:22:47,360
+credit stress is no longer hypothetical.
+ 
+
+953
+00:22:47,360 --> 00:22:49,909
+credit stress is no longer hypothetical.
+The BIS says it's visible now in
+
+954
+00:22:49,909 --> 00:22:49,919
+The BIS says it's visible now in
+ 
+
+955
+00:22:49,919 --> 00:22:52,070
+The BIS says it's visible now in
+redemptions.
+
+956
+00:22:52,070 --> 00:22:52,080
+redemptions.
+ 
+
+957
+00:22:52,080 --> 00:22:54,710
+redemptions.
+There's a reason for it. Distress inside
+
+958
+00:22:54,710 --> 00:22:54,720
+There's a reason for it. Distress inside
+ 
+
+959
+00:22:54,720 --> 00:22:57,990
+There's a reason for it. Distress inside
+the books means motivated sellers. It
+
+960
+00:22:57,990 --> 00:22:58,000
+the books means motivated sellers. It
+ 
+
+961
+00:22:58,000 --> 00:23:01,510
+the books means motivated sellers. It
+may mean a a major private equity firm
+
+962
+00:23:01,510 --> 00:23:01,520
+may mean a a major private equity firm
+ 
+
+963
+00:23:01,520 --> 00:23:04,149
+may mean a a major private equity firm
+that's overlevered just made the wrong
+
+964
+00:23:04,149 --> 00:23:04,159
+that's overlevered just made the wrong
+ 
+
+965
+00:23:04,159 --> 00:23:08,310
+that's overlevered just made the wrong
+move and goes sideways one day. Okay.
+
+966
+00:23:08,310 --> 00:23:08,320
+move and goes sideways one day. Okay.
+ 
+
+967
+00:23:08,320 --> 00:23:11,590
+move and goes sideways one day. Okay.
+So, I would venture to say that there
+
+968
+00:23:11,590 --> 00:23:11,600
+So, I would venture to say that there
+ 
+
+969
+00:23:11,600 --> 00:23:14,789
+So, I would venture to say that there
+are private equity firms out there that
+
+970
+00:23:14,789 --> 00:23:14,799
+are private equity firms out there that
+ 
+
+971
+00:23:14,799 --> 00:23:17,669
+are private equity firms out there that
+are in a much worse scenario even than
+
+972
+00:23:17,669 --> 00:23:17,679
+are in a much worse scenario even than
+ 
+
+973
+00:23:17,679 --> 00:23:19,909
+are in a much worse scenario even than
+any banks that are out there. Okay,
+
+974
+00:23:19,909 --> 00:23:19,919
+any banks that are out there. Okay,
+ 
+
+975
+00:23:19,919 --> 00:23:22,310
+any banks that are out there. Okay,
+banks are, you know, uh, while there are
+
+976
+00:23:22,310 --> 00:23:22,320
+banks are, you know, uh, while there are
+ 
+
+977
+00:23:22,320 --> 00:23:24,149
+banks are, you know, uh, while there are
+still some obviously some banks that are
+
+978
+00:23:24,149 --> 00:23:24,159
+still some obviously some banks that are
+ 
+
+979
+00:23:24,159 --> 00:23:26,870
+still some obviously some banks that are
+having issues. So, you know, the BIS
+
+980
+00:23:26,870 --> 00:23:26,880
+having issues. So, you know, the BIS
+ 
+
+981
+00:23:26,880 --> 00:23:28,950
+having issues. So, you know, the BIS
+titled this report from resilience to
+
+982
+00:23:28,950 --> 00:23:28,960
+titled this report from resilience to
+ 
+
+983
+00:23:28,960 --> 00:23:32,710
+titled this report from resilience to
+robustness with a question mark. Um, you
+
+984
+00:23:32,710 --> 00:23:32,720
+robustness with a question mark. Um, you
+ 
+
+985
+00:23:32,720 --> 00:23:37,430
+robustness with a question mark. Um, you
+know, my sense of this is is that the
+
+986
+00:23:37,430 --> 00:23:37,440
+know, my sense of this is is that the
+ 
+
+987
+00:23:37,440 --> 00:23:40,549
+know, my sense of this is is that the
+question mark is about a system that
+
+988
+00:23:40,549 --> 00:23:40,559
+question mark is about a system that
+ 
+
+989
+00:23:40,559 --> 00:23:42,789
+question mark is about a system that
+been through tariffs, the start of a
+
+990
+00:23:42,789 --> 00:23:42,799
+been through tariffs, the start of a
+ 
+
+991
+00:23:42,799 --> 00:23:45,669
+been through tariffs, the start of a
+war, and oil shock so far without
+
+992
+00:23:45,669 --> 00:23:45,679
+war, and oil shock so far without
+ 
+
+993
+00:23:45,679 --> 00:23:47,190
+war, and oil shock so far without
+breaking.
+
+994
+00:23:47,190 --> 00:23:47,200
+breaking.
+ 
+
+995
+00:23:47,200 --> 00:23:48,950
+breaking.
+But let me tell you something.
+
+996
+00:23:48,950 --> 00:23:48,960
+But let me tell you something.
+ 
+
+997
+00:23:48,960 --> 00:23:53,270
+But let me tell you something.
+Resilience is not robustness.
+
+998
+00:23:53,270 --> 00:23:53,280
+Resilience is not robustness.
+ 
+
+999
+00:23:53,280 --> 00:23:58,230
+Resilience is not robustness.
+Resilience is surviving the last storm.
+
+1000
+00:23:58,230 --> 00:23:58,240
+Resilience is surviving the last storm.
+ 
+
+1001
+00:23:58,240 --> 00:24:01,990
+Resilience is surviving the last storm.
+Looking at the past, right? Robustness
+
+1002
+00:24:01,990 --> 00:24:02,000
+Looking at the past, right? Robustness
+ 
+
+1003
+00:24:02,000 --> 00:24:05,350
+Looking at the past, right? Robustness
+is being ready for the next one. and on
+
+1004
+00:24:05,350 --> 00:24:05,360
+is being ready for the next one. and on
+ 
+
+1005
+00:24:05,360 --> 00:24:07,990
+is being ready for the next one. and on
+debt, on the plumbing, on climate. The
+
+1006
+00:24:07,990 --> 00:24:08,000
+debt, on the plumbing, on climate. The
+ 
+
+1007
+00:24:08,000 --> 00:24:11,750
+debt, on the plumbing, on climate. The
+central bank of central banks is quietly
+
+1008
+00:24:11,750 --> 00:24:11,760
+central bank of central banks is quietly
+ 
+
+1009
+00:24:11,760 --> 00:24:17,029
+central bank of central banks is quietly
+telling us that the next one, the next
+
+1010
+00:24:17,029 --> 00:24:17,039
+telling us that the next one, the next
+ 
+
+1011
+00:24:17,039 --> 00:24:21,269
+telling us that the next one, the next
+big one is loading up right now.
+
+1012
+00:24:21,269 --> 00:24:21,279
+big one is loading up right now.
+ 
+
+1013
+00:24:21,279 --> 00:24:24,230
+big one is loading up right now.
+So, just watch yourselves. Be careful.
+
+1014
+00:24:24,230 --> 00:24:24,240
+So, just watch yourselves. Be careful.
+ 
+
+1015
+00:24:24,240 --> 00:24:26,630
+So, just watch yourselves. Be careful.
+This is Bill by Mel. It's a hot summer
+
+1016
+00:24:26,630 --> 00:24:26,640
+This is Bill by Mel. It's a hot summer
+ 
+
+1017
+00:24:26,640 --> 00:24:29,909
+This is Bill by Mel. It's a hot summer
+here in Las Vegas. If I look a little
+
+1018
+00:24:29,909 --> 00:24:29,919
+here in Las Vegas. If I look a little
+ 
+
+1019
+00:24:29,919 --> 00:24:31,909
+here in Las Vegas. If I look a little
+red and I'm wearing a light shirt,
+
+1020
+00:24:31,909 --> 00:24:31,919
+red and I'm wearing a light shirt,
+ 
+
+1021
+00:24:31,919 --> 00:24:35,430
+red and I'm wearing a light shirt,
+that's the reason. I'm the debt doctor.
+
+1022
+00:24:35,430 --> 00:24:35,440
+that's the reason. I'm the debt doctor.
+ 
+
+1023
+00:24:35,440 --> 00:24:37,750
+that's the reason. I'm the debt doctor.
+If this was useful, please share with
+
+1024
+00:24:37,750 --> 00:24:37,760
+If this was useful, please share with
+ 
+
+1025
+00:24:37,760 --> 00:24:40,961
+If this was useful, please share with
+people and thanks for listening.
+
+1026
+00:24:40,961 --> 00:24:40,971
+people and thanks for listening.
+ 
+
+1027
+00:24:40,971 --> 00:24:44,230
+people and thanks for listening.
+[music]
+
+1028
+00:24:44,230 --> 00:24:44,240
+
+ 
+
+1029
+00:24:44,240 --> 00:24:47,029
+
+That's a wrap of today's episode of Debt
+
+1030
+00:24:47,029 --> 00:24:47,039
+That's a wrap of today's episode of Debt
+ 
+
+1031
+00:24:47,039 --> 00:24:49,909
+That's a wrap of today's episode of Debt
+Doctor. I enjoy bringing [music] this
+
+1032
+00:24:49,909 --> 00:24:49,919
+Doctor. I enjoy bringing [music] this
+ 
+
+1033
+00:24:49,919 --> 00:24:52,549
+Doctor. I enjoy bringing [music] this
+content to you each and every week, and
+
+1034
+00:24:52,549 --> 00:24:52,559
+content to you each and every week, and
+ 
+
+1035
+00:24:52,559 --> 00:24:55,190
+content to you each and every week, and
+I really appreciate you tuning in.
+
+1036
+00:24:55,190 --> 00:24:55,200
+I really appreciate you tuning in.
+ 
+
+1037
+00:24:55,200 --> 00:24:57,750
+I really appreciate you tuning in.
+Remember to follow us so you get
+
+1038
+00:24:57,750 --> 00:24:57,760
+Remember to follow us so you get
+ 
+
+1039
+00:24:57,760 --> 00:25:01,350
+Remember to follow us so you get
+notified whenever new episodes release.
+
+1040
+00:25:01,350 --> 00:25:01,360
+notified whenever new episodes release.
+ 
+
+1041
+00:25:01,360 --> 00:25:03,830
+notified whenever new episodes release.
+If you haven't already done so, please
+
+1042
+00:25:03,830 --> 00:25:03,840
+If you haven't already done so, please
+ 
+
+1043
+00:25:03,840 --> 00:25:06,390
+If you haven't already done so, please
+share one of your favorite episodes with
+
+1044
+00:25:06,390 --> 00:25:06,400
+share one of your favorite episodes with
+ 
+
+1045
+00:25:06,400 --> 00:25:08,630
+share one of your favorite episodes with
+a friend, family, or colleagues. [music]
+
+1046
+00:25:08,630 --> 00:25:08,640
+a friend, family, or colleagues. [music]
+ 
+
+1047
+00:25:08,640 --> 00:25:10,390
+a friend, family, or colleagues. [music]
+And if you don't mind, leave us a
+
+1048
+00:25:10,390 --> 00:25:10,400
+And if you don't mind, leave us a
+ 
+
+1049
+00:25:10,400 --> 00:25:13,190
+And if you don't mind, leave us a
+positive review on Apple, Spotify, or
+
+1050
+00:25:13,190 --> 00:25:13,200
+positive review on Apple, Spotify, or
+ 
+
+1051
+00:25:13,200 --> 00:25:14,950
+positive review on Apple, Spotify, or
+whatever your favorite listening
+
+1052
+00:25:14,950 --> 00:25:14,960
+whatever your favorite listening
+ 
+
+1053
+00:25:14,960 --> 00:25:18,789
+whatever your favorite listening
+platform might be. Until next time,
+
+1054
+00:25:18,789 --> 00:25:18,799
+platform might be. Until next time,
+ 
+
+1055
+00:25:18,799 --> 00:25:22,310
+platform might be. Until next time,
+thank you for investing your time with
+
+1056
+00:25:22,310 --> 00:25:22,320
+thank you for investing your time with
+ 
+
+1057
+00:25:22,320 --> 00:25:24,847
+thank you for investing your time with
+us on the debt doctor.
+
+1058
+00:25:24,847 --> 00:25:24,857
+us on the debt doctor.
+ 
+
+1059
+00:25:24,857 --> 00:25:26,877
+us on the debt doctor.
+>> [music]
+
