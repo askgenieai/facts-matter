@@ -32,6 +32,7 @@ jobs:
             /*
             !/files/carolcorp/county
             !/files/uwm
+            !/files/everett
       - name: Assemble Pages tree
         run: |
           mkdir -p _site
@@ -46,10 +47,13 @@ jobs:
             --exclude 'templates/' \
             --exclude 'files/carolcorp/county/' \
             --exclude 'files/uwm/' \
-            --exclude 'files/everett/audio/FULL_Recording_Nov6_2026.mp3' \
-            --exclude 'files/everett/audio/FULL_Recording_Nov10_2026.mp3' \
-            --exclude 'files/everett/audio/FULL_Recording_Nov12_Court_Filing_Dispute.mp3' \
-            --exclude 'files/everett/audio/FULL_Recording_Nov17_Bankruptcy_Court_Intake.mp3' \
+            --exclude 'files/everett/' \
+            --exclude 'everett/' \
+            --exclude 'how-to-check-your-judge/' \
+            --exclude 'pride-over-people/' \
+            --exclude 'lawsuits/chapter-13/' \
+            --exclude 'lawsuits/chapter-13-34868/' \
+            --exclude 'files/lawsuits/chapter-13/' \
             --exclude 'CHANGELOG.md' \
             --exclude 'STATUS.md' \
             --exclude 'SESSION_LOG.md' \

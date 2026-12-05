@@ -20,6 +20,24 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-05 — Everett / bankruptcy-court doors OFFLINE (source kept)
+
+Public site is evidence, not grievances. Judge Everett, the bankruptcy-court office, and Chapter 13 doors are unpublished. Source stays in git. Pages 404s. Defendant doors stay live.
+
+Taken off Pages (not deleted): `/everett/`, `files/everett/` (92 files still in git), `/how-to-check-your-judge/`, `/pride-over-people/`, `/lawsuits/chapter-13/`, `/lawsuits/chapter-13-34868/`. robots.txt Disallow those paths. Nav, homepage door, search, Facts Matter AI, `/entities/`, and the CarolCorp scheme graph no longer name Judge Everett, Haynes and Boone, Chief Judge Jernigan, Jenni Bergreen, or Trustee Powers.
+
+Still live: CarolCorp, UWM, Cenlar FSB, Shellpoint / NewRez, Rocket, BMG, McCarthy, NDTX 3:26-cv-03913-S, Dallas DC-26-22025, adversary UWM 26-03117-swe, adversary CarolCorp 26-03120-swe. Adversary pages keep the court of filing and drop the judge-name row. Leverett BMG recordings stay. McCarthy In re Allen $75k stays.
+
+Do not git-rm `everett/` or `files/everett/`. Do not restore the nav item. After `npm run build`, overlay-checkout ticker/survival/watch/etc.; keep the filtered `data/assistant-kb.json`, `data/entities.json`, and `data/scheme-graph.json`.
+
+- `scripts/build.mjs` offline filters; `.github/workflows/pages.yml` rsync + sparse-checkout excludes; `sw.js` no longer raw-proxies Everett audio
+- Entities **57**. Scheme graph **50 / 44**.
+
+### Do not
+- Delete the Everett source tree. Publish `/everett/` before Monday. Run `load-wall.py`. Commit `mirrors.yml`, `.env`, audit PDFs, or `additional-victims.json`. Mix Leverett homeowner PDFs into the Everett takedown.
+
+---
+
 ## Session: 2026-12-04 — First Lien Form Ds as PDFs (not JSON/HTML OPEN)
 
 Lawsuit, exhibits A–D, Served and Ran, Rithm 10-K/10-Q, and the warning-timeline PDFs were already real `%PDF` files (petition SHA `6f8c18ad…` matches WAR_ROOM `01_Original_Petition.pdf`). First Lien OPEN had pointed at EDGAR HTML plus a submissions JSON. Those Form Ds are now 6-page PDFs (`FormD_2021-04-21.pdf`, `FormD_Amendment_2021-04-26.pdf`) printed from the official SEC Form D HTML. JSON is off the public OPEN list. EDGAR still has only those two filings.

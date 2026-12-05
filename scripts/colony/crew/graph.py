@@ -94,6 +94,14 @@ def build() -> dict:
         eid = ent.get("id") or ""
         if not eid:
             continue
+        if ent.get("offline") or eid in {
+            "everett",
+            "haynes-boone",
+            "jernigan",
+            "bergreen",
+            "powers",
+        }:
+            continue
         id_ok.add(eid)
         counts = ent.get("counts") or {}
         total = int(counts.get("total") or 0)

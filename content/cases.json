@@ -29,7 +29,7 @@
       "title": "United Wholesale Mortgage adversary",
       "number": "26-03117-swe",
       "court": "U.S. Bankruptcy Court, Northern District of Texas, Dallas",
-      "judge": "Judge Scott W. Everett",
+      "judge": "",
       "filed": "2026",
       "status": "Open",
       "next": "See adversary docket",
@@ -41,7 +41,7 @@
       "title": "CarolCorp, Inc., et al. adversary",
       "number": "26-03120-swe",
       "court": "U.S. Bankruptcy Court, Northern District of Texas, Dallas",
-      "judge": "Judge Scott W. Everett",
+      "judge": "",
       "filed": "November 6, 2026",
       "status": "Open",
       "next": "See adversary docket",
@@ -50,6 +50,7 @@
     },
     {
       "id": "chapter-13-34868",
+      "offline": true,
       "title": "Chapter 13 \u2014 26-34868-swe13",
       "number": "26-34868-swe13",
       "court": "U.S. Bankruptcy Court, Northern District of Texas, Dallas",
@@ -62,6 +63,7 @@
     },
     {
       "id": "chapter-13",
+      "offline": true,
       "title": "Chapter 13 \u2014 26-35398-mvl13",
       "number": "26-35398-mvl13",
       "court": "U.S. Bankruptcy Court, Northern District of Texas, Dallas",

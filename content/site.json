@@ -30,7 +30,7 @@
     { "id": "rocket", "href": "rocket/", "label": "Rocket Mortgage" },
     { "id": "bmg", "href": "uwm/bmg/", "label": "Black Mann & Graham" },
     { "id": "mccarthy", "href": "uwm/mccarthy-holthus/", "label": "McCarthy Holthus" },
-    { "id": "everett", "href": "everett/", "label": "Judge Scott W. Everett" },
+    { "id": "everett", "href": "everett/", "label": "Judge Scott W. Everett", "offline": true },
     { "id": "ops", "href": "ops/", "label": "Ops" },
     { "id": "investigators", "href": "investigators/", "label": "Investigator" },
     { "id": "fight-back", "href": "carolcorp/#fight-back", "label": "Fight Back" },

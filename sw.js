@@ -25,11 +25,7 @@ self.addEventListener("fetch", function (event) {
   var rel = path.slice(idx + 1);
   if (
     rel.indexOf("files/carolcorp/county/") !== 0 &&
-    rel.indexOf("files/uwm/") !== 0 &&
-    rel.indexOf("files/everett/audio/FULL_Recording_Nov6_2026.mp3") !== 0 &&
-    rel.indexOf("files/everett/audio/FULL_Recording_Nov10_2026.mp3") !== 0 &&
-    rel.indexOf("files/everett/audio/FULL_Recording_Nov12_Court_Filing_Dispute.mp3") !== 0 &&
-    rel.indexOf("files/everett/audio/FULL_Recording_Nov17_Bankruptcy_Court_Intake.mp3") !== 0
+    rel.indexOf("files/uwm/") !== 0
   ) return;
   event.respondWith(
     fetch(req)

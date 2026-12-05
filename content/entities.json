@@ -1333,6 +1333,7 @@
     },
     {
       "id": "everett",
+      "offline": true,
       "name": "Judge Scott W. Everett",
       "chip": "EVERETT",
       "kind": "person",
@@ -1361,6 +1362,7 @@
     },
     {
       "id": "haynes-boone",
+      "offline": true,
       "name": "Haynes and Boone, LLP",
       "chip": "HAYNES AND BOONE",
       "kind": "entity",
@@ -1390,6 +1392,7 @@
     },
     {
       "id": "jernigan",
+      "offline": true,
       "name": "Chief Judge Stacey G.C. Jernigan",
       "chip": "JERNIGAN",
       "kind": "person",
@@ -1417,6 +1420,7 @@
     },
     {
       "id": "bergreen",
+      "offline": true,
       "name": "Jenni Bergreen",
       "chip": "BERGREEN",
       "kind": "person",
@@ -1444,6 +1448,7 @@
     },
     {
       "id": "powers",
+      "offline": true,
       "name": "Thomas Powers",
       "chip": "POWERS",
       "kind": "person",

@@ -1,3 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /everett/
+Disallow: /files/everett/
+Disallow: /how-to-check-your-judge/
+Disallow: /pride-over-people/
+Disallow: /lawsuits/chapter-13/
+Disallow: /lawsuits/chapter-13-34868/
 Sitemap: https://factsmatterproject.org/

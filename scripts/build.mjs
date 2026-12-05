@@ -11,6 +11,79 @@ const require = createRequire(import.meta.url);
 const evidenceTitles = require("../js/evidence-title.js");
 const readJson = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
 
+const OFFLINE_IDS = new Set([
+  "everett",
+  "haynes-boone",
+  "jernigan",
+  "bergreen",
+  "powers",
+  "chapter-13",
+  "chapter-13-34868"
+]);
+
+function isOfflineHref(href) {
+  const n = String(href || "")
+    .replace(/^\.\//, "")
+    .replace(/^(\.\.\/)+/, "")
+    .replace(/^\/+/, "");
+  if (/(?:^|\/)everett(?:\/|$)/.test(n)) return true;
+  if (/(?:^|\/)how-to-check-your-judge(?:\/|$)/.test(n)) return true;
+  if (/(?:^|\/)pride-over-people(?:\/|$)/.test(n)) return true;
+  if (/(?:^|\/)lawsuits\/chapter-13(?:-34868)?(?:\/|$)/.test(n)) return true;
+  if (n.includes("files/everett")) return true;
+  if (n.includes("files/lawsuits/chapter-13")) return true;
+  return false;
+}
+
+function isOfflineEntity(e) {
+  if (!e) return false;
+  if (e.offline) return true;
+  if (OFFLINE_IDS.has(e.id)) return true;
+  if ((e.targets || []).includes("everett")) return true;
+  if (isOfflineHref(e.href)) return true;
+  return false;
+}
+
+function isOfflineCase(c) {
+  return !!(c && (c.offline || c.id === "chapter-13" || c.id === "chapter-13-34868"));
+}
+
+function isOfflinePerson(p) {
+  if (!p) return false;
+  if (p.offline) return true;
+  if (isOfflineHref(p.href)) return true;
+  const name = String(p.name || "").toLowerCase();
+  if (name.includes("everett") && name.includes("judge")) return true;
+  if (name.includes("jernigan")) return true;
+  if (name.includes("bergreen")) return true;
+  if (name === "thomas powers" || name.includes("trustee powers")) return true;
+  if (name.includes("haynes and boone")) return true;
+  return false;
+}
+
+function isOfflinePrompt(row) {
+  const text = Array.isArray(row) ? row.join(" ") : String(row || "");
+  return /judge\s+everett|scott\s+w\.?\s+everett/i.test(text);
+}
+
+function liveEntities() {
+  return (entitiesSpec.entities || []).filter((e) => !isOfflineEntity(e));
+}
+
+function filterSchemeGraphFile() {
+  const p = path.join(ROOT, "data/scheme-graph.json");
+  if (!fs.existsSync(p)) return;
+  const g = JSON.parse(fs.readFileSync(p, "utf8"));
+  const nodes = (g.nodes || []).filter((n) => !isOfflineEntity(n) && !OFFLINE_IDS.has(n.id));
+  const keep = new Set(nodes.map((n) => n.id));
+  const edges = (g.edges || []).filter((e) => keep.has(e.source) && keep.has(e.target));
+  g.nodes = nodes;
+  g.edges = edges;
+  g.count = nodes.length;
+  g.connections = edges.length;
+  fs.writeFileSync(p, JSON.stringify(g, null, 2) + "\n");
+}
+
 const site = readJson("content/site.json");
 const assignments = readJson("content/assignments.json");
 const players = readJson("content/players.json");
@@ -739,7 +812,7 @@ const WALL_CHIPS = {
 };
 
 function entityChipsHtml(wallKey, root) {
-  const chips = (entitiesSpec.entities || [])
+  const chips = liveEntities()
     .filter((e) => e.chip && e.counts && e.counts[wallKey] > 0)
     .sort((a, b) => b.counts[wallKey] - a.counts[wallKey]);
   if (!chips.length) return "";
@@ -1652,7 +1725,7 @@ function fightBackHtml(root) {
 }
 
 function doorChainRows(key, root) {
-  const byId = Object.fromEntries((entitiesSpec.entities || []).map((e) => [e.id, e]));
+  const byId = Object.fromEntries(liveEntities().map((e) => [e.id, e]));
   return (homeChains[key] || []).map((row) => {
     const ent = row.id ? byId[row.id] : null;
     let href = "";
@@ -1915,7 +1988,8 @@ function schemeSvg(root) {
   root = root || "../";
   const cols = (entitiesSpec.groups || [])
     .map((g) => {
-      const nodes = (entitiesSpec.entities || []).filter((e) => e.group === g.id);
+      const nodes = liveEntities().filter((e) => e.group === g.id);
+      if (!nodes.length) return "";
       const boxes = nodes
         .map((e) => {
           const n = (e.counts && e.counts.total) || 0;
@@ -1928,6 +2002,7 @@ function schemeSvg(root) {
         .join("");
       return `<div class="scheme-col"><h3>${esc(g.title)}</h3><div class="scheme-nodes">${boxes}</div></div>`;
     })
+    .filter(Boolean)
     .join("");
   return `<section class="scheme-live" data-scheme-graph>
     <p class="scheme-kicker">Interactive entity map — click a name for instruments and connections</p>
@@ -2025,10 +2100,10 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
     uwm: "United Wholesale Mortgage / Cenlar",
     shellpoint: "Shellpoint / NewRez",
     rocket: "Rocket Mortgage",
-    bmg: "Black Mann & Graham",
-    everett: "Judge Scott W. Everett"
+    bmg: "Black Mann & Graham"
   };
-  const COMPANY_NAV = new Set(["carolcorp", "uwm", "shellpoint", "rocket", "bmg", "mccarthy", "everett"]);
+  const COMPANY_NAV = new Set(["carolcorp", "uwm", "shellpoint", "rocket", "bmg", "mccarthy"]);
+  const navVisible = (n) => !n.offline && n.id !== "everett" && !isOfflineHref(n.href);
   const navLink = (n) => {
     if (n.locked) return `<span class="nav-locked">${esc(NAV_LABEL[n.id] || n.label)}</span>`;
     const href = root + n.href;
@@ -2036,8 +2111,8 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
       current === n.id || (n.id === "uwm" && current === "cenlar") ? ' aria-current="page"' : "";
     return `<a href="${esc(href)}"${cur}>${esc(NAV_LABEL[n.id] || n.label)}</a>`;
   };
-  const companyNav = site.nav.filter((n) => COMPANY_NAV.has(n.id)).map(navLink).join("\n        ");
-  const toolNav = site.nav.filter((n) => !COMPANY_NAV.has(n.id)).map(navLink).join("\n        ");
+  const companyNav = site.nav.filter((n) => COMPANY_NAV.has(n.id) && navVisible(n)).map(navLink).join("\n        ");
+  const toolNav = site.nav.filter((n) => !COMPANY_NAV.has(n.id) && navVisible(n)).map(navLink).join("\n        ");
   const banner = `    ${sourceBanner()}\n`;
   const homeClass = current === "home" ? " is-home" : "";
   return `<!DOCTYPE html>
@@ -3487,7 +3562,7 @@ function writeAssistantKb() {
     }
     return bestScore >= 25 && best ? best.answer : "";
   }
-  const registryEntities = (entitiesSpec.entities || []).map((e) => {
+  const registryEntities = liveEntities().map((e) => {
     const row = {
       name: e.name,
       role: e.role,
@@ -3520,6 +3595,7 @@ function writeAssistantKb() {
   for (const e of [...registryEntities, ...(assistantSpec.entities || []), ...playerEntities]) {
     const key = String(e.name || "").toLowerCase();
     if (!key || seenEnt.has(key)) continue;
+    if (isOfflineEntity(e) || isOfflinePerson(e) || isOfflineHref(e.href)) continue;
     seenEnt.add(key);
     const row = { ...e };
     if (!row.answer) {
@@ -3529,7 +3605,7 @@ function writeAssistantKb() {
     entities.push(row);
     seenEnt.add(key);
   }
-  const peopleNamed = (assistantSpec.people || []).map((p) => {
+  const peopleNamed = (assistantSpec.people || []).filter((p) => !isOfflinePerson(p)).map((p) => {
     const row = { ...p };
     const ans = answerFromCast({ name: p.name, aliases: p.aliases || [] });
     if (ans) row.answer = ans;
@@ -3544,14 +3620,18 @@ function writeAssistantKb() {
     live_label: assistantSpec.live_label || "LIVE",
     placeholder: assistantSpec.placeholder,
     disclaimer_short: assistantSpec.disclaimer_short,
-    prompts: assistantSpec.prompts || [],
+    prompts: (assistantSpec.prompts || []).filter((row) => !isOfflinePrompt(row)),
     counts: {
       ...(assistantSpec.counts || {}),
       households: people.length,
       wall: Number((legalTeam.knowledge || {}).wall_count || 2127)
     },
     by_county: byCounty,
-    filters: assistantSpec.filters || {},
+    filters: Object.fromEntries(
+      Object.entries(assistantSpec.filters || {}).filter(
+        ([k, v]) => !OFFLINE_IDS.has(k) && !isOfflineHref(v)
+      )
+    ),
     kind_plain: assistantSpec.kind_plain || {},
     enterprise: assistantSpec.enterprise || legalTeam.knowledge || {},
     entities,
@@ -3817,7 +3897,7 @@ function watchPanelHtml(id, root) {
 }
 
 function connectedEntitiesHtml(targetId, root) {
-  const list = (entitiesSpec.entities || []).filter((e) => (e.targets || []).includes(targetId));
+  const list = liveEntities().filter((e) => (e.targets || []).includes(targetId));
   if (!list.length) return "";
   const rows = list
     .map((e) => {
@@ -3837,12 +3917,12 @@ function connectedEntitiesHtml(targetId, root) {
     <p class="fm-cast-kicker">Who's connected</p>
     <h2>People and companies in this chain</h2>
     <ul class="fm-cast-list">${rows}</ul>
-    <p class="fm-cast-more"><a href="${esc(root)}entities/">Full cast — ${(entitiesSpec.entities || []).length} entities</a></p>
+    <p class="fm-cast-more"><a href="${esc(root)}entities/">Full cast — ${liveEntities().length} entities</a></p>
   </section>`;
 }
 
 function entityTickerHtml(root) {
-  const ents = entitiesSpec.entities || [];
+  const ents = liveEntities();
   const n = ents.length;
   const inst = Number(entitiesSpec.county_instruments || 1727).toLocaleString("en-US");
   const clerks = (entitiesSpec.clerks_watching || []).length || 5;
@@ -3860,7 +3940,7 @@ function entitiesPageHtml(root) {
   const groups = entitiesSpec.groups || [];
   const blocks = groups
     .map((g) => {
-      const cards = (entitiesSpec.entities || [])
+      const cards = liveEntities()
         .filter((e) => e.group === g.id)
         .map((e) => {
           const n = (e.counts && e.counts.total) || 0;
@@ -3879,11 +3959,13 @@ function entitiesPageHtml(root) {
     </article>`;
         })
         .join("");
+      if (!cards) return "";
       return `<h2 class="fm-ent-group-title">${esc(g.title)}</h2>
     <div class="fm-ent-grid">${cards}</div>`;
     })
+    .filter(Boolean)
     .join("");
-  const n = (entitiesSpec.entities || []).length;
+  const n = liveEntities().length;
   const inst = Number(entitiesSpec.county_instruments || 1727).toLocaleString("en-US");
   const clerks = (entitiesSpec.clerks_watching || []).length || 5;
   return `${pageHeader("WHO'S INVOLVED", "The cast", entitiesSpec.lede || "")}
@@ -3894,6 +3976,9 @@ function entitiesPageHtml(root) {
 
 function writeEntitiesData() {
   const spec = JSON.parse(JSON.stringify(entitiesSpec));
+  spec.entities = (spec.entities || []).filter((e) => !isOfflineEntity(e));
+  spec.groups = (spec.groups || []).filter((g) => spec.entities.some((e) => e.group === g.id));
+  spec.entity_count = spec.entities.length;
   spec.packed_at = new Date().toISOString();
   const dir = path.join(ROOT, "data");
   fs.mkdirSync(dir, { recursive: true });
@@ -3902,6 +3987,12 @@ function writeEntitiesData() {
 
 function writeWatchData() {
   const spec = JSON.parse(JSON.stringify(watchSpec));
+  if (spec.targets) {
+    for (const id of Object.keys(spec.targets)) {
+      const t = spec.targets[id];
+      if (t && (t.offline || OFFLINE_IDS.has(id) || isOfflineHref(t.href))) delete spec.targets[id];
+    }
+  }
   let hunt = {};
   try {
     hunt = sanitizePublicValue(readJson("content/colony/hunt-state.json"));
@@ -4347,7 +4438,7 @@ function wallItemCount(w) {
 function homepageStats() {
   const documents = wallItemCount(wall) || 2127;
   const homeowners = (homeownerList.people || []).length || 35;
-  const entities = (entitiesSpec.entities || []).length || 47;
+  const entities = liveEntities().length || 47;
   const clerks = (entitiesSpec.clerks_watching || []).length || 5;
   const instruments = Number(entitiesSpec.county_instruments || 1727);
   const corr = ((wall.groups || []).find((g) => g.id === "corrections") || {}).items || [];
@@ -4539,20 +4630,6 @@ function targetDoorsHtml(root) {
             "$75,000 bankruptcy sanctions — In re Allen (2007)",
             "Obduskey v. McCarthy Holthus — SCOTUS",
             "10 states: TX CA CO NV NM OR WA AZ AR ID"
-          ]
-        },
-        {
-          href: "everett/",
-          target: true,
-          featured: true,
-          title: "Judge Scott W. Everett",
-          summary: "Same judge. Same courthouse. Haynes and Boone $682,911.37. This family got one sentence.",
-          badge: "AGENTS ACTIVE",
-          status: "AGENTS ACTIVE",
-          stats: [
-            "$682,911.37 Haynes and Boone Dkt 372",
-            "32-page Merit Street opinion",
-            "one-sentence denial · form dismissal"
           ]
         }
       ],
@@ -4825,7 +4902,7 @@ add(
     <tbody>${players.people
       .map((p) => {
         const needle = String(p.name || "").toLowerCase();
-        const ent = (entitiesSpec.entities || []).find(
+        const ent = liveEntities().find(
           (e) =>
             String(e.name || "").toLowerCase() === needle ||
             (e.aliases || []).some((a) => needle.includes(String(a).toLowerCase()))
@@ -5323,7 +5400,7 @@ add(
   [{ label: "Filed lawsuits" }],
   `${pageHeader("05", "Filed lawsuits", "Each case is its own door. Complaint PDFs load into the matching folder. Cause numbers are taken from the clerk, not invented.")}
   ${doorGrid(
-    cases.cases.map((c) => ({
+    cases.cases.filter((c) => !isOfflineCase(c)).map((c) => ({
       href: c.id + "/",
       title: c.number,
       summary: c.title
@@ -5345,7 +5422,7 @@ for (const c of cases.cases) {
       <tbody>
         <tr><th>Case number</th><td>${esc(c.number)}</td></tr>
         <tr><th>Court</th><td>${esc(c.court)}</td></tr>
-        <tr><th>Judge</th><td>${esc(c.judge)}</td></tr>
+        ${c.judge ? `<tr><th>Judge</th><td>${esc(c.judge)}</td></tr>` : ""}
         <tr><th>Filed</th><td>${esc(c.filed)}</td></tr>
         <tr><th>Status</th><td>${esc(c.status)}</td></tr>
         <tr><th>Next</th><td>${esc(c.next)}</td></tr>
@@ -5672,6 +5749,7 @@ pages.push({
 
 const searchIndex = [];
 function pushIdx(title, href, blurb, extra) {
+  if (isOfflineHref(href)) return;
   const t = publicLabel(title);
   const b = publicLabel(blurb || "");
   const x = publicLabel(extra || "");
@@ -5790,7 +5868,8 @@ pushIdx("Public-records desk", "./war-room/", "Six-agent desk notifying publishe
 pushIdx("Sent log", "./outreach/", "Public log of Facts Matter desk notices.", "outreach sent email desk");
 pushIdx("SOS filings", "./carolcorp/sos/", "Texas Secretary of State records.", "sosdirect carolcorp pmg");
 for (const c of cases.cases) {
-  pushIdx(c.title, "./lawsuits/" + c.id + "/", c.number + " — " + c.court, c.number + " " + c.judge);
+  if (isOfflineCase(c)) continue;
+  pushIdx(c.title, "./lawsuits/" + c.id + "/", c.number + " — " + c.court, c.number + " " + (c.judge || ""));
 }
 for (const d of documents.docs || []) {
   const href = publicFileHref("./", d.href);
@@ -5891,11 +5970,12 @@ writeCarolcorpAttorneyData();
 writeBmgHunterData();
 writeHomeChainsData();
 writeShellpointIndex();
+filterSchemeGraphFile();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");
 fs.writeFileSync(
   path.join(ROOT, "robots.txt"),
-  `User-agent: *\nAllow: /\nSitemap: ${site.canonical}\n`
+  `User-agent: *\nAllow: /\nDisallow: /everett/\nDisallow: /files/everett/\nDisallow: /how-to-check-your-judge/\nDisallow: /pride-over-people/\nDisallow: /lawsuits/chapter-13/\nDisallow: /lawsuits/chapter-13-34868/\nSitemap: ${site.canonical}\n`
 );
 
 console.log(`Wrote ${pages.length} pages and ${searchIndex.length} search records.`);

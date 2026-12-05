@@ -696,6 +696,7 @@
     },
     "everett": {
       "id": "everett",
+      "offline": true,
       "href": "everett/",
       "title": "Judge Scott W. Everett",
       "legal_names": "Hon. Scott W. Everett, United States Bankruptcy Judge, Northern District of Texas, Dallas Division. State Bar of Texas #00796522.",

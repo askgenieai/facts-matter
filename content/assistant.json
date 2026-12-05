@@ -37,8 +37,8 @@
       "What is triple-stacking?"
     ],
     [
-      "Who is Judge Everett?",
-      "Who is Judge Everett?"
+      "Who is Shellpoint?",
+      "Who is Shellpoint?"
     ],
     [
       "Who is Jim Eggleston?",
@@ -73,8 +73,7 @@
     "investigators": "investigators/",
     "qwr-examples": "uwm/outgoing-letters/",
     "cenlar": "uwm/cenlar-fsb/",
-    "shellpoint": "uwm/shellpoint/",
-    "everett": "everett/"
+    "shellpoint": "uwm/shellpoint/"
   },
   "kind_plain": {
     "Deed of Trust": "The recorded paper that ties a payment promise to this house.",
@@ -377,6 +376,7 @@
     },
     {
       "name": "Judge Scott W. Everett",
+      "offline": true,
       "role": "United States Bankruptcy Judge, Northern District of Texas, Dallas. Appointed June 2022 after sixteen years at Haynes and Boone. On Tubular Synergy 24-80056-swe7 he approved $682,911.37 to that firm (Dkt 372). In Merit Street Media 25-80156-swe he wrote a 32-page opinion that facts matter. In 26-34868-swe13 the packed receipts are a one-sentence denial and a form dismissal. Open /everett/.",
       "on_wall": true,
       "href": "everett/",
@@ -390,6 +390,7 @@
     },
     {
       "name": "Haynes and Boone, LLP",
+      "offline": true,
       "role": "Judge Everett's firm 1998\u20132014. Tubular Synergy Dkt 372 approved $682,911.37 in fees and expenses. David Staab filed ten entries. Open /everett/#the-money.",
       "on_wall": true,
       "href": "everett/",
@@ -481,6 +482,7 @@
     },
     {
       "name": "Judge Scott W. Everett",
+      "offline": true,
       "role": "Bankruptcy judge on 26-34868-swe13. Sixteen years Haynes and Boone. Packed page is /everett/.",
       "href": "everett/",
       "aliases": [
@@ -492,6 +494,7 @@
     },
     {
       "name": "Chief Judge Stacey G.C. Jernigan",
+      "offline": true,
       "role": "Haynes and Boone 1989\u20132006, department head 2000\u20132006 overlapping Everett. Now Chief Judge. Would handle reassignment. Bankruptcy Observer to the Fifth Circuit Judicial Council.",
       "href": "everett/#the-conflict",
       "aliases": [
@@ -502,6 +505,7 @@
     },
     {
       "name": "Jenni Bergreen",
+      "offline": true,
       "role": "Courtroom deputy to Judge Everett. November 9, 5:11 p.m.: Per the judge we will not be hearing this on an emergency basis.",
       "href": "everett/#the-receipts",
       "aliases": [
@@ -511,6 +515,7 @@
     },
     {
       "name": "Thomas Powers",
+      "offline": true,
       "role": "Chapter 13 Trustee, Dallas. November 5 asked for a 2 p.m. call. November 20: The dismissal is easily resolved.",
       "href": "everett/#the-receipts",
       "aliases": [
