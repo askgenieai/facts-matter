@@ -1,0 +1,44 @@
+DOJ Civil Rights Division report confirmation
+
+Page: https://civilrights.justice.gov/report/?utm_campaign=c49b0f71-deb0-482c-87b4-b56304a14c81&utm_source=justice.gov&utm_content=scra
+Page title: Submission complete
+On-screen text: Thank you for submitting a report to the Civil Rights Division. Report successfully submitted.
+Record number: 860168-RXC
+
+Filing time: November 2, 2026, 1:02:49 AM CST.
+Source of that time: Chrome Profile 4 history, the form POST that loaded the confirmation page.
+The confirmation tab was closed after that page was read. This file is the record. No screenshot was saved. Save report did not put a file in Downloads.
+
+Contact
+Name: Bradley Sykes
+Email: blank
+Phone: blank
+Mailing address: blank
+Active duty service member, now or ever: No
+
+Primary concern: Something else happened
+
+Location
+Organization: United Wholesale Mortgage and Central Loan Administration and Reporting
+Address: 10018 Church Rd, Dallas, Texas
+
+Personal characteristics: Other reason
+The confirmation page printed "Other reason" and did not print the separate line "Civilian, not active duty or a veteran."
+
+Date: 9/29/2026
+That date is the September 29, 2026 letter in the evidence book. The form asked for the most recent date because the conduct is still happening.
+
+Personal description, as shown on the confirmation page:
+
+United Wholesale Mortgage and Central Loan Administration and Reporting are weaponizing SCRA protections against a civilian borrower. I am not active duty. I am not a veteran. They are using military-protection frameworks as tools to manufacture defaults and refuse payments on a non-military mortgage loan.
+
+Loan 1221797275. 10018 Church Rd, Dallas, TX 75238. Bradley Patrick Sykes.
+
+This is still happening. An SCRA notice was sent on February 9, 2026. Another SCRA notice was sent on March 13, 2026, four days after a March 9, 2026 default notice. The date entered above, September 29, 2026, is the most recent date in the evidence of the payment refusal.
+
+This website does not accept an upload. The supporting material is a 56-page evidence book named 2F_Evidence_Book_Corrected_56pg.pdf. It shows stolen payment Check 1991, the manufactured default, the ghost stamp disbursement pipeline, and the payment refusal scheme.
+
+The form has no file field. The evidence book was not uploaded.
+File left untouched: /Volumes/NO NAME/02_SEC_2_MONEY/2F_Evidence_Book_Corrected_56pg.pdf
+
+Do not submit this report again.

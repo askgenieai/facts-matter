@@ -2380,5 +2380,259 @@
         "href": "files/everett/audio/CLIP_2_We_Dont_Have_That_Nov10.mp3"
       }
     ]
+  },
+  "shellpoint": {
+    "id": "shellpoint",
+    "entity": "NewRez LLC d/b/a Shellpoint Mortgage Servicing",
+    "kicker": "LIVE DISPATCH",
+    "headline": "Sending evidence — Shellpoint / NewRez (NMLS 3013)",
+    "sub": "Named desks. County clerks. 39,918 dirty instruments. The feed does not stop.",
+    "counties": [
+      {
+        "id": "bexar",
+        "label": "Bexar County",
+        "target": 10080
+      },
+      {
+        "id": "tarrant",
+        "label": "Tarrant County",
+        "target": 8288
+      },
+      {
+        "id": "denton",
+        "label": "Denton County",
+        "target": 6804
+      },
+      {
+        "id": "collin",
+        "label": "Collin County",
+        "target": 6575
+      },
+      {
+        "id": "montgomery",
+        "label": "Montgomery County",
+        "target": 4910
+      },
+      {
+        "id": "hidalgo",
+        "label": "Hidalgo County",
+        "target": 3093
+      },
+      {
+        "id": "dallas",
+        "label": "Dallas County",
+        "target": 132
+      }
+    ],
+    "totals": [
+      {
+        "id": "dirty",
+        "label": "Dirty instruments",
+        "target": 39918
+      },
+      {
+        "id": "clean",
+        "label": "Clean instruments",
+        "target": 7908
+      },
+      {
+        "id": "packed",
+        "label": "Packed PDFs on this page",
+        "target": 265
+      },
+      {
+        "id": "cfpb",
+        "label": "CFPB complaints (Shellpoint Partners, LLC)",
+        "target": 13913
+      }
+    ],
+    "desks": [
+      {
+        "id": "nydfs",
+        "name": "NYDFS / CSBS",
+        "org": "48-state $15.5M order",
+        "status": "QUEUED"
+      },
+      {
+        "id": "wadfi",
+        "name": "Washington DFI",
+        "org": "$4.175M charges / $3M consent",
+        "status": "QUEUED"
+      },
+      {
+        "id": "padobs",
+        "name": "Pennsylvania DoBS",
+        "org": "Docket 260028",
+        "status": "QUEUED"
+      },
+      {
+        "id": "cfpb",
+        "name": "CFPB",
+        "org": "13,913 Shellpoint Partners complaints",
+        "status": "QUEUED"
+      },
+      {
+        "id": "sec",
+        "name": "SEC",
+        "org": "TCR 17915-172-253-844 FILED",
+        "status": "QUEUED"
+      },
+      {
+        "id": "rithm",
+        "name": "Rithm Capital / NewRez legal",
+        "org": "Mosness / Julia desks",
+        "status": "QUEUED"
+      }
+    ],
+    "script": [
+      {
+        "kind": "send",
+        "desk": "nydfs",
+        "text": "48-state $15.5M NYDFS / CSBS consent order (Aug 12, 2026) packed — Mosness signature copy on this shelf...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "wadfi",
+        "text": "Washington DFI Statement of Charges $4.175M (Apr 2026) and $3M consent (Nov 2026) packed...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "padobs",
+        "text": "Pennsylvania DoBS Docket 260028 joined the $15.5M order Aug 2026 — named docket, separate PDF not packed...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "cfpb",
+        "text": "CFPB complaint database: 13,913 Shellpoint Partners, LLC complaints Jan 1, 2022–Dec 2, 2026...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "sec",
+        "text": "SEC TCR 17915-172-253-844 is FILED on the UWM / Shellpoint file. Not a supplement to the CarolCorp TCR...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "send",
+        "desk": "rithm",
+        "text": "NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013), parent Rithm Capital Corp (NYSE: RITM)...",
+        "status": "QUEUED"
+      },
+      {
+        "kind": "scan",
+        "text": "Scanning 47,826 classified clerk instruments — 39,918 dirty / 7,908 clean...",
+        "status": "SCANNING"
+      },
+      {
+        "kind": "found",
+        "count": "bexar",
+        "text": "Bexar County: 10,080 dirty / 3,373 clean"
+      },
+      {
+        "kind": "found",
+        "count": "tarrant",
+        "text": "Tarrant County: 8,288 dirty / 1,355 clean"
+      },
+      {
+        "kind": "found",
+        "count": "denton",
+        "text": "Denton County: 6,804 dirty / 1,156 clean"
+      },
+      {
+        "kind": "found",
+        "count": "collin",
+        "text": "Collin County: 6,575 dirty / 958 clean"
+      },
+      {
+        "kind": "found",
+        "count": "montgomery",
+        "text": "Montgomery County: 4,910 dirty / 963 clean"
+      },
+      {
+        "kind": "found",
+        "count": "hidalgo",
+        "text": "Hidalgo County: 3,093 dirty / 101 clean"
+      },
+      {
+        "kind": "found",
+        "count": "dallas",
+        "text": "Dallas County: 132 dirty / 2 clean — all packed"
+      },
+      {
+        "kind": "total",
+        "total": "dirty",
+        "text": "{n} dirty instruments classified in this mill"
+      },
+      {
+        "kind": "total",
+        "total": "clean",
+        "text": "{n} clean instruments — they know how to do it right"
+      },
+      {
+        "kind": "total",
+        "total": "packed",
+        "text": "{n} packed PDFs live on this page"
+      },
+      {
+        "kind": "total",
+        "total": "cfpb",
+        "text": "{n} CFPB complaints naming Shellpoint Partners, LLC"
+      }
+    ],
+    "kills_kicker": "Shellpoint / NewRez — Kill Shots",
+    "kills_lede": "These hit first. The mill below does not end.",
+    "kills": [
+      {
+        "title": "48-state $15.5M consent order — Mosness signature (Aug 12, 2026)",
+        "href": "files/uwm/shellpoint/enforcement/A08_NewRez_Shellpoint_15.5M_Multistate_Settlement_08-12-2026.pdf"
+      },
+      {
+        "title": "NYDFS / CSBS 48-state $15.5M consent order",
+        "href": "files/uwm/shellpoint/enforcement/NYDFS_ConsentOrder_Aug2026_15.5M.pdf"
+      },
+      {
+        "title": "Washington DFI Statement of Charges — $4.175M (Apr 2026)",
+        "href": "files/uwm/shellpoint/enforcement/WA_DFI_StatementOfCharges_Apr2026_4.175M.pdf"
+      },
+      {
+        "title": "Washington DFI consent order — $3M (Nov 2026)",
+        "href": "files/uwm/shellpoint/enforcement/WA_DFI_ConsentOrder_Nov2026_3M.pdf"
+      },
+      {
+        "title": "Nov 27, 2026 statement — $10,331.56",
+        "href": "files/uwm/shellpoint/transfer-file/Statement_Nov27_2026_10331.56.pdf"
+      },
+      {
+        "title": "Welcome letter Nov 25, 2026 — barcode 811",
+        "href": "files/uwm/shellpoint/transfer-file/Welcome_Letter_Nov25_2026_811.pdf"
+      },
+      {
+        "title": "Oct 30, 2026 transfer notice — batch 4-836-JJD94",
+        "href": "files/uwm/shellpoint/transfer-file/Transfer_Notice_Oct30_2026_836.pdf"
+      },
+      {
+        "title": "UPS proof of delivery — EVANS, Greenville SC, Nov 16, 2026",
+        "href": "files/uwm/shellpoint/transfer-file/UPS_Proof_of_Delivery_Evans_Nov16_2026.pdf"
+      },
+      {
+        "title": "Warning emails Nov 9–13, 2026",
+        "href": "files/uwm/shellpoint/transfer-file/WarningEmails_Combined_Nov9-13_2026.pdf"
+      },
+      {
+        "title": "Failure of Consideration exhibit (6 pages)",
+        "href": "files/uwm/shellpoint/transfer-file/Failure_of_Consideration_6pg.pdf"
+      },
+      {
+        "title": "CFPB — 13,913 Shellpoint Partners, LLC complaints",
+        "href": "files/uwm/shellpoint/regulatory/CFPB_Shellpoint_Complaints_Overview_Screenshot.png"
+      },
+      {
+        "title": "Tammy B. denial letter — Oct 23, 2026",
+        "href": "files/uwm/shellpoint/transfer-file/Denial_Tammy_B_Oct23_2026.pdf"
+      }
+    ]
   }
 }

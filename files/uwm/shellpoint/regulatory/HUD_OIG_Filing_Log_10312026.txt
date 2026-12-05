@@ -1,0 +1,14 @@
+HUD OIG hotline confirmation
+
+Page: https://www.hudoig.gov/hotline/hotline-confirmation
+Page title: Hotline Confirmation
+On-screen text: Thank you for submitting your complaint, we have received your request and will be processed.
+Confirmation number: the confirmation page does not display one.
+
+Filing time: October 31, 2026, 6:31:33 AM CDT.
+Source of that time: Chrome history, the moment the confirmation page loaded after the hotline form.
+
+Screenshot: HUD_OIG_Confirmation_10312026.png
+Screenshot taken: October 31, 2026, 6:34:34 AM CDT
+SHA-256: 7022cecd25c8e1b789f2098fd3f75cbf285c58d8734c6e87ee7575169eae255b
+Saved: /Volumes/NO NAME/AGENCY_CONFIRMATIONS/HUD_OIG_Confirmation_10312026.png

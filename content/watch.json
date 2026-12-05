@@ -4,7 +4,7 @@
   "kicker": "What we're watching",
   "home": {
     "title": "All five companies",
-    "subtitle": "CarolCorp / Carol Ussery \u00b7 United Wholesale Mortgage / Cenlar \u00b7 Rocket Mortgage \u00b7 Black Mann & Graham \u00b7 McCarthy Holthus",
+    "subtitle": "CarolCorp / Carol Ussery · United Wholesale Mortgage / Cenlar · Rocket Mortgage · Black Mann & Graham · McCarthy Holthus",
     "monitor_name": "FIVE NAMED TARGETS",
     "total_sources": 47
   },
@@ -13,7 +13,7 @@
       "id": "carolcorp",
       "href": "carolcorp/",
       "title": "Carol L. Ussery",
-      "subtitle": "8404 Fisher Dr, Frisco TX 75033 \u2014 CarolCorp LLC \u2014 PMG LLC \u2014 PMG Fund 1",
+      "subtitle": "8404 Fisher Dr, Frisco TX 75033 — CarolCorp LLC — PMG LLC — PMG Fund 1",
       "monitor_name": "CarolCorp / Carol Ussery",
       "total_sources": 47,
       "changes_week": 5,
@@ -22,7 +22,7 @@
           "id": "pmg",
           "label": "privatemortgagegroup.com",
           "verb": "MONITORING",
-          "note": "ONLINE \u2014 last snapshot Nov 27 \u2014 next check 2 hrs",
+          "note": "ONLINE — last snapshot Nov 27 — next check 2 hrs",
           "dot": "green",
           "pulse": true,
           "kind": "watch",
@@ -158,7 +158,7 @@
           "id": "wayback",
           "label": "Wayback Machine",
           "verb": "ARCHIVING",
-          "note": "baseline Nov 27 23:02:30 UTC \u00b7 tonight 20261129021950",
+          "note": "baseline Nov 27 23:02:30 UTC · tonight 20261129021950",
           "dot": "green",
           "kind": "watch",
           "hunt": "pmg_site"
@@ -176,27 +176,27 @@
       "feed": [
         {
           "kind": "watch",
-          "text": "MONITORING \u2014 www.privatemortgagegroup.com ONLINE \u2014 last snapshot Nov 27 23:02:30 UTC \u2014 next check 2 hrs"
+          "text": "MONITORING — www.privatemortgagegroup.com ONLINE — last snapshot Nov 27 23:02:30 UTC — next check 2 hrs"
         },
         {
           "kind": "scan",
-          "text": "SCANNING \u2014 Dallas County clerk, 2809 Cantura Dr"
+          "text": "SCANNING — Dallas County clerk, 2809 Cantura Dr"
         },
         {
           "kind": "scan",
-          "text": "SCANNING \u2014 CFPB database, matching Krystyna Alexander"
+          "text": "SCANNING — CFPB database, matching Krystyna Alexander"
         },
         {
           "kind": "alert",
-          "text": "CHANGE DETECTED \u2014 SN Servicing Corp data breach $900K"
+          "text": "CHANGE DETECTED — SN Servicing Corp data breach $900K"
         },
         {
           "kind": "watch",
-          "text": "ARCHIVING \u2014 Wayback 20261129021950 of www.privatemortgagegroup.com (7 hours after package delivery). Homepage text matches Nov 27 23:02:30 UTC."
+          "text": "ARCHIVING — Wayback 20261129021950 of www.privatemortgagegroup.com (7 hours after package delivery). Homepage text matches Nov 27 23:02:30 UTC."
         },
         {
           "kind": "scan",
-          "text": "INFRASTRUCTURE \u2014 apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown."
+          "text": "INFRASTRUCTURE — apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown."
         }
       ]
     },
@@ -205,7 +205,7 @@
       "href": "uwm/",
       "title": "United Wholesale Mortgage / Cenlar",
       "legal_names": "United Wholesale Mortgage, LLC / United Shore Financial Services, LLC / UWM Holdings Corporation (NYSE: UWMC) / formerly Shore Mortgage",
-      "subtitle": "585 S. Boulevard E, Pontiac MI 48341 \u2014 UWM Holdings Corporation (NYSE: UWMC) \u2014 sub-servicer Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618",
+      "subtitle": "585 S. Boulevard E, Pontiac MI 48341 — UWM Holdings Corporation (NYSE: UWMC) — sub-servicer Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618",
       "monitor_name": "United Wholesale Mortgage / Cenlar",
       "total_sources": 28,
       "changes_week": 2,
@@ -342,19 +342,19 @@
       "feed": [
         {
           "kind": "alert",
-          "text": "TRACKING \u2014 UWMC last close $1.18 \u2014 down 91.8% from peak"
+          "text": "TRACKING — UWMC last close $1.18 — down 91.8% from peak"
         },
         {
           "kind": "scan",
-          "text": "SCANNING \u2014 CFPB database, United Shore Financial Services, LLC \u2014 2,535 complaints"
+          "text": "SCANNING — CFPB database, United Shore Financial Services, LLC — 2,535 complaints"
         },
         {
           "kind": "watch",
-          "text": "MONITORING \u2014 SEC EDGAR GSMBS 2021-PJ8 EX-33 certifications"
+          "text": "MONITORING — SEC EDGAR GSMBS 2021-PJ8 EX-33 certifications"
         },
         {
           "kind": "scan",
-          "text": "SCANNING \u2014 PACER, United Wholesale Mortgage cases nationwide"
+          "text": "SCANNING — PACER, United Wholesale Mortgage cases nationwide"
         }
       ]
     },
@@ -362,7 +362,7 @@
       "id": "cenlar",
       "href": "uwm/cenlar-fsb/",
       "title": "Cenlar FSB (Federal Savings Bank)",
-      "subtitle": "425 Phillips Blvd, Ewing NJ 08618 \u2014 Sub-servicer for United Wholesale Mortgage",
+      "subtitle": "425 Phillips Blvd, Ewing NJ 08618 — Sub-servicer for United Wholesale Mortgage",
       "monitor_name": "CENLAR FSB (FEDERAL SAVINGS BANK)",
       "total_sources": 4,
       "changes_week": 0,
@@ -378,7 +378,7 @@
         },
         {
           "id": "cenlar-ewing",
-          "label": "Cenlar FSB \u2014 Ewing NJ",
+          "label": "Cenlar FSB — Ewing NJ",
           "verb": "MONITORING",
           "note": "425 Phillips Blvd, Ewing NJ 08618",
           "dot": "green",
@@ -388,7 +388,7 @@
           "id": "pennymac-8k",
           "label": "PennyMac 8-K (Cenlar acquisition)",
           "verb": "MONITORING",
-          "note": "Feb 11, 2026 \u2014 charter surrender at close",
+          "note": "Feb 11, 2026 — charter surrender at close",
           "dot": "green",
           "kind": "watch"
         },
@@ -404,19 +404,19 @@
       "feed": [
         {
           "kind": "watch",
-          "text": "MONITORING \u2014 OCC consent AA-ENF-2021-45 / EA-2021-043 and termination AA-ENF-2026-20 (April 8, 2026)"
+          "text": "MONITORING — OCC consent AA-ENF-2021-45 / EA-2021-043 and termination AA-ENF-2026-20 (April 8, 2026)"
         },
         {
           "kind": "watch",
-          "text": "MONITORING \u2014 Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618"
+          "text": "MONITORING — Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618"
         },
         {
           "kind": "scan",
-          "text": "SCANNING \u2014 ghost-stamp exhibits, investor code WW7"
+          "text": "SCANNING — ghost-stamp exhibits, investor code WW7"
         },
         {
           "kind": "watch",
-          "text": "MONITORING \u2014 PennyMac Form 8-K February 11, 2026, Cenlar subservicing acquisition"
+          "text": "MONITORING — PennyMac Form 8-K February 11, 2026, Cenlar subservicing acquisition"
         }
       ]
     },
@@ -424,7 +424,7 @@
       "id": "rocket",
       "href": "rocket/",
       "title": "Rocket Mortgage",
-      "subtitle": "1050 Woodward Ave, Detroit MI 48226 \u2014 Rocket Companies (NYSE: RKT)",
+      "subtitle": "1050 Woodward Ave, Detroit MI 48226 — Rocket Companies (NYSE: RKT)",
       "monitor_name": "Rocket Mortgage",
       "total_sources": 16,
       "changes_week": 4,
@@ -506,19 +506,19 @@
       "feed": [
         {
           "kind": "alert",
-          "text": "CHANGE DETECTED \u2014 Rocket Mortgage pays $6.75M to NYDFS over alleged cybersecurity lapses"
+          "text": "CHANGE DETECTED — Rocket Mortgage pays $6.75M to NYDFS over alleged cybersecurity lapses"
         },
         {
           "kind": "scan",
-          "text": "SCANNING \u2014 CFPB complaint database, Rocket Mortgage, LLC \u2014 10,100 complaints"
+          "text": "SCANNING — CFPB complaint database, Rocket Mortgage, LLC — 10,100 complaints"
         },
         {
           "kind": "watch",
-          "text": "TRACKING \u2014 RKT last close $15.06 (NYSE 2026-11-27)"
+          "text": "TRACKING — RKT last close $15.06 (NYSE 2026-11-27)"
         },
         {
           "kind": "scan",
-          "text": "ANALYZING \u2014 escrow analysis patterns on the published second-lien file"
+          "text": "ANALYZING — escrow analysis patterns on the published second-lien file"
         }
       ]
     },
@@ -526,11 +526,11 @@
       "id": "bmg",
       "href": "uwm/bmg/",
       "title": "Black Mann & Graham",
-      "subtitle": "Attorneys at Law \u2014 Closing Counsel / Named Trustee / Fee Recipient",
+      "subtitle": "Attorneys at Law — Closing Counsel / Named Trustee / Fee Recipient",
       "monitor_name": "Black Mann & Graham",
       "total_sources": 12,
       "changes_week": 0,
-      "status_line": "Zero disciplinary actions on record \u2014 until now.",
+      "status_line": "Zero disciplinary actions on record — until now.",
       "sources": [
         {
           "id": "txbar",
@@ -593,19 +593,19 @@
       "feed": [
         {
           "kind": "alert",
-          "text": "STATUS \u2014 Zero disciplinary actions on record \u2014 until now"
+          "text": "STATUS — Zero disciplinary actions on record — until now"
         },
         {
           "kind": "scan",
-          "text": "SCANNING \u2014 county clerks, BMG as named trustee, 5 counties"
+          "text": "SCANNING — county clerks, BMG as named trustee, 5 counties"
         },
         {
           "kind": "watch",
-          "text": "WATCHING \u2014 State Bar of Texas, 0 disciplinary history on the public record"
+          "text": "WATCHING — State Bar of Texas, 0 disciplinary history on the public record"
         },
         {
           "kind": "scan",
-          "text": "MAPPING \u2014 2,500+ affected families on the published BMG shelves"
+          "text": "MAPPING — 2,500+ affected families on the published BMG shelves"
         }
       ]
     },
@@ -678,19 +678,19 @@
       "feed": [
         {
           "kind": "alert",
-          "text": "DOCUMENTED \u2014 In re Allen $75,000 sanctions on the published McCarthy Holthus shelf"
+          "text": "DOCUMENTED — In re Allen $75,000 sanctions on the published McCarthy Holthus shelf"
         },
         {
           "kind": "scan",
-          "text": "SCANNING \u2014 PACER, McCarthy Holthus cases nationwide"
+          "text": "SCANNING — PACER, McCarthy Holthus cases nationwide"
         },
         {
           "kind": "watch",
-          "text": "WATCHING \u2014 mccarthyholthus.com"
+          "text": "WATCHING — mccarthyholthus.com"
         },
         {
           "kind": "scan",
-          "text": "MONITORING \u2014 active foreclosure filings on the published receipts index"
+          "text": "MONITORING — active foreclosure filings on the published receipts index"
         }
       ]
     },
@@ -699,17 +699,17 @@
       "href": "everett/",
       "title": "Judge Scott W. Everett",
       "legal_names": "Hon. Scott W. Everett, United States Bankruptcy Judge, Northern District of Texas, Dallas Division. State Bar of Texas #00796522.",
-      "subtitle": "Earle Cabell Federal Building, 1100 Commerce Street, Room 1254, Dallas \u2014 Case 26-34868-swe13 \u2014 Haynes and Boone 1998\u20132014",
+      "subtitle": "Earle Cabell Federal Building, 1100 Commerce Street, Room 1254, Dallas — Case 26-34868-swe13 — Haynes and Boone 1998–2014",
       "monitor_name": "Judge Scott W. Everett",
       "total_sources": 4,
       "changes_week": 0,
-      "status_line": "MONITORING \u2014 JEFS, PACER 26-34868, State Bar TX #00796522, haynesboone.com",
+      "status_line": "MONITORING — JEFS, PACER 26-34868, State Bar TX #00796522, haynesboone.com",
       "sources": [
         {
           "id": "jefs",
           "label": "JEFS pub.jefs.uscourts.gov",
           "verb": "WATCHING",
-          "note": "five packed reports 2021\u20132025",
+          "note": "five packed reports 2021–2025",
           "dot": "green",
           "pulse": true,
           "kind": "watch"
@@ -746,19 +746,102 @@
       "feed": [
         {
           "kind": "watch",
-          "text": "WATCHING \u2014 pub.jefs.uscourts.gov, Scott W. Everett, five packed reports"
+          "text": "WATCHING — pub.jefs.uscourts.gov, Scott W. Everett, five packed reports"
         },
         {
           "kind": "watch",
-          "text": "MONITORING \u2014 PACER / CourtListener 26-34868-swe13 for new docket activity"
+          "text": "MONITORING — PACER / CourtListener 26-34868-swe13 for new docket activity"
         },
         {
           "kind": "watch",
-          "text": "WATCHING \u2014 State Bar of Texas #00796522"
+          "text": "WATCHING — State Bar of Texas #00796522"
         },
         {
           "kind": "watch",
-          "text": "WATCHING \u2014 haynesboone.com \u00b7 packed Dkt 372 $682,911.37"
+          "text": "WATCHING — haynesboone.com · packed Dkt 372 $682,911.37"
+        }
+      ]
+    },
+    "shellpoint": {
+      "id": "shellpoint",
+      "href": "uwm/shellpoint/",
+      "title": "NewRez LLC d/b/a Shellpoint Mortgage Servicing",
+      "legal_names": "NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013) · Parent: Rithm Capital Corp (NYSE: RITM) · Spencer Mosness, Chief Legal / Audit / Risk Officer · Jessica Julia, General Counsel",
+      "subtitle": "NewRez LLC, 1100 Virginia Drive Suite 125, Fort Washington PA 19034 · Shellpoint Mortgage Servicing, 75 Beattie Place Suite 300, Greenville SC",
+      "monitor_name": "SHELLPOINT / NEWREZ",
+      "total_sources": 6,
+      "changes_week": 0,
+      "status_line": "48-state $15.5M consent order Aug 12, 2026. 39,918 dirty instruments on the mill.",
+      "sources": [
+        {
+          "id": "nmls-3013",
+          "label": "NMLS 3013 — NewRez LLC d/b/a Shellpoint",
+          "verb": "MONITORING",
+          "note": "Fort Washington PA / Greenville SC",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "rithm",
+          "label": "NYSE: RITM — Rithm Capital Corp",
+          "verb": "MONITORING",
+          "note": "public parent",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "nydfs-155",
+          "label": "NYDFS / CSBS $15.5M (Aug 12, 2026)",
+          "verb": "MONITORING",
+          "note": "48-state consent order",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "wa-dfi",
+          "label": "Washington DFI $4.175M / $3M",
+          "verb": "MONITORING",
+          "note": "charges Apr 2026 · consent Nov 2026",
+          "dot": "green",
+          "kind": "watch"
+        },
+        {
+          "id": "cfpb-shell",
+          "label": "CFPB: Shellpoint Partners, LLC",
+          "verb": "SCANNING",
+          "note": "13,913 complaints Jan 2022–Dec 2026",
+          "dot": "green",
+          "kind": "scan"
+        },
+        {
+          "id": "pacer-newrez",
+          "label": "PACER: NewRez / Shellpoint",
+          "verb": "SCANNING",
+          "note": "class actions and dockets",
+          "dot": "green",
+          "kind": "scan"
+        }
+      ],
+      "feed": [
+        {
+          "kind": "watch",
+          "text": "MONITORING — NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013), parent Rithm Capital Corp (NYSE: RITM)"
+        },
+        {
+          "kind": "watch",
+          "text": "MONITORING — 48-state $15.5M NYDFS / CSBS consent order Aug 12, 2026 (Mosness signature packed)"
+        },
+        {
+          "kind": "watch",
+          "text": "MONITORING — Washington DFI $4.175M Statement of Charges (Apr 2026) and $3M consent (Nov 2026)"
+        },
+        {
+          "kind": "scan",
+          "text": "SCANNING — 47,826 classified clerk instruments: 39,918 dirty / 7,908 clean"
+        },
+        {
+          "kind": "scan",
+          "text": "SCANNING — CFPB Shellpoint Partners, LLC — 13,913 complaints"
         }
       ]
     }

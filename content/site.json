@@ -26,6 +26,7 @@
     { "id": "home", "href": "", "label": "Home" },
     { "id": "carolcorp", "href": "carolcorp/", "label": "CarolCorp / Carol Ussery" },
     { "id": "uwm", "href": "uwm/", "label": "United Wholesale Mortgage / Cenlar" },
+    { "id": "shellpoint", "href": "uwm/shellpoint/", "label": "Shellpoint / NewRez" },
     { "id": "rocket", "href": "rocket/", "label": "Rocket Mortgage" },
     { "id": "bmg", "href": "uwm/bmg/", "label": "Black Mann & Graham" },
     { "id": "mccarthy", "href": "uwm/mccarthy-holthus/", "label": "McCarthy Holthus" },

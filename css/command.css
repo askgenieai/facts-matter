@@ -4846,3 +4846,106 @@ a.btn.fm-ecarousel-open:hover {
     animation: none;
   }
 }
+
+.fm-shell-who {
+  margin: 0 0 1.4rem;
+  padding: 0;
+  list-style: none;
+}
+.fm-shell-who li {
+  margin: 0 0 0.45rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #5a3a18;
+  background: #0a0e0b;
+  color: #e2c9a4;
+}
+.fm-shell-who strong {
+  color: #fff;
+}
+.fm-shell-counties {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0 1.2rem;
+  font-size: 0.9rem;
+}
+.fm-shell-counties th,
+.fm-shell-counties td {
+  text-align: left;
+  padding: 0.45rem 0.6rem;
+  border-bottom: 1px solid #5a3a18;
+  color: #e2c9a4;
+}
+.fm-shell-counties th {
+  color: var(--hold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+}
+.fm-shell-counties td.is-dirty {
+  color: var(--alert);
+  font-weight: 700;
+}
+.fm-shell-counties td.is-clean {
+  color: var(--green);
+  font-weight: 700;
+}
+.fm-shell-search {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  gap: 0.55rem;
+  align-items: center;
+  margin: 0.85rem 0 0.55rem;
+}
+.fm-shell-search input[type="search"],
+.fm-shell-search select {
+  background: #0a0e0b;
+  color: #fff;
+  border: 1px solid #5a3a18;
+  padding: 0.5rem 0.65rem;
+  font: inherit;
+}
+.fm-shell-packed {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+  color: #e2c9a4;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+.fm-shell-count {
+  margin: 0.35rem 0 0.75rem;
+  color: var(--hold);
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.fm-shell-indexed {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: var(--hold);
+}
+.fm-shell-county {
+  margin: 0.55rem 0;
+  border: 1px solid #5a3a18;
+  background: #0a0e0b;
+  padding: 0.45rem 0.7rem;
+}
+.fm-shell-county summary {
+  cursor: pointer;
+  color: #fff;
+  font-weight: 700;
+  padding: 0.35rem 0;
+}
+.fm-shell-county h4 {
+  margin: 0.7rem 0 0.35rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--hold);
+}
+@media (max-width: 720px) {
+  .fm-shell-search {
+    grid-template-columns: 1fr;
+  }
+}

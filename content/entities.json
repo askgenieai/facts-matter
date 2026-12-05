@@ -873,7 +873,8 @@
       "group": "uwm",
       "targets": [
         "uwm",
-        "cenlar"
+        "cenlar",
+        "shellpoint"
       ],
       "role": "United Wholesale Mortgage, LLC / United Shore Financial Services, LLC / UWM Holdings Corporation (NYSE: UWMC) / formerly Shore Mortgage. First-lien file on this wall. 585 S. Boulevard E, Pontiac MI 48341. Sub-servicer Cenlar FSB (Federal Savings Bank), 425 Phillips Blvd, Ewing NJ 08618. CFPB 2,535 complaints as United Shore Financial Services, LLC.",
       "address": "585 S. Boulevard E, Pontiac MI 48341",
@@ -913,7 +914,8 @@
       "group": "uwm",
       "targets": [
         "uwm",
-        "cenlar"
+        "cenlar",
+        "shellpoint"
       ],
       "role": "Sub-servicer for United Wholesale Mortgage. Processes the payments. OCC consent order EA-2021-043 / AA-ENF-2021-45, terminated April 8, 2026 (AA-ENF-2026-20). Ghost-stamp routing to investor code WW7.",
       "address": "425 Phillips Blvd, Ewing NJ 08618",
@@ -1098,24 +1100,96 @@
     },
     {
       "id": "shellpoint",
-      "name": "Shellpoint Mortgage Servicing / NewRez LLC",
+      "name": "NewRez LLC d/b/a Shellpoint Mortgage Servicing",
       "chip": "SHELLPOINT / NEWREZ",
       "kind": "entity",
       "group": "uwm",
       "targets": [
+        "shellpoint",
         "uwm"
       ],
-      "role": "Servicing transfer on the UWM watch list. No packed PDF filename on this wall uses those names yet.",
+      "role": "Servicer. NMLS 3013. Parent Rithm Capital Corp (NYSE: RITM). 48-state $15.5M consent order Aug 12, 2026. 39,918 dirty clerk instruments in this mill.",
+      "address": "1100 Virginia Drive Suite 125, Fort Washington PA 19034 · 75 Beattie Place Suite 300, Greenville SC",
+      "people": [
+        "Spencer Mosness",
+        "Jessica Julia"
+      ],
+      "status": "UNDER INVESTIGATION",
+      "aliases": [
+        "shellpoint",
+        "newrez",
+        "newrez llc",
+        "shellpoint mortgage servicing",
+        "nmls 3013"
+      ],
+      "groups_wall": [],
+      "groups_uwm": [],
+      "href": "uwm/shellpoint/"
+    },
+    {
+      "id": "rithm",
+      "name": "Rithm Capital Corp",
+      "chip": "RITHM (NYSE: RITM)",
+      "kind": "entity",
+      "group": "uwm",
+      "targets": [
+        "shellpoint"
+      ],
+      "role": "Public parent of NewRez LLC d/b/a Shellpoint Mortgage Servicing. NYSE: RITM.",
       "address": "",
       "people": [],
       "status": "MONITORING",
       "aliases": [
-        "shellpoint",
-        "newrez"
+        "rithm",
+        "rithm capital",
+        "ritm",
+        "nyse: ritm"
       ],
       "groups_wall": [],
       "groups_uwm": [],
-      "href": "uwm/"
+      "href": "uwm/shellpoint/"
+    },
+    {
+      "id": "mosness",
+      "name": "Spencer Mosness",
+      "chip": "SPENCER MOSNESS",
+      "kind": "person",
+      "group": "uwm",
+      "targets": [
+        "shellpoint"
+      ],
+      "role": "Chief Legal / Audit / Risk Officer, NewRez / Shellpoint. Signed the 48-state $15.5M consent order.",
+      "address": "",
+      "people": [],
+      "status": "MONITORING",
+      "aliases": [
+        "mosness",
+        "spencer mosness"
+      ],
+      "groups_wall": [],
+      "groups_uwm": [],
+      "href": "uwm/shellpoint/"
+    },
+    {
+      "id": "julia",
+      "name": "Jessica Julia",
+      "chip": "JESSICA JULIA",
+      "kind": "person",
+      "group": "uwm",
+      "targets": [
+        "shellpoint"
+      ],
+      "role": "General Counsel, NewRez LLC d/b/a Shellpoint Mortgage Servicing.",
+      "address": "",
+      "people": [],
+      "status": "MONITORING",
+      "aliases": [
+        "jessica julia",
+        "julia gc"
+      ],
+      "groups_wall": [],
+      "groups_uwm": [],
+      "href": "uwm/shellpoint/"
     },
     {
       "id": "bmg",

@@ -20,6 +20,62 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-04 — Shellpoint / NewRez public door
+
+New first-class door at `/uwm/shellpoint/` for NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013). Same live-dispatch / identity / kill-shots / Evidence+Watch tabs as UWM and Cenlar. Six evidence blocks: Who they are, enforcement ($23.15M settled), class actions, 39,918 dirty instruments, 7,908 clean, the transfer file, regulatory complaints.
+
+GitHub Pages cannot host the 45 GB mill. This door indexes all 47,826 classified clerk filenames and packs 265 PDFs (Dallas all, Cleveland / Duval / Palm Beach / Suffolk court files all, eight dirty + eight clean samples per large Texas county) plus enforcement orders, class-action complaints/dockets, boarding file, and CFPB / DOJ / HUD confirmations. Remaining instruments are searchable by clerk filename; OPEN is live only when packed. Files live under `files/uwm/shellpoint/` and serve from raw.githubusercontent.com.
+
+Do not treat Story or Hodges as wins. Pennsylvania DoBS Docket 260028 is named; separate docket PDF is not packed. Bar grievances stay off this page. SEC TCR `17915-172-253-844` and FBI IC3 `ac283121c4f9423180848a54e5cc5581` are the UWM file numbers — not the CarolCorp filings. Shellpoint desks stay QUEUED.
+
+- `uwm/shellpoint/index.html` + homepage door + nav **Shellpoint / NewRez**
+- `files/uwm/shellpoint/` (~500 MB / 307 files)
+- `content/shellpoint.json`, `content/shellpoint-index.json` → `data/shellpoint-index.json`
+- `js/shellpoint.js?v=20261204a`, `css/command.css?v=20261204a`
+
+### Do not
+- Git-add the 45 GB mill. Run `load-wall.py`. Fake SENT on Shellpoint desks. Mix CarolCorp IC3/TCR into the Shellpoint regulatory list. Publish unfiled bar complaints. Put operator PII in site code. Commit `mirrors.yml`, `.env`, audit PDFs, or `additional-victims.json`.
+
+---
+
+## Session: 2026-12-04 — Emergency Notice of Filing of Motion to Withdraw the Reference (no site change)
+
+One-page bankruptcy-docket notice for Case No. 26-34868-swe13. Notice only — not a motion. Tells Judge Everett and Trustee Thomas D. Powers that the Debtor filed the Emergency Motion to Withdraw the Reference under 28 U.S.C. § 157(d) on December 4, 2026; the motion is transmitted to the District Court; the motion asks the District Court to continue the § 341 meeting set for Monday, December 7, 2026, at 8:30 a.m. Certificate of service to Trustee Powers and the U.S. Trustee only. Not filed. Not printed.
+
+- `EVERETT_WAR_FOLDER/MOTIONS/Emergency_Notice_Filing_Motion_Withdraw_the_Reference_26-34868-swe13_2026-12-04.pdf` (1 p, SHA `b963c9c5f71e6ba0b220469495d75ffc3cf72c766087a0bb6e6f763c1e6a5efe`)
+
+House copies in `WAR_ROOM/00_DELIVERABLES/2026-12-04/` (date-first name) and Drive mirror. Recruiter untouched. No Pages rebuild. Did not rebuild the 5011 package.
+
+### Do not
+- File this notice until Brad says go. Print it. Run the Everett PACER scrape. Commit `mirrors.yml` or `.env`.
+
+---
+
+## Session: 2026-12-03 — Emergency Motion to Withdraw the Reference (no site change)
+
+Built court-ready 5011 package for Case No. 26-34868-swe13. Directed to the District Court. Not filed. Not printed.
+
+- `EVERETT_WAR_FOLDER/MOTIONS/Emergency_Motion_Withdraw_the_Reference_26-34868-swe13_2026-12-03.pdf` (8 p)
+- `EVERETT_WAR_FOLDER/MOTIONS/Proposed_Order_Withdraw_the_Reference_26-34868-swe13_2026-12-03.pdf` (1 p)
+- `EVERETT_WAR_FOLDER/MOTIONS/Exhibits_Withdraw_the_Reference_26-34868-swe13_2026-12-03.pdf` (44 p, A–K)
+- `EVERETT_WAR_FOLDER/LETTERS_TO_JUDGES/Letter_Chief_Judge_Jernigan_Notice_Withdraw_Reference_2026-12-03.pdf` (1 p)
+
+House copies in `WAR_ROOM/00_DELIVERABLES/2026-12-03/` (date-first names) and Drive mirror. Recruiter untouched. No Pages rebuild.
+
+### Do not
+- File these papers until Brad says go. Print them. Run the Everett PACER scrape. Commit `mirrors.yml` or `.env`.
+
+---
+
+## Session: 2026-12-03 — Everett war folder WAR_ROOM sweep (no site change)
+
+Filled `/Users/brad/WAR_ROOM/EVERETT_WAR_FOLDER` from WAR_ROOM + `files/everett` + `/tmp/everett_exhibits`. Copies only. **938 files / 1.94 GB.** Empty subfolders: none. No PACER scrape. No Whisper. No Pages rebuild. Recruiter untouched.
+
+### Do not
+- Run the Everett PACER docket scrape unless Brad asks. Claim TSG Dkt 372 is an official PACER PDF. Put Dallas county Haynes/Parsons/Martindale clerk PDFs in this tree. Commit `mirrors.yml` or `.env`.
+
+---
+
 ## Session: 2026-12-03 — SCRUB personal identifiers from site infrastructure
 
 Removed remaining operator street address and personal phone from site code, config, templates, generated HTML, JSON, and JS. Public CAN-SPAM postal line is `B&N Digital Holdings Trust, Dallas, TX 75238` with no street. Operator SMS reads `FACTS_MATTER_OPERATOR_SMS` only (GitHub secret / private `.env`); no hardcoded fallback. Property references in public copy print Dallas County property. Evidence files under `files/` were left as filed. Cache `evidence-title.js` `20261203b`. Recruiter send flags untouched. No Rule 408. No `load-wall.py`. No `mirrors.yml`.

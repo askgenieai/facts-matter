@@ -73,6 +73,7 @@
     "investigators": "investigators/",
     "qwr-examples": "uwm/outgoing-letters/",
     "cenlar": "uwm/cenlar-fsb/",
+    "shellpoint": "uwm/shellpoint/",
     "everett": "everett/"
   },
   "kind_plain": {
