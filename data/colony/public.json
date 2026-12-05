@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-05T11:49:15Z",
+  "updated": "2026-12-05T13:20:02Z",
   "hunter": {
-    "last_scan": "2026-12-05T07:37:50Z",
-    "scans_logged": 25,
+    "last_scan": "2026-12-05T13:20:02Z",
+    "scans_logged": 26,
     "leads_found_week": 55,
     "research_leads": 0,
     "contactable_leads": 0,
@@ -82,6 +82,60 @@
     }
   },
   "scans": [
+    {
+      "at": "2026-12-05T13:20:02Z",
+      "hits": 0,
+      "research": 0,
+      "contactable": 0,
+      "engine": "LIVE",
+      "sources": {
+        "reddit": 0,
+        "cfpb": 0,
+        "courtlistener": 0,
+        "google_reviews": 0,
+        "facebook": 0,
+        "nextdoor": 0,
+        "bbb": 0,
+        "county_clerks": 0,
+        "news": 0,
+        "industry_news": 0,
+        "pmg_site": 0,
+        "pmg_domain": 0,
+        "sec_edgar": 0,
+        "nmls": 0,
+        "texas_sos": 0,
+        "pacer": 0,
+        "pacer_34868": 0
+      },
+      "notes": {
+        "reddit": "skipped public JSON (403) — set token and token; r/mortgage: HTTP 403; r/realestate: HTTP 403; r/legaladvice: HTTP 403",
+        "cfpb": "not due",
+        "courtlistener": "skipped — CourtListener v4 pending; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
+        "google_reviews": "not due",
+        "facebook": "not due",
+        "nextdoor": "not due",
+        "bbb": "not due",
+        "county_clerks": "not due",
+        "news": "ok",
+        "industry_news": "ok",
+        "pmg_site": "ONLINE www; apex TLS infra (not a takedown); wayback 20261205022805; no content change",
+        "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=5",
+        "sec_edgar": "not due",
+        "nmls": "not due",
+        "texas_sos": "not due",
+        "pacer": "not due",
+        "pacer_34868": "skipped — CourtListener v4 pending; PACER is a paid login"
+      },
+      "ran": [
+        "reddit",
+        "courtlistener",
+        "news",
+        "industry_news",
+        "pmg_site",
+        "pmg_domain",
+        "pacer_34868"
+      ]
+    },
     {
       "at": "2026-12-05T07:37:50Z",
       "hits": 0,
