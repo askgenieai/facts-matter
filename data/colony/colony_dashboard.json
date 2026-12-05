@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:00:38Z",
+  "updated": "2026-12-05T20:34:39Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-05T07:53:25Z",
+    "last_run": "2026-12-05T20:34:38Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-02T01:50:32Z",
-      "agent": "recruiter",
-      "text": "Voice HELD \u2014 script ready, no calls",
-      "kind": "hold"
-    },
     {
       "at": "2026-12-02T01:50:32Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 22 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-05T20:34:39Z",
+      "agent": "hunter",
+      "text": "Public record searches for the specified entities yielded no new records across the checked databases. Several county clerk and court record queries returned errors or timeouts, w\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
