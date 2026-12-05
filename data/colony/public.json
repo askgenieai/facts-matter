@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T02:28:18Z",
+  "updated": "2026-12-05T07:37:58Z",
   "hunter": {
-    "last_scan": "2026-12-05T02:28:18Z",
-    "scans_logged": 24,
-    "leads_found_week": 82,
-    "research_leads": 2,
+    "last_scan": "2026-12-05T07:37:50Z",
+    "scans_logged": 25,
+    "leads_found_week": 55,
+    "research_leads": 0,
     "contactable_leads": 0,
     "sources": {
       "reddit": 0,
@@ -16,7 +16,7 @@
       "bbb": 0,
       "county_clerks": 0,
       "news": 0,
-      "industry_news": 2,
+      "industry_news": 0,
       "pmg_site": 0,
       "pmg_domain": 0,
       "sec_edgar": 0,
@@ -28,7 +28,7 @@
     "engine": "LIVE"
   },
   "recruiter": {
-    "sent": 43,
+    "sent": 49,
     "followups": 62,
     "suppressed": 0,
     "cold": 0,
@@ -40,7 +40,7 @@
       "voice": false
     },
     "household_queued": 34,
-    "household_sent": 33,
+    "household_sent": 34,
     "sms_sent": 577,
     "sms_failed": 1,
     "status": "ARMED and SENDING",
@@ -70,18 +70,69 @@
     "homeowners": 35,
     "properties": 35,
     "wow": {
-      "documents": 0,
+      "documents": 99,
       "homeowners": 0,
       "properties": 0
     },
     "snapshot_week": {
-      "at": "2026-11-28T06:46:46Z",
-      "documents": 2127,
+      "at": "2026-12-05T07:37:50Z",
+      "documents": 2226,
       "homeowners": 35,
       "properties": 35
     }
   },
   "scans": [
+    {
+      "at": "2026-12-05T07:37:50Z",
+      "hits": 0,
+      "research": 0,
+      "contactable": 0,
+      "engine": "LIVE",
+      "sources": {
+        "reddit": 0,
+        "cfpb": 0,
+        "courtlistener": 0,
+        "google_reviews": 0,
+        "facebook": 0,
+        "nextdoor": 0,
+        "bbb": 0,
+        "county_clerks": 0,
+        "news": 0,
+        "industry_news": 0,
+        "pmg_site": 0,
+        "pmg_domain": 0,
+        "sec_edgar": 0,
+        "nmls": 0,
+        "texas_sos": 0,
+        "pacer": 0,
+        "pacer_34868": 0
+      },
+      "notes": {
+        "reddit": "not due",
+        "cfpb": "not due",
+        "courtlistener": "not due",
+        "google_reviews": "not due",
+        "facebook": "not due",
+        "nextdoor": "not due",
+        "bbb": "not due",
+        "county_clerks": "not due",
+        "news": "ok",
+        "industry_news": "ok",
+        "pmg_site": "ONLINE www; apex TLS infra (not a takedown); wayback 20261205022805; no content change",
+        "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=0; no change",
+        "sec_edgar": "not due",
+        "nmls": "not due",
+        "texas_sos": "not due",
+        "pacer": "not due",
+        "pacer_34868": "not due"
+      },
+      "ran": [
+        "news",
+        "industry_news",
+        "pmg_site",
+        "pmg_domain"
+      ]
+    },
     {
       "at": "2026-12-05T02:28:18Z",
       "hits": 2,

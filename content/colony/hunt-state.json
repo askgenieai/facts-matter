@@ -3,9 +3,9 @@
   "last": {
     "cfpb": "2026-12-04T19:04:46Z",
     "county_clerks": "2026-12-04T20:46:40Z",
-    "news": "2026-12-05T02:27:49Z",
-    "pmg_site": "2026-12-05T02:28:17Z",
-    "pmg_domain": "2026-12-05T02:28:18Z",
+    "news": "2026-12-05T07:37:09Z",
+    "pmg_site": "2026-12-05T07:37:24Z",
+    "pmg_domain": "2026-12-05T07:37:50Z",
     "sec_edgar": "2026-12-04T19:05:54Z",
     "nmls": "2026-11-29T20:46:49Z",
     "texas_sos": "2026-12-04T19:05:57Z",
@@ -15,7 +15,7 @@
     "facebook": "2026-12-04T19:04:50Z",
     "nextdoor": "2026-12-04T19:04:50Z",
     "bbb": "2026-12-04T19:05:02Z",
-    "industry_news": "2026-12-05T02:27:58Z",
+    "industry_news": "2026-12-05T07:37:17Z",
     "pacer": "2026-12-04T20:46:40Z",
     "pacer_34868": "2026-12-05T02:28:18Z"
   },
@@ -40,7 +40,7 @@
       "apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
     }
   },
-  "updated": "2026-12-05T02:28:18Z",
+  "updated": "2026-12-05T07:37:50Z",
   "crawl4ai_installed": true,
   "tinyfish_keyed": false
 }
