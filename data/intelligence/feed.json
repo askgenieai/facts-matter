@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T01:18:42Z",
-  "last_scan": "2026-12-05T01:18:42Z",
+  "updated": "2026-12-05T02:27:58Z",
+  "last_scan": "2026-12-05T02:27:58Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,31 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 2,
   "items": [
+    {
+      "id": "9d74d5848f3cbb9f",
+      "at": "2026-12-05T02:27:58Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)870,936▼ 14,403 [30-yr Fixed Rate](https://www.housingwire.com…",
+      "url": "https://www.housingwire.com/?s=Cenlar",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "LIVE",
+      "outreach_worthy": true
+    },
+    {
+      "id": "242116e9377ce919",
+      "at": "2026-12-05T02:27:58Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)870,936▼ 14,403 [30-yr Fixed Rate](https://www.housingwire.com…",
+      "url": "https://www.housingwire.com/?s=United+Wholesale+Mortgage",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
     {
       "id": "9909b6f73177c8b7",
       "at": "2026-12-04T19:05:54Z",
@@ -975,6 +998,18 @@
       "id": "9909b6f73177c8b7",
       "title": "``` {\"took\":507,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.711288,\"hits\":[{\"_index…",
       "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "242116e9377ce919",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)870,936▼ 14,403 [30-yr Fixed Rate](https://www.housingwire.com…",
+      "url": "https://www.housingwire.com/?s=United+Wholesale+Mortgage",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "9d74d5848f3cbb9f",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)870,936▼ 14,403 [30-yr Fixed Rate](https://www.housingwire.com…",
+      "url": "https://www.housingwire.com/?s=Cenlar",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
