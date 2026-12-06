@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:40:32Z",
+  "updated": "2026-12-06T08:11:43Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-02T01:51:21Z",
-      "agent": "analyst",
-      "text": "Notary scan 22 PDFs \u00b7 2 indicator group(s)",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-02T01:52:10Z",
       "agent": "guard",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "An analyst run identified 11 critical items and 2 major items, with zero new items or receipts recorded. Public records reflect these findings without further contact data.",
       "kind": "ok"
+    },
+    {
+      "at": "2026-12-06T08:11:43Z",
+      "agent": "recruiter",
+      "text": "The recruiter run-in status is listed as HELD. No messages were composed, followed up, or sent.",
+      "kind": "hold"
     }
   ],
   "upgrades": {
