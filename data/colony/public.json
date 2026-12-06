@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-06T03:16:30Z",
+  "updated": "2026-12-06T07:25:10Z",
   "hunter": {
-    "last_scan": "2026-12-06T03:16:30Z",
-    "scans_logged": 29,
+    "last_scan": "2026-12-06T07:25:05Z",
+    "scans_logged": 30,
     "leads_found_week": 42,
-    "research_leads": 1,
+    "research_leads": 0,
     "contactable_leads": 0,
     "sources": {
       "reddit": 0,
@@ -15,7 +15,7 @@
       "nextdoor": 0,
       "bbb": 0,
       "county_clerks": 0,
-      "news": 1,
+      "news": 0,
       "industry_news": 0,
       "pmg_site": 0,
       "pmg_domain": 0,
@@ -28,7 +28,7 @@
     "engine": "LIVE"
   },
   "recruiter": {
-    "sent": 55,
+    "sent": 61,
     "followups": 62,
     "suppressed": 0,
     "cold": 0,
@@ -40,7 +40,7 @@
       "voice": false
     },
     "household_queued": 34,
-    "household_sent": 35,
+    "household_sent": 36,
     "sms_sent": 577,
     "sms_failed": 1,
     "status": "ARMED and SENDING",
@@ -82,6 +82,57 @@
     }
   },
   "scans": [
+    {
+      "at": "2026-12-06T07:25:05Z",
+      "hits": 0,
+      "research": 0,
+      "contactable": 0,
+      "engine": "LIVE",
+      "sources": {
+        "reddit": 0,
+        "cfpb": 0,
+        "courtlistener": 0,
+        "google_reviews": 0,
+        "facebook": 0,
+        "nextdoor": 0,
+        "bbb": 0,
+        "county_clerks": 0,
+        "news": 0,
+        "industry_news": 0,
+        "pmg_site": 0,
+        "pmg_domain": 0,
+        "sec_edgar": 0,
+        "nmls": 0,
+        "texas_sos": 0,
+        "pacer": 0,
+        "pacer_34868": 0
+      },
+      "notes": {
+        "reddit": "not due",
+        "cfpb": "not due",
+        "courtlistener": "not due",
+        "google_reviews": "not due",
+        "facebook": "not due",
+        "nextdoor": "not due",
+        "bbb": "not due",
+        "county_clerks": "not due",
+        "news": "ok",
+        "industry_news": "ok",
+        "pmg_site": "ONLINE www; apex TLS infra (not a takedown); wayback 20261205202601; no content change",
+        "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=5",
+        "sec_edgar": "not due",
+        "nmls": "not due",
+        "texas_sos": "not due",
+        "pacer": "not due",
+        "pacer_34868": "not due"
+      },
+      "ran": [
+        "news",
+        "industry_news",
+        "pmg_site",
+        "pmg_domain"
+      ]
+    },
     {
       "at": "2026-12-06T03:16:30Z",
       "hits": 1,
