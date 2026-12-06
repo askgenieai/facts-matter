@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:40:15Z",
+  "updated": "2026-12-06T07:40:32Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -18,7 +18,7 @@
     "total": 0
   },
   "analyst": {
-    "last_run": "2026-12-05T20:34:53Z",
+    "last_run": "2026-12-06T07:40:31Z",
     "new_defects": 0,
     "critical": 11,
     "major": 2,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-02T01:51:16Z",
-      "agent": "hunter",
-      "text": "OSINT dossiers 4 private",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-02T01:51:21Z",
       "agent": "analyst",
@@ -270,6 +264,12 @@
       "at": "2026-12-06T07:40:15Z",
       "agent": "hunter",
       "text": "Public record searches returned zero new items across CFPB, Google News, CourtListener, and county clerk sources. Several municipal and federal queries encountered HTTP errors or \u2026",
+      "kind": "ok"
+    },
+    {
+      "at": "2026-12-06T07:40:32Z",
+      "agent": "analyst",
+      "text": "An analyst run identified 11 critical items and 2 major items, with zero new items or receipts recorded. Public records reflect these findings without further contact data.",
       "kind": "ok"
     }
   ],
