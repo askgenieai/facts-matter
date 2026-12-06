@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:41:09Z",
+  "updated": "2026-12-06T20:36:08Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-06T07:40:14Z",
+    "last_run": "2026-12-06T20:36:07Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-02T02:04:20Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 10 packed",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-02T23:26:46Z",
       "agent": "guard",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 22 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-06T20:36:08Z",
+      "agent": "hunter",
+      "text": "Public records searches across CFPB, Google News, CourtListener, and multiple county clerks yielded zero new records. Several target searches and county clerk sites encountered HT\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
