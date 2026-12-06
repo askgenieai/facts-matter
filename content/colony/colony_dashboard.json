@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T08:11:43Z",
+  "updated": "2026-12-06T08:59:51Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -26,24 +26,12 @@
     "receipts": 0
   },
   "guard": {
-    "last_run": "2026-12-06T01:04:00Z",
+    "last_run": "2026-12-06T08:59:51Z",
     "changes": 4,
     "alerts": 0,
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-02T01:52:10Z",
-      "agent": "guard",
-      "text": "Evidence stamps 199 new / 199 total",
-      "kind": "scan"
-    },
-    {
-      "at": "2026-12-02T01:55:16Z",
-      "agent": "guard",
-      "text": "Evidence stamps 80 new / 199 total",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-02T02:04:16Z",
       "agent": "recruiter",
@@ -271,6 +259,18 @@
       "agent": "recruiter",
       "text": "The recruiter run-in status is listed as HELD. No messages were composed, followed up, or sent.",
       "kind": "hold"
+    },
+    {
+      "at": "2026-12-06T08:59:49Z",
+      "agent": "guard",
+      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-06T08:59:51Z",
+      "agent": "analyst",
+      "text": "EDGAR watch 0 new / 22 packed",
+      "kind": "scan"
     }
   ],
   "upgrades": {
