@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:34:54Z",
+  "updated": "2026-12-06T01:04:00Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -26,24 +26,12 @@
     "receipts": 0
   },
   "guard": {
-    "last_run": "2026-12-05T19:00:38Z",
+    "last_run": "2026-12-06T01:04:00Z",
     "changes": 4,
     "alerts": 0,
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-02T01:50:37Z",
-      "agent": "guard",
-      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
-      "kind": "scan"
-    },
-    {
-      "at": "2026-12-02T01:50:46Z",
-      "agent": "analyst",
-      "text": "Notary scan 22 PDFs \u00b7 3 indicator group(s)",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-02T01:50:53Z",
       "agent": "analyst",
@@ -271,6 +259,18 @@
       "agent": "analyst",
       "text": "The public records analyst run recorded zero new items and zero receipts. It identified 11 critical items and two major items.",
       "kind": "ok"
+    },
+    {
+      "at": "2026-12-06T01:03:58Z",
+      "agent": "guard",
+      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-06T01:04:00Z",
+      "agent": "analyst",
+      "text": "EDGAR watch 0 new / 22 packed",
+      "kind": "scan"
     }
   ],
   "upgrades": {
