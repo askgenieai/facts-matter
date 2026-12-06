@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T03:22:16+00:00",
-  "active_id": "rocket",
+  "updated": "2026-12-06T13:45:08+00:00",
+  "active_id": "carolcorp",
   "smtp_ready": false,
   "cadence_hours": 8,
   "agents": [
@@ -9,7 +9,7 @@
       "name": "CarolCorp Agent",
       "short": "CarolCorp",
       "url": "carolcorp/",
-      "status": "idle",
+      "status": "composing",
       "target": {
         "org": "California Attorney General — Housing Strike Force"
       },
@@ -159,7 +159,7 @@
       "name": "Rocket Mortgage Agent",
       "short": "Rocket",
       "url": "rocket/",
-      "status": "composing",
+      "status": "idle",
       "target": {
         "org": "California Attorney General — Press Office"
       },
@@ -186,7 +186,7 @@
     }
   ],
   "last_scan": {
-    "at": "2026-12-06T03:22:16+00:00",
+    "at": "2026-12-06T13:45:08+00:00",
     "added": 0,
     "errors": [
       {
