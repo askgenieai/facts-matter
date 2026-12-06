@@ -1,23 +1,23 @@
 {
   "engine": "Crawl4AI",
   "last": {
-    "cfpb": "2026-12-05T20:25:27Z",
+    "cfpb": "2026-12-06T20:26:42Z",
     "county_clerks": "2026-12-05T21:56:09Z",
-    "news": "2026-12-06T13:28:05Z",
-    "pmg_site": "2026-12-06T13:28:24Z",
-    "pmg_domain": "2026-12-06T13:28:37Z",
-    "sec_edgar": "2026-12-05T20:26:24Z",
+    "news": "2026-12-06T20:27:01Z",
+    "pmg_site": "2026-12-06T20:27:18Z",
+    "pmg_domain": "2026-12-06T20:27:32Z",
+    "sec_edgar": "2026-12-06T20:27:37Z",
     "nmls": "2026-11-29T20:46:49Z",
-    "texas_sos": "2026-12-05T20:26:26Z",
-    "reddit": "2026-12-06T13:28:00Z",
-    "courtlistener": "2026-12-06T13:28:03Z",
-    "google_reviews": "2026-12-05T20:25:30Z",
-    "facebook": "2026-12-05T20:25:30Z",
-    "nextdoor": "2026-12-05T20:25:30Z",
-    "bbb": "2026-12-05T20:25:45Z",
-    "industry_news": "2026-12-06T13:28:14Z",
+    "texas_sos": "2026-12-06T20:27:41Z",
+    "reddit": "2026-12-06T20:26:24Z",
+    "courtlistener": "2026-12-06T20:26:45Z",
+    "google_reviews": "2026-12-06T20:26:45Z",
+    "facebook": "2026-12-06T20:26:45Z",
+    "nextdoor": "2026-12-06T20:26:45Z",
+    "bbb": "2026-12-06T20:26:59Z",
+    "industry_news": "2026-12-06T20:27:10Z",
     "pacer": "2026-12-05T21:56:09Z",
-    "pacer_34868": "2026-12-06T13:28:37Z"
+    "pacer_34868": "2026-12-06T20:27:41Z"
   },
   "hashes": {
     "pmg_https": "up",
@@ -46,7 +46,7 @@
       "apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
     }
   },
-  "updated": "2026-12-06T13:28:37Z",
+  "updated": "2026-12-06T20:27:41Z",
   "crawl4ai_installed": true,
   "tinyfish_keyed": false
 }
