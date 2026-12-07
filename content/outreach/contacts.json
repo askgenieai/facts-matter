@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T03:40:34+00:00",
+  "updated": "2026-12-07T15:48:12+00:00",
   "note": "Published press offices, complaint desks, and newsroom tips lines. Role inboxes only. No LinkedIn harvest. Dedup is by email across every agent, 30 days. Portal-only rows have an empty email so compose skips them.",
   "contacts": [
     {
@@ -734,7 +734,9 @@
     },
     {
       "id": "shellpoint-cfpb-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "CFPB — consumer complaint portal (Shellpoint / NewRez)",
       "role": "Consumer complaint portal",
       "email": "",
@@ -745,7 +747,9 @@
     },
     {
       "id": "shellpoint-txag-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Texas Attorney General — Consumer Protection (Shellpoint)",
       "role": "Consumer complaint portal",
       "email": "",
@@ -756,7 +760,9 @@
     },
     {
       "id": "shellpoint-sml-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Texas Department of Savings and Mortgage Lending — Shellpoint NMLS 3013",
       "role": "Consumer complaint portal",
       "email": "",
@@ -767,7 +773,9 @@
     },
     {
       "id": "shellpoint-occ-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "OCC HelpWithMyBank — Shellpoint follow-up",
       "role": "Consumer complaint portal",
       "email": "",
@@ -778,7 +786,9 @@
     },
     {
       "id": "shellpoint-fha-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "FHA Resource Center — Service Request 08759246",
       "role": "Resource Center portal",
       "email": "",
@@ -789,7 +799,9 @@
     },
     {
       "id": "shellpoint-hud-oig-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "HUD OIG hotline — already filed; no third original",
       "role": "Hotline form / phone / mail",
       "email": "",
@@ -800,7 +812,9 @@
     },
     {
       "id": "shellpoint-mpamag-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "MPAmag — Tez Romero Shellpoint coverage",
       "role": "Newsroom contact portal",
       "email": "",
@@ -811,7 +825,9 @@
     },
     {
       "id": "shellpoint-colbert-counsel",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Colbert v. NewRez — E.D. Pa. 2:26-cv-00255 — Langer Grogan",
       "role": "Plaintiff counsel of record",
       "email": "",
@@ -822,7 +838,9 @@
     },
     {
       "id": "shellpoint-murray-counsel",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Murray v. NewRez — M.D. Fla. 5:26-cv-00142 — Rebbecca Goodall Law PA",
       "role": "Plaintiff counsel of record",
       "email": "",
@@ -833,7 +851,9 @@
     },
     {
       "id": "shellpoint-maletick-counsel",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Maletick v. NewRez — W.D. Pa. 2:26-cv-00389 — Dann Law",
       "role": "Plaintiff counsel of record",
       "email": "",
@@ -844,7 +864,9 @@
     },
     {
       "id": "shellpoint-paag-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Pennsylvania Attorney General — Bureau of Consumer Protection (Shellpoint)",
       "role": "Consumer complaint portal",
       "email": "",
@@ -855,7 +877,9 @@
     },
     {
       "id": "shellpoint-padobs-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Pennsylvania Department of Banking and Securities — Docket 260028",
       "role": "Financial-entity complaint portal",
       "email": "",
@@ -866,7 +890,9 @@
     },
     {
       "id": "shellpoint-flag-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Florida Attorney General — Consumer Protection (Shellpoint)",
       "role": "Consumer complaint portal",
       "email": "",
@@ -877,7 +903,9 @@
     },
     {
       "id": "shellpoint-ohag-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Ohio Attorney General — Consumer Protection (Shellpoint)",
       "role": "Consumer complaint portal",
       "email": "",
@@ -888,7 +916,9 @@
     },
     {
       "id": "shellpoint-maag-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Massachusetts Attorney General — Consumer complaint (Shellpoint)",
       "role": "Consumer complaint portal",
       "email": "",
@@ -899,7 +929,9 @@
     },
     {
       "id": "shellpoint-waag-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Washington Attorney General — Consumer Protection (Shellpoint)",
       "role": "Consumer complaint portal",
       "email": "",
@@ -910,7 +942,9 @@
     },
     {
       "id": "shellpoint-wadfi-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Washington DFI — mortgage servicer complaint (NewRez)",
       "role": "Financial-institution complaint portal",
       "email": "",
@@ -921,7 +955,9 @@
     },
     {
       "id": "shellpoint-nydfs-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "NYDFS consumer complaint — NewRez / Shellpoint",
       "role": "Consumer complaint portal",
       "email": "",
@@ -932,7 +968,9 @@
     },
     {
       "id": "shellpoint-msag-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Mississippi Attorney General — Consumer Protection (Shellpoint)",
       "role": "Consumer complaint portal",
       "email": "",
@@ -943,7 +981,9 @@
     },
     {
       "id": "shellpoint-gaag-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Georgia Attorney General — Consumer Protection (Shellpoint)",
       "role": "Consumer complaint portal",
       "email": "",
@@ -954,7 +994,9 @@
     },
     {
       "id": "shellpoint-laag-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Louisiana Attorney General — Consumer Protection (Shellpoint)",
       "role": "Consumer complaint portal",
       "email": "",
@@ -965,7 +1007,9 @@
     },
     {
       "id": "shellpoint-housingwire-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "HousingWire — editorial / news tips (Shellpoint)",
       "role": "Newsroom contact portal",
       "email": "",
@@ -976,7 +1020,9 @@
     },
     {
       "id": "shellpoint-nmn-portal",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "National Mortgage News — contact (Shellpoint)",
       "role": "Newsroom contact portal",
       "email": "",
@@ -987,7 +1033,9 @@
     },
     {
       "id": "shellpoint-mpamag-contact",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "MPAmag / Mortgage Professional America — contact",
       "role": "Newsroom contact portal",
       "email": "",
@@ -998,7 +1046,9 @@
     },
     {
       "id": "shellpoint-alvarez-counsel",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Alvarez v. NewRez — S.D. Tex. 4:24-cv-03597 — Bailey Glasser / Tycko & Zavareei",
       "role": "Plaintiff counsel of record",
       "email": "",
@@ -1009,7 +1059,9 @@
     },
     {
       "id": "shellpoint-hodges-counsel",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Hodges v. NewRez — D. Mass. 1:25-cv-10147 — National Consumer Law Center",
       "role": "Plaintiff counsel of record",
       "email": "",
@@ -1020,7 +1072,9 @@
     },
     {
       "id": "shellpoint-dinh-counsel",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Dinh v. Rushmore / NewRez — E.D. Pa. 2:26-cv-03021",
       "role": "Plaintiff counsel of record",
       "email": "",
@@ -1031,7 +1085,9 @@
     },
     {
       "id": "shellpoint-parks-counsel",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Parks v. NewRez — N.D. Tex. 3:26-cv-04003",
       "role": "Plaintiff counsel of record",
       "email": "",
@@ -1042,7 +1098,9 @@
     },
     {
       "id": "shellpoint-williamson-counsel",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Williamson v. Shellpoint — N.D. Ohio 5:26-cv-00253",
       "role": "Plaintiff counsel of record",
       "email": "",
@@ -1053,7 +1111,9 @@
     },
     {
       "id": "shellpoint-smith-counsel",
-      "agents": ["shellpoint"],
+      "agents": [
+        "shellpoint"
+      ],
       "org": "Smith v. BSI / NewRez — M.D. Fla. 8:26-cv-00800 — Rebbecca Goodall Law PA",
       "role": "Plaintiff counsel of record",
       "email": "",
@@ -1196,7 +1256,7 @@
     }
   ],
   "last_scan": {
-    "at": "2026-12-07T03:40:34+00:00",
+    "at": "2026-12-07T15:48:12+00:00",
     "added": 0,
     "errors": [
       {

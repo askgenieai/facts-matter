@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-07T03:40:34+00:00",
-  "active_id": "mccarthy",
+  "updated": "2026-12-07T15:48:12+00:00",
+  "active_id": "bmg",
   "smtp_ready": false,
   "cadence_hours": 8,
   "agents": [
+    {
+      "id": "shellpoint",
+      "name": "Shellpoint / NewRez Agent",
+      "short": "Shellpoint",
+      "url": "uwm/shellpoint/",
+      "status": "idle",
+      "target": {
+        "org": "CFPB consumer complaint portal — Consumer Financial Protection Bureau"
+      },
+      "queue": [
+        {
+          "org": "CFPB consumer complaint portal — Consumer Financial Protection Bureau"
+        },
+        {
+          "org": "Texas AG Consumer Protection — Texas Attorney General"
+        },
+        {
+          "org": "Texas SML — Texas Department of Savings and Mortgage Lending"
+        }
+      ],
+      "last_sent": null,
+      "sent_count": 0,
+      "draft": null
+    },
     {
       "id": "carolcorp",
       "name": "CarolCorp Agent",
@@ -69,7 +93,7 @@
       "name": "McCarthy Holthus Agent",
       "short": "McCarthy",
       "url": "uwm/mccarthy-holthus/",
-      "status": "composing",
+      "status": "idle",
       "target": {
         "org": "California Attorney General — Press Office"
       },
@@ -99,7 +123,7 @@
       "name": "BMG Agent",
       "short": "BMG",
       "url": "uwm/bmg-national-pattern/",
-      "status": "idle",
+      "status": "composing",
       "target": {
         "org": "California Attorney General — Press Office"
       },
@@ -186,7 +210,7 @@
     }
   ],
   "last_scan": {
-    "at": "2026-12-07T03:40:34+00:00",
+    "at": "2026-12-07T15:48:12+00:00",
     "added": 0,
     "errors": [
       {
