@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T20:53:52Z",
-  "last_scan": "2026-12-06T20:53:52Z",
+  "updated": "2026-12-07T07:59:16Z",
+  "last_scan": "2026-12-07T07:59:16Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,221 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 19,
   "items": [
+    {
+      "id": "e04d67ae1075e050",
+      "at": "2026-12-07T07:59:16Z",
+      "title": "# 404: Page not found Sorry, the page you were looking for could not be found. [Take me home](https://www.nationalmortg\u2026",
+      "url": "https://www.nationalmortgagenews.com/search?query=Shellpoint",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "7bba7d4af8e134b8",
+      "at": "2026-12-07T07:59:16Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)870,936\u25bc 14,403 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=NewRez",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "a2525f2656a765cc",
+      "at": "2026-12-07T07:59:16Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)870,936\u25bc 14,403 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=Shellpoint",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "32a5084d515e0495",
+      "at": "2026-12-07T07:58:57Z",
+      "title": "Rithm Capital director Patrice M. Le Melle sells $135,175 in stock - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVQzbGhGWnhEdnBROGtrQTVrbG5SNi1jalN4ZlBGYTNTVjZqUUJNeEg4VVRGa1ZaNnBBQ2hGZ1ZGa215ZGFpdmFWMHVSWUVBZHhReHZtRUdUUERQaUE2TGpqaVV6NzZIOEtsR1EyY003YzBCWkRnY0JWWVhBVzB1QV85SjdoWHdmdzlQY0hXdHZ3My1pSXJ5LVJFek9jOVNvZUNzLVVzN0p4WXA4SVFjRnBTNV9WNkJ5ZUhYVmNtcVVfMjEtOGRV?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Wed, 02 Dec 2026 06:39:53 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "331f1dbecc9158e1",
+      "at": "2026-12-07T07:58:57Z",
+      "title": "Rithm Capital 401(k) Forfeiture Suit Advances on Narrowed Basis - Bloomberg Law News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQzdNdjZ0TEp2X3dRUllzQzNBaXFtSHk4SXFjM3Y2TU82OU5tTUZMWURsN3Y4OF96Qkd0SXhyRjA0VGh3V0psQUI4MkZMM0t2YVh6X01UVzlkbEpDUEhHbU50R01jdHZ3eGkzd0V0NW5vRVRwNzU4UTdZVTBNYVJZN1hvZ3ZBbmJBajJKM3RlWm12VGd3Q3ZIbUVtaUt6U01JbXBSYzJWWUdoV20tamc?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "4875e5bb5ab7670f",
+      "at": "2026-12-07T07:58:57Z",
+      "title": "Rithm Capital - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10cHI1bFpFdWtKeEdsT3NtVkR0d051NXNqdE5hd0pCMG1VVy16Mi16d3Y2MkNPMWxRUUVJTDZzN0dzSlFFbHMtS21WMnNaU2xOaFczQk1BSGFUYTg?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "485ae64a72cee398",
+      "at": "2026-12-07T07:58:57Z",
+      "title": "Rithm Capital Corp. (RITM-PC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qbFk4aUlGVmNwRTBvUVkxUHdUbG1OT1lWMldpeHJYaUFRd2ZOV2g1aFhaYnpKYV9VSWdPSnBvX0NqLVhWRG5KRjZTcGtQUEY4Ym1VaVJqck9fbHNRUU9qLXdvQmRid3pwU1lvT3JR?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Sat, 05 Dec 2026 02:39:34 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "eec89c906a1855aa",
+      "at": "2026-12-07T07:58:57Z",
+      "title": "Undercovered Dozen: Rithm Capital, Canadian Natural Resources, Arista Networks, And More - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRkRjV1J6bUtmUGpmTlplRWJPM240Ym9RSXZZS2luSEtVSjhqUTYwTGFWZTdRR2dJdkRlV19UNVpmVEl2azhFNk8zUUxqNHJBSTlkR0xISl8xMXkwMk9hdFRKV0xJMEJ4THhsM0ZJMFk2aTFBcjVEdXVUcVNUQVZjVnI0U1pndXc2S09iNFloRVRHU1A3M0RvaWZUOHk0cGdYamRPdXNLZ3RDcW9RdURuNGgtOHVtVlFfTGVER1lXaFZ5bXBU?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Fri, 04 Dec 2026 04:22:48 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "891b9d7001f90785",
+      "at": "2026-12-07T07:58:56Z",
+      "title": "Arkansas joins $15.5 million settlement with mortgage servicer NewRez - KATV",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRFh6MUVRNDBaOVE4ajNVeVdrVzkzSzhweTVodFdGNnNhUWFzSDZYWWNlRXdEaGxqNXo3Q2dfNkJubDlrSDBMcmVVYmhrV3FfbVNsbkJreEdhNmZaREI3YVNTQnZlSTIxcDFtdkRDb1BQNXBpOFRPbko2bGVEVGk4aFdOQzE0ZUZxclduZEVqQ0dvUnlnV3JPaU1yMA?oc=5",
+      "source": "Google News",
+      "query": "NewRez LLC",
+      "published": "Wed, 12 Aug 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "cd0e99cc68411e9c",
+      "at": "2026-12-07T07:58:56Z",
+      "title": "eXp Realty and Newrez launch Revenos Mortgage - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QMmZzdVA0bHBvZmJuMl9CV0pnaWhJU3ZtT3ZNV0ZKOFdYX2Y2MUhJOEZaZ1JOUmxfYWd0RU1jWDJiLWZucGFlVnBQcXRGWDRiWnlnbXRPSU9OeURydEVBSVVBR0pmWndKSDJIRzFvLV9ON3pxaXZr?oc=5",
+      "source": "Google News",
+      "query": "NewRez LLC",
+      "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "150c0c2a437e00b0",
+      "at": "2026-12-07T07:58:56Z",
+      "title": "eXp Realty and Newrez Unveil Revenos Mortgage\u2122, a New Joint Venture - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQUROZWNubXlpcFhiMFZjM0VUaEdmczFzd1FLSWpBRjAzU2xETTIxWDZ5d1B4dkxMX0tfYTFSS0UzSWhZODR3dFdKQ182VGRXMzcyNU5feHhmUElkdGdVNENERTdNeWE1X2YxNi1fQk5WX0pudWZuTUFEWjB1VHkzYXEwVEV3eThWSFk4Sl96QzFKNDhIRFhaX1pn?oc=5",
+      "source": "Google News",
+      "query": "NewRez LLC",
+      "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "8f8327a776dc9595",
+      "at": "2026-12-07T07:58:56Z",
+      "title": "Washington State Targets Newrez With $4.2M Penalty Over Servicing Violations - National Mortgage Professional",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTU5vb1M3OWNkcEZIeVZ3NWl1Z2U3d3B6M0pRN09nRVpSZ2laSHVldW1GY0d6Y0NiRVdjYm56RFdVWUx4QW9BWWx1MFRLX0hZTkxGMU83UmNVeFZwVVZ4T0lzY2FvbFh0NFpoeW94bkFYZjFlQkY5eVdWUFc2RjdPSWl5bVBZdG5FbTQ4TmNTNVV0VnJ1MERrRm16QVo2dS1LMjhKTlhJVEJNUThCOGhicVNoLTVZUQ?oc=5",
+      "source": "Google News",
+      "query": "NewRez LLC",
+      "published": "Fri, 10 Apr 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "c40572dd05858a74",
+      "at": "2026-12-07T07:58:56Z",
+      "title": "Washington State DFI Enters Consent Order with Mortgage Servicer Newrez LLC - Big Country News |",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVJJOXpuaThxV0VZTTN2ZVZEVkNoSjFtSW9ia0p5Mk0zNmVBcXdJT01MZ3RJZWV2UC1nV1ZIVS1QSDhCVGRBWUJtZmVqeVNJY2VLS24wQ2dreHBvamdQX0I5YzhJWWYyRVFjSlRNYl83R2E1aDZmUUZmd2lvd0JmNE1aSmJFb1B5SEVRMVRHT2xEeWVwZmVLbGd2ZjlPX1ZOOEI3dmkzWDZUeDhHSVdtM0FXcjltNXdG?oc=5",
+      "source": "Google News",
+      "query": "NewRez LLC",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "90ad62a99046acb1",
+      "at": "2026-12-07T07:58:56Z",
+      "title": "Maryland joins $15.5 million multistate settlement with mortgage servicer NewRez - NottinghamMD.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDl5NXdxSE41dDNFb2Zxek91OHpJWWRwQUpmZU8yZGRCRURHOGpfc1BaMGhpeGl4emQ2NnhrellEbDVWUlU0NndLYjUza19kYjN5Uk9vSmVuQ2h3WnhlejRiNG9aMkF4WFc3Wjhva3ZPYlljT0F3ODZWZFV2dTNnS29IRFYtY1UyZmJ3TVEwZ1ptZmVkTi1mMjg0RXBJOW5SUnVaYXdsVWlQdEViNEhpSFY4c1JreVE?oc=5",
+      "source": "Google News",
+      "query": "Shellpoint Mortgage Servicing",
+      "published": "Sun, 16 Aug 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "5c4026db7f82eb96",
+      "at": "2026-12-07T07:58:56Z",
+      "title": "Shellpoint hit with RESPA suit after servicing transfer sparks foreclosure - Mortgage Professional America",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa1RCemVuMi1NVnNMWG9ReDhMQVQtUXZKakk0b0lSTHd0TU9SeWQ1TWpoUEdvNDU3Z2s4aXhISWVkR3Y3RkVfVFVscTZqNXJSMVBaOFF3c1JLelJ2N0FWalNZU2pYTnFlelVCczFqRkxER2tLVnFDZGcyOHZ2cjdSWHRxZjVTYlB3TS13TEM3enRUU1V0cFhmek9JU0JUOHY0RTZGUkp3bVFNR2xWUnRsWlBBejdPY3Y1QllYUk80LXJPMS1oYjZEVGNNOUxkS25fd1ctTlltOHY?oc=5",
+      "source": "Google News",
+      "query": "Shellpoint Mortgage Servicing",
+      "published": "Thu, 26 Feb 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "ecf8c7e1bda7fbb7",
+      "at": "2026-12-07T07:58:56Z",
+      "title": "Claim form now available in Shellpoint Mortgage Servicing class action settlement. - Claim Depot",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNDYyUkEzMW9pczZxVk1yZVg4SFI0SmFYWjNoSnkwZVlwanVQNzgyamFmOEpGQ1lSN05Veno3TFNyLXhtV0tjTVE5SUFYdnVXT0NuTFAzeklLcE4wUGhZeUhYYnE0T3JDNGg5WS16VHNiU09sQkpSNWRqTEZGZlEzeFR6TTk?oc=5",
+      "source": "Google News",
+      "query": "Shellpoint Mortgage Servicing",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "e843b22caf25d4f8",
+      "at": "2026-12-07T07:58:56Z",
+      "title": "Idaho joins $15.5M multistate settlement with mortgage servicer NewRez - Idaho Business Review",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGN1enVKTXUxV2QyQ3FSRW5WYXVMa3RfZF9SZkRWZG16d21BRE1SdWlhZVVfbkozcGVTSGFsRV9sUkZPZC1ZbmFtRmw3eXZTZ3dLQVVDM1o3SEdQV1U2UmJQTFNMbVRRV2pCdlNxS0NxcXRYbkhKOFRQVVFhT2xHY2c1VWh4dVFZcnVGVElpdXU2V0l5LWpkZG9kSnBBQXR6ZktzdA?oc=5",
+      "source": "Google News",
+      "query": "Shellpoint Mortgage Servicing",
+      "published": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "947d8b32658c170e",
+      "at": "2026-12-07T07:58:56Z",
+      "title": "Newrez servicing arm sued in New Jersey over alleged RESPA violations - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45WGRhRklyaVItMVExTm1RQU50c1ZDa2tzbDBza3NVVmY3Z1NqS1d4V29PaUF2R1N4REJEWGt5MnhQYmtWSEF3MmU5V1hDdVlndlVsbDljVEtZdmZub0JYUllqMVh2Q3pBMEpGdThncm1GVm5TQi1Gbg?oc=5",
+      "source": "Google News",
+      "query": "Shellpoint Mortgage Servicing",
+      "published": "Fri, 17 Jul 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "10ad1c8e3cb46b9f",
+      "at": "2026-12-07T07:58:56Z",
+      "title": "Borrower sues Shellpoint after one autopay allegedly wrecked his credit - Mortgage Professional America",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYmFndm5iNjZNMHJHQTIyWnlVNHg3SGZLLUhLNGdURHVuVGx4M1VBa2dvb2ROUFZDNW9hVzJxQnFaQkQydnZjdGJ0Yi0tcXliNU1scVpIRUxTa1gxUk53QnYwWlNtMzlUY3lpLVJqZDNLYzZ1Rno5c3RWV2FnVXdObk94V3pYNVVsRkFNLXZZMnF2M3BDd2FRMWkwR3J1LWVaRVZRc2oxaE1EbEwxUzBCeFBJajNVY00za2N0b0swZHVaLWlPSWw4N2ZEUVQ2aVBPVzNLUg?oc=5",
+      "source": "Google News",
+      "query": "Shellpoint Mortgage Servicing",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
     {
       "id": "ed987535c9c63fe3",
       "at": "2026-12-06T20:27:37Z",
@@ -1078,6 +1291,120 @@
       "id": "ed987535c9c63fe3",
       "title": "``` {\"took\":14,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.586178,\"hits\":[{\"_index\"\u2026",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "10ad1c8e3cb46b9f",
+      "title": "Borrower sues Shellpoint after one autopay allegedly wrecked his credit - Mortgage Professional America",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYmFndm5iNjZNMHJHQTIyWnlVNHg3SGZLLUhLNGdURHVuVGx4M1VBa2dvb2ROUFZDNW9hVzJxQnFaQkQydnZjdGJ0Yi0tcXliNU1scVpIRUxTa1gxUk53QnYwWlNtMzlUY3lpLVJqZDNLYzZ1Rno5c3RWV2FnVXdObk94V3pYNVVsRkFNLXZZMnF2M3BDd2FRMWkwR3J1LWVaRVZRc2oxaE1EbEwxUzBCeFBJajNVY00za2N0b0swZHVaLWlPSWw4N2ZEUVQ2aVBPVzNLUg?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "947d8b32658c170e",
+      "title": "Newrez servicing arm sued in New Jersey over alleged RESPA violations - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45WGRhRklyaVItMVExTm1RQU50c1ZDa2tzbDBza3NVVmY3Z1NqS1d4V29PaUF2R1N4REJEWGt5MnhQYmtWSEF3MmU5V1hDdVlndlVsbDljVEtZdmZub0JYUllqMVh2Q3pBMEpGdThncm1GVm5TQi1Gbg?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "e843b22caf25d4f8",
+      "title": "Idaho joins $15.5M multistate settlement with mortgage servicer NewRez - Idaho Business Review",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGN1enVKTXUxV2QyQ3FSRW5WYXVMa3RfZF9SZkRWZG16d21BRE1SdWlhZVVfbkozcGVTSGFsRV9sUkZPZC1ZbmFtRmw3eXZTZ3dLQVVDM1o3SEdQV1U2UmJQTFNMbVRRV2pCdlNxS0NxcXRYbkhKOFRQVVFhT2xHY2c1VWh4dVFZcnVGVElpdXU2V0l5LWpkZG9kSnBBQXR6ZktzdA?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "ecf8c7e1bda7fbb7",
+      "title": "Claim form now available in Shellpoint Mortgage Servicing class action settlement. - Claim Depot",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNDYyUkEzMW9pczZxVk1yZVg4SFI0SmFYWjNoSnkwZVlwanVQNzgyamFmOEpGQ1lSN05Veno3TFNyLXhtV0tjTVE5SUFYdnVXT0NuTFAzeklLcE4wUGhZeUhYYnE0T3JDNGg5WS16VHNiU09sQkpSNWRqTEZGZlEzeFR6TTk?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "5c4026db7f82eb96",
+      "title": "Shellpoint hit with RESPA suit after servicing transfer sparks foreclosure - Mortgage Professional America",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa1RCemVuMi1NVnNMWG9ReDhMQVQtUXZKakk0b0lSTHd0TU9SeWQ1TWpoUEdvNDU3Z2s4aXhISWVkR3Y3RkVfVFVscTZqNXJSMVBaOFF3c1JLelJ2N0FWalNZU2pYTnFlelVCczFqRkxER2tLVnFDZGcyOHZ2cjdSWHRxZjVTYlB3TS13TEM3enRUU1V0cFhmek9JU0JUOHY0RTZGUkp3bVFNR2xWUnRsWlBBejdPY3Y1QllYUk80LXJPMS1oYjZEVGNNOUxkS25fd1ctTlltOHY?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "90ad62a99046acb1",
+      "title": "Maryland joins $15.5 million multistate settlement with mortgage servicer NewRez - NottinghamMD.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDl5NXdxSE41dDNFb2Zxek91OHpJWWRwQUpmZU8yZGRCRURHOGpfc1BaMGhpeGl4emQ2NnhrellEbDVWUlU0NndLYjUza19kYjN5Uk9vSmVuQ2h3WnhlejRiNG9aMkF4WFc3Wjhva3ZPYlljT0F3ODZWZFV2dTNnS29IRFYtY1UyZmJ3TVEwZ1ptZmVkTi1mMjg0RXBJOW5SUnVaYXdsVWlQdEViNEhpSFY4c1JreVE?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "c40572dd05858a74",
+      "title": "Washington State DFI Enters Consent Order with Mortgage Servicer Newrez LLC - Big Country News |",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVJJOXpuaThxV0VZTTN2ZVZEVkNoSjFtSW9ia0p5Mk0zNmVBcXdJT01MZ3RJZWV2UC1nV1ZIVS1QSDhCVGRBWUJtZmVqeVNJY2VLS24wQ2dreHBvamdQX0I5YzhJWWYyRVFjSlRNYl83R2E1aDZmUUZmd2lvd0JmNE1aSmJFb1B5SEVRMVRHT2xEeWVwZmVLbGd2ZjlPX1ZOOEI3dmkzWDZUeDhHSVdtM0FXcjltNXdG?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "8f8327a776dc9595",
+      "title": "Washington State Targets Newrez With $4.2M Penalty Over Servicing Violations - National Mortgage Professional",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTU5vb1M3OWNkcEZIeVZ3NWl1Z2U3d3B6M0pRN09nRVpSZ2laSHVldW1GY0d6Y0NiRVdjYm56RFdVWUx4QW9BWWx1MFRLX0hZTkxGMU83UmNVeFZwVVZ4T0lzY2FvbFh0NFpoeW94bkFYZjFlQkY5eVdWUFc2RjdPSWl5bVBZdG5FbTQ4TmNTNVV0VnJ1MERrRm16QVo2dS1LMjhKTlhJVEJNUThCOGhicVNoLTVZUQ?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "150c0c2a437e00b0",
+      "title": "eXp Realty and Newrez Unveil Revenos Mortgage\u2122, a New Joint Venture - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQUROZWNubXlpcFhiMFZjM0VUaEdmczFzd1FLSWpBRjAzU2xETTIxWDZ5d1B4dkxMX0tfYTFSS0UzSWhZODR3dFdKQ182VGRXMzcyNU5feHhmUElkdGdVNENERTdNeWE1X2YxNi1fQk5WX0pudWZuTUFEWjB1VHkzYXEwVEV3eThWSFk4Sl96QzFKNDhIRFhaX1pn?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "cd0e99cc68411e9c",
+      "title": "eXp Realty and Newrez launch Revenos Mortgage - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QMmZzdVA0bHBvZmJuMl9CV0pnaWhJU3ZtT3ZNV0ZKOFdYX2Y2MUhJOEZaZ1JOUmxfYWd0RU1jWDJiLWZucGFlVnBQcXRGWDRiWnlnbXRPSU9OeURydEVBSVVBR0pmWndKSDJIRzFvLV9ON3pxaXZr?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "891b9d7001f90785",
+      "title": "Arkansas joins $15.5 million settlement with mortgage servicer NewRez - KATV",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRFh6MUVRNDBaOVE4ajNVeVdrVzkzSzhweTVodFdGNnNhUWFzSDZYWWNlRXdEaGxqNXo3Q2dfNkJubDlrSDBMcmVVYmhrV3FfbVNsbkJreEdhNmZaREI3YVNTQnZlSTIxcDFtdkRDb1BQNXBpOFRPbko2bGVEVGk4aFdOQzE0ZUZxclduZEVqQ0dvUnlnV3JPaU1yMA?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "eec89c906a1855aa",
+      "title": "Undercovered Dozen: Rithm Capital, Canadian Natural Resources, Arista Networks, And More - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRkRjV1J6bUtmUGpmTlplRWJPM240Ym9RSXZZS2luSEtVSjhqUTYwTGFWZTdRR2dJdkRlV19UNVpmVEl2azhFNk8zUUxqNHJBSTlkR0xISl8xMXkwMk9hdFRKV0xJMEJ4THhsM0ZJMFk2aTFBcjVEdXVUcVNUQVZjVnI0U1pndXc2S09iNFloRVRHU1A3M0RvaWZUOHk0cGdYamRPdXNLZ3RDcW9RdURuNGgtOHVtVlFfTGVER1lXaFZ5bXBU?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "485ae64a72cee398",
+      "title": "Rithm Capital Corp. (RITM-PC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qbFk4aUlGVmNwRTBvUVkxUHdUbG1OT1lWMldpeHJYaUFRd2ZOV2g1aFhaYnpKYV9VSWdPSnBvX0NqLVhWRG5KRjZTcGtQUEY4Ym1VaVJqck9fbHNRUU9qLXdvQmRid3pwU1lvT3JR?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "4875e5bb5ab7670f",
+      "title": "Rithm Capital - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10cHI1bFpFdWtKeEdsT3NtVkR0d051NXNqdE5hd0pCMG1VVy16Mi16d3Y2MkNPMWxRUUVJTDZzN0dzSlFFbHMtS21WMnNaU2xOaFczQk1BSGFUYTg?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "331f1dbecc9158e1",
+      "title": "Rithm Capital 401(k) Forfeiture Suit Advances on Narrowed Basis - Bloomberg Law News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQzdNdjZ0TEp2X3dRUllzQzNBaXFtSHk4SXFjM3Y2TU82OU5tTUZMWURsN3Y4OF96Qkd0SXhyRjA0VGh3V0psQUI4MkZMM0t2YVh6X01UVzlkbEpDUEhHbU50R01jdHZ3eGkzd0V0NW5vRVRwNzU4UTdZVTBNYVJZN1hvZ3ZBbmJBajJKM3RlWm12VGd3Q3ZIbUVtaUt6U01JbXBSYzJWWUdoV20tamc?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "32a5084d515e0495",
+      "title": "Rithm Capital director Patrice M. Le Melle sells $135,175 in stock - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVQzbGhGWnhEdnBROGtrQTVrbG5SNi1jalN4ZlBGYTNTVjZqUUJNeEg4VVRGa1ZaNnBBQ2hGZ1ZGa215ZGFpdmFWMHVSWUVBZHhReHZtRUdUUERQaUE2TGpqaVV6NzZIOEtsR1EyY003YzBCWkRnY0JWWVhBVzB1QV85SjdoWHdmdzlQY0hXdHZ3My1pSXJ5LVJFek9jOVNvZUNzLVVzN0p4WXA4SVFjRnBTNV9WNkJ5ZUhYVmNtcVVfMjEtOGRV?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "a2525f2656a765cc",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)870,936\u25bc 14,403 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=Shellpoint",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "7bba7d4af8e134b8",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)870,936\u25bc 14,403 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=NewRez",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "e04d67ae1075e050",
+      "title": "# 404: Page not found Sorry, the page you were looking for could not be found. [Take me home](https://www.nationalmortg\u2026",
+      "url": "https://www.nationalmortgagenews.com/search?query=Shellpoint",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
