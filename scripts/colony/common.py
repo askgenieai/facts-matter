@@ -64,6 +64,9 @@ ENTITIES = [
     "ICM",
     "HSTX",
     "Carol Ussery",
+    "Shellpoint",
+    "NewRez",
+    "Rithm Capital",
 ]
 
 ENTITY_NEEDLES = (
@@ -78,6 +81,9 @@ ENTITY_NEEDLES = (
     "family benefit life",
     "hoinvest400",
     "hstx",
+    "shellpoint",
+    "newrez",
+    "rithm capital",
 )
 
 RULE_408 = (

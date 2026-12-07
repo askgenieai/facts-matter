@@ -2,7 +2,7 @@
 
 Update this file every session. The next session should be able to act from this page alone.
 
-**2026-12-07 — Shellpoint Target #1 on `/ops/`.** Board live in source (`content/shellpoint-ops.json`). Outreach this wave **0 sent**. HUD OIG / OCC / SEC 17964 / IC3 Shellpoint stay **FILED** (no third HUD original). FHA SR **#08759246** receipt **missing**. Yates **CLOSED**. Public posts **HELD**. Household email **gated**. Cache `site.css` / `command.css` `20261207a`.
+**2026-12-07 — Shellpoint Target #1 on `/ops/`.** Board live. Hunter needles now include Shellpoint / NewRez. **30 empty-email portal desks** (CFPB, TX AG/SML, OCC, FHA, HUD OIG, PA/FL/OH/MA/WA/NYDFS/MS/GA/LA, MPAmag/HousingWire/NMN, Colbert/Murray/Maletick/Alvarez/Hodges/Dinh/Parks/Williamson/Smith). Outreach this wave **0 sent**. HUD OIG / OCC / SEC 17964 / IC3 Shellpoint stay **FILED** (no third HUD original). FHA SR **#08759246** receipt **missing**. Yates **CLOSED**. Public posts **HELD** (18). Household email **gated**. Cache `site.css` / `command.css` `20261207b`.
 
 **2026-12-05 — Everett / bankruptcy-court OFFLINE.** `/everett/`, `files/everett/`, `/how-to-check-your-judge/`, `/pride-over-people/`, `/lawsuits/chapter-13/`, `/lawsuits/chapter-13-34868/` unpublished (source kept in git; Pages 404; robots Disallow). Defendant doors stay live. Entities **57**. Scheme graph **50 / 44**.
 

@@ -46,6 +46,8 @@ NEWS_TERMS = (
     "United Wholesale Mortgage Cenlar",
     "Black Mann Graham",
     "McCarthy Holthus",
+    "Shellpoint Mortgage Servicing",
+    "NewRez LLC",
 )
 COURT_TERMS = (
     "CarolCorp",
@@ -54,11 +56,18 @@ COURT_TERMS = (
     "Black Mann Graham",
     "McCarthy Holthus",
     "DC-26-22025",
+    "NewRez",
+    "Shellpoint Mortgage Servicing",
+    "Colbert v. NewRez",
+    "Maletick v. NewRez",
+    "Murray v. NewRez",
 )
 CFPB_FAST = (
     ("search_term", "CarolCorp"),
     ("company", "UNITED WHOLESALE MORTGAGE"),
     ("company", "CENLAR FSB"),
+    ("company", "SHELLPOINT PARTNERS, LLC"),
+    ("company", "NEWREZ LLC"),
 )
 
 

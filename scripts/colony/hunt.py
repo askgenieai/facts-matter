@@ -56,7 +56,7 @@ REDDIT_SUBS = ("mortgage", "realestate", "legaladvice", "personalfinance", "dall
 REDDIT_Q_NATIONAL = (
     '(title OR assignment OR foreclosure OR "quiet title" OR "mortgage fraud") '
     "(Dallas OR DFW OR Texas OR Collin OR Denton OR Tarrant OR Rockwall OR CarolCorp "
-    'OR "SN Servicing" OR "PMG Fund" OR HOInvest400 OR FBLIC)'
+    'OR "SN Servicing" OR "PMG Fund" OR HOInvest400 OR FBLIC OR Shellpoint OR NewRez)'
 )
 REDDIT_Q_LOCAL = "title OR mortgage OR foreclosure OR assignment OR lender OR 'quiet title' OR servicer"
 
@@ -88,12 +88,17 @@ CFPB_TERMS = [
     "HOInvest400",
     "Family Benefit Life",
     "August REI",
+    "Shellpoint",
+    "NewRez",
+    "Shellpoint Mortgage Servicing",
 ]
 CFPB_COMPANIES = [
     "SN SERVICING CORPORATION",
     "UNITED WHOLESALE MORTGAGE",
     "ROCKET MORTGAGE, LLC",
     "CENLAR FSB",
+    "SHELLPOINT PARTNERS, LLC",
+    "NEWREZ LLC",
 ]
 
 COURT_QUERIES = [
@@ -108,6 +113,11 @@ COURT_QUERIES = [
     "26-34868-swe13",
     "26-34868",
     '"Scott W. Everett"',
+    "NewRez",
+    "Shellpoint Mortgage Servicing",
+    "Colbert v. NewRez",
+    "Maletick v. NewRez",
+    "Murray v. NewRez",
 ]
 
 PACER_34868_QUERIES = [

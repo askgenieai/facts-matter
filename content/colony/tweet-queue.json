@@ -2,9 +2,9 @@
   "updated": "2026-12-07T18:00:00Z",
   "status": "HELD",
   "send_armed": false,
-  "composed": 16,
+  "composed": 18,
   "posted": 0,
-  "held": 16,
+  "held": 18,
   "items": [
     {
       "id": "d4a0e7009ce366c7",
@@ -165,6 +165,26 @@
       "entity": "Shellpoint",
       "defect": "cfpb",
       "composed_at": "2026-12-07T18:00:00Z"
+    },
+    {
+      "id": "sp-t1-wadfi-20261207",
+      "status": "HELD",
+      "text": "TARGET 1: Washington DFI $3M NewRez consent order Nov 2026 is packed. $4.175M charges Apr 2026 packed. factsmatterproject.org/uwm/shellpoint/",
+      "instrument": "",
+      "county": "",
+      "entity": "Shellpoint",
+      "defect": "enforcement",
+      "composed_at": "2026-12-07T08:00:00Z"
+    },
+    {
+      "id": "sp-t1-mpamag-20261207",
+      "status": "HELD",
+      "text": "MPAmag 2026 Shellpoint lawsuit coverage is a stack: credit reporting, autopay, veteran forbearance, force-placed flood, stop-file. Pattern evidence at factsmatterproject.org/uwm/shellpoint/",
+      "instrument": "",
+      "county": "",
+      "entity": "Shellpoint",
+      "defect": "media",
+      "composed_at": "2026-12-07T08:00:00Z"
     }
   ]
 }

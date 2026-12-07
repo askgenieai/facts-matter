@@ -20,6 +20,15 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-07 — Shellpoint hunter armed, AG/counsel portals queued (still 0 sent)
+
+Hunter now matches Shellpoint / NewRez / Rithm (entity needles, CFPB company names SHELLPOINT PARTNERS, LLC and NEWREZ LLC, industry URLs for HousingWire / NMN / MPAmag, CourtListener terms, NMLS 3013, EDGAR CIK 0001650733). Guard Dog watches Colbert / Murray / Maletick / Alvarez / Hodges dockets. `/ops/` Target #1 board adds PA/FL/OH/MA/WA/NYDFS desks plus Alvarez and Hodges counsel. **30 empty-email portal contacts.** Tweet queue 18 HELD. Cache `site.css` / `command.css` `20261207b`. Sent this wave **0**.
+
+### Do not
+- `--send` the two-hour desk, add emailed `agents: ["shellpoint"]` rows, or add `scan_pages` for Shellpoint (scan.py would attach role inboxes and the Action would blast). File a third HUD OIG original. Treat Yates as active. Invent FHA SR #08759246 as packed. Git-add the 45 GB mill. Fake SENT.
+
+---
+
 ## Session: 2026-12-07 — Shellpoint Target #1 ops board (outreach QUEUED, no blast)
 
 `/ops/` now opens with a **TARGET #1 — Shellpoint / NewRez** board: classified mill 47,826 / 39,918 dirty / 7,908 clean, 265 mill PDFs packed, 674 door files, **sent this wave 0**, **responses packed 0**. Rows are FILED / QUEUED / HELD / CLOSED / MISSING RECEIPT. No invented SENT.

@@ -50,7 +50,14 @@ DEFAULT_TARGETS = {
         {"id": "thompsoncoe", "url": "https://www.thompsoncoe.com/", "alert": "scrub"},
         {"id": "mccarthy", "url": "https://www.mccarthy-holthus.com/", "alert": "scrub"},
     ],
-    "dockets": [{"id": "dc-26-22025", "query": "DC-26-22025", "courtlistener": True}],
+    "dockets": [
+        {"id": "dc-26-22025", "query": "DC-26-22025", "courtlistener": True},
+        {"id": "colbert-newrez", "query": "2:26-cv-00255 Colbert NewRez", "courtlistener": True},
+        {"id": "murray-newrez", "query": "5:26-cv-00142 Murray NewRez", "courtlistener": True},
+        {"id": "maletick-newrez", "query": "2:26-cv-00389 Maletick NewRez", "courtlistener": True},
+        {"id": "alvarez-newrez", "query": "4:24-cv-03597 Alvarez NewRez", "courtlistener": True},
+        {"id": "hodges-newrez", "query": "1:25-cv-10147 Hodges NewRez", "courtlistener": True},
+    ],
 }
 
 

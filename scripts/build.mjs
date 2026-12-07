@@ -2130,8 +2130,8 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <meta name="description" content="${esc(description || site.description)}">
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
-  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261207a">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261207a">
+  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261207b">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261207b">
   ${body.includes("data-scheme-graph") || body.includes("id=\"forensic-notary\"") ? `  <link rel="stylesheet" href="${esc(root)}css/scheme-graph.css?v=20261202a">\n  ` : ""}${extraHead || ""}
 </head>
 <body>

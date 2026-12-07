@@ -114,7 +114,55 @@
       "desk": "HousingWire / National Mortgage News",
       "channel": "media",
       "status": "QUEUED",
-      "note": "Newsroom rows stay empty-email until a packed named-reporter inbox exists."
+      "note": "Sarah Wolak ($15.5M) and Flávia Furlan Nunes (WA DFI $3M) bylines packed as citations. Named inboxes not packed. Contact portals queued empty-email."
+    },
+    {
+      "desk": "Pennsylvania AG / DoBS",
+      "channel": "portal",
+      "status": "QUEUED",
+      "note": "Colbert, Dinh, Maletick active. DoBS Docket 260028 joined the $15.5M order. Separate docket PDF not packed."
+    },
+    {
+      "desk": "Florida AG",
+      "channel": "portal",
+      "status": "QUEUED",
+      "note": "Murray 5:26-cv-00142 and Smith 8:26-cv-00800. Same Goodall lead counsel on Smith."
+    },
+    {
+      "desk": "Ohio AG",
+      "channel": "portal",
+      "status": "QUEUED",
+      "note": "Williamson v. Shellpoint N.D. Ohio 5:26-cv-00253. Docket packed."
+    },
+    {
+      "desk": "Massachusetts AG",
+      "channel": "portal",
+      "status": "QUEUED",
+      "note": "Hodges packed. $4.65M is SLS / NewRez successor, not a Shellpoint servicing verdict on this file."
+    },
+    {
+      "desk": "Washington AG / DFI",
+      "channel": "portal",
+      "status": "QUEUED",
+      "note": "DFI $3M consent packed. W.D. Wash. autopay suit cited in MPAmag Nov 20, 2026; complaint not packed."
+    },
+    {
+      "desk": "NYDFS consumer complaint",
+      "channel": "portal",
+      "status": "QUEUED",
+      "note": "$15.5M 48-state order packed. Desk not mailed this wave."
+    },
+    {
+      "desk": "Alvarez v. NewRez — S.D. Tex. 4:24-cv-03597",
+      "channel": "counsel",
+      "status": "QUEUED",
+      "note": "Bailey Glasser / Tycko & Zavareei. Complaint packed. Firm emails off this page."
+    },
+    {
+      "desk": "Hodges v. NewRez — D. Mass. 1:25-cv-10147",
+      "channel": "counsel",
+      "status": "QUEUED",
+      "note": "National Consumer Law Center / Kelly Guzzo. Complaint packed. Firm emails off this page."
     },
     {
       "desk": "Public posts / social",
@@ -133,7 +181,10 @@
     "Dallas County cause number on the Dec 3, 2026 petition (blank on the packed file)",
     "Harris County mill (0 dirty / 0 clean in the classified index)",
     "~40 GB Debt Doctor MP4s (YouTube listings only; 93 MP3s packed)",
-    "Castellon complaint (terminated; dismissed with prejudice — do not treat as a win)"
+    "Castellon complaint (terminated; dismissed with prejudice — do not treat as a win)",
+    "W.D. Wash. autopay complaint (MPAmag Nov 20, 2026)",
+    "S.D. Miss. veteran complaint (MPAmag Aug 14, 2026)",
+    "N.D. Ga. BNYM/NewRez complaint (MPAmag Apr 21, 2026)"
   ],
   "note": "Shellpoint desks on /uwm/shellpoint/ stay QUEUED. The two-hour public-records Action is not armed for this wave. Household email stays gated. Recruiter TEXT is the CarolCorp 35-household channel, not a Shellpoint blast. CFPB 13,913 is Shellpoint Partners. Massachusetts AG $4.65M is SLS / NewRez successor, not a Shellpoint servicing verdict on this file."
 }

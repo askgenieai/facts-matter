@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:00:00+00:00",
+  "updated": "2026-12-07T08:30:00+00:00",
   "note": "Named desks the public-records machine queues. Role inboxes and complaint portals only. No LinkedIn harvest. No personal emails. Entity-page feed lines are desk theater; outreach log SENT stays packed 0 on this engine until a real send. Shellpoint rows are portal-only (empty email) so the two-hour Action cannot blast them.",
   "targets": [
     {
@@ -61,6 +61,76 @@
       "contact_id": "shellpoint-hud-oig-portal",
       "channel": "portal",
       "source_url": "https://www.hudoig.gov/hotline"
+    },
+    {
+      "id": "shellpoint-paag",
+      "name": "Pennsylvania AG Consumer Protection",
+      "org": "Pennsylvania Office of Attorney General",
+      "role": "Consumer complaint portal",
+      "agents": ["shellpoint"],
+      "contact_id": "shellpoint-paag-portal",
+      "channel": "portal",
+      "source_url": "https://www.attorneygeneral.gov/submit-a-complaint/consumer-en/"
+    },
+    {
+      "id": "shellpoint-flag",
+      "name": "Florida AG Consumer Protection",
+      "org": "Florida Attorney General",
+      "role": "Consumer complaint portal",
+      "agents": ["shellpoint"],
+      "contact_id": "shellpoint-flag-portal",
+      "channel": "portal",
+      "source_url": "https://www.myfloridalegal.com/consumer-protection"
+    },
+    {
+      "id": "shellpoint-wadfi",
+      "name": "Washington DFI complaint",
+      "org": "Washington Department of Financial Institutions",
+      "role": "Mortgage-servicer complaint portal",
+      "agents": ["shellpoint"],
+      "contact_id": "shellpoint-wadfi-portal",
+      "channel": "portal",
+      "source_url": "https://dfi.wa.gov/complaint"
+    },
+    {
+      "id": "shellpoint-nydfs",
+      "name": "NYDFS consumer complaint",
+      "org": "New York Department of Financial Services",
+      "role": "Consumer complaint portal",
+      "agents": ["shellpoint"],
+      "contact_id": "shellpoint-nydfs-portal",
+      "channel": "portal",
+      "source_url": "https://www.dfs.ny.gov/complaint"
+    },
+    {
+      "id": "shellpoint-housingwire",
+      "name": "HousingWire news tips",
+      "org": "HousingWire",
+      "role": "Newsroom contact portal",
+      "agents": ["shellpoint"],
+      "contact_id": "shellpoint-housingwire-portal",
+      "channel": "portal",
+      "source_url": "https://www.housingwire.com/contact/"
+    },
+    {
+      "id": "shellpoint-alvarez",
+      "name": "Alvarez v. NewRez counsel",
+      "org": "Bailey Glasser LLP",
+      "role": "Plaintiff counsel of record",
+      "agents": ["shellpoint"],
+      "contact_id": "shellpoint-alvarez-counsel",
+      "channel": "portal",
+      "source_url": "https://www.baileyglasser.com/contact"
+    },
+    {
+      "id": "shellpoint-hodges",
+      "name": "Hodges v. NewRez counsel",
+      "org": "National Consumer Law Center",
+      "role": "Plaintiff counsel of record",
+      "agents": ["shellpoint"],
+      "contact_id": "shellpoint-hodges-counsel",
+      "channel": "portal",
+      "source_url": "https://www.nclc.org/about-us/contact-us/"
     },
     {
       "id": "seana-willing",

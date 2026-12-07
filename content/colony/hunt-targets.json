@@ -28,14 +28,14 @@
       "id": "bbb",
       "every": "24h",
       "handoff": "intel",
-      "terms": ["United Wholesale Mortgage", "Cenlar", "Rocket Mortgage", "CarolCorp", "Private Mortgage Group"]
+      "terms": ["United Wholesale Mortgage", "Cenlar", "Rocket Mortgage", "CarolCorp", "Private Mortgage Group", "Shellpoint", "NewRez"]
     },
     {
       "id": "reddit",
       "every": "6h",
       "handoff": "intel",
       "subs": ["mortgage", "realestate", "legaladvice"],
-      "terms": ["UWM", "United Wholesale Mortgage", "Cenlar", "foreclosure fraud Texas"]
+      "terms": ["UWM", "United Wholesale Mortgage", "Cenlar", "foreclosure fraud Texas", "Shellpoint", "NewRez"]
     },
     {
       "id": "courtlistener",
@@ -76,14 +76,16 @@
       "id": "sec_edgar",
       "every": "24h",
       "handoff": "intel",
-      "queries": ["GSMBS 2021-PJ8", "Schneider GSMBS"],
-      "cik": "0001974172"
+      "queries": ["GSMBS 2021-PJ8", "Schneider GSMBS", "NewRez", "Shellpoint Mortgage Servicing"],
+      "cik": "0001974172",
+      "cik_newrez": "0001650733"
     },
     {
       "id": "nmls",
       "every": "168h",
       "handoff": "intel",
-      "nmls_id": "244917"
+      "nmls_id": "244917",
+      "nmls_shellpoint": "3013"
     },
     {
       "id": "texas_sos",

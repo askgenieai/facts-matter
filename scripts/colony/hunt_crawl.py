@@ -47,9 +47,11 @@ BBB_TERMS = (
     "Rocket Mortgage",
     "CarolCorp",
     "Private Mortgage Group",
+    "Shellpoint",
+    "NewRez",
 )
 REDDIT_CRAWL_SUBS = ("mortgage", "realestate", "legaladvice")
-REDDIT_CRAWL_Q = "UWM OR \"United Wholesale Mortgage\" OR Cenlar OR \"foreclosure fraud\" Texas"
+REDDIT_CRAWL_Q = "UWM OR \"United Wholesale Mortgage\" OR Cenlar OR Shellpoint OR NewRez OR \"foreclosure fraud\" Texas"
 NEWS_TERMS = (
     "United Wholesale Mortgage",
     "Cenlar",
@@ -58,17 +60,29 @@ NEWS_TERMS = (
     "Private Mortgage Group",
     "Carol Ussery",
     "PMG Fund 1",
+    "Shellpoint Mortgage Servicing",
+    "NewRez LLC",
+    "Rithm Capital",
 )
 INDUSTRY_URLS = (
     "https://www.housingwire.com/?s=United+Wholesale+Mortgage",
     "https://www.housingwire.com/?s=Cenlar",
+    "https://www.housingwire.com/?s=Shellpoint",
+    "https://www.housingwire.com/?s=NewRez",
     "https://www.nationalmortgagenews.com/search?query=United%20Wholesale%20Mortgage",
+    "https://www.nationalmortgagenews.com/search?query=Shellpoint",
     "https://dsnews.com/?s=United+Wholesale+Mortgage",
+    "https://www.mpamag.com/us/search?q=Shellpoint",
 )
 COURT_CRAWL_TERMS = (
     "United Wholesale Mortgage",
     "Cenlar FSB",
     "Black Mann Graham",
+    "NewRez",
+    "Shellpoint Mortgage Servicing",
+    "Colbert v. NewRez",
+    "Maletick v. NewRez",
+    "Murray v. NewRez",
 )
 SOS_NAMES = (
     "CarolCorp",
@@ -84,10 +98,16 @@ PMG_APEX_URL = "https://privatemortgagegroup.com/"
 NOTICE_AT = "2026-11-28T19:20:00Z"  # 13:20 CST package delivery
 BASELINE_WAYBACK = "20261127230230"
 NMLS_URL = "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/244917"
+NMLS_URLS = (
+    "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/244917",
+    "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/3013",
+)
 EDGAR_URLS = (
     "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
     "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001974172&type=&dateb=&owner=include&count=40",
     "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001650733&type=&dateb=&owner=include&count=40",
+    "https://efts.sec.gov/LATEST/search-index?q=NewRez",
 )
 EDGAR_JSON = "https://data.sec.gov/submissions/CIK0001974172.json"
 EDGAR_UA = "FactsMatterColony/1.0 (factsmatter.tips@gmail.com; +https://factsmatterproject.org/)"
@@ -108,6 +128,9 @@ NEEDLES = (
     "schneider",
     "gsmb 2021-pj8",
     "gsmbs 2021-pj8",
+    "shellpoint",
+    "newrez",
+    "rithm capital",
 )
 
 
@@ -684,31 +707,40 @@ def sec_edgar_scan() -> tuple[list[dict], str]:
 
 
 def nmls_scan() -> tuple[list[dict], str]:
-    page = (crawl_many([NMLS_URL]) or [{}])[0]
-    md = page.get("markdown") or ""
-    if not page.get("success"):
-        return [], page.get("error") or "nmls fail"
-    row = _lead(
-        source="nmls",
-        url=NMLS_URL,
-        said=_clip(page.get("title") or md, 220),
-        extra="244917",
-        handoff_to="intel",
-    )
-    if _hit_blob(md) or "244917" in md:
-        handoff.to_intel(
-            {
-                "id": row["id"],
-                "title": "NMLS 244917 page",
-                "url": NMLS_URL,
-                "source": "NMLS Consumer Access",
-                "query": "244917",
-                "kind": "alert",
-                "markdown": md[:4000],
-            }
+    out = []
+    notes = []
+    pages = crawl_many(list(NMLS_URLS))
+    for page in pages:
+        url = page.get("url") or NMLS_URL
+        md = page.get("markdown") or ""
+        if not page.get("success"):
+            notes.append((url or "nmls") + ": " + (page.get("error") or "fail"))
+            continue
+        extra = "3013" if "3013" in url else "244917"
+        row = _lead(
+            source="nmls",
+            url=url,
+            said=_clip(page.get("title") or md, 220),
+            extra=extra,
+            handoff_to="intel",
         )
-        return [row], f"engine {page.get('engine')}"
-    return [], f"engine {page.get('engine')}; no 244917 text"
+        if _hit_blob(md) or extra in md:
+            out.append(row)
+            handoff.to_intel(
+                {
+                    "id": row["id"],
+                    "title": f"NMLS {extra} page",
+                    "url": url,
+                    "source": "NMLS Consumer Access",
+                    "query": extra,
+                    "kind": "alert",
+                    "markdown": md[:4000],
+                }
+            )
+            notes.append(f"{extra} engine {page.get('engine')}")
+        else:
+            notes.append(f"engine {page.get('engine')}; no {extra} text")
+    return out, "; ".join(notes) or "ok"
 
 
 def texas_sos_scan() -> tuple[list[dict], str]:

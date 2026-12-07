@@ -1,5 +1,8 @@
 {
   "engine": "LIVE",
+  "stealth": true,
+  "async": true,
+  "credits": "none",
   "note": "Hunter scrape of public-record sources. No paid scrape API. Builder never writes wall.json.",
   "sources": [
     {
@@ -13,103 +16,44 @@
         "https://tarrant.tx.publicsearch.us/",
         "https://www.rockwallcountytexas.com/113/Property-Records"
       ],
-      "names": [
-        "CarolCorp",
-        "PMG",
-        "Jennington",
-        "Gold Coast Equity",
-        "BMG"
-      ]
+      "names": ["CarolCorp", "PMG", "Jennington", "Gold Coast Equity", "BMG"]
     },
     {
       "id": "cfpb",
       "every": "24h",
       "handoff": "recruiter",
-      "terms": [
-        "United Wholesale Mortgage",
-        "Cenlar",
-        "Rocket Mortgage",
-        "CarolCorp",
-        "Private Mortgage Group",
-        "Shellpoint",
-        "NewRez",
-        "Shellpoint Mortgage Servicing"
-      ]
+      "terms": ["United Wholesale Mortgage", "Cenlar", "Rocket Mortgage", "CarolCorp", "Private Mortgage Group", "Shellpoint", "NewRez", "Shellpoint Mortgage Servicing"]
     },
     {
       "id": "bbb",
       "every": "24h",
       "handoff": "intel",
-      "terms": [
-        "United Wholesale Mortgage",
-        "Cenlar",
-        "Rocket Mortgage",
-        "CarolCorp",
-        "Private Mortgage Group"
-      ]
+      "terms": ["United Wholesale Mortgage", "Cenlar", "Rocket Mortgage", "CarolCorp", "Private Mortgage Group", "Shellpoint", "NewRez"]
     },
     {
       "id": "reddit",
       "every": "6h",
       "handoff": "intel",
-      "subs": [
-        "mortgage",
-        "realestate",
-        "legaladvice"
-      ],
-      "terms": [
-        "UWM",
-        "United Wholesale Mortgage",
-        "Cenlar",
-        "foreclosure fraud Texas"
-      ]
+      "subs": ["mortgage", "realestate", "legaladvice"],
+      "terms": ["UWM", "United Wholesale Mortgage", "Cenlar", "foreclosure fraud Texas", "Shellpoint", "NewRez"]
     },
     {
       "id": "courtlistener",
       "every": "6h",
       "handoff": "legal",
-      "terms": [
-        "United Wholesale Mortgage",
-        "Cenlar FSB",
-        "Black Mann Graham",
-        "McCarthy Holthus",
-        "CarolCorp",
-        "DC-26-22025",
-        "26-34868-swe13",
-        "Scott W. Everett",
-        "26-34868",
-        "NewRez",
-        "Shellpoint Mortgage Servicing",
-        "Colbert v. NewRez",
-        "Maletick v. NewRez",
-        "Murray v. NewRez"
-      ]
+      "terms": ["United Wholesale Mortgage", "Cenlar FSB", "Black Mann Graham", "McCarthy Holthus", "CarolCorp", "DC-26-22025", "26-34868-swe13", "Scott W. Everett", "26-34868", "NewRez", "Shellpoint Mortgage Servicing", "Colbert v. NewRez", "Maletick v. NewRez", "Murray v. NewRez"]
     },
     {
       "id": "news",
       "every": "4h",
       "handoff": "intel",
-      "terms": [
-        "United Wholesale Mortgage",
-        "Cenlar",
-        "Rocket Mortgage",
-        "CarolCorp",
-        "Private Mortgage Group",
-        "Shellpoint",
-        "NewRez LLC",
-        "Rithm Capital"
-      ]
+      "terms": ["United Wholesale Mortgage", "Cenlar", "Rocket Mortgage", "CarolCorp", "Private Mortgage Group", "Shellpoint", "NewRez LLC", "Rithm Capital"]
     },
     {
       "id": "industry_news",
       "every": "4h",
       "handoff": "intel",
-      "sites": [
-        "HousingWire",
-        "National Mortgage News",
-        "DS News",
-        "MPAmag"
-      ]
+      "sites": ["HousingWire", "National Mortgage News", "DS News", "MPAmag"]
     },
     {
       "id": "pmg_site",
@@ -126,39 +70,28 @@
       "every": "2h",
       "handoff": "intel",
       "host": "privatemortgagegroup.com",
-      "watch": [
-        "dns",
-        "ssl",
-        "subdomains"
-      ]
+      "watch": ["dns", "ssl", "subdomains"]
     },
     {
       "id": "sec_edgar",
       "every": "24h",
       "handoff": "intel",
-      "queries": [
-        "GSMBS 2021-PJ8",
-        "Schneider GSMBS"
-      ],
-      "cik": "0001974172"
+      "queries": ["GSMBS 2021-PJ8", "Schneider GSMBS", "NewRez", "Shellpoint Mortgage Servicing"],
+      "cik": "0001974172",
+      "cik_newrez": "0001650733"
     },
     {
       "id": "nmls",
       "every": "168h",
       "handoff": "intel",
-      "nmls_id": "244917"
+      "nmls_id": "244917",
+      "nmls_shellpoint": "3013"
     },
     {
       "id": "texas_sos",
       "every": "24h",
       "handoff": "intel",
-      "names": [
-        "CarolCorp",
-        "PMG Fund 1",
-        "PMG Fund 2",
-        "Jennington Group",
-        "Gold Coast Equity LLC"
-      ]
+      "names": ["CarolCorp", "PMG Fund 1", "PMG Fund 2", "Jennington Group", "Gold Coast Equity LLC"]
     },
     {
       "id": "pacer",
@@ -170,13 +103,7 @@
       "id": "pacer_34868",
       "every": "6h",
       "handoff": "legal",
-      "terms": [
-        "26-34868-swe13",
-        "26-03117-swe",
-        "26-03119-swe",
-        "26-03120-swe",
-        "Scott W. Everett"
-      ],
+      "terms": ["26-34868-swe13", "26-03117-swe", "26-03119-swe", "26-03120-swe", "Scott W. Everett"],
       "note": "Intelligence watch on PACER / CourtListener for new docket activity in 26-34868-swe13 and the related Everett adversaries. PACER is a paid login. CourtListener is the public path."
     }
   ]
