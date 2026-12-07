@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T08:53:11Z",
-  "last_scan": "2026-12-07T08:53:11Z",
+  "updated": "2026-12-07T15:16:35Z",
+  "last_scan": "2026-12-07T15:16:35Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,31 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 2,
   "items": [
+    {
+      "id": "7524167ba22dcaa4",
+      "at": "2026-12-07T15:16:35Z",
+      "title": "Rithm Capital: Income Investors Are About To Get Burned (NYSE:RITM) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdWhCcjl4cnNUUm5IaHV6UWQtUGZFaXc3MmU1dUFOaEZxZktjcWlVbnQxNmdUUzBMM3p0VnpOV2xfblM4VjJKQXRPelg3VmtfQk41cFpYVG1mdTRhQllxQUVSeEk2bzl2c2R0VGw3S3UybjJGMTZGQzdfWlEybllreHdFd2JkcjFrQ3Z4NDFKTTFTdEQ4WmRGZFVxVQ?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Wed, 02 Dec 2026 14:30:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "27552a6e184c17d1",
+      "at": "2026-12-07T15:16:35Z",
+      "title": "Newrez Launches Personal Loans, Powered by Upgrade, Giving Homeowners More Ways to Achieve Their Financial Goals - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODlfUk9ERjR2alVhME5aUjdjYWh0VHlLd2V6M0JLakxRdjltaGptUTc1X0VLMnRXUnhnZDllWU9nRVVscGdPd2x5QjNrTEJ2UF9Ubl9iNzJqTy00UUg4aUg1SDlPY0lDbjR3TFM5azNxVmc3RTRMUmhubVBwa3pkbUxCSkdjWURmRkZYb3plaURySm81ZnB1N3RacHIwdk5nT2tYSkRJd2ZxQ2pzR2FKR2hEOWlpSV81aVJB?oc=5",
+      "source": "Google News",
+      "query": "NewRez LLC",
+      "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE",
+      "outreach_worthy": true
+    },
     {
       "id": "e04d67ae1075e050",
       "at": "2026-12-07T07:59:16Z",
@@ -1405,6 +1428,18 @@
       "id": "e04d67ae1075e050",
       "title": "# 404: Page not found Sorry, the page you were looking for could not be found. [Take me home](https://www.nationalmortg…",
       "url": "https://www.nationalmortgagenews.com/search?query=Shellpoint",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "27552a6e184c17d1",
+      "title": "Newrez Launches Personal Loans, Powered by Upgrade, Giving Homeowners More Ways to Achieve Their Financial Goals - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODlfUk9ERjR2alVhME5aUjdjYWh0VHlLd2V6M0JLakxRdjltaGptUTc1X0VLMnRXUnhnZDllWU9nRVVscGdPd2x5QjNrTEJ2UF9Ubl9iNzJqTy00UUg4aUg1SDlPY0lDbjR3TFM5azNxVmc3RTRMUmhubVBwa3pkbUxCSkdjWURmRkZYb3plaURySm81ZnB1N3RacHIwdk5nT2tYSkRJd2ZxQ2pzR2FKR2hEOWlpSV81aVJB?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "7524167ba22dcaa4",
+      "title": "Rithm Capital: Income Investors Are About To Get Burned (NYSE:RITM) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdWhCcjl4cnNUUm5IaHV6UWQtUGZFaXc3MmU1dUFOaEZxZktjcWlVbnQxNmdUUzBMM3p0VnpOV2xfblM4VjJKQXRPelg3VmtfQk41cFpYVG1mdTRhQllxQUVSeEk2bzl2c2R0VGw3S3UybjJGMTZGQzdfWlEybllreHdFd2JkcjFrQ3Z4NDFKTTFTdEQ4WmRGZFVxVQ?oc=5",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
