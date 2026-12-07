@@ -21,6 +21,22 @@ const OFFLINE_IDS = new Set([
   "chapter-13-34868"
 ]);
 
+function isBmgDoorOffline() {
+  try {
+    return !!((site && site.nav) || []).some((item) => item.id === "bmg" && item.offline);
+  } catch {
+    return false;
+  }
+}
+
+function isBmgDoorPath(n) {
+  const x = String(n || "")
+    .replace(/\/index\.html$/, "")
+    .replace(/\/+$/, "")
+    .split("#")[0];
+  return x === "bmg" || x === "uwm/bmg";
+}
+
 function isOfflineHref(href) {
   const n = String(href || "")
     .replace(/^\.\//, "")
@@ -32,6 +48,7 @@ function isOfflineHref(href) {
   if (/(?:^|\/)lawsuits\/chapter-13(?:-34868)?(?:\/|$)/.test(n)) return true;
   if (n.includes("files/everett")) return true;
   if (n.includes("files/lawsuits/chapter-13")) return true;
+  if (isBmgDoorOffline() && isBmgDoorPath(n)) return true;
   return false;
 }
 
@@ -2130,8 +2147,8 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <meta name="description" content="${esc(description || site.description)}">
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
-  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261207b">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261207b">
+  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261207c">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261207c">
   ${body.includes("data-scheme-graph") || body.includes("id=\"forensic-notary\"") ? `  <link rel="stylesheet" href="${esc(root)}css/scheme-graph.css?v=20261202a">\n  ` : ""}${extraHead || ""}
 </head>
 <body>
@@ -2773,6 +2790,7 @@ function investigatorsHtml(root) {
   const panels = (investigators.agencies || [])
     .map((a, i) => {
       const evidence = (a.evidence || [])
+        .filter((e) => !isOfflineHref(e.href))
         .map((e) => {
           const href =
             e.href.startsWith("http") || e.href.startsWith("mailto:") ? e.href : `${root}${e.href}`;
@@ -3893,7 +3911,7 @@ function watchPanelHtml(id, root) {
   if (combined) {
     const targets = ["carolcorp", "uwm", "rocket", "bmg", "mccarthy"]
       .map((k) => (watchSpec.targets || {})[k])
-      .filter(Boolean);
+      .filter((x) => x && !isOfflineHref(x.href));
     chips = `<p class="fm-watch-chips">${targets
       .map(
         (x) =>
@@ -3919,7 +3937,10 @@ function watchPanelHtml(id, root) {
     stock = watchStockHtml(t.stock);
     status = t.status_line ? `<p class="fm-watch-status" data-watch-status>${esc(t.status_line)}</p>` : "";
   }
-  const fiveIds = ["carolcorp", "uwm", "rocket", "bmg", "mccarthy"];
+  const fiveIds = ["carolcorp", "uwm", "rocket", "bmg", "mccarthy"].filter((k) => {
+    const wt = (watchSpec.targets || {})[k];
+    return wt && !isOfflineHref(wt.href);
+  });
   const total = combined
     ? fiveIds.reduce((n, k) => n + ((((watchSpec.targets || {})[k] || {}).sources || []).length), 0)
     : t.total_sources || (t.sources || []).length;
@@ -4681,7 +4702,7 @@ function targetDoorsHtml(root) {
             "10 states: TX CA CO NV NM OR WA AZ AR ID"
           ]
         }
-      ],
+      ].filter((d) => !isOfflineHref(d.href)),
       root
     )}
   </section>`;
@@ -5146,7 +5167,7 @@ add(
   ${killShotsHtml("uwm", "../")}
   ${targetTabsHtml({
     evidence: `${uwmJump(uwmWall.groups || [])}
-  ${doorGrid(UWM_EVIDENCE_DOORS, "")}
+  ${doorGrid(UWM_EVIDENCE_DOORS.filter((d) => !isOfflineHref("uwm/" + d.href)), "")}
   <section id="evidence-wall">
     <h2 class="wall-heading">Evidence wall</h2>
     <p class="lede-inline">Each shelf is a folder from the Dallas evidence tree. Open a door or filter the wall. Open a file to read it on this page.</p>
@@ -6022,9 +6043,20 @@ writeShellpointIndex();
 filterSchemeGraphFile();
 
 fs.writeFileSync(path.join(ROOT, ".nojekyll"), "");
+const robotsDisallow = [
+  "/everett/",
+  "/files/everett/",
+  "/how-to-check-your-judge/",
+  "/pride-over-people/",
+  "/lawsuits/chapter-13/",
+  "/lawsuits/chapter-13-34868/"
+];
+if (isBmgDoorOffline()) {
+  robotsDisallow.push("/uwm/bmg/", "/bmg/");
+}
 fs.writeFileSync(
   path.join(ROOT, "robots.txt"),
-  `User-agent: *\nAllow: /\nDisallow: /everett/\nDisallow: /files/everett/\nDisallow: /how-to-check-your-judge/\nDisallow: /pride-over-people/\nDisallow: /lawsuits/chapter-13/\nDisallow: /lawsuits/chapter-13-34868/\nSitemap: ${site.canonical}\n`
+  `User-agent: *\nAllow: /\n${robotsDisallow.map((d) => `Disallow: ${d}`).join("\n")}\nSitemap: ${site.canonical}\n`
 );
 
 console.log(`Wrote ${pages.length} pages and ${searchIndex.length} search records.`);

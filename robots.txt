@@ -6,4 +6,6 @@ Disallow: /how-to-check-your-judge/
 Disallow: /pride-over-people/
 Disallow: /lawsuits/chapter-13/
 Disallow: /lawsuits/chapter-13-34868/
+Disallow: /uwm/bmg/
+Disallow: /bmg/
 Sitemap: https://factsmatterproject.org/

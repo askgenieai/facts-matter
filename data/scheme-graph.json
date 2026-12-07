@@ -755,20 +755,6 @@
       "center": false
     },
     {
-      "id": "bmg",
-      "name": "Black Mann & Graham LLP",
-      "chip": "Black Mann & Graham",
-      "kind": "entity",
-      "group": "foreclosure",
-      "role": "BMG is Black Mann & Graham LLP. They prepare deeds of trust, act as substitute trustee in foreclosures, and file instruments across multiple counties. Closing counsel, named trust…",
-      "status": "UNDER INVESTIGATION",
-      "href": "../../uwm/bmg/",
-      "wall": 0,
-      "people": [],
-      "instruments": [],
-      "center": false
-    },
-    {
       "id": "mccarthy",
       "name": "McCarthy Holthus LLP",
       "chip": "MCCARTHY HOLTHUS",
@@ -1099,7 +1085,7 @@
       "instrument": ""
     }
   ],
-  "count": 50,
+  "count": 49,
   "connections": 44,
   "note": "Packed public-record connections. Click a node for instruments. No home addresses."
 }

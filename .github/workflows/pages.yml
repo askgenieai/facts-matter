@@ -49,6 +49,8 @@ jobs:
             --exclude 'files/uwm/' \
             --exclude 'files/everett/' \
             --exclude 'everett/' \
+            --exclude 'uwm/bmg/' \
+            --exclude 'bmg/' \
             --exclude 'how-to-check-your-judge/' \
             --exclude 'pride-over-people/' \
             --exclude 'lawsuits/chapter-13/' \

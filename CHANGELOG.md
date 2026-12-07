@@ -20,6 +20,17 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-07 — BMG door OFFLINE (source kept)
+
+`/uwm/bmg/` and `/bmg/` unpublished for correspondence. Source stays in git (`uwm/bmg/index.html`, `bmg/index.html`, `files/uwm/bmg/`). Pages rsync-excludes those two HTML dirs. Live URLs 404. robots Disallow. Nav, homepage door, search, watch chips, entities card, and scheme-graph node unlinked. Related shelves stay live (`/uwm/bmg-national-pattern/` and the other `uwm/bmg-*` doors). Cache `site.css` / `command.css` `20261207c`.
+
+One-click restore: `scripts/restore-bmg-door.sh` (clears `content/site.json` `"offline": true` on bmg, removes the two Pages excludes, rebuilds). Then overlay-checkout, GPG commit, push. Do not git-rm.
+
+### Do not
+- Delete `uwm/bmg/`, `bmg/`, or `files/uwm/bmg/`. Restore without a new GO. `--send` Shellpoint desks. Run `load-wall.py`. Commit `mirrors.yml`, `.env`, audit PDFs, or `additional-victims.json`.
+
+---
+
 ## Session: 2026-12-07 — Shellpoint hunter armed, AG/counsel portals queued (still 0 sent)
 
 Hunter now matches Shellpoint / NewRez / Rithm (entity needles, CFPB company names SHELLPOINT PARTNERS, LLC and NEWREZ LLC, industry URLs for HousingWire / NMN / MPAmag, CourtListener terms, NMLS 3013, EDGAR CIK 0001650733). Guard Dog watches Colbert / Murray / Maletick / Alvarez / Hodges dockets. `/ops/` Target #1 board adds PA/FL/OH/MA/WA/NYDFS desks plus Alvarez and Hodges counsel. **30 empty-email portal contacts.** Tweet queue 18 HELD. Cache `site.css` / `command.css` `20261207b`. Sent this wave **0**.

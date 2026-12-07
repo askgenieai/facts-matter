@@ -28,7 +28,7 @@
     { "id": "uwm", "href": "uwm/", "label": "United Wholesale Mortgage / Cenlar" },
     { "id": "shellpoint", "href": "uwm/shellpoint/", "label": "Shellpoint / NewRez" },
     { "id": "rocket", "href": "rocket/", "label": "Rocket Mortgage" },
-    { "id": "bmg", "href": "uwm/bmg/", "label": "Black Mann & Graham" },
+    { "id": "bmg", "href": "uwm/bmg/", "label": "Black Mann & Graham", "offline": true },
     { "id": "mccarthy", "href": "uwm/mccarthy-holthus/", "label": "McCarthy Holthus" },
     { "id": "everett", "href": "everett/", "label": "Judge Scott W. Everett", "offline": true },
     { "id": "ops", "href": "ops/", "label": "Ops" },
