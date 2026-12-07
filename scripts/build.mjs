@@ -293,6 +293,12 @@ try {
 } catch {
   opsConfig = {};
 }
+let shellpointOps = {};
+try {
+  shellpointOps = readJson("content/shellpoint-ops.json");
+} catch {
+  shellpointOps = {};
+}
 let donate = {};
 try {
   donate = readJson("content/donate.json");
@@ -2124,8 +2130,8 @@ function layout({ root, title, description, current, crumb, body, extraHead, ext
   <meta name="description" content="${esc(description || site.description)}">
   <link rel="icon" href="${esc(root)}favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#07090b">
-  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261205a">
-  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261205a">
+  <link rel="stylesheet" href="${esc(root)}css/site.css?v=20261207a">
+  <link rel="stylesheet" href="${esc(root)}css/command.css?v=20261207a">
   ${body.includes("data-scheme-graph") || body.includes("id=\"forensic-notary\"") ? `  <link rel="stylesheet" href="${esc(root)}css/scheme-graph.css?v=20261202a">\n  ` : ""}${extraHead || ""}
 </head>
 <body>
@@ -2557,6 +2563,48 @@ function opsStat(label, value, attr) {
   return `<p class="ops-stat"><span>${esc(label)}</span><strong${attr ? ` ${attr}` : ""}>${esc(String(value))}</strong></p>`;
 }
 
+function shellpointOpsHtml(root) {
+  const spec = shellpointOps || {};
+  const lib = spec.library || {};
+  const rows = spec.rows || [];
+  const missing = spec.missing || [];
+  const rowHtml = rows
+    .map((r) => {
+      const st = String(r.status || "QUEUED").toUpperCase();
+      return `<tr>
+      <td>${esc(r.desk || "")}</td>
+      <td>${esc(r.channel || "")}</td>
+      <td data-status="${esc(st)}">${esc(st)}</td>
+      <td>${esc(r.note || "")}</td>
+    </tr>`;
+    })
+    .join("");
+  const missHtml = missing.map((m) => `<li>${esc(m)}</li>`).join("");
+  return `<section class="ops-t1" id="shellpoint-target" aria-label="Target 1 Shellpoint NewRez">
+    <header class="ops-t1-head">
+      <p class="ops-t1-kicker">${esc(spec.kicker || "TARGET #1")}</p>
+      <h2>${esc(spec.title || "Shellpoint / NewRez")}</h2>
+      <p>${esc(spec.lede || "")}</p>
+    </header>
+    <div class="ops-t1-stats">
+      ${opsStat("Classified mill", Number(lib.classified || 0).toLocaleString())}
+      ${opsStat("Dirty / clean", `${Number(lib.dirty || 0).toLocaleString()} / ${Number(lib.clean || 0).toLocaleString()}`)}
+      ${opsStat("Mill PDFs packed", Number(lib.mill_pdfs_packed || 0).toLocaleString())}
+      ${opsStat("Door files", Number(lib.door_files || 0).toLocaleString())}
+      ${opsStat("Sent this wave", Number(spec.sent_this_wave || 0).toLocaleString())}
+      ${opsStat("Responses packed", Number(spec.responses || 0).toLocaleString())}
+    </div>
+    <div class="ops-t1-table-wrap">
+      <table class="ops-t1-table">
+        <thead><tr><th>Desk</th><th>Channel</th><th>Status</th><th>Note</th></tr></thead>
+        <tbody>${rowHtml}</tbody>
+      </table>
+    </div>
+    ${missHtml ? `<div class="ops-t1-missing"><p class="ops-t1-kicker">Missing from packed library</p><ul>${missHtml}</ul></div>` : ""}
+    <p class="ops-t1-note">${esc(spec.note || "")} Door: <a href="${esc(root)}uwm/shellpoint/">/uwm/shellpoint/</a></p>
+  </section>`;
+}
+
 function opsTeaserHtml(root) {
   const size = colonyPublic.colony || {};
   const rec = colonyPublic.recruiter || {};
@@ -2978,6 +3026,7 @@ function opsFloorHtml(root) {
       ${opsStat("Downloads", "not counted", "data-ops-downloads")}
       ${opsStat("Uptime", "—", "data-ops-uptime")}
     </div>
+    ${shellpointOpsHtml(root)}
     ${escalationHtml(root)}
     ${survivalHtml(root)}
     ${incentiveHtml(root)}

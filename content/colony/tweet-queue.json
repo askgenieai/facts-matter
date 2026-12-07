@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-02T02:04:16Z",
+  "updated": "2026-12-07T18:00:00Z",
   "status": "HELD",
   "send_armed": false,
-  "composed": 13,
+  "composed": 16,
   "posted": 0,
-  "held": 13,
+  "held": 16,
   "items": [
     {
       "id": "d4a0e7009ce366c7",
@@ -135,6 +135,36 @@
       "entity": "CarolCorp",
       "defect": "name_swap",
       "composed_at": "2026-12-02T01:50:31Z"
+    },
+    {
+      "id": "sp-t1-155m-20261207",
+      "status": "HELD",
+      "text": "TARGET 1: NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013). Packed 48-state $15.5M NYDFS/CSBS order. 39,918 dirty clerk instruments indexed. factsmatterproject.org/uwm/shellpoint/",
+      "instrument": "",
+      "county": "",
+      "entity": "Shellpoint",
+      "defect": "enforcement",
+      "composed_at": "2026-12-07T18:00:00Z"
+    },
+    {
+      "id": "sp-t1-petition-20261207",
+      "status": "HELD",
+      "text": "Dallas County Original Petition dated Dec 3, 2026 — 10 counts, 8 defendants — NewRez / Shellpoint / Rithm. Cause number blank on the packed file. factsmatterproject.org/uwm/shellpoint/",
+      "instrument": "",
+      "county": "Dallas",
+      "entity": "Shellpoint",
+      "defect": "lawsuit",
+      "composed_at": "2026-12-07T18:00:00Z"
+    },
+    {
+      "id": "sp-t1-cfpb-20261207",
+      "status": "HELD",
+      "text": "CFPB complaint database: 13,913 complaints naming Shellpoint Partners, LLC (Jan 1, 2022–Dec 2, 2026). Screenshots packed. factsmatterproject.org/uwm/shellpoint/",
+      "instrument": "",
+      "county": "",
+      "entity": "Shellpoint",
+      "defect": "cfpb",
+      "composed_at": "2026-12-07T18:00:00Z"
     }
   ]
 }

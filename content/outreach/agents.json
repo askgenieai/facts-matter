@@ -6,6 +6,28 @@
   "dedup_days": 30,
   "agents": [
     {
+      "id": "shellpoint",
+      "name": "Shellpoint / NewRez Agent",
+      "short": "Shellpoint",
+      "url": "uwm/shellpoint/",
+      "issue": "NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013) public-record mill, boarding file, and packed enforcement orders",
+      "scan": [
+        "CFPB consumer complaint portal",
+        "Texas AG Consumer Protection",
+        "Texas Department of Savings and Mortgage Lending",
+        "OCC ConsumerComplaints follow-up",
+        "FHA Resource Center SR 08759246",
+        "HUD OIG hotline follow-up",
+        "NYDFS / CSBS",
+        "Washington DFI",
+        "Pennsylvania DoBS",
+        "Colbert v. NewRez counsel",
+        "Murray v. NewRez counsel",
+        "Maletick v. NewRez counsel",
+        "MPAmag / HousingWire / National Mortgage News"
+      ]
+    },
+    {
       "id": "carolcorp",
       "name": "CarolCorp Agent",
       "short": "CarolCorp",

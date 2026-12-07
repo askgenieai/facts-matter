@@ -20,6 +20,17 @@ Live: https://factsmatterproject.org/ (GitHub Pages custom domain)
 
 ---
 
+## Session: 2026-12-07 — Shellpoint Target #1 ops board (outreach QUEUED, no blast)
+
+`/ops/` now opens with a **TARGET #1 — Shellpoint / NewRez** board: classified mill 47,826 / 39,918 dirty / 7,908 clean, 265 mill PDFs packed, 674 door files, **sent this wave 0**, **responses packed 0**. Rows are FILED / QUEUED / HELD / CLOSED / MISSING RECEIPT. No invented SENT.
+
+Hunter terms now include Shellpoint / NewRez. Public-records desk has a Shellpoint agent with **empty-email portal rows** so `outreach.yml` cannot auto-send this wave. Tweet queue +3 Shellpoint items, still **HELD**. Drafts live in WAR_ROOM `FACTS_MATTER_SECURITY/colony/shellpoint-outreach-2026-12-07/` (not Pages). Cache `site.css` / `command.css` `20261207a`.
+
+### Do not
+- `--send` the two-hour desk, live-blast attorneys/journalists/AGs, or arm social. File a third HUD OIG original. Mix CarolCorp IC3/TCR/SML 270385 into Shellpoint. Treat Yates as active (final approval Apr 9, 2025). Invent FHA SR #08759246 as packed (receipt missing). Git-add the 45 GB mill. Fake SENT. Restore Everett. Live-blast 296. Run `load-wall.py`.
+
+---
+
 ## Session: 2026-12-05 — Everett / bankruptcy-court doors OFFLINE (source kept)
 
 Public site is evidence, not grievances. Judge Everett, the bankruptcy-court office, and Chapter 13 doors are unpublished. Source stays in git. Pages 404s. Defendant doors stay live.

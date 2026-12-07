@@ -30,7 +30,10 @@
         "Cenlar",
         "Rocket Mortgage",
         "CarolCorp",
-        "Private Mortgage Group"
+        "Private Mortgage Group",
+        "Shellpoint",
+        "NewRez",
+        "Shellpoint Mortgage Servicing"
       ]
     },
     {
@@ -69,9 +72,17 @@
         "United Wholesale Mortgage",
         "Cenlar FSB",
         "Black Mann Graham",
+        "McCarthy Holthus",
+        "CarolCorp",
+        "DC-26-22025",
         "26-34868-swe13",
         "Scott W. Everett",
-        "26-34868"
+        "26-34868",
+        "NewRez",
+        "Shellpoint Mortgage Servicing",
+        "Colbert v. NewRez",
+        "Maletick v. NewRez",
+        "Murray v. NewRez"
       ]
     },
     {
@@ -83,7 +94,10 @@
         "Cenlar",
         "Rocket Mortgage",
         "CarolCorp",
-        "Private Mortgage Group"
+        "Private Mortgage Group",
+        "Shellpoint",
+        "NewRez LLC",
+        "Rithm Capital"
       ]
     },
     {
@@ -93,7 +107,8 @@
       "sites": [
         "HousingWire",
         "National Mortgage News",
-        "DS News"
+        "DS News",
+        "MPAmag"
       ]
     },
     {

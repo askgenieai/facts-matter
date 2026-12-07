@@ -1,7 +1,67 @@
 {
-  "updated": "2026-11-30T08:30:00+00:00",
-  "note": "Named desks the public-records machine queues. Role inboxes and complaint portals only. No LinkedIn harvest. No personal emails. Entity-page feed lines are desk theater; outreach log SENT stays packed 0 on this engine until a real send.",
+  "updated": "2026-12-07T12:00:00+00:00",
+  "note": "Named desks the public-records machine queues. Role inboxes and complaint portals only. No LinkedIn harvest. No personal emails. Entity-page feed lines are desk theater; outreach log SENT stays packed 0 on this engine until a real send. Shellpoint rows are portal-only (empty email) so the two-hour Action cannot blast them.",
   "targets": [
+    {
+      "id": "shellpoint-cfpb",
+      "name": "CFPB consumer complaint portal",
+      "org": "Consumer Financial Protection Bureau",
+      "role": "Consumer complaint portal",
+      "agents": ["shellpoint"],
+      "contact_id": "shellpoint-cfpb-portal",
+      "channel": "portal",
+      "source_url": "https://www.consumerfinance.gov/complaint/"
+    },
+    {
+      "id": "shellpoint-txag",
+      "name": "Texas AG Consumer Protection",
+      "org": "Texas Attorney General",
+      "role": "Consumer complaint portal",
+      "agents": ["shellpoint"],
+      "contact_id": "shellpoint-txag-portal",
+      "channel": "portal",
+      "source_url": "https://www.texasattorneygeneral.gov/consumer-protection/file-a-consumer-complaint"
+    },
+    {
+      "id": "shellpoint-sml",
+      "name": "Texas SML",
+      "org": "Texas Department of Savings and Mortgage Lending",
+      "role": "Consumer complaint portal",
+      "agents": ["shellpoint"],
+      "contact_id": "shellpoint-sml-portal",
+      "channel": "portal",
+      "source_url": "https://www.sml.texas.gov/consumers/complaints/form/"
+    },
+    {
+      "id": "shellpoint-occ",
+      "name": "OCC HelpWithMyBank",
+      "org": "Office of the Comptroller of the Currency",
+      "role": "Pending case follow-up",
+      "agents": ["shellpoint"],
+      "contact_id": "shellpoint-occ-portal",
+      "channel": "portal",
+      "source_url": "https://www.helpwithmybank.gov/"
+    },
+    {
+      "id": "shellpoint-fha",
+      "name": "FHA Resource Center SR 08759246",
+      "org": "FHA Resource Center",
+      "role": "Service request follow-up",
+      "agents": ["shellpoint"],
+      "contact_id": "shellpoint-fha-portal",
+      "channel": "portal",
+      "source_url": "https://answers.hud.gov/"
+    },
+    {
+      "id": "shellpoint-hud-oig",
+      "name": "HUD OIG hotline",
+      "org": "HUD Office of Inspector General",
+      "role": "Already filed — no third original",
+      "agents": ["shellpoint"],
+      "contact_id": "shellpoint-hud-oig-portal",
+      "channel": "portal",
+      "source_url": "https://www.hudoig.gov/hotline"
+    },
     {
       "id": "seana-willing",
       "name": "Seana Willing",

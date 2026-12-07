@@ -731,6 +731,116 @@
       "beat": "mortgage origination, servicing, housing fraud",
       "source_url": "https://oag.ca.gov/housing",
       "priority": 1
+    },
+    {
+      "id": "shellpoint-cfpb-portal",
+      "agents": ["shellpoint"],
+      "org": "CFPB — consumer complaint portal (Shellpoint / NewRez)",
+      "role": "Consumer complaint portal",
+      "email": "",
+      "jurisdiction": "United States",
+      "beat": "mortgage servicing, NewRez LLC d/b/a Shellpoint Mortgage Servicing",
+      "source_url": "https://www.consumerfinance.gov/complaint/",
+      "priority": 1
+    },
+    {
+      "id": "shellpoint-txag-portal",
+      "agents": ["shellpoint"],
+      "org": "Texas Attorney General — Consumer Protection (Shellpoint)",
+      "role": "Consumer complaint portal",
+      "email": "",
+      "jurisdiction": "Texas",
+      "beat": "mortgage servicing, NewRez / Shellpoint",
+      "source_url": "https://www.texasattorneygeneral.gov/consumer-protection/file-a-consumer-complaint",
+      "priority": 1
+    },
+    {
+      "id": "shellpoint-sml-portal",
+      "agents": ["shellpoint"],
+      "org": "Texas Department of Savings and Mortgage Lending — Shellpoint NMLS 3013",
+      "role": "Consumer complaint portal",
+      "email": "",
+      "jurisdiction": "Texas",
+      "beat": "mortgage servicer licensing, NMLS 3013",
+      "source_url": "https://www.sml.texas.gov/consumers/complaints/form/",
+      "priority": 1
+    },
+    {
+      "id": "shellpoint-occ-portal",
+      "agents": ["shellpoint"],
+      "org": "OCC HelpWithMyBank — Shellpoint follow-up",
+      "role": "Consumer complaint portal",
+      "email": "",
+      "jurisdiction": "United States",
+      "beat": "OCC-supervised servicing, pending case number",
+      "source_url": "https://www.helpwithmybank.gov/",
+      "priority": 1
+    },
+    {
+      "id": "shellpoint-fha-portal",
+      "agents": ["shellpoint"],
+      "org": "FHA Resource Center — Service Request 08759246",
+      "role": "Resource Center portal",
+      "email": "",
+      "jurisdiction": "United States",
+      "beat": "FHA servicing, packed confirmation missing",
+      "source_url": "https://answers.hud.gov/",
+      "priority": 1
+    },
+    {
+      "id": "shellpoint-hud-oig-portal",
+      "agents": ["shellpoint"],
+      "org": "HUD OIG hotline — already filed; no third original",
+      "role": "Hotline form / phone / mail",
+      "email": "",
+      "jurisdiction": "United States",
+      "beat": "HUD programs, FHA servicing",
+      "source_url": "https://www.hudoig.gov/hotline",
+      "priority": 1
+    },
+    {
+      "id": "shellpoint-mpamag-portal",
+      "agents": ["shellpoint"],
+      "org": "MPAmag — Tez Romero Shellpoint coverage",
+      "role": "Newsroom contact portal",
+      "email": "",
+      "jurisdiction": "United States",
+      "beat": "Shellpoint / NewRez servicing lawsuits",
+      "source_url": "https://www.mpamag.com/us/authors/tez-romero",
+      "priority": 2
+    },
+    {
+      "id": "shellpoint-colbert-counsel",
+      "agents": ["shellpoint"],
+      "org": "Colbert v. NewRez — E.D. Pa. 2:26-cv-00255 — Langer Grogan",
+      "role": "Plaintiff counsel of record",
+      "email": "",
+      "jurisdiction": "Pennsylvania",
+      "beat": "zombie-second class, NewRez",
+      "source_url": "https://www.langergrogan.com/",
+      "priority": 1
+    },
+    {
+      "id": "shellpoint-murray-counsel",
+      "agents": ["shellpoint"],
+      "org": "Murray v. NewRez — M.D. Fla. 5:26-cv-00142 — Rebbecca Goodall Law PA",
+      "role": "Plaintiff counsel of record",
+      "email": "",
+      "jurisdiction": "Florida",
+      "beat": "RESPA, NewRez / Shellpoint",
+      "source_url": "https://rgoodalllaw.com/",
+      "priority": 1
+    },
+    {
+      "id": "shellpoint-maletick-counsel",
+      "agents": ["shellpoint"],
+      "org": "Maletick v. NewRez — W.D. Pa. 2:26-cv-00389 — Dann Law",
+      "role": "Plaintiff counsel of record",
+      "email": "",
+      "jurisdiction": "Pennsylvania",
+      "beat": "consumer credit, NewRez",
+      "source_url": "https://dannlaw.com/contact/",
+      "priority": 1
     }
   ],
   "scan_pages": [

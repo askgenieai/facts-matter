@@ -2071,6 +2071,96 @@ html:has([data-ops-floor="full"]) .site-footer-legal {
   overflow-wrap: anywhere;
 }
 
+.ops-t1 {
+  margin: 0 0 1.1rem;
+  padding: 0.9rem 0.85rem 1rem;
+  border: 1px solid var(--ops-alert);
+  background: var(--ops-panel);
+}
+.ops-t1-head h2 {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.05rem, 2.2vw, 1.45rem);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ops-alert);
+  font-weight: 400;
+}
+.ops-t1-kicker {
+  margin: 0 0 0.25rem;
+  font-size: 0.62rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--ops-hold);
+}
+.ops-t1-head p {
+  margin: 0;
+  max-width: 52rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--ops-dim);
+}
+.ops-t1-stats {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin: 0.85rem 0 0.85rem;
+}
+.ops-t1-table-wrap {
+  overflow-x: auto;
+  margin: 0 0 0.85rem;
+}
+.ops-t1-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.72rem;
+}
+.ops-t1-table th,
+.ops-t1-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.4rem 0.45rem;
+  border-bottom: 1px solid var(--ops-line);
+}
+.ops-t1-table th {
+  color: var(--ops-dim);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 0.58rem;
+}
+.ops-t1-table td[data-status="QUEUED"],
+.ops-t1-table td[data-status="HELD"],
+.ops-t1-table td[data-status="MISSING RECEIPT"] {
+  color: var(--ops-hold);
+}
+.ops-t1-table td[data-status="FILED"] {
+  color: var(--ops-green);
+}
+.ops-t1-table td[data-status="CLOSED"] {
+  color: var(--ops-dim);
+}
+.ops-t1-missing ul {
+  margin: 0.35rem 0 0;
+  padding-left: 1.1rem;
+  color: var(--ops-dim);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+.ops-t1-note {
+  margin: 0.7rem 0 0;
+  font-size: 0.72rem;
+  line-height: 1.45;
+  color: var(--ops-dim);
+}
+.ops-t1-note a {
+  color: var(--ops-green);
+}
+@media (max-width: 900px) {
+  .ops-t1-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .ops-live-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

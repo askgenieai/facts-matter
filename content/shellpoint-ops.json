@@ -1,0 +1,139 @@
+{
+  "kicker": "TARGET #1",
+  "title": "Shellpoint / NewRez",
+  "lede": "NewRez LLC d/b/a Shellpoint Mortgage Servicing (NMLS 3013), parent Rithm Capital Corp (NYSE: RITM). Public-records pressure board. Counts are packed files. Outreach rows stay QUEUED until a named send. This wave has not been sent.",
+  "updated": "2026-12-07",
+  "library": {
+    "classified": 47826,
+    "dirty": 39918,
+    "clean": 7908,
+    "mill_pdfs_packed": 265,
+    "door_files": 674,
+    "note": "GitHub Pages cannot host the 45 GB mill. The 47,826 classified clerk filenames are searchable. OPEN is live only when a PDF is packed."
+  },
+  "sent_this_wave": 0,
+  "responses": 0,
+  "rows": [
+    {
+      "desk": "CFPB consumer complaint portal",
+      "channel": "portal",
+      "status": "QUEUED",
+      "note": "13,913 is the Shellpoint Partners, LLC database screenshot. Not a packed Sykes complaint number on this door."
+    },
+    {
+      "desk": "Texas AG Consumer Protection",
+      "channel": "portal",
+      "status": "QUEUED",
+      "note": "communications@oag.texas.gov already holds the CarolCorp package. Shellpoint-specific complaint is not packed as sent."
+    },
+    {
+      "desk": "Texas Department of Savings and Mortgage Lending",
+      "channel": "portal",
+      "status": "QUEUED",
+      "note": "File 270385 CLOSED is CarolCorp / Ussery. Shellpoint NMLS 3013 needs its own complaint."
+    },
+    {
+      "desk": "OCC HelpWithMyBank / ConsumerComplaints",
+      "channel": "email + call",
+      "status": "FILED",
+      "note": "Dec 5 email to ConsumerComplaints@occ.treas.gov. Case number pending. Call 800-613-6743. PublicAffairs3 bounced."
+    },
+    {
+      "desk": "FHA Resource Center SR #08759246",
+      "channel": "portal",
+      "status": "MISSING RECEIPT",
+      "note": "User-stated as filed. No packed confirmation in files/uwm/shellpoint/regulatory or WAR_ROOM/21_AGENCY_COMPLAINTS."
+    },
+    {
+      "desk": "HUD OIG hotline",
+      "channel": "web form / phone / mail",
+      "status": "FILED",
+      "note": "Oct 31 original + Dec 5 supplement. Confirmation page, no number. hotline@hudoig.gov bounced 550 .gov-only. Do not file a third original. Working follow-up: 1-800-347-3735 or mail 2415 Eisenhower Ave, Alexandria VA 22314."
+    },
+    {
+      "desk": "SEC TCR",
+      "channel": "portal",
+      "status": "FILED",
+      "note": "17915-172-253-844 (Oct 8) plus Shellpoint supplement 17964-653-760-895 (Dec 5). Not CarolCorp 17961. Addendum 2 not submitted."
+    },
+    {
+      "desk": "FBI IC3 Shellpoint",
+      "channel": "portal",
+      "status": "FILED",
+      "note": "92c6848e58ac4d2fab536a73a9e62241 (Dec 5). Separate from UWM IC3 ac283121c4f9423180848a54e5cc5581."
+    },
+    {
+      "desk": "NYDFS / CSBS 48-state order",
+      "channel": "desk",
+      "status": "QUEUED",
+      "note": "$15.5M consent order Aug 12, 2026 packed. Desk not mailed this wave."
+    },
+    {
+      "desk": "Washington DFI",
+      "channel": "desk",
+      "status": "QUEUED",
+      "note": "$4.175M charges Apr 2026 / $3M consent Nov 2026 packed."
+    },
+    {
+      "desk": "Pennsylvania DoBS Docket 260028",
+      "channel": "desk",
+      "status": "QUEUED",
+      "note": "Joined the $15.5M order. Separate docket PDF not packed."
+    },
+    {
+      "desk": "Colbert v. NewRez — E.D. Pa. 2:26-cv-00255",
+      "channel": "counsel",
+      "status": "QUEUED",
+      "note": "Ackelsberg / Nagdeman / Labush, Langer Grogan. Complaint PDF not packed. Draft holds firm emails off this page."
+    },
+    {
+      "desk": "Murray v. NewRez — M.D. Fla. 5:26-cv-00142",
+      "channel": "counsel",
+      "status": "QUEUED",
+      "note": "Rebbecca Goodall Law PA. Docket packed. Complaint PDF not packed."
+    },
+    {
+      "desk": "Maletick v. NewRez — W.D. Pa. 2:26-cv-00389",
+      "channel": "counsel",
+      "status": "QUEUED",
+      "note": "Marc E. Dann / Dann Law. Complaint and docket not packed."
+    },
+    {
+      "desk": "Yates v. NewRez — D. Md. 8:21-cv-03044",
+      "channel": "counsel",
+      "status": "CLOSED",
+      "note": "Final approval April 9, 2025. Not an active case. No send."
+    },
+    {
+      "desk": "Tez Romero — MPAmag",
+      "channel": "media",
+      "status": "QUEUED",
+      "note": "2026 Shellpoint bylines packed as citations. Named inbox not packed. No send."
+    },
+    {
+      "desk": "HousingWire / National Mortgage News",
+      "channel": "media",
+      "status": "QUEUED",
+      "note": "Newsroom rows stay empty-email until a packed named-reporter inbox exists."
+    },
+    {
+      "desk": "Public posts / social",
+      "channel": "X · Facebook",
+      "status": "HELD",
+      "note": "Accounts not created. Tweet queue stays HELD. send_armed false."
+    }
+  ],
+  "missing": [
+    "40,000+ mill PDFs as downloadable files (265 packed samples; rest filename-indexed)",
+    "Colbert complaint PDF",
+    "Maletick complaint and docket",
+    "FHA Resource Center SR #08759246 confirmation",
+    "HUD OIG Dec 5 supplement screenshot (Oct 31 confirmation is packed)",
+    "Pennsylvania DoBS Docket 260028 PDF",
+    "Dallas County cause number on the Dec 3, 2026 petition (blank on the packed file)",
+    "Harris County mill (0 dirty / 0 clean in the classified index)",
+    "~40 GB Debt Doctor MP4s (YouTube listings only; 93 MP3s packed)",
+    "Castellon complaint (terminated; dismissed with prejudice — do not treat as a win)"
+  ],
+  "note": "Shellpoint desks on /uwm/shellpoint/ stay QUEUED. The two-hour public-records Action is not armed for this wave. Household email stays gated. Recruiter TEXT is the CarolCorp 35-household channel, not a Shellpoint blast. CFPB 13,913 is Shellpoint Partners. Massachusetts AG $4.65M is SLS / NewRez successor, not a Shellpoint servicing verdict on this file."
+}
