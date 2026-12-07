@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T23:40:23Z",
-  "checks": 12,
-  "changes": 44,
+  "updated": "2026-12-07T04:46:05Z",
+  "checks": 13,
+  "changes": 48,
   "alerts": 3,
   "pmg": "ONLINE \u2014 MONITORING",
   "events": [
@@ -1050,6 +1050,93 @@
       "url": "",
       "kind": "change",
       "hash": "8d49d8cde57c977c9d9dd8f2",
+      "note": "unkeyed HTML"
+    },
+    {
+      "id": "f094c742a5799f5e",
+      "at": "2026-12-07T04:46:03Z",
+      "site": "pmg_www",
+      "url": "https://www.privatemortgagegroup.com/",
+      "status": 200,
+      "hash": "2df7d8454e497f1b47a5da14",
+      "length": 46072,
+      "title": "ITIN Mortgage Lender Texas | Private Mortgage Group | NMLS #2524161",
+      "captcha": false,
+      "kind": "ok",
+      "error": ""
+    },
+    {
+      "id": "7d6e81411cc32a04",
+      "at": "2026-12-07T04:46:03Z",
+      "site": "nmls_244917",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/244917",
+      "status": 403,
+      "hash": "dfea680ef43f5bf6ea09a010",
+      "length": 5635,
+      "title": "Just a moment...",
+      "captcha": true,
+      "kind": "change",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "4871eaba1f8b4aa8",
+      "at": "2026-12-07T04:46:03Z",
+      "site": "nmls_2524161",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/2524161",
+      "status": 403,
+      "hash": "1561f9e8da70af0fd3559138",
+      "length": 5626,
+      "title": "Just a moment...",
+      "captcha": true,
+      "kind": "change",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "acd4f107428236ad",
+      "at": "2026-12-07T04:46:04Z",
+      "site": "ekd",
+      "url": "https://ekdlaw.com/",
+      "status": 200,
+      "hash": "58232ed6bf4e89051b56e8e3",
+      "length": 287159,
+      "title": "Full Service Law Firm | Weatherford, TX | Eggleston King Davis, LLP",
+      "captcha": true,
+      "kind": "ok",
+      "error": ""
+    },
+    {
+      "id": "d58e347688b01960",
+      "at": "2026-12-07T04:46:05Z",
+      "site": "thompsoncoe",
+      "url": "https://www.thompsoncoe.com/",
+      "status": 200,
+      "hash": "12060b271686b6f0f434158b",
+      "length": 195554,
+      "title": "Complex Litigation Law Firm | High-Stakes Litigation Attorneys",
+      "captcha": false,
+      "kind": "change",
+      "error": ""
+    },
+    {
+      "id": "c7ae31d2b059c879",
+      "at": "2026-12-07T04:46:05Z",
+      "site": "mccarthy",
+      "url": "https://www.mccarthy-holthus.com/",
+      "status": 0,
+      "hash": "",
+      "length": 0,
+      "title": "",
+      "captcha": false,
+      "kind": "baseline",
+      "error": "URLError"
+    },
+    {
+      "id": "267f4075d503982b",
+      "at": "2026-12-07T04:46:05Z",
+      "site": "dc-26-22025",
+      "url": "",
+      "kind": "change",
+      "hash": "ee082480c11fdfde604d36b0",
       "note": "unkeyed HTML"
     }
   ]
