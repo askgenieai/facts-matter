@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:36:23Z",
+  "updated": "2026-12-08T20:51:44Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-05T07:53:28Z",
-      "agent": "hunter",
-      "text": "Public records queries returned zero new results across all checked agencies and databases. The hunt execution skipped the crawl via the fast path due to HTTP errors during search\u2026",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-05T07:53:45Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "Public records show an analyst run identifying 11 critical items and 2 major items, with no new items or receipts recorded.",
       "kind": "ok"
+    },
+    {
+      "at": "2026-12-08T20:51:44Z",
+      "agent": "recruiter",
+      "text": "The recruiter run status is listed as HELD. No messages were composed, followed up, or sent.",
+      "kind": "hold"
     }
   ],
   "upgrades": {
