@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:06:53Z",
+  "updated": "2026-12-08T05:17:08Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -26,24 +26,12 @@
     "receipts": 0
   },
   "guard": {
-    "last_run": "2026-12-07T16:27:45Z",
+    "last_run": "2026-12-08T05:17:08Z",
     "changes": 4,
-    "alerts": 2,
+    "alerts": 0,
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-04T19:48:53Z",
-      "agent": "guard",
-      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
-      "kind": "scan"
-    },
-    {
-      "at": "2026-12-04T19:48:55Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 22 packed",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-04T20:55:20Z",
       "agent": "hunter",
@@ -271,6 +259,18 @@
       "agent": "analyst",
       "text": "The recent analyst run identified 11 critical items and 2 major items, with zero new items or receipts recorded. Public records reflect no additional details or contacts for these\u2026",
       "kind": "ok"
+    },
+    {
+      "at": "2026-12-08T05:17:06Z",
+      "agent": "guard",
+      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-08T05:17:08Z",
+      "agent": "analyst",
+      "text": "EDGAR watch 0 new / 22 packed",
+      "kind": "scan"
     }
   ],
   "upgrades": {
