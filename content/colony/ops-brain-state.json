@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:09:05Z",
+  "updated": "2026-12-08T02:57:49Z",
   "gemini_model": "gemini-3.5-flash-lite",
   "household": {
     "queued": [],
@@ -11,43 +11,50 @@
     "carolcorp": {
       "started_at": "2026-11-30T02:45:11Z",
       "entity_inboxes": [],
-      "day1": "2026-11-30T02:45:20Z"
+      "day1": "2026-11-30T02:45:20Z",
+      "day7": "2026-12-08T02:57:23Z"
     },
     "uwm": {
       "started_at": "2026-11-30T02:45:20Z",
       "entity_inboxes": [
         "info@uwm.com"
       ],
-      "day1": "2026-11-30T02:45:33Z"
+      "day1": "2026-11-30T02:45:33Z",
+      "day7": "2026-12-08T02:57:26Z"
     },
     "bmg": {
       "started_at": "2026-11-30T02:45:33Z",
       "entity_inboxes": [
         "contact@bmgattorneys.com"
       ],
-      "day1": "2026-11-30T02:45:43Z"
+      "day1": "2026-11-30T02:45:43Z",
+      "day7": "2026-12-08T02:57:29Z"
     },
     "mccarthy": {
       "started_at": "2026-11-30T02:45:43Z",
       "entity_inboxes": [
         "info@mccarthyholthus.com"
       ],
-      "day1": "2026-11-30T02:45:51Z"
+      "day1": "2026-11-30T02:45:51Z",
+      "day7": "2026-12-08T02:57:31Z"
     },
     "rocket": {
       "started_at": "2026-11-30T02:45:51Z",
       "entity_inboxes": [],
-      "day1": "2026-11-30T02:45:58Z"
+      "day1": "2026-11-30T02:45:58Z",
+      "day7": "2026-12-08T02:57:34Z"
     },
     "sn": {
       "started_at": "2026-11-30T02:45:58Z",
       "entity_inboxes": [],
-      "day1": "2026-11-30T02:46:04Z"
+      "day1": "2026-11-30T02:46:04Z",
+      "day7": "2026-12-08T02:57:38Z"
     },
     "everett": {
       "started_at": "2026-11-30T20:13:24Z",
       "entity_inboxes": [],
-      "day1": "2026-11-30T20:13:37Z"
+      "day1": "2026-11-30T20:13:37Z",
+      "day7": "2026-12-08T02:57:45Z"
     }
   },
   "messages": [
@@ -363,6 +370,48 @@
       "entity": "everett",
       "org": "The Dallas Morning News \u2014 Tips",
       "provider_status": ""
+    },
+    {
+      "at": "2026-12-08T02:57:24Z",
+      "to": "info@uwm.com",
+      "subject": "Still no response. The evidence is public.",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_operation_01m99sb932e0krp9mrya72dvjd",
+      "kind": "entity",
+      "key": "uwm:entity:info@uwm.com:day7",
+      "step": "day7",
+      "entity": "uwm",
+      "org": "United Wholesale Mortgage",
+      "provider_status": ""
+    },
+    {
+      "at": "2026-12-08T02:57:27Z",
+      "to": "contact@bmgattorneys.com",
+      "subject": "Still no response. The evidence is public.",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_operation_01m99sbbj2f5ssv25d7fa65dxx",
+      "kind": "entity",
+      "key": "bmg:entity:contact@bmgattorneys.com:day7",
+      "step": "day7",
+      "entity": "bmg",
+      "org": "Black Mann & Graham LLP",
+      "provider_status": ""
+    },
+    {
+      "at": "2026-12-08T02:57:30Z",
+      "to": "info@mccarthyholthus.com",
+      "subject": "Still no response. The evidence is public.",
+      "status": "sent",
+      "via": "twilio_email",
+      "id": "comms_operation_01m99sbdv0e86bxvdb203y17s0",
+      "kind": "entity",
+      "key": "mccarthy:entity:info@mccarthyholthus.com:day7",
+      "step": "day7",
+      "entity": "mccarthy",
+      "org": "McCarthy Holthus LLP",
+      "provider_status": ""
     }
   ],
   "alerts": [
@@ -406,15 +455,15 @@
     }
   ],
   "last": {
-    "scrape": "2026-12-03T20:34:11Z",
-    "entity": "2026-12-03T20:34:34Z",
-    "household": "2026-12-03T20:34:34Z",
+    "scrape": "2026-12-08T02:57:16Z",
+    "entity": "2026-12-08T02:57:45Z",
+    "household": "2026-12-08T02:57:45Z",
     "watchdog_evening": "2026-12-03",
     "watchdog_day": "2026-12-05",
-    "checkin_evening": "2026-12-02"
+    "checkin_evening": "2026-12-07"
   },
   "scrape": {
-    "at": "2026-12-03T20:34:11Z",
+    "at": "2026-12-08T02:57:16Z",
     "hits": 0,
     "ran": [
       "courtlistener",
@@ -424,10 +473,10 @@
       "pacer"
     ],
     "notes": {
-      "courtlistener": "skipped \u2014 CourtListener v4 needs COURTLISTENER_TOKEN; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
+      "courtlistener": "skipped \u2014 CourtListener v4 needs COURTLISTENER_TOKEN; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403; NewRez: HTTP 403; Shellpoint Mortgage Servicing: HTTP 403; Colbert v. NewRez: HTTP 403; Maletick v. NewRez: HTTP 403; Murray v. NewRez: HTTP 403",
       "county_clerks": "Dallas: Blocked by anti-bot protection: Cloudflare JS challenge; Collin: index loaded, no target names on landing page; Denton: Blocked by anti-bot protection: Cloudflare JS challenge; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page; engine Crawl4AI",
-      "pmg_site": "engine urllib; ONLINE www; apex TLS infra (not a takedown); wayback 20261203150557; no content change",
-      "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=0; ntfy skipped \u2014 no COLONY_NTFY_TOPIC",
+      "pmg_site": "engine urllib; ONLINE www; apex TLS infra (not a takedown); wayback 20261208015723; no content change",
+      "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=0; no change",
       "pacer": "skipped \u2014 PACER is a paid login system; CourtListener is the public docket path",
       "tinyfish": "backup idle \u2014 set TINYFISH_API_KEY (free at agent.tinyfish.ai)"
     },
@@ -445,6 +494,12 @@
       "at": "2026-12-03T02:05:13Z",
       "via": "quo",
       "text": "FACTS MATTER 8pm: brain OK. email sent 0 del 0 bounce 0 opens n/a. visitors 277 hr 0 pv 1. replies none. PMG online. site live. court no token; hunt 0.",
+      "slot": "evening"
+    },
+    {
+      "at": "2026-12-08T02:57:49Z",
+      "via": "quo",
+      "text": "FACTS MATTER 8pm: brain OK. email sent 3 del 0 bounce 0 opens n/a. visitors 301 hr 0 pv 32. replies none. PMG online. site live. court no token; hunt 0.",
       "slot": "evening"
     }
   ]
