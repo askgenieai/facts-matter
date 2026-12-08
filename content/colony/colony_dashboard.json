@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:17:08Z",
+  "updated": "2026-12-08T05:26:30Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-04T20:55:20Z",
-      "agent": "hunter",
-      "text": "The hunt run returned no new public records, with zero findings across CFPB, Google News, CourtListener, and county clerk sources. Several target entities and county websites enco\u2026",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-04T20:55:39Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 22 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-08T05:26:30Z",
+      "agent": "recruiter",
+      "text": "The recruiter record shows a status of HELD with zero composed, sent, or follow-up actions recorded. Public records confirm no outreach activity took place.",
+      "kind": "hold"
     }
   ],
   "upgrades": {
