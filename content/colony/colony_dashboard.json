@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:27:45Z",
+  "updated": "2026-12-08T02:06:35Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-07T08:20:42Z",
+    "last_run": "2026-12-08T02:06:34Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-04T11:07:56Z",
-      "agent": "guard",
-      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-04T11:07:57Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 22 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-08T02:06:35Z",
+      "agent": "hunter",
+      "text": "Public record searches returned zero new records across CFPB, Google News, CourtListener, and county clerk databases due to HTTP errors and search walls. The hunt script was skipp\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
