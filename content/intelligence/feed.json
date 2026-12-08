@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T02:31:48Z",
-  "last_scan": "2026-12-08T02:31:48Z",
+  "updated": "2026-12-08T18:24:35Z",
+  "last_scan": "2026-12-08T18:24:35Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,52 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 4,
   "items": [
+    {
+      "id": "32d67c9d1a2d919d",
+      "at": "2026-12-08T18:24:35Z",
+      "title": "Rithm Capital (NYSE:RITM) Sets New 52-Week High - What's Next? - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS1RCbGNCSFFaS2tPSU5OVlRLcXZuN2ZsMW1LZWY5X2V2WFNUOTkzaGt6QkYwZjdBQk9tLWpFZjlWSjF4elJQeEtGQmtSdFRodGZfQk5XUGlxeTFDRHA1VVFmdWVTc2pONVV0RTVBMlB4U0ptZHV6N2daTnJyOG9VSERnY1BMdWlLYWFVNDBMMGFteTBLcmctWTZaS183Y3c5VmF4VDFBeFREdEdFYV9fRFJpTXRNS28?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Tue, 08 Dec 2026 14:54:21 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "97ee5da287d5eacd",
+      "at": "2026-12-08T18:24:35Z",
+      "title": "Rithm Capital's Series A Preferred Stock Crosses Above 10.5% Yield Territory - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNanlvbmR0RE5ubFNRbEduZXQzczg4am5iU01wMzVwTXpaeWMyYnFYb1lCN0NUMm13b3FLc2k2ZEZ2Qnh4UTZ5VmVZYWRqamk5cmxQZ3N6alVvWUlLMU1VSEFKQWtkX1VKU1ZoTDFuSzdBRVBFa2xseGtueC1BOGx6a2c1Y1RMa0gxMkkxSlpWS3RkMk9OV251WFpTRUVpcFUwRXZLMTNR?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Mon, 07 Dec 2026 20:01:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "29623a79f6716750",
+      "at": "2026-12-08T18:24:35Z",
+      "title": "Rithm Capital: Mortgage Servicing Earnings Hiding Behind Non-Cash D&A - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2I0aDk1d2lVZm55YjJPOVJCQkdIY0lPaVBta3BMVHgzeFgzbzVFdU9lTndoSDk5M3RoWUx6bGhhS0g2dzdDTnJKVXhsVlc2RnM2bFVZLUEwVlpGV3dvT2VOdTBSSXFPVmplN0RMVjBwY01yN2V0Z0RyZDlsazh0ZnZGTHRFeEtuQllBQzJnSXFpV25hM05yQXBvekVGQVl1WlhYQl9xRjg4WmNtTmJjNDExWQ?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Tue, 08 Dec 2026 07:05:29 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "b68e57751eb12e22",
+      "at": "2026-12-08T18:24:31Z",
+      "title": "NYDFS Announces $6.75 Million in Cybersecurity Settlements with Rocket Mortgage and Mr. Cooper - Hunton Andrews Kurth LLP",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd2YyRGk5QzJTM2dxdzByZ0VVaEhEZF9kaERmclEycDdhdmlzb0dfdVFkQk9IcUhNRlRXeGdtQ1RralVQQVlNRmpaLVVndDEzRTZVc0dmMFk1LUU2eUxtZzdodjVrY1BVMDZNMF9NYWJjZDFLemRFZm1jYTREV2JFazNoZktiY3lQS2FBV0xmU1JfTWJaRzd0ajdGNWxNVVNqcE1qRHpFNS1nTmRHX1ZQWkdWR3lYbkhfVUdOU2JxX0t5YWNIbzFYSkx3SkUtazJnLUhrbjJjd1J5UTFOUEdsYUY4NVg?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
     {
       "id": "608e110191e04549",
       "at": "2026-12-08T01:58:04Z",
@@ -1579,6 +1623,30 @@
       "id": "608e110191e04549",
       "title": "``` {\"took\":65,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5731,\"relation\":\"eq\"},\"max_score\":18.918167,\"hits\":[{\"_inde\u2026",
       "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "b68e57751eb12e22",
+      "title": "NYDFS Announces $6.75 Million in Cybersecurity Settlements with Rocket Mortgage and Mr. Cooper - Hunton Andrews Kurth LLP",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd2YyRGk5QzJTM2dxdzByZ0VVaEhEZF9kaERmclEycDdhdmlzb0dfdVFkQk9IcUhNRlRXeGdtQ1RralVQQVlNRmpaLVVndDEzRTZVc0dmMFk1LUU2eUxtZzdodjVrY1BVMDZNMF9NYWJjZDFLemRFZm1jYTREV2JFazNoZktiY3lQS2FBV0xmU1JfTWJaRzd0ajdGNWxNVVNqcE1qRHpFNS1nTmRHX1ZQWkdWR3lYbkhfVUdOU2JxX0t5YWNIbzFYSkx3SkUtazJnLUhrbjJjd1J5UTFOUEdsYUY4NVg?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "29623a79f6716750",
+      "title": "Rithm Capital: Mortgage Servicing Earnings Hiding Behind Non-Cash D&A - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2I0aDk1d2lVZm55YjJPOVJCQkdIY0lPaVBta3BMVHgzeFgzbzVFdU9lTndoSDk5M3RoWUx6bGhhS0g2dzdDTnJKVXhsVlc2RnM2bFVZLUEwVlpGV3dvT2VOdTBSSXFPVmplN0RMVjBwY01yN2V0Z0RyZDlsazh0ZnZGTHRFeEtuQllBQzJnSXFpV25hM05yQXBvekVGQVl1WlhYQl9xRjg4WmNtTmJjNDExWQ?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "97ee5da287d5eacd",
+      "title": "Rithm Capital's Series A Preferred Stock Crosses Above 10.5% Yield Territory - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNanlvbmR0RE5ubFNRbEduZXQzczg4am5iU01wMzVwTXpaeWMyYnFYb1lCN0NUMm13b3FLc2k2ZEZ2Qnh4UTZ5VmVZYWRqamk5cmxQZ3N6alVvWUlLMU1VSEFKQWtkX1VKU1ZoTDFuSzdBRVBFa2xseGtueC1BOGx6a2c1Y1RMa0gxMkkxSlpWS3RkMk9OV251WFpTRUVpcFUwRXZLMTNR?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "32d67c9d1a2d919d",
+      "title": "Rithm Capital (NYSE:RITM) Sets New 52-Week High - What's Next? - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS1RCbGNCSFFaS2tPSU5OVlRLcXZuN2ZsMW1LZWY5X2V2WFNUOTkzaGt6QkYwZjdBQk9tLWpFZjlWSjF4elJQeEtGQmtSdFRodGZfQk5XUGlxeTFDRHA1VVFmdWVTc2pONVV0RTVBMlB4U0ptZHV6N2daTnJyOG9VSERnY1BMdWlLYWFVNDBMMGFteTBLcmctWTZaS183Y3c5VmF4VDFBeFREdEdFYV9fRFJpTXRNS28?oc=5",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
