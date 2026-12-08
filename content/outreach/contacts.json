@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:15:36+00:00",
+  "updated": "2026-12-08T18:51:33+00:00",
   "note": "Published press offices, complaint desks, and newsroom tips lines. Role inboxes only. No LinkedIn harvest. Dedup is by email across every agent, 30 days. Portal-only rows have an empty email so compose skips them.",
   "contacts": [
     {
@@ -1256,7 +1256,7 @@
     }
   ],
   "last_scan": {
-    "at": "2026-12-08T05:15:36+00:00",
+    "at": "2026-12-08T18:51:33+00:00",
     "added": 0,
     "errors": [
       {

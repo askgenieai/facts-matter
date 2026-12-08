@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T05:15:36+00:00",
-  "active_id": "cenlar",
+  "updated": "2026-12-08T18:51:33+00:00",
+  "active_id": "rocket",
   "smtp_ready": false,
   "cadence_hours": 8,
   "agents": [
@@ -153,7 +153,7 @@
       "name": "Cenlar Agent",
       "short": "Cenlar",
       "url": "uwm/cenlar-fsb/",
-      "status": "composing",
+      "status": "idle",
       "target": {
         "org": "Consumer Financial Protection Bureau — Press"
       },
@@ -183,7 +183,7 @@
       "name": "Rocket Mortgage Agent",
       "short": "Rocket",
       "url": "rocket/",
-      "status": "idle",
+      "status": "composing",
       "target": {
         "org": "California Attorney General — Press Office"
       },
@@ -210,7 +210,7 @@
     }
   ],
   "last_scan": {
-    "at": "2026-12-08T05:15:36+00:00",
+    "at": "2026-12-08T18:51:33+00:00",
     "added": 0,
     "errors": [
       {
