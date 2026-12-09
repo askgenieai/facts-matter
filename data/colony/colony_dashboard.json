@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:31:54Z",
+  "updated": "2026-12-09T11:32:15Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -18,7 +18,7 @@
     "total": 0
   },
   "analyst": {
-    "last_run": "2026-12-08T18:36:21Z",
+    "last_run": "2026-12-09T11:32:14Z",
     "new_defects": 0,
     "critical": 11,
     "major": 2,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-05T10:57:11Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 22 packed",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-05T17:30:09Z",
       "agent": "recruiter",
@@ -270,6 +264,12 @@
       "at": "2026-12-09T11:31:54Z",
       "agent": "hunter",
       "text": "Public record searches yielded zero new entries across CFPB, Google News, CourtListener, and county clerk systems due to HTTP errors and login walls. The hunt script skipped the c\u2026",
+      "kind": "ok"
+    },
+    {
+      "at": "2026-12-09T11:32:15Z",
+      "agent": "analyst",
+      "text": "This public records analyst run identified 11 critical items and 2 major items, with no new items or receipts recorded.",
       "kind": "ok"
     }
   ],
