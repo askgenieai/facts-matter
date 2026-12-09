@@ -1,8 +1,8 @@
 {
   "ceiling_usd": 100.0,
   "ask_above_usd": 20,
-  "spent_usd": 64.76,
-  "remaining_usd": 35.24,
+  "spent_usd": 64.77,
+  "remaining_usd": 35.23,
   "currency": "USD",
   "entries": [
     {
@@ -6430,7 +6430,16 @@
       "amount": 0.01,
       "ok": true,
       "reason": "authorized"
+    },
+    {
+      "at": "2026-12-09T15:32:48Z",
+      "service": "sms_api_credits",
+      "agent": "recruiter",
+      "item": "Quo SMS public-records notice",
+      "amount": 0.01,
+      "ok": true,
+      "reason": "authorized"
     }
   ],
-  "updated": "2026-12-09T14:42:30Z"
+  "updated": "2026-12-09T15:32:49Z"
 }
