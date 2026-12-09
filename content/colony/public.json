@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:32:49Z",
+  "updated": "2026-12-09T16:29:11Z",
   "hunter": {
     "last_scan": "2026-12-09T14:42:04Z",
     "scans_logged": 42,
@@ -2047,7 +2047,7 @@
   },
   "ops_brain": {
     "live": true,
-    "updated": "2026-12-09T14:42:30Z",
+    "updated": "2026-12-09T16:29:11Z",
     "schedule": "github-actions",
     "model": "gemini-3.5-flash-lite",
     "gemini_keyed": true,
