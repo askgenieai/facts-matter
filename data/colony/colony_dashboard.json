@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:59:15Z",
+  "updated": "2026-12-09T15:08:56Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -26,24 +26,12 @@
     "receipts": 0
   },
   "guard": {
-    "last_run": "2026-12-09T02:14:56Z",
+    "last_run": "2026-12-09T15:08:56Z",
     "changes": 4,
     "alerts": 0,
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-05T19:00:36Z",
-      "agent": "guard",
-      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
-      "kind": "scan"
-    },
-    {
-      "at": "2026-12-05T19:00:38Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 22 packed",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-05T20:34:39Z",
       "agent": "hunter",
@@ -271,6 +259,18 @@
       "agent": "recruiter",
       "text": "The record shows a status of HELD with zero composed, followups, or sent messages. No further public data is available.",
       "kind": "hold"
+    },
+    {
+      "at": "2026-12-09T15:08:53Z",
+      "agent": "guard",
+      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-09T15:08:56Z",
+      "agent": "analyst",
+      "text": "EDGAR watch 0 new / 22 packed",
+      "kind": "scan"
     }
   ],
   "upgrades": {
@@ -297,7 +297,7 @@
       "status": "LIVE",
       "counties": 5,
       "new": 0,
-      "walled": 21,
+      "walled": 20,
       "note": "poll+SMS; portal email signup needs operator login"
     },
     "forensics": {
