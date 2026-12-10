@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:50:11Z",
+  "updated": "2026-12-10T06:26:44Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-06T07:40:15Z",
-      "agent": "hunter",
-      "text": "Public record searches returned zero new items across CFPB, Google News, CourtListener, and county clerk sources. Several municipal and federal queries encountered HTTP errors or \u2026",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-06T07:40:32Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 22 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-10T06:26:44Z",
+      "agent": "recruiter",
+      "text": "The recruitment record shows a status of held, with no communications composed, sent, or followed up on. All metric counts are zero based on the public data.",
+      "kind": "hold"
     }
   ],
   "upgrades": {
