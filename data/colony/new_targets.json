@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T03:10:28Z",
+  "updated": "2026-12-10T22:53:58Z",
   "count": 0,
   "new": 0,
   "items": [],
   "last_notes": {
     "cfpb": "ok",
-    "google_news": "Private Mortgage Group Texas: HTTPError",
+    "google_news": "ok",
     "courtlistener": "CourtListener v4 unkeyed \u2014 HTML search only; CarolCorp: HTTPError; Private Mortgage Group: HTTPError; United Wholesale Mortgage: HTTPError; Black Mann Graham: HTTPError",
     "county_clerks": "Dallas: HTTPError; Collin: HTTPError; Denton: HTTPError; Tarrant: HTTPError; Rockwall: index loaded (login/search wall); Rockwall: homepage live, names not in landing HTML",
     "hunt_py": "fast path \u2014 skipped hunt.py crawl"
