@@ -1,29 +1,17 @@
 {
-  "updated": "2026-12-10T05:42:17Z",
+  "updated": "2026-12-10T08:50:55Z",
   "hunter": {
-    "last_scan": "2026-12-09T20:55:00Z",
-    "scans_logged": 43,
+    "last_scan": "2026-12-10T08:50:34Z",
+    "scans_logged": 44,
     "leads_found_week": 82,
-    "research_leads": 53,
+    "research_leads": 0,
     "contactable_leads": 0,
     "sources": {
-      "reddit": 0,
-      "cfpb": 7,
       "courtlistener": 0,
-      "google_reviews": 0,
-      "facebook": 0,
-      "nextdoor": 0,
-      "bbb": 0,
       "county_clerks": 0,
-      "news": 4,
-      "industry_news": 0,
       "pmg_site": 0,
       "pmg_domain": 0,
-      "sec_edgar": 3,
-      "nmls": 0,
-      "texas_sos": 0,
-      "pacer": 0,
-      "pacer_34868": 0
+      "pacer": 0
     },
     "engine": "LIVE"
   },
@@ -82,6 +70,34 @@
     }
   },
   "scans": [
+    {
+      "at": "2026-12-10T08:50:34Z",
+      "hits": 0,
+      "research": 0,
+      "contactable": 0,
+      "engine": "LIVE",
+      "sources": {
+        "courtlistener": 0,
+        "county_clerks": 0,
+        "pmg_site": 0,
+        "pmg_domain": 0,
+        "pacer": 0
+      },
+      "notes": {
+        "courtlistener": "skipped — CourtListener v4 pending; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403; NewRez: HTTP 403; Shellpoint Mortgage Servicing: HTTP 403; Colbert v. NewRez: HTTP 403; Maletick v. NewRez: HTTP 403; Murray v. NewRez: HTTP 403",
+        "county_clerks": "Dallas: Blocked by anti-bot protection: Cloudflare JS challenge; Collin: index loaded, no target names on landing page; Denton: Blocked by anti-bot protection: Cloudflare JS challenge; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page",
+        "pmg_site": "ONLINE www; apex TLS infra (not a takedown); wayback 20261210085012; no content change",
+        "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=5",
+        "pacer": "skipped — PACER is a paid login system; CourtListener is the public docket path"
+      },
+      "ran": [
+        "courtlistener",
+        "county_clerks",
+        "pmg_site",
+        "pmg_domain",
+        "pacer"
+      ]
+    },
     {
       "at": "2026-12-09T20:55:00Z",
       "hits": 14,
@@ -2078,7 +2094,7 @@
   },
   "ops_brain": {
     "live": true,
-    "updated": "2026-12-10T05:42:17Z",
+    "updated": "2026-12-10T08:50:55Z",
     "schedule": "github-actions",
     "model": "-3.5-flash-lite",
     "mail": "email",
@@ -2091,7 +2107,7 @@
     "bounced": 1,
     "opened": 0,
     "clicked": 0,
-    "last_scrape": "2026-12-09T14:42:04Z",
+    "last_scrape": "2026-12-10T08:50:34Z",
     "scrape_hits": 0,
     "changed": [],
     "checkin": "8am+8pm CT",
@@ -2099,10 +2115,10 @@
   },
   "supervisor": {
     "live": true,
-    "updated": "2026-12-09T15:32:49Z",
+    "updated": "2026-12-10T05:57:42Z",
     "checkin": "8am+8pm CT",
     "watch": "15min inbound+court",
-    "brain_ok": false,
+    "brain_ok": true,
     "replies_matched": 0,
     "court_new": 0,
     "pmg": "online"
