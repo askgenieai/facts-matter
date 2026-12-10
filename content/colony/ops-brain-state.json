@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T16:29:11Z",
+  "updated": "2026-12-10T04:04:17Z",
   "gemini_model": "gemini-3.5-flash-lite",
   "household": {
     "queued": [],
@@ -452,13 +452,19 @@
       "key": "watchdog:2026-12-05",
       "via": "quo",
       "kind": "missed_report"
+    },
+    {
+      "at": "2026-12-10T04:04:17Z",
+      "key": "watchdog-evening:2026-12-09",
+      "via": "quo",
+      "kind": "missed_evening"
     }
   ],
   "last": {
     "scrape": "2026-12-09T14:42:04Z",
     "entity": "2026-12-09T14:42:23Z",
     "household": "2026-12-09T14:42:23Z",
-    "watchdog_evening": "2026-12-03",
+    "watchdog_evening": "2026-12-09",
     "watchdog_day": "2026-12-05",
     "checkin_evening": "2026-12-07",
     "checkin_morning": "2026-12-09",
