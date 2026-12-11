@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T15:42:35Z",
-  "last_scan": "2026-12-11T15:42:35Z",
+  "updated": "2026-12-11T23:28:59Z",
+  "last_scan": "2026-12-11T23:28:59Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,85 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 7,
   "items": [
+    {
+      "id": "e043cb3103f8858e",
+      "at": "2026-12-11T23:28:59Z",
+      "title": "``` {\"took\":802,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5734,\"relation\":\"eq\"},\"max_score\":18.919142,\"hits\":[{\"_ind\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "e3b76f59b9ea6e11",
+      "at": "2026-12-11T23:28:59Z",
+      "title": "``` {\"took\":576,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.714214,\"hits\":[{\"_index\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "a6139aef22186731",
+      "at": "2026-12-11T23:28:59Z",
+      "title": "``` {\"took\":544,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.585928,\"hits\":[{\"_index\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "8615725dd4d0c597",
+      "at": "2026-12-11T23:28:04Z",
+      "title": "Keefe, Bruyette & Woods maintains Rithm Capital at Outperform, lowers price target to $12 from $13 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORm1JM3RkYWF6aUxrVUFSNTNwX1E2YWV6YldOU2tjWnN5NEp2RUZKMlBOX09uOHZXZlhMS3hqWi0yUktKejRzQzhfRHJVd3hTYkVsQjgtTlhYb21mX01nN3dPaHNCYmJjSDRIbVJoZ3p3MTdOaVJ0OW96WXpBSVp2ODZaeUk5dWJ2TmpUaEtBMmkyNWstSHJjbTcwTUlWV3JIVENSWlU1WjNXWVNWVFpwQ05PN2lkUjNqamlPVFVVeDdjLWNPUXplZS1GOEdRbHNLaUlVWWF2WE95UjNOOGZWeWFYVG83T0tTRkE?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Thu, 10 Dec 2026 14:33:29 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "598f9dbbb3bd7b69",
+      "at": "2026-12-11T23:28:04Z",
+      "title": "Rithm Capital Corp. stock outperforms competitors on strong trading day - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM2tpSC1kNFAwVnJkTFQxRzFFYmZXVzVWdEF0bnBrUzF6VGJ5cDM3N1Q0dmk0Nm9fQ2dIUVhGTUl0TlpRLVhzVWM1U2NiSjlyZ21aeVJ1ME5oblA2dmMxY0FUekZ4V0FxM3p3c0czVXlfMjZjc3VGVEpNSUMzZ3BFWmx1Mm1HNUoyQ2hNOUdHeDZRd0dxX3hEY2RYSTdHejVnQTBITTloV0VKRmdMa29HcjkwVlpkY1IyVXA5UXJJWWZRNHJ5QkNjdmRfd25GZ2N0MFowMWhXYlNidEtsaHh4SmJR?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Fri, 11 Dec 2026 22:29:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "475b5e4a008d1a25",
+      "at": "2026-12-11T23:28:04Z",
+      "title": "Newrez settles Washington probe over escrow and insurance errors - Mortgage Professional America",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYW5UQTYzWDJHWXRMeEtIdUx2Y0h6eEh5TllyN1BUT1MxeGhNMWVNVzJGRnJ4TDNoVk9TX0JKUElaQTZwZ2xsbzRHWGRNREZVa0c5SkZWRFZ6WmFQX0toLXRNaTlhdV9Pd01YQXpOQUptOHJvLUw4VWRYdUpKZGVhQ25yTDJ4OTl0SEJRb2hEY1AwQ0hmRWR4aFY1WDlNc0FjczFJbWRKSVd6M0JtZnZXQm41Q2t0M2R6QzJhLXJSVHdPNzFEQ2VTMDdrVQ?oc=5",
+      "source": "Google News",
+      "query": "NewRez LLC",
+      "published": "Tue, 24 Nov 2026 15:30:26 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "66addc36cf3c8722",
+      "at": "2026-12-11T23:28:02Z",
+      "title": "Second liens back $549.4 million from Rocket Mortgage - Asset Securitization Report",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNFBINWNOeDd3Nl91aDE3OTNjd2pnVzZLNDdXWkN3RTZWZTEtWHdudldnZUFYMVBqNnlCN3N3ZWNNVklDX1l2RC1xZHpLNFRMUUx3Z0JiZFZEYjFDVjR6dHpzNUxkX3ZMaGt0ZTJlLTdyZURjSHZxMllpVnRoV1p1bV9jUDcwVjBxUXY3NmV5SjkyTm1JNFFYOA?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Fri, 11 Dec 2026 20:39:05 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
     {
       "id": "e701761d1075982b",
       "at": "2026-12-10T10:25:10Z",
@@ -1169,48 +1246,6 @@
   ],
   "inbox": [
     {
-      "id": "33732270a8d5bb53",
-      "title": "Wayback snapshot of privatemortgagegroup.com at 20240412183928",
-      "url": "https://web.archive.org/web/20240412183928/https://privatemortgagegroup.com/",
-      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "fe95cca39da8331c",
-      "title": "Wayback snapshot of privatemortgagegroup.com at 20250929004344",
-      "url": "https://web.archive.org/web/20250929004344/https://privatemortgagegroup.com/",
-      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "cbf7dd7eed194044",
-      "title": "United Wholesale Mortgage plunges 35% after suspending dividend and raising capital - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbjVYclNSZ2o4VHhEQ05qdnl3RklOakZSZnJmV0FiY2NSendiVjZ2bURKT01XQVhhaF9Uc2pRX0k4RTIwaldrVFh0V2lpbmFOTUcycTVWQ3paMDMtcE04cEtxUmprSm5vZE1rZVYzenpNd1hzekJGbW5fd2k0Vm5meHZjRm96SGpFOUUwMnU2cF9VdWszamJZV1FtYzNVZ2tVN2UzMEV0a2VrNmNBTDhaSVMtR2vSAboBQVVfeXFMTUxFUEIzVFhVTlhpMzQyQXRMYW8wT2tsZGlPb0duZjVHeUJ5dlkxemVxcGNEeEJKWGtlZXJhVS1mOU5QUDNBQ2RMUU5wdWFfbTNjRzQ1TzhENlI1Q2ZJdER0b0JrclV4S3pNR05NSElzbXd3aENHWEFKN2xUemlGSjZqVzhPYUlUX3hMbjFJNVN6d3E0MHYyWjRHMjJyQmJNaXFNSzRmZXN0S2tBc0dLYWV2MkpoQjNGNVJR?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "20eb351290d746c9",
-      "title": "Mat Ishbia's United Wholesale Mortgage is recovering from its big loss - Detroit Free Press",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3h0cElYZ0hHaHdOazJhT2tYSC01MEFTWnRlc0tadG9IVUpZaC1oQ0hTMUpCV2lTX2dLV2d1akVVOExsenQ1V25FeWVuS2loS3EtRGVBT1I2cHZGNFZxX3FSS2pVWUN4MFptTjNuUk9ybEtNSFJkMnJsam1Rc3B5dXpoT0djYVFNWkxfVmU4b3hzLXNEQklsU2ViT2hLLVdqZmJMVFIzMTRjbUJBNnFGLQ?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "96e30ce3f8a9b95a",
-      "title": "PennyMac Strikes Deal For Cenlar's Subservicing Business - National Mortgage Professional",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVTN0TVFVenJqZzdYZ2NmUzNRUGsxSmYzdllrdV9NSUx0N3BxdlRLbWtvSUkxNFgtcnN0QUlDYlQ4UVZBb2tVSFdJOVgwNWx6YmlwUTNqUEJOdWJMUGtJcHJmbHRoYjdhb0lTV2VMQ2tFMWE1TWhEVnpMSEFSZlJZQUdZZFlLUlBjWUdMRXZNdUhQOVNONkRpSEl2cjZPdw?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "b34b9c3539f29d8f",
-      "title": "Pennymac to acquire Cenlar assets in major subservicing move - Scotsman Guide",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmxrWGRFWjZtNUt5c3ZIdTNTbEV6OGJZZXpsbjRTamhQbEJOVlVYV1M0LWZPcVZiV3ZFVHloN1o1SzBQSkJaTnY0U3BSZTdJQ2VVd3RSUzh0WlRiSUNZazVlY0piaXFUa1NCdnpaSWZzb3RURXAwTjVacXNJRXNnSVBFVS1YNUtzcm4xdlNuMjdTZlhtZEpMRUV4M2M?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "ab97d8ccf9ebc0f9",
-      "title": "Pennymac to acquire Cenlar, adding $740B in subservicing - HousingWire",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWx3YXNvWk44YTZLOTIta2p0WFY3ZmZMOWVpaGNING10RjRXWTJZUE1aT2xGc0pXV3BnUzZIaGd6RkZXRHgwODI2V01QTHlPWXIyMXdzb0hZUFBFX29lV3puYmZFb3hGY0tpVUgwZG9zOTB2YVdqeWoxeDRGcjFzTXFTV2xmWTdBN3dnXw?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
       "id": "e652ad1ed5850804",
       "title": "Pennymac\u2019s $740bn Cenlar servicing move aims to keep pace with Rocket and UWM - Mortgage Professional America",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2dLNkR3bDBFVThxajE3LW9vaDE0dlRoLUtSWmNXREtQNVhHTllkWHNsRGs4d1lnTEhWMjI3WmJsSjdjdm1QSVg3OFVPbUdCNUdoTHI4M2p2bV9KQUx1ZFFRS3QwZzdMN3U5eHFGTngtNV9YbmtlWThMTlEzN0NDVnF0bGs3V2dmR3BBRC1jckh5VGZIT2RoYi10ZU9JcDUxbUpWWWFTdHcyVFBmTHloUlVQbmxxLUttVV9obVdKOFN1WGkxSFc4?oc=5",
@@ -1766,6 +1801,48 @@
       "id": "e701761d1075982b",
       "title": "Homeowners allege Shellpoint switched loan terms, then moved to foreclose - mpamag.com",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVUFZVjB6MjJTS0s0RU1MWHBuN1RwV2g2MjZvTjk4U0ZyZ0VaYVFXc1MwQ1JuR211dHVqcHhoZWp0S2IydW14WWZRVFB3WVNyNy1oUFNacHdYdGxrcTB4U0dPOEVtVDc4UVpwTV84MGF5VzNjeld2N1k3cWZVNnJFUFdZZWxqY3E2RmhERHoxVDh2UWJwZkxYNndIZDJQa3V1c092TXB4dFBWcHh6RXhRd1BtS3ZhR2hGNFE?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "66addc36cf3c8722",
+      "title": "Second liens back $549.4 million from Rocket Mortgage - Asset Securitization Report",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNFBINWNOeDd3Nl91aDE3OTNjd2pnVzZLNDdXWkN3RTZWZTEtWHdudldnZUFYMVBqNnlCN3N3ZWNNVklDX1l2RC1xZHpLNFRMUUx3Z0JiZFZEYjFDVjR6dHpzNUxkX3ZMaGt0ZTJlLTdyZURjSHZxMllpVnRoV1p1bV9jUDcwVjBxUXY3NmV5SjkyTm1JNFFYOA?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "475b5e4a008d1a25",
+      "title": "Newrez settles Washington probe over escrow and insurance errors - Mortgage Professional America",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYW5UQTYzWDJHWXRMeEtIdUx2Y0h6eEh5TllyN1BUT1MxeGhNMWVNVzJGRnJ4TDNoVk9TX0JKUElaQTZwZ2xsbzRHWGRNREZVa0c5SkZWRFZ6WmFQX0toLXRNaTlhdV9Pd01YQXpOQUptOHJvLUw4VWRYdUpKZGVhQ25yTDJ4OTl0SEJRb2hEY1AwQ0hmRWR4aFY1WDlNc0FjczFJbWRKSVd6M0JtZnZXQm41Q2t0M2R6QzJhLXJSVHdPNzFEQ2VTMDdrVQ?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "598f9dbbb3bd7b69",
+      "title": "Rithm Capital Corp. stock outperforms competitors on strong trading day - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM2tpSC1kNFAwVnJkTFQxRzFFYmZXVzVWdEF0bnBrUzF6VGJ5cDM3N1Q0dmk0Nm9fQ2dIUVhGTUl0TlpRLVhzVWM1U2NiSjlyZ21aeVJ1ME5oblA2dmMxY0FUekZ4V0FxM3p3c0czVXlfMjZjc3VGVEpNSUMzZ3BFWmx1Mm1HNUoyQ2hNOUdHeDZRd0dxX3hEY2RYSTdHejVnQTBITTloV0VKRmdMa29HcjkwVlpkY1IyVXA5UXJJWWZRNHJ5QkNjdmRfd25GZ2N0MFowMWhXYlNidEtsaHh4SmJR?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "8615725dd4d0c597",
+      "title": "Keefe, Bruyette & Woods maintains Rithm Capital at Outperform, lowers price target to $12 from $13 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORm1JM3RkYWF6aUxrVUFSNTNwX1E2YWV6YldOU2tjWnN5NEp2RUZKMlBOX09uOHZXZlhMS3hqWi0yUktKejRzQzhfRHJVd3hTYkVsQjgtTlhYb21mX01nN3dPaHNCYmJjSDRIbVJoZ3p3MTdOaVJ0OW96WXpBSVp2ODZaeUk5dWJ2TmpUaEtBMmkyNWstSHJjbTcwTUlWV3JIVENSWlU1WjNXWVNWVFpwQ05PN2lkUjNqamlPVFVVeDdjLWNPUXplZS1GOEdRbHNLaUlVWWF2WE95UjNOOGZWeWFYVG83T0tTRkE?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "a6139aef22186731",
+      "title": "``` {\"took\":544,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.585928,\"hits\":[{\"_index\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "e3b76f59b9ea6e11",
+      "title": "``` {\"took\":576,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.714214,\"hits\":[{\"_index\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "e043cb3103f8858e",
+      "title": "``` {\"took\":802,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5734,\"relation\":\"eq\"},\"max_score\":18.919142,\"hits\":[{\"_ind\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
