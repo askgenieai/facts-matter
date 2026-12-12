@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T09:55:01Z",
-  "last_scan": "2026-12-12T09:55:01Z",
+  "updated": "2026-12-12T14:47:39Z",
+  "last_scan": "2026-12-12T14:47:39Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,55 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 4,
   "items": [
+    {
+      "id": "19f45124554778a7",
+      "at": "2026-12-12T14:47:39Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)847,386\u25bc 23,550 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=NewRez",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "7045afcb81da26fb",
+      "at": "2026-12-12T14:47:39Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)847,386\u25bc 23,550 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=Shellpoint",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "bcb10adda9d61b79",
+      "at": "2026-12-12T14:47:39Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)847,386\u25bc 23,550 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=Cenlar",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "5a84fc18b88b3d6d",
+      "at": "2026-12-12T14:47:39Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)847,386\u25bc 23,550 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=United+Wholesale+Mortgage",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
     {
       "id": "e043cb3103f8858e",
       "at": "2026-12-11T23:28:59Z",
@@ -1246,30 +1293,6 @@
   ],
   "inbox": [
     {
-      "id": "e652ad1ed5850804",
-      "title": "Pennymac\u2019s $740bn Cenlar servicing move aims to keep pace with Rocket and UWM - Mortgage Professional America",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2dLNkR3bDBFVThxajE3LW9vaDE0dlRoLUtSWmNXREtQNVhHTllkWHNsRGs4d1lnTEhWMjI3WmJsSjdjdm1QSVg3OFVPbUdCNUdoTHI4M2p2bV9KQUx1ZFFRS3QwZzdMN3U5eHFGTngtNV9YbmtlWThMTlEzN0NDVnF0bGs3V2dmR3BBRC1jckh5VGZIT2RoYi10ZU9JcDUxbUpWWWFTdHcyVFBmTHloUlVQbmxxLUttVV9obVdKOFN1WGkxSFc4?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "8b39857afad86e4a",
-      "title": "How Rocket Mortgage simplifies business continuity from planning to response - Everbridge",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcFQ4S0gxeVl5RE5RNDBkOGZYT2pJZng2Z19ENG54NUxmZEJzNTJBY3BIcWdLcVV6V3hQX3ZqZlFKZlNRaklYUEgtUnpPOWhZbUlKRW5waUNBN0lLYTNBUEpkRTZWS0NlN29qYnJfeWpwekZHaU0xRFdLbmRzY0ZncGhrdFJSQ3hzSlNXTHN1ZzVlTVF6TUROT1J1X0xldEhUQngtelZvUFJvWFlpeEpTT1ltTQ?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "84fd368fa06da44d",
-      "title": "New York Fines Rocket Mortgage and Mr. Cooper $6.75M for Cybersecurity Violations - Insurance Journal",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xbUs2NjVoNmdiQ1NUN0dCclN3NW53ZHg1djUtdGNqR2xiUFB5b3RQTEt4Tzd1TVJYMGxabi1GLWJnMHUyY3pTU2ZWaE1OV1hwMUlzNzhZU0lKR1VWMTI3SnZBSXc3RnhMWUlIcm9WdHNLUQ?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "0607c3e9712745d0",
-      "title": "2019 Here's The Deal presented by Rocket Mortgage by Quicken Loans - FloTrack",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWmF0Sk1aeGNweWxNcko2ZU4tem5BYTlVU1ltRGdhdmVMT3V5QUZ6eWZiVTRyS1VVTUEySmJ2bm44U05NaGpuV29OaTBoWmJLeE5hdHJqby1MRnNKTWlSQWlTNDNHc1dITHJLZWdHOEVZb3dTSEJxRmFINUFkampZTU15MzloX3Q2anRLdVVUMUlUOE53ZGRFUm5ac0d4aDBxeDJ0OU9iM25Md2J1SEJfS3dPVnFlZDV4?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
       "id": "20a15be9ece228b1",
       "title": "Rocket Mortgage pays $6.75M to NYDFS over alleged cybersecurity lapses - Compliance Week",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcVhKWWhoM0hDN2ROSHNDSENFd3ctelNQS3VUaXZyeU5vZnVQQjFzYVVpTDhQSVM3ZEhEcHRTLS03aHVQclBoaFA3Y25rNGdXNEVlbk5oTmVtWU52TmszWFFnX2ZibjNrQmJlVGlTNF9JOFZMMTVoSW1idklXcHRJODZ2QXRaN3NJSmhuVzBvWXZocnBWVGpjbzRaakQ5NG1PVHVrWDdHSl9QS2xKWUVPT1FwQUpwWk9TRkJyamtMdTh4dw?oc=5",
@@ -1843,6 +1866,30 @@
       "id": "e043cb3103f8858e",
       "title": "``` {\"took\":802,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5734,\"relation\":\"eq\"},\"max_score\":18.919142,\"hits\":[{\"_ind\u2026",
       "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "5a84fc18b88b3d6d",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)847,386\u25bc 23,550 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=United+Wholesale+Mortgage",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "bcb10adda9d61b79",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)847,386\u25bc 23,550 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=Cenlar",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "7045afcb81da26fb",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)847,386\u25bc 23,550 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=Shellpoint",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "19f45124554778a7",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)847,386\u25bc 23,550 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=NewRez",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
