@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:14:00Z",
+  "updated": "2026-12-12T01:55:01Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-06T23:40:25Z",
-      "agent": "guard",
-      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-06T23:40:27Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "The latest analyst run recorded eleven critical items and two major items. No new items or receipts were logged.",
       "kind": "ok"
+    },
+    {
+      "at": "2026-12-12T01:55:01Z",
+      "agent": "recruiter",
+      "text": "The recruiter run-in record shows a status of HELD. No communications were composed, followed up on, or sent.",
+      "kind": "hold"
     }
   ],
   "upgrades": {
