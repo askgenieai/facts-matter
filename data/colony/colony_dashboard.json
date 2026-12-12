@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T01:55:01Z",
+  "updated": "2026-12-12T04:23:03Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -26,24 +26,12 @@
     "receipts": 0
   },
   "guard": {
-    "last_run": "2026-12-11T11:00:40Z",
+    "last_run": "2026-12-12T04:23:03Z",
     "changes": 4,
     "alerts": 0,
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-06T23:40:27Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 22 packed",
-      "kind": "scan"
-    },
-    {
-      "at": "2026-12-07T04:46:07Z",
-      "agent": "guard",
-      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-07T04:46:09Z",
       "agent": "analyst",
@@ -271,6 +259,18 @@
       "agent": "recruiter",
       "text": "The recruiter run-in record shows a status of HELD. No communications were composed, followed up on, or sent.",
       "kind": "hold"
+    },
+    {
+      "at": "2026-12-12T04:22:59Z",
+      "agent": "guard",
+      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-12T04:23:03Z",
+      "agent": "analyst",
+      "text": "EDGAR watch 2 new / 24 packed",
+      "kind": "alert"
     }
   ],
   "upgrades": {
@@ -307,8 +307,8 @@
     },
     "edgar": {
       "status": "LIVE",
-      "new": 0,
-      "filings": 22,
+      "new": 2,
+      "filings": 24,
       "source": "data.sec.gov"
     },
     "osint": {

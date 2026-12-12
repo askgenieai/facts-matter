@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11T11:00:40Z",
-  "checks": 22,
-  "new": 34,
+  "updated": "2026-12-12T04:23:03Z",
+  "checks": 23,
+  "new": 36,
   "filings": [
     {
       "id": "48cf0f64865a9877",
@@ -220,6 +220,27 @@
       "filed": "2026-03-31",
       "url": "https://www.sec.gov/edgar/search/",
       "kind": "search"
+    },
+    {
+      "id": "cc022037d6913430",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "DEFA14A",
+      "accession": "0001818874-26-000075",
+      "filed": "2026-12-11",
+      "description": "DEFA14A",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing",
+      "operator": "sms"
+    },
+    {
+      "id": "3359da810918b8fe",
+      "name": "Sequoia Mortgage Trust 2013-7 (CIK 0001576709)",
+      "form": "10-K",
+      "query": "\"United Shore Financial Services\"",
+      "filed": "2026-03-31",
+      "url": "https://www.sec.gov/edgar/search/",
+      "kind": "search"
     }
   ],
   "events": [
@@ -354,6 +375,12 @@
       "new": 0,
       "errors": 0,
       "alerts": 0
+    },
+    {
+      "at": "2026-12-12T04:23:03Z",
+      "new": 2,
+      "errors": 0,
+      "alerts": 1
     }
   ]
 }
