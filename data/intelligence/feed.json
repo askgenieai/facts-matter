@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T22:10:28Z",
-  "last_scan": "2026-12-13T22:10:28Z",
+  "updated": "2026-12-13T23:48:58Z",
+  "last_scan": "2026-12-13T23:48:58Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,41 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 1,
+  "new_findings": 4,
   "items": [
+    {
+      "id": "1bf3fed708d9c88c",
+      "at": "2026-12-13T23:48:58Z",
+      "title": "``` {\"took\":45,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5734,\"relation\":\"eq\"},\"max_score\":18.91916,\"hits\":[{\"_index…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "b61037dea2bdf4a7",
+      "at": "2026-12-13T23:48:58Z",
+      "title": "``` {\"took\":15,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.586077,\"hits\":[{\"_index\"…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "0a2263cc7c12d641",
+      "at": "2026-12-13T23:48:08Z",
+      "title": "KBW Maintains Rithm Capital(RITM.US) With Buy Rating, Cuts Target Price to $12 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVFluMUlieDJZSkVlNERkbGZTTGtvS0luYzkzTEdZc0Q2T1hNLWxKZHhVVXZwQUFESG5RcDM1dDBGd000R3R0UEpmQWZLSVRoVW5jR3h1bUl4ajcyUlhWY2FJTnpyM1R6Y2FIcnBHU1l0TXdHaFFzb3pWUXI4T25VTW1xWlhLRVo3NXRSeGFzb2d0cm9ObDNDRWlobFZTdXN5dkZyRlBhMTdaQQ?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Fri, 11 Dec 2026 02:29:04 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
     {
       "id": "45dad6042b3d79e9",
       "at": "2026-12-13T22:10:28Z",
@@ -1303,24 +1336,6 @@
   ],
   "inbox": [
     {
-      "id": "ea2de60b458bfabd",
-      "title": "Rocket Mortgage Review 2026 - NerdWallet",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82NjBOZFM2dzZnclctc3hQSXZ0ai1mOHA4QUJ4bXJjN3hUdnhiaFVuWHRycDh0UUdwc1dhWG1VYWlyNE1MdjVNbzV6WnJfZzhCZzkwNFdBREM5SFNINEhySnprMXc1MXFvQjlDTw?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "c52539e5e51277df",
-      "title": "Linda Carol Ussery - FairHaven Funeral Home and Cremation Services (Macon)",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3SGNkZHV2UDlhNGtCTUs4dlZ2dkxNalhzVjVpR2U2UzVnOU81UmlKSEQ4bmQzR1lUQ2FySE5qOVVONXU3N0tGV1ZEQnVjRnhrUHBHQTJJRnBLN1N4T0dTZzRNbEw?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "a888168b870aa426",
-      "title": "Amy Carol Ussery Obituary (2025) - Denmark, SC - Folk Funeral Home - Williston - Legacy | Obituary",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OYzcwbGE0dmV0aDQzUlVMckRyV2h6cl9ocVpJbGY5VmVJMFEtWnpMcGdxcVdTTldndFVXZC1QNkZvcWtFOGlIaHN3YUlwSzUxT3M5WVpqRHF5bjhvUnFSX25pRVFKMGZXSzJGTGlJRUUtWDlpSWRtQnRqelJJZw?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
       "id": "c9c7b7c19874600a",
       "title": "Carol Ussery Obituary - Archdale, NC - Dignity Memorial",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREJuUHdkNEsyZElRakFZR25qRFl4X1p0YXhETTExZjBRNjJidThzdTVVc09ONV93VkdiN2RpaS1lWkVQNjRfanVhY25HWVF4ZDJiT0JuOFZKMWtJYlFUaV9udEh6VExqNHV3bW5EMk1ud3BQdV9OWU1nYWdUWlRJTg?oc=5",
@@ -1901,6 +1916,24 @@
       "title": "Alabama court guts U.S. Bank REO sale in wrong-house mortgage servicing blunder - mpamag.com",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZE93bTZjc2FTTFM1N0tJRnBGLXE0S2ZRdFdITjE2cG1RbzFJLV92QVF2bnJFMnhQd0VJOUplcV9oMHFUVTkySE9ULWV5Q2d1c2JXb29oaW05WnhNclVBNl9ScGwtYkZEMENBY0U2RVRvaW5sVFhFbTY0eXhjQXFhLUpPdXdfLXNfZThEQmFPLUVjUWVSMVIxQTVOeHp5M2djbzRkTlMzNnZ1dnFkVTQ1Y0VGNHhRaGdvLWdacjc2YXNYMUJxZkJJZXE1UGNMUC1OT3lESnJUQWhVa3dL?oc=5",
       "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "0a2263cc7c12d641",
+      "title": "KBW Maintains Rithm Capital(RITM.US) With Buy Rating, Cuts Target Price to $12 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVFluMUlieDJZSkVlNERkbGZTTGtvS0luYzkzTEdZc0Q2T1hNLWxKZHhVVXZwQUFESG5RcDM1dDBGd000R3R0UEpmQWZLSVRoVW5jR3h1bUl4ajcyUlhWY2FJTnpyM1R6Y2FIcnBHU1l0TXdHaFFzb3pWUXI4T25VTW1xWlhLRVo3NXRSeGFzb2d0cm9ObDNDRWlobFZTdXN5dkZyRlBhMTdaQQ?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "b61037dea2bdf4a7",
+      "title": "``` {\"took\":15,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.586077,\"hits\":[{\"_index\"…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "1bf3fed708d9c88c",
+      "title": "``` {\"took\":45,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5734,\"relation\":\"eq\"},\"max_score\":18.91916,\"hits\":[{\"_index…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
   "note": "Google News hits are kept only when the headline names the entity. Clerk PDFs are staged here and go on the wall by hand.",
