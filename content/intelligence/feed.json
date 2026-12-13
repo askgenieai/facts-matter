@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T04:51:58Z",
-  "last_scan": "2026-12-13T04:51:58Z",
+  "updated": "2026-12-13T22:10:28Z",
+  "last_scan": "2026-12-13T22:10:28Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,18 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 1,
   "items": [
+    {
+      "id": "45dad6042b3d79e9",
+      "at": "2026-12-13T22:10:28Z",
+      "title": "Alabama court guts U.S. Bank REO sale in wrong-house mortgage servicing blunder - mpamag.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZE93bTZjc2FTTFM1N0tJRnBGLXE0S2ZRdFdITjE2cG1RbzFJLV92QVF2bnJFMnhQd0VJOUplcV9oMHFUVTkySE9ULWV5Q2d1c2JXb29oaW05WnhNclVBNl9ScGwtYkZEMENBY0U2RVRvaW5sVFhFbTY0eXhjQXFhLUpPdXdfLXNfZThEQmFPLUVjUWVSMVIxQTVOeHp5M2djbzRkTlMzNnZ1dnFkVTQ1Y0VGNHhRaGdvLWdacjc2YXNYMUJxZkJJZXE1UGNMUC1OT3lESnJUQWhVa3dL?oc=5",
+      "source": "Google News",
+      "query": "SN Servicing",
+      "published": "Tue, 19 May 2026 07:00:00 GMT",
+      "kind": "alert"
+    },
     {
       "id": "19f45124554778a7",
       "at": "2026-12-12T14:47:39Z",
@@ -1293,12 +1303,6 @@
   ],
   "inbox": [
     {
-      "id": "20a15be9ece228b1",
-      "title": "Rocket Mortgage pays $6.75M to NYDFS over alleged cybersecurity lapses - Compliance Week",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcVhKWWhoM0hDN2ROSHNDSENFd3ctelNQS3VUaXZyeU5vZnVQQjFzYVVpTDhQSVM3ZEhEcHRTLS03aHVQclBoaFA3Y25rNGdXNEVlbk5oTmVtWU52TmszWFFnX2ZibjNrQmJlVGlTNF9JOFZMMTVoSW1idklXcHRJODZ2QXRaN3NJSmhuVzBvWXZocnBWVGpjbzRaakQ5NG1PVHVrWDdHSl9QS2xKWUVPT1FwQUpwWk9TRkJyamtMdTh4dw?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
       "id": "ea2de60b458bfabd",
       "title": "Rocket Mortgage Review 2026 - NerdWallet",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82NjBOZFM2dzZnclctc3hQSXZ0ai1mOHA4QUJ4bXJjN3hUdnhiaFVuWHRycDh0UUdwc1dhWG1VYWlyNE1MdjVNbzV6WnJfZzhCZzkwNFdBREM5SFNINEhySnprMXc1MXFvQjlDTw?oc=5",
@@ -1891,6 +1895,12 @@
       "title": "[Inventory](https://altosresearch.com/solutions_overview)847,386\u25bc 23,550 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
       "url": "https://www.housingwire.com/?s=NewRez",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "45dad6042b3d79e9",
+      "title": "Alabama court guts U.S. Bank REO sale in wrong-house mortgage servicing blunder - mpamag.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZE93bTZjc2FTTFM1N0tJRnBGLXE0S2ZRdFdITjE2cG1RbzFJLV92QVF2bnJFMnhQd0VJOUplcV9oMHFUVTkySE9ULWV5Q2d1c2JXb29oaW05WnhNclVBNl9ScGwtYkZEMENBY0U2RVRvaW5sVFhFbTY0eXhjQXFhLUpPdXdfLXNfZThEQmFPLUVjUWVSMVIxQTVOeHp5M2djbzRkTlMzNnZ1dnFkVTQ1Y0VGNHhRaGdvLWdacjc2YXNYMUJxZkJJZXE1UGNMUC1OT3lESnJUQWhVa3dL?oc=5",
+      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
   "note": "Google News hits are kept only when the headline names the entity. Clerk PDFs are staged here and go on the wall by hand.",
