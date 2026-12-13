@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T13:54:12Z",
+  "updated": "2026-12-13T21:44:23Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-13T04:32:40Z",
+    "last_run": "2026-12-13T21:44:23Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-08T05:26:30Z",
-      "agent": "recruiter",
-      "text": "The recruiter record shows a status of HELD with zero composed, sent, or follow-up actions recorded. Public records confirm no outreach activity took place.",
-      "kind": "hold"
-    },
     {
       "at": "2026-12-08T16:57:21Z",
       "agent": "guard",
@@ -271,6 +265,12 @@
       "agent": "recruiter",
       "text": "The recruitment status is listed as held with zero composed, followups, or sent actions. Public records show no further activity recorded in this dataset.",
       "kind": "hold"
+    },
+    {
+      "at": "2026-12-13T21:44:23Z",
+      "agent": "hunter",
+      "text": "Public record checks across CFPB, Google News, CourtListener, and county clerk sources yielded zero new records. Several county and corporate database queries encountered HTTP err\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
