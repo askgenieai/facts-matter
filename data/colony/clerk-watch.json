@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T23:56:11Z",
+  "updated": "2026-12-14T11:26:31Z",
   "note": "Colony polls these clerk indexes. Native email-alert signup needs an operator login inside the portal. No clerk account was created.",
   "counties": [
     "Dallas",
@@ -23,7 +23,7 @@
     "FBLIC",
     "SN Servicing Corporation"
   ],
-  "checks": 26,
+  "checks": 27,
   "new": 0,
   "walled": 20,
   "instruments": [
@@ -1472,33 +1472,83 @@
       "walled": false,
       "kind": "ok",
       "error": ""
+    },
+    {
+      "id": "f9d383c5a1d9749c",
+      "at": "2026-12-14T11:26:29Z",
+      "county": "Dallas",
+      "url": "https://dallas.tx.publicsearch.us/",
+      "status": 403,
+      "walled": true,
+      "kind": "change",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ca4ef01da707c985",
+      "at": "2026-12-14T11:26:30Z",
+      "county": "Collin",
+      "url": "https://collin.tx.publicsearch.us/",
+      "status": 403,
+      "walled": true,
+      "kind": "change",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "dabca5f34eac4086",
+      "at": "2026-12-14T11:26:30Z",
+      "county": "Denton",
+      "url": "https://denton.tx.publicsearch.us/",
+      "status": 403,
+      "walled": true,
+      "kind": "change",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "c6f469df45a47952",
+      "at": "2026-12-14T11:26:30Z",
+      "county": "Tarrant",
+      "url": "https://tarrant.tx.publicsearch.us/",
+      "status": 403,
+      "walled": true,
+      "kind": "change",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "3e776a5f21611efc",
+      "at": "2026-12-14T11:26:31Z",
+      "county": "Rockwall",
+      "url": "https://www.rockwallcountytexas.com/113/Property-Records",
+      "status": 200,
+      "walled": false,
+      "kind": "ok",
+      "error": ""
     }
   ],
   "hashes": {
     "Dallas": {
-      "hash": "c4f65c390f91397cd9bd4c4b",
+      "hash": "991d0bc96a424dcd891aae21",
       "status": 403,
-      "at": "2026-12-13T23:56:09Z"
+      "at": "2026-12-14T11:26:29Z"
     },
     "Collin": {
-      "hash": "6749aed6512ae916c030d276",
+      "hash": "7a206e3b90d5f82794d4bda7",
       "status": 403,
-      "at": "2026-12-13T23:56:10Z"
+      "at": "2026-12-14T11:26:30Z"
     },
     "Denton": {
-      "hash": "8fb886e13127e6e6c856aa10",
+      "hash": "8d471b6a4c46261c0580c8ed",
       "status": 403,
-      "at": "2026-12-13T23:56:10Z"
+      "at": "2026-12-14T11:26:30Z"
     },
     "Tarrant": {
-      "hash": "6cd64f51940760306d852460",
+      "hash": "d91c3fd171b61ffdc2c0d428",
       "status": 403,
-      "at": "2026-12-13T23:56:10Z"
+      "at": "2026-12-14T11:26:30Z"
     },
     "Rockwall": {
       "hash": "358bc1ac5c36f6993cf01796",
       "status": 200,
-      "at": "2026-12-13T23:56:11Z"
+      "at": "2026-12-14T11:26:31Z"
     }
   },
   "alerted": 0
