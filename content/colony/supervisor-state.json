@@ -1,14 +1,15 @@
 {
-  "updated": "2026-12-14T17:17:09Z",
+  "updated": "2026-12-14T19:00:59Z",
   "inbound_ids": [],
   "court_ids": [],
   "alerted": [
     "ops-stale:2026-11-30",
     "ops-stale:2026-12-02",
     "ops-stale:2026-12-03",
-    "ops-fail:48326940879"
+    "ops-fail:48326940879",
+    "pmg:9bdc55f867677e27aaf32b86"
   ],
-  "pmg_digest": "0156357e4ceecea1dc77d03e",
+  "pmg_digest": "9bdc55f867677e27aaf32b86",
   "last_checkin": {
     "evening": "2026-11-29"
   },
