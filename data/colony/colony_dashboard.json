@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:50:07Z",
+  "updated": "2026-12-15T14:00:43Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-14T14:16:59Z",
+    "last_run": "2026-12-15T14:00:38Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-09T15:08:56Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 22 packed",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-10T03:10:29Z",
       "agent": "hunter",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 24 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-15T14:00:43Z",
+      "agent": "hunter",
+      "text": "hunter tools finished; Gemini skipped (RuntimeError)",
+      "kind": "ok"
     }
   ],
   "upgrades": {
