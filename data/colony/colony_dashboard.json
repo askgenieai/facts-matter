@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:17:17Z",
+  "updated": "2026-12-15T05:40:35Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-09T11:32:15Z",
-      "agent": "analyst",
-      "text": "This public records analyst run identified 11 critical items and 2 major items, with no new items or receipts recorded.",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-09T11:59:15Z",
       "agent": "recruiter",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "The analyst run identified 11 critical items and 2 major items. No new items or receipts were recorded.",
       "kind": "ok"
+    },
+    {
+      "at": "2026-12-15T05:40:35Z",
+      "agent": "recruiter",
+      "text": "The recruiter interaction status is HELD. No messages were composed, followed up, or sent.",
+      "kind": "hold"
     }
   ],
   "upgrades": {
