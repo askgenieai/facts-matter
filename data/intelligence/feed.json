@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T14:22:52Z",
-  "last_scan": "2026-12-15T14:22:52Z",
+  "updated": "2026-12-15T14:41:02Z",
+  "last_scan": "2026-12-15T14:41:02Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,19 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 1,
   "items": [
+    {
+      "id": "648150dce1bb1a96",
+      "at": "2026-12-15T14:41:02Z",
+      "title": "POST-NOTICE MODIFICATION — www.privatemortgagegroup.com changed after 13:20 CST Nov 28 package delivery",
+      "url": "https://www.privatemortgagegroup.com/",
+      "source": "PMG site watch",
+      "query": "www.privatemortgagegroup.com",
+      "published": "",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
     {
       "id": "1bf3fed708d9c88c",
       "at": "2026-12-13T23:48:58Z",
@@ -1336,12 +1347,6 @@
   ],
   "inbox": [
     {
-      "id": "c9c7b7c19874600a",
-      "title": "Carol Ussery Obituary - Archdale, NC - Dignity Memorial",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREJuUHdkNEsyZElRakFZR25qRFl4X1p0YXhETTExZjBRNjJidThzdTVVc09ONV93VkdiN2RpaS1lWkVQNjRfanVhY25HWVF4ZDJiT0JuOFZKMWtJYlFUaV9udEh6VExqNHV3bW5EMk1ud3BQdV9OWU1nYWdUWlRJTg?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
       "id": "760358bd6b56b0f7",
       "title": "INFRASTRUCTURE — apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
       "url": "https://www.privatemortgagegroup.com/",
@@ -1933,6 +1938,12 @@
       "id": "1bf3fed708d9c88c",
       "title": "``` {\"took\":45,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5734,\"relation\":\"eq\"},\"max_score\":18.91916,\"hits\":[{\"_index…",
       "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "648150dce1bb1a96",
+      "title": "POST-NOTICE MODIFICATION — www.privatemortgagegroup.com changed after 13:20 CST Nov 28 package delivery",
+      "url": "https://www.privatemortgagegroup.com/",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
