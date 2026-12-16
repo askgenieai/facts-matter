@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:24:35Z",
+  "updated": "2026-12-16T08:58:06Z",
   "gemini_model": "gemini-3.5-flash-lite",
   "household": {
     "queued": [],
@@ -838,9 +838,9 @@
     }
   ],
   "last": {
-    "scrape": "2026-12-15T14:41:03Z",
-    "entity": "2026-12-15T14:45:47Z",
-    "household": "2026-12-15T14:45:47Z",
+    "scrape": "2026-12-16T08:57:40Z",
+    "entity": "2026-12-16T08:58:03Z",
+    "household": "2026-12-16T08:58:03Z",
     "watchdog_evening": "2026-12-15",
     "watchdog_day": "2026-12-14",
     "checkin_evening": "2026-12-07",
@@ -848,8 +848,8 @@
     "report_day": "2026-12-15"
   },
   "scrape": {
-    "at": "2026-12-15T14:41:03Z",
-    "hits": 1,
+    "at": "2026-12-16T08:57:40Z",
+    "hits": 0,
     "ran": [
       "courtlistener",
       "county_clerks",
@@ -860,17 +860,16 @@
     "notes": {
       "courtlistener": "skipped \u2014 CourtListener v4 needs COURTLISTENER_TOKEN; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403; NewRez: HTTP 403; Shellpoint Mortgage Servicing: HTTP 403; Colbert v. NewRez: HTTP 403; Maletick v. NewRez: HTTP 403; Murray v. NewRez: HTTP 403",
       "county_clerks": "Dallas: Blocked by anti-bot protection: Cloudflare JS challenge; Collin: Blocked by anti-bot protection: Cloudflare JS challenge; Denton: Blocked by anti-bot protection: Cloudflare JS challenge; Tarrant: Blocked by anti-bot protection: Cloudflare JS challenge; Rockwall: index loaded, no target names on landing page; engine Crawl4AI",
-      "pmg_site": "engine urllib; ONLINE www; apex TLS infra (not a takedown); wayback 20261215084937; ntfy skipped \u2014 no COLONY_NTFY_TOPIC",
-      "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=0; ntfy skipped \u2014 no COLONY_NTFY_TOPIC",
+      "pmg_site": "engine urllib; ONLINE www; apex TLS infra (not a takedown); wayback 20261216055733; no content change",
+      "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=5; ntfy skipped \u2014 no COLONY_NTFY_TOPIC",
       "pacer": "skipped \u2014 PACER is a paid login system; CourtListener is the public docket path",
-      "private": "lead bodies not persisted on Actions; set COLONY_LEADS_WEBHOOK or run on the Mac",
       "tinyfish": "backup idle \u2014 set TINYFISH_API_KEY (free at agent.tinyfish.ai)"
     },
     "changed": [],
     "sources": {
       "courtlistener": 0,
       "county_clerks": 0,
-      "pmg_site": 1,
+      "pmg_site": 0,
       "pmg_domain": 0,
       "pacer": 0
     }
