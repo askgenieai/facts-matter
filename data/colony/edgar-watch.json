@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T08:50:07Z",
-  "checks": 28,
-  "new": 36,
+  "updated": "2026-12-16T03:58:39Z",
+  "checks": 29,
+  "new": 41,
   "filings": [
     {
       "id": "48cf0f64865a9877",
@@ -241,6 +241,64 @@
       "filed": "2026-03-31",
       "url": "https://www.sec.gov/edgar/search/",
       "kind": "search"
+    },
+    {
+      "id": "13385718c295d62c",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "144",
+      "accession": "0001959173-26-008840",
+      "filed": "2026-12-15",
+      "description": "",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing",
+      "operator": "sms"
+    },
+    {
+      "id": "d1c6a01236e51b4c",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "144",
+      "accession": "0001959173-26-008837",
+      "filed": "2026-12-15",
+      "description": "",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing",
+      "operator": "sms"
+    },
+    {
+      "id": "03b1971788aa1e79",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "144",
+      "accession": "0001959173-26-008836",
+      "filed": "2026-12-15",
+      "description": "",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing",
+      "operator": "sms"
+    },
+    {
+      "id": "ac8cc69652aa12c3",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "144",
+      "accession": "0001959173-26-008835",
+      "filed": "2026-12-15",
+      "description": "",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing"
+    },
+    {
+      "id": "ddaf9c99dc3f8764",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "144",
+      "accession": "0001959173-26-008833",
+      "filed": "2026-12-15",
+      "description": "",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing"
     }
   ],
   "events": [
@@ -411,6 +469,12 @@
       "new": 0,
       "errors": 0,
       "alerts": 0
+    },
+    {
+      "at": "2026-12-16T03:58:39Z",
+      "new": 5,
+      "errors": 0,
+      "alerts": 3
     }
   ]
 }
