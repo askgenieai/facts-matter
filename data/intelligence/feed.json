@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T14:41:02Z",
-  "last_scan": "2026-12-15T14:41:02Z",
+  "updated": "2026-12-16T06:01:36Z",
+  "last_scan": "2026-12-16T06:01:36Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,85 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 1,
+  "new_findings": 8,
   "items": [
+    {
+      "id": "a9db24631f11df00",
+      "at": "2026-12-16T06:01:36Z",
+      "title": "``` {\"took\":272,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5735,\"relation\":\"eq\"},\"max_score\":18.91971,\"hits\":[{\"_inde…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "686713694f167755",
+      "at": "2026-12-16T06:01:36Z",
+      "title": "``` {\"took\":64,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.714998,\"hits\":[{\"_index\"…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "b9bcd219e3e09854",
+      "at": "2026-12-16T06:01:36Z",
+      "title": "``` {\"took\":229,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.585896,\"hits\":[{\"_index…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "c32d1a9118695d75",
+      "at": "2026-12-16T06:00:48Z",
+      "title": "Rithm Capital appoints Ann DeVries as head of investor relations - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRzlKMjhVV1N1aHpERXpSSnFfVW5MMlc3ZVh3VjgwSllBNmVzb1NaeU1Gd3huenhhY2djSzVvY05fSGdoMFhIRzRKWWwySm9QdEN3TTgzSjQ4MEpoaEtZVUZReGxFSUpfSGMySFA3TWhNckpKSkxaSGFoVmVjVVM2dnhVNmgxVUJhV0Q0YXVIMHhfX1BvVWJpNXIzaENVLW1ZYnpCSWE3aURTTXRTYnItOFl4OVVaUQ?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Tue, 15 Dec 2026 02:05:53 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "3618bd82cad23f83",
+      "at": "2026-12-16T06:00:48Z",
+      "title": "Rithm Capital Corp. stock outperforms competitors on strong trading day - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ2RISTJzM1c0b01zNzRjaUVZWm1pYzg3bkNadXdUWjZBeXBrUkMtRnpUZWlQVWFIR1Nnajl2Ny1KenFSYTlHZnp3dUhmV0pZVVJBa09tWm44SHNYZEJGUEk5QW9yOEx1VkV3VHJXb3dKYVB0NVNBclRoa09IcU14OFlCR3BnZlh1RVdNTkE0anhVRnNpeENfcTBtVmVsVlJMaXdXRlpZRjFRaDdOT3IzZHhGN0NySEFsRVptYmdNbnF0TXhYbGdmaUVB?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Fri, 11 Dec 2026 22:29:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "2f68c32e2fc7e492",
+      "at": "2026-12-16T06:00:48Z",
+      "title": "Rithm Capital: Huge Yield At A Bargain Valuation (NYSE:RITM) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1N5WnIyTHVzeW43dUhOX1FvejlUMHJUcG5iRGt4OVA0UE5YdVhCOTFKVWJIYkdkNl93SlZULVlQekFyUmFiTV92bm1nYVN4a3lnd1RtVFJuOVBGcUE0d0RWMXNKakJTSnlIWFdBU1NWNV91OWI5M1p6YnhueE9GejVaYldmdWUyVnJ6VFVobE5sQQ?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "d8f2ead99fb26eb5",
+      "at": "2026-12-16T06:00:47Z",
+      "title": "NewRez reaches $15.5M settlement over improper home insurance charges - The Herald-Mail",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOWNpekV3ZEtCbzZ1dGlRRHJ6SzJiS0hUSm5acXJyLW51U0RqZEp3eExSY0FtdEtnN2dCMVBVOWo2eF9JQ0VzWkZ6MnlDLVRNYVRIUm0wSV9NQlZiSDFhSXNUSHZwTGcwM3VORkVJSVRmOG5LQ2tKMG9xaUJ5QUhJR3Rxd25URElOOVVDTmJuRUNpRXl3NWc3MUh3OGFGY1E4eFdCNmRJUm9zV2E4RzZsbFFXRlY0MjdqS1oyZ3lnLWthcHptX2h0RmV6ODkzVjQzYW14Yk9aNVM?oc=5",
+      "source": "Google News",
+      "query": "Shellpoint Mortgage Servicing",
+      "published": "Fri, 14 Aug 2026 07:00:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
     {
       "id": "648150dce1bb1a96",
       "at": "2026-12-15T14:41:02Z",
@@ -1347,48 +1424,6 @@
   ],
   "inbox": [
     {
-      "id": "760358bd6b56b0f7",
-      "title": "INFRASTRUCTURE — apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
-      "url": "https://www.privatemortgagegroup.com/",
-      "note": "Apex TLS is infrastructure. www is the live site."
-    },
-    {
-      "id": "bd2b1e45ff89e0ac",
-      "title": "Alabama court guts U.S. Bank REO sale in wrong-house mortgage servicing blunder - Mortgage Professional America",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZE93bTZjc2FTTFM1N0tJRnBGLXE0S2ZRdFdITjE2cG1RbzFJLV92QVF2bnJFMnhQd0VJOUplcV9oMHFUVTkySE9ULWV5Q2d1c2JXb29oaW05WnhNclVBNl9ScGwtYkZEMENBY0U2RVRvaW5sVFhFbTY0eXhjQXFhLUpPdXdfLXNfZThEQmFPLUVjUWVSMVIxQTVOeHp5M2djbzRkTlMzNnZ1dnFkVTQ1Y0VGNHhRaGdvLWdacjc2YXNYMUJxZkJJZXE1UGNMUC1OT3lESnJUQWhVa3dL?oc=5",
-      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "8c2d917576717f74",
-      "title": "Wayback snapshot of www.privatemortgagegroup.com at 20240224235721",
-      "url": "https://web.archive.org/web/20240224235721/https://privatemortgagegroup.com/",
-      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "0ff87ae5ef51aac7",
-      "title": "Wayback snapshot of www.privatemortgagegroup.com at 20240412183928",
-      "url": "https://web.archive.org/web/20240412183928/https://privatemortgagegroup.com/",
-      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "d4f7dfed29d88860",
-      "title": "Wayback snapshot of www.privatemortgagegroup.com at 20250929004344",
-      "url": "https://web.archive.org/web/20250929004344/https://privatemortgagegroup.com/",
-      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "7890f43ecb63e052",
-      "title": "PennyMac Acquires Cenlar’s Subservicing Business - themortgagepoint.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcW9SRi1CZjFRNDlBMk4tOVdqZlpncFVFdkdMQXNETmxvWmt6YnAzSlZObl9vU0JiT1VVVVdEUENWaFF5SUZSelFyX1g1c1RnaW13RzBsTkJGNlNTS3B5NmdZWmtaZ1pfMEtfQkEzQnpWSHRVRnZ3VEtvamQxd0N0Q2o2R1lGX1dFT0VGbDN5OHJTdw?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "be7f368893563f02",
-      "title": "What’s Pennymac’s strategy behind the Cenlar acquisition? - HousingWire",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11aklDR1ByTUphcGFNNEUtSkJ1U3FMSlpneWtCanJGVml4VWVnUmJhY2tiMUZORVF6UHhZbHo1aUVEU1F0WWdVTXBTcmQ0dGRMNUtxVGI1NnlnbTcxQ2F6OWF1eWd3U0FVTWc?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
       "id": "a2fbd5f60d519180",
       "title": "Rocket Mortgage and Redfin Become First Homeownership Partners of FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2026 - Formula 1 Las Vegas Grand Prix",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82T2xhZnFoSUR0T3ZjVkg3YWk0RElxQlFvZWpsanVGQWFnbEx5eDRuRzd4ZDdlbXZ4R3V6cG1weXV1SV84OFZWb1F0UkZzb1ZlZkFidHRkNnlHcHFwVVp4b01HaEhSdDVmM1c5cDBKUEZTQQ?oc=5",
@@ -1944,6 +1979,48 @@
       "id": "648150dce1bb1a96",
       "title": "POST-NOTICE MODIFICATION — www.privatemortgagegroup.com changed after 13:20 CST Nov 28 package delivery",
       "url": "https://www.privatemortgagegroup.com/",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "d8f2ead99fb26eb5",
+      "title": "NewRez reaches $15.5M settlement over improper home insurance charges - The Herald-Mail",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOWNpekV3ZEtCbzZ1dGlRRHJ6SzJiS0hUSm5acXJyLW51U0RqZEp3eExSY0FtdEtnN2dCMVBVOWo2eF9JQ0VzWkZ6MnlDLVRNYVRIUm0wSV9NQlZiSDFhSXNUSHZwTGcwM3VORkVJSVRmOG5LQ2tKMG9xaUJ5QUhJR3Rxd25URElOOVVDTmJuRUNpRXl3NWc3MUh3OGFGY1E4eFdCNmRJUm9zV2E4RzZsbFFXRlY0MjdqS1oyZ3lnLWthcHptX2h0RmV6ODkzVjQzYW14Yk9aNVM?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "2f68c32e2fc7e492",
+      "title": "Rithm Capital: Huge Yield At A Bargain Valuation (NYSE:RITM) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1N5WnIyTHVzeW43dUhOX1FvejlUMHJUcG5iRGt4OVA0UE5YdVhCOTFKVWJIYkdkNl93SlZULVlQekFyUmFiTV92bm1nYVN4a3lnd1RtVFJuOVBGcUE0d0RWMXNKakJTSnlIWFdBU1NWNV91OWI5M1p6YnhueE9GejVaYldmdWUyVnJ6VFVobE5sQQ?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "3618bd82cad23f83",
+      "title": "Rithm Capital Corp. stock outperforms competitors on strong trading day - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ2RISTJzM1c0b01zNzRjaUVZWm1pYzg3bkNadXdUWjZBeXBrUkMtRnpUZWlQVWFIR1Nnajl2Ny1KenFSYTlHZnp3dUhmV0pZVVJBa09tWm44SHNYZEJGUEk5QW9yOEx1VkV3VHJXb3dKYVB0NVNBclRoa09IcU14OFlCR3BnZlh1RVdNTkE0anhVRnNpeENfcTBtVmVsVlJMaXdXRlpZRjFRaDdOT3IzZHhGN0NySEFsRVptYmdNbnF0TXhYbGdmaUVB?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "c32d1a9118695d75",
+      "title": "Rithm Capital appoints Ann DeVries as head of investor relations - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRzlKMjhVV1N1aHpERXpSSnFfVW5MMlc3ZVh3VjgwSllBNmVzb1NaeU1Gd3huenhhY2djSzVvY05fSGdoMFhIRzRKWWwySm9QdEN3TTgzSjQ4MEpoaEtZVUZReGxFSUpfSGMySFA3TWhNckpKSkxaSGFoVmVjVVM2dnhVNmgxVUJhV0Q0YXVIMHhfX1BvVWJpNXIzaENVLW1ZYnpCSWE3aURTTXRTYnItOFl4OVVaUQ?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "b9bcd219e3e09854",
+      "title": "``` {\"took\":229,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.585896,\"hits\":[{\"_index…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "686713694f167755",
+      "title": "``` {\"took\":64,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.714998,\"hits\":[{\"_index\"…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "a9db24631f11df00",
+      "title": "``` {\"took\":272,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5735,\"relation\":\"eq\"},\"max_score\":18.91971,\"hits\":[{\"_inde…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
