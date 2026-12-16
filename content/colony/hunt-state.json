@@ -3,21 +3,21 @@
   "last": {
     "cfpb": "2026-12-16T06:00:17Z",
     "county_clerks": "2026-12-16T14:15:05Z",
-    "news": "2026-12-16T06:00:48Z",
-    "pmg_site": "2026-12-16T14:15:18Z",
-    "pmg_domain": "2026-12-16T14:15:19Z",
+    "news": "2026-12-16T17:13:18Z",
+    "pmg_site": "2026-12-16T17:13:46Z",
+    "pmg_domain": "2026-12-16T17:13:52Z",
     "sec_edgar": "2026-12-16T06:01:36Z",
     "nmls": "2026-12-14T14:02:06Z",
     "texas_sos": "2026-12-16T06:01:39Z",
-    "reddit": "2026-12-16T06:00:11Z",
+    "reddit": "2026-12-16T17:13:14Z",
     "courtlistener": "2026-12-16T14:14:58Z",
     "google_reviews": "2026-12-16T06:00:25Z",
     "facebook": "2026-12-16T06:00:25Z",
     "nextdoor": "2026-12-16T06:00:25Z",
     "bbb": "2026-12-16T06:00:44Z",
-    "industry_news": "2026-12-16T06:01:03Z",
+    "industry_news": "2026-12-16T17:13:34Z",
     "pacer": "2026-12-16T14:15:19Z",
-    "pacer_34868": "2026-12-16T06:01:39Z"
+    "pacer_34868": "2026-12-16T17:13:52Z"
   },
   "hashes": {
     "pmg_https": "up",
@@ -27,7 +27,7 @@
     "pmg_site": "4dcde225cce254081b2c0f1b",
     "pmg_apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)",
     "pmg_apex_logged": "1",
-    "pmg_domain": "efdf3879bf0450eacb977359",
+    "pmg_domain": "f43a9fa391da4b22a556bd93",
     "pmg_domain_snap": {
       "ips": [
         "3.33.251.168",
@@ -36,11 +36,17 @@
       "ssl_not_after": "Mar 14 07:03:38 2027 GMT",
       "ssl_issuer": "SSL Corporation",
       "ssl_subject": "www.privatemortgagegroup.com",
-      "subdomains": [],
+      "subdomains": [
+        "*.privatemortgagegroup.com",
+        "privatemortgagegroup.com",
+        "email.mail.privatemortgagegroup.com",
+        "www.privatemortgagegroup.com",
+        "email.privatemortgagegroup.com"
+      ],
       "apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
     }
   },
-  "updated": "2026-12-16T14:15:19Z",
+  "updated": "2026-12-16T17:13:52Z",
   "crawl4ai_installed": true,
   "tinyfish_keyed": false
 }
