@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T13:13:52Z",
+  "updated": "2026-12-17T15:23:00Z",
   "status": "LIVE",
-  "llm": "gemini-3.5-flash-lite",
+  "llm": "gemini-flash-latest",
   "recruiter": {
     "send_armed": false,
     "status": "HELD"
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-13T04:32:41Z",
-      "agent": "hunter",
-      "text": "Public records queries across CFPB, Google News, CourtListener, and multiple county clerks returned no new records due to HTTP errors and search walls. The hunt script was skipped\u2026",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-13T04:32:56Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "This analyst run recorded 11 critical items and 2 major items. No new items or receipts were logged.",
       "kind": "ok"
+    },
+    {
+      "at": "2026-12-17T15:23:00Z",
+      "agent": "recruiter",
+      "text": "The recruiter run is",
+      "kind": "hold"
     }
   ],
   "upgrades": {
