@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:47:09Z",
+  "updated": "2026-12-17T22:09:19Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-17T13:13:24Z",
+    "last_run": "2026-12-17T22:09:18Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-13T21:44:37Z",
-      "agent": "analyst",
-      "text": "The analyst run identified 11 critical items and 2 major items. No new items or receipts were recorded.",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-13T23:56:11Z",
       "agent": "guard",
@@ -271,6 +265,12 @@
       "agent": "recruiter",
       "text": "The recruitment file shows a status of HELD. No messages were composed, followed up, or sent.",
       "kind": "hold"
+    },
+    {
+      "at": "2026-12-17T22:09:19Z",
+      "agent": "hunter",
+      "text": "Public record sources returned no new records during this run. Multiple county clerk and court databases encountered connection errors or login walls.",
+      "kind": "ok"
     }
   ],
   "upgrades": {
