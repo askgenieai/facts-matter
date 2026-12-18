@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:55:50Z",
+  "updated": "2026-12-18T12:54:29Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-18T05:29:08Z",
+    "last_run": "2026-12-18T12:54:28Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-15T14:00:43Z",
-      "agent": "hunter",
-      "text": "hunter tools finished; Gemini skipped (RuntimeError)",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-15T14:01:03Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 37 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-18T12:54:29Z",
+      "agent": "hunter",
+      "text": "Public records searches yielded no new entries across CFPB, Google News, CourtListener, and targeted county clerk databases. Several queries encountered timeouts, HTTP errors, or \u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
