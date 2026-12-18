@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T05:51:07Z",
-  "last_scan": "2026-12-18T05:51:07Z",
+  "updated": "2026-12-18T12:41:58Z",
+  "last_scan": "2026-12-18T12:41:58Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,41 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 3,
   "items": [
+    {
+      "id": "d6faceea95c9f4c5",
+      "at": "2026-12-18T12:41:58Z",
+      "title": "Rithm Capital Corp. Declares Fourth Quarter 2026 Common and Preferred Dividends - www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNcUN5N3lfMFRvcFFwUkZzTXZMazBTVkh1VEJlM2lsVzRfdkp4ZThZa2xzS19TR3VMUW8yemUxT0FzVFJJOWxieXdrRm8tQ2JxeTlzZF9pZGJhamJZdU5kdHE2ZHcxNmlTOVgyRS1GWk9kS1lCdFRyWU9rYTlCZ3hKSjNaUnJ2dU9QVGRqSlI4SVdDYVU3WXpQSmNBa1hKWUdqbE1WUFBXbzdEY28xSTJ0a2tzMGZ4bWpvWTY4M3dMREt1WjQtZTE2ZURZMHdFX0dZYXAxSWVFQjZiYjY3VGFlQU8yazYwY2xjZHdJM0pHbTFNVDVQNGJ4eTYtMTQ4ZU52c2tSYU5GQkt0RU5ReVJqWHlsS1JVeG13ZWFJWE94RTltcExhUW84eGlmN1EwdmtLXy1pMWV0RnhES0NLMVk0WExsT2k?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Thu, 17 Dec 2026 21:17:03 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "25728b5c856066be",
+      "at": "2026-12-18T12:41:58Z",
+      "title": "Rithm Capital Corp. stock outperforms competitors on strong trading day - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHdiNC1yeUdudHh2UE84U2V5TEhnczZsQXIwSWdGLUZRZGd4Nlo2NmVSX3JHNGV6TF8xaW1uQmFHZEszR05tb1FFNW82X09uV3FFN1llVFRwR1k5akVYNk1wc1BRZnU4M0tfel8yTUtVazgwcGFMaW1IZGoxVGppclczMW5Ua3ZfTFYzT3o0eUh6cUxCTXpQenBGbVVvSUUtcDI0RDI3TTR3RW5JT2NHVEo5V3RGYUUyaG1YcTdXSlFiRzFqc3d5SExn?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Thu, 17 Dec 2026 22:29:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "4c1779285aff6c63",
+      "at": "2026-12-18T12:41:58Z",
+      "title": "Rithm Capital Corp. Declares Fourth Quarter 2026 Common and Preferred Dividends - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWEd5Mk5ycTNHUnRIcllRWFZfVzM1ek9pVkdjemhUelhHQzR2SGJOOVRwajdnRGJlSUwwQXBEbTJjc3RkekotTzRhT0xuQzNHaHBSLXZrZ19ocTJ6ZEJ4RjN2UnVKVHpLalpFQlZaZmkwM1NHc1hiNkcteGozbFBHOXM4YjJFakRnWVppb0ZYNDdiNXJiTHF2ODhleVJYRC0w?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Thu, 17 Dec 2026 21:15:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
     {
       "id": "e2b224212531289a",
       "at": "2026-12-17T23:40:07Z",
@@ -1644,24 +1677,6 @@
   ],
   "inbox": [
     {
-      "id": "4acd2bcb250b9d05",
-      "title": "United Wholesale Mortgage Pushes Through Q3 Amid Headwinds, Predicts Steady Q4 - RISMedia",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQzlyYnlTemZTS1N1N2pXU3Z0eTNfblhuLXlNTzNhbmtrZUFSRzUtYUU2ZjVDT1pZWnVoNkJiTkd6RGMtcEVfVS1GU3RDcXdlZDdTTmdha0dreHpQZy1oV05OaEdzQUlQUVdUU2pPWnMtRjhReFJHRWhDd09OcC1zRXdQSDFOQQ?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "a85f5a278ae0137e",
-      "title": "Mr. Cooper exec jumps to Sagent; Pennymac to buy Cenlar's subservicing business - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmFGNGs3NTNBcEdQRkZRRThyV2ZUVy0wS3pBclFtTzRRT3BJNHdhY0lLSWlpZzZEaXVzcHlCVUc2QzhKcThvZnoxemNXSkpkLTY1V1ZDREdvUEpOT2w4QmNDdDNRN1NxYzBhVlFNRzUybHVuWXY5MmY4VktzZG43TkVjLVBWdlloSlRHOERB?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "52fa77055c693273",
-      "title": "Rocket Mortgage Launches Campaign To Take on Record High-Interest Credit Card Debt - Rocket Companies",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ2NZc2p0TEppN0ZBSGpVbkVMMVoyVV9zOXNxMkU0TmV3UDV6VXhXTE0tclFGUlZlblJNSE03am9EUDdsNHZIUnducUJUQVF5UTEtdG5RY20xemtYVkhYVG1ZQ01jbEQxMzZpMVVsTm55UzlRQTMxVmhIbktZZEJ1NmtjZ3NYZk51M0xTQnFHblpvR1BxVmF1RWlMWXZYeUNzSC1aVDRjQU9HQXM1YUkzOFNKZWdvaHhRY3FJWU1NWjdVT19jc1JJYw?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
       "id": "0100b982ec5fafc5",
       "title": "``` {\"took\":642,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.585905,\"hits\":[{\"_index\u2026",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
@@ -2241,6 +2256,24 @@
       "id": "e2b224212531289a",
       "title": "Rithm Capital Declares $0.25 Q4 2026 Common Dividend - StockTitan",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFk3cTZDcHZXeHJadUItT2w4OHNFLTNfeFlXbFQtRkxOQmRvaks0MVVhcFF4UUZMcV9HU3RsSU5ZUi0ySW1yTEJpY1pQNGhrWHBTX2I1WHJ4RzBWVzZTeGhLcE1aeXdqUU93Z0RmbFFRM0ZpTmpBS1VKLW9KYl83UUZmWlVJZEhHQXNSSkd0RHhlUTRMQ0NfQnZQQ05PMWdvdkV3N081UWhLQ1YxVXF0WEVRdnQtOEtIX3hpbGJoYVI?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "4c1779285aff6c63",
+      "title": "Rithm Capital Corp. Declares Fourth Quarter 2026 Common and Preferred Dividends - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWEd5Mk5ycTNHUnRIcllRWFZfVzM1ek9pVkdjemhUelhHQzR2SGJOOVRwajdnRGJlSUwwQXBEbTJjc3RkekotTzRhT0xuQzNHaHBSLXZrZ19ocTJ6ZEJ4RjN2UnVKVHpLalpFQlZaZmkwM1NHc1hiNkcteGozbFBHOXM4YjJFakRnWVppb0ZYNDdiNXJiTHF2ODhleVJYRC0w?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "25728b5c856066be",
+      "title": "Rithm Capital Corp. stock outperforms competitors on strong trading day - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHdiNC1yeUdudHh2UE84U2V5TEhnczZsQXIwSWdGLUZRZGd4Nlo2NmVSX3JHNGV6TF8xaW1uQmFHZEszR05tb1FFNW82X09uV3FFN1llVFRwR1k5akVYNk1wc1BRZnU4M0tfel8yTUtVazgwcGFMaW1IZGoxVGppclczMW5Ua3ZfTFYzT3o0eUh6cUxCTXpQenBGbVVvSUUtcDI0RDI3TTR3RW5JT2NHVEo5V3RGYUUyaG1YcTdXSlFiRzFqc3d5SExn?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "d6faceea95c9f4c5",
+      "title": "Rithm Capital Corp. Declares Fourth Quarter 2026 Common and Preferred Dividends - www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNcUN5N3lfMFRvcFFwUkZzTXZMazBTVkh1VEJlM2lsVzRfdkp4ZThZa2xzS19TR3VMUW8yemUxT0FzVFJJOWxieXdrRm8tQ2JxeTlzZF9pZGJhamJZdU5kdHE2ZHcxNmlTOVgyRS1GWk9kS1lCdFRyWU9rYTlCZ3hKSjNaUnJ2dU9QVGRqSlI4SVdDYVU3WXpQSmNBa1hKWUdqbE1WUFBXbzdEY28xSTJ0a2tzMGZ4bWpvWTY4M3dMREt1WjQtZTE2ZURZMHdFX0dZYXAxSWVFQjZiYjY3VGFlQU8yazYwY2xjZHdJM0pHbTFNVDVQNGJ4eTYtMTQ4ZU52c2tSYU5GQkt0RU5ReVJqWHlsS1JVeG13ZWFJWE94RTltcExhUW84eGlmN1EwdmtLXy1pMWV0RnhES0NLMVk0WExsT2k?oc=5",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],

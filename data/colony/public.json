@@ -1,17 +1,29 @@
 {
-  "updated": "2026-12-18T09:28:56Z",
+  "updated": "2026-12-18T12:42:42Z",
   "hunter": {
-    "last_scan": "2026-12-18T08:03:08Z",
+    "last_scan": "2026-12-18T12:42:42Z",
     "scans_logged": 56,
-    "leads_found_week": 79,
-    "research_leads": 0,
+    "leads_found_week": 82,
+    "research_leads": 3,
     "contactable_leads": 0,
     "sources": {
+      "reddit": 0,
+      "cfpb": 0,
       "courtlistener": 0,
+      "google_reviews": 0,
+      "facebook": 0,
+      "nextdoor": 0,
+      "bbb": 0,
       "county_clerks": 0,
+      "news": 3,
+      "industry_news": 0,
       "pmg_site": 0,
       "pmg_domain": 0,
-      "pacer": 0
+      "sec_edgar": 0,
+      "nmls": 0,
+      "texas_sos": 0,
+      "pacer": 0,
+      "pacer_34868": 0
     },
     "engine": "LIVE"
   },
@@ -70,6 +82,60 @@
     }
   },
   "scans": [
+    {
+      "at": "2026-12-18T12:42:42Z",
+      "hits": 3,
+      "research": 3,
+      "contactable": 0,
+      "engine": "LIVE",
+      "sources": {
+        "reddit": 0,
+        "cfpb": 0,
+        "courtlistener": 0,
+        "google_reviews": 0,
+        "facebook": 0,
+        "nextdoor": 0,
+        "bbb": 0,
+        "county_clerks": 0,
+        "news": 3,
+        "industry_news": 0,
+        "pmg_site": 0,
+        "pmg_domain": 0,
+        "sec_edgar": 0,
+        "nmls": 0,
+        "texas_sos": 0,
+        "pacer": 0,
+        "pacer_34868": 0
+      },
+      "notes": {
+        "reddit": "skipped public JSON (403) — set token and token; r/mortgage: HTTP 403; r/realestate: HTTP 403; r/legaladvice: HTTP 403",
+        "cfpb": "not due",
+        "courtlistener": "not due",
+        "google_reviews": "not due",
+        "facebook": "not due",
+        "nextdoor": "not due",
+        "bbb": "not due",
+        "county_clerks": "not due",
+        "news": "ok",
+        "industry_news": "ok",
+        "pmg_site": "ONLINE www; apex TLS infra (not a takedown); wayback 20261218051313; no content change",
+        "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=5",
+        "sec_edgar": "not due",
+        "nmls": "not due",
+        "texas_sos": "not due",
+        "pacer": "not due",
+        "pacer_34868": "skipped — CourtListener v4 pending; PACER is a paid login",
+        "private": "lead bodies not persisted on Actions; set COLONY_LEADS_WEBHOOK or run on the Mac"
+      },
+      "ran": [
+        "reddit",
+        "news",
+        "industry_news",
+        "pmg_site",
+        "pmg_domain",
+        "pacer_34868"
+      ]
+    },
     {
       "at": "2026-12-18T08:03:08Z",
       "hits": 0,
@@ -2628,34 +2694,6 @@
         "pmg_domain",
         "pacer"
       ]
-    },
-    {
-      "at": "2026-11-30T02:48:29Z",
-      "hits": 0,
-      "research": 0,
-      "contactable": 0,
-      "engine": "LIVE",
-      "sources": {
-        "courtlistener": 0,
-        "county_clerks": 0,
-        "pmg_site": 0,
-        "pmg_domain": 0,
-        "pacer": 0
-      },
-      "notes": {
-        "courtlistener": "skipped — CourtListener v4 pending; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403",
-        "county_clerks": "Dallas: index loaded, no target names on landing page; Collin: index loaded, no target names on landing page; Denton: index loaded, no target names on landing page; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page",
-        "pmg_site": "ONLINE www; apex TLS infra (not a takedown); wayback 20261129153000; no content change",
-        "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=5; pinged",
-        "pacer": "skipped — PACER is a paid login system; CourtListener is the public docket path"
-      },
-      "ran": [
-        "courtlistener",
-        "county_clerks",
-        "pmg_site",
-        "pmg_domain",
-        "pacer"
-      ]
     }
   ],
   "households": {
@@ -2776,7 +2814,7 @@
   },
   "supervisor": {
     "live": true,
-    "updated": "2026-12-18T05:47:08Z",
+    "updated": "2026-12-18T12:16:58Z",
     "checkin": "8am+8pm CT",
     "watch": "15min inbound+court",
     "brain_ok": true,
