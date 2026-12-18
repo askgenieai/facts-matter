@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:28:05Z",
+  "updated": "2026-12-18T19:55:38Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -26,24 +26,12 @@
     "receipts": 0
   },
   "guard": {
-    "last_run": "2026-12-18T15:28:05Z",
+    "last_run": "2026-12-18T19:55:38Z",
     "changes": 4,
     "alerts": 0,
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-16T08:38:15Z",
-      "agent": "hunter",
-      "text": "Public record queries for CFPB, Google News, CourtListener, and county clerks returned zero new items due to HTTP errors and login walls. The automated search script bypassed the \u2026",
-      "kind": "ok"
-    },
-    {
-      "at": "2026-12-16T08:38:39Z",
-      "agent": "analyst",
-      "text": "An analyst run recorded 11 critical items and 2 major items. No new items or receipts were identified.",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-16T15:01:36Z",
       "agent": "guard",
@@ -268,6 +256,18 @@
     },
     {
       "at": "2026-12-18T15:28:05Z",
+      "agent": "analyst",
+      "text": "EDGAR watch 0 new / 37 packed",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-18T19:55:35Z",
+      "agent": "guard",
+      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-18T19:55:38Z",
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 37 packed",
       "kind": "scan"
