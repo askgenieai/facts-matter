@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T22:24:10Z",
-  "last_scan": "2026-12-18T22:24:10Z",
+  "updated": "2026-12-18T23:44:28Z",
+  "last_scan": "2026-12-18T23:44:28Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,110 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 9,
   "items": [
+    {
+      "id": "091f754a70b8b022",
+      "at": "2026-12-18T23:44:28Z",
+      "title": "``` {\"took\":295,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5735,\"relation\":\"eq\"},\"max_score\":18.920471,\"hits\":[{\"_ind\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "fcd0bd33eac84983",
+      "at": "2026-12-18T23:44:28Z",
+      "title": "``` {\"took\":186,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.71625,\"hits\":[{\"_index\"\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "7893a5cfed6c5087",
+      "at": "2026-12-18T23:44:28Z",
+      "title": "``` {\"took\":185,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.58565,\"hits\":[{\"_index\"\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "6fc1a4b796d7db92",
+      "at": "2026-12-18T23:44:15Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)835,583\u25bc 11,803 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=NewRez",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "f03248e68afd738b",
+      "at": "2026-12-18T23:44:15Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)835,583\u25bc 11,803 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=Shellpoint",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "652fad9987c36ff8",
+      "at": "2026-12-18T23:44:15Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)835,583\u25bc 11,803 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=Cenlar",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI",
+      "outreach_worthy": true
+    },
+    {
+      "id": "a0cda4bf2c3fadc2",
+      "at": "2026-12-18T23:44:15Z",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)835,583\u25bc 11,803 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=United+Wholesale+Mortgage",
+      "source": "industry press",
+      "query": "UWM Cenlar CarolCorp",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "1c034036b80043a3",
+      "at": "2026-12-18T23:44:03Z",
+      "title": "Rithm Capital Keeps Quarterly Dividend at $0.25 a Share, Payable Jan. 29, 2027, to Holders of Record Dec. 31 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUdjU3V4eEUxOEw5aFBQejZfbkdNZ2FYaWRUM3lldHJkbC12YnBZbk1OYUpBcktjZjBKbG1LVFpySG1GOGxwR0xuWkwteEFGdEkwOVZqYkF6QWJlamRIZVJVTmJ1TkhEeDJNZ1N6cE0wNG1VVHdDa2FxNXBOU3AtWU5ONXlYQVl5SjdfbDlSaGp5MlpaNjg1OW9yd2NGTDQ?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Fri, 18 Dec 2026 03:55:20 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "527e9b6cc5572aa7",
+      "at": "2026-12-18T23:44:03Z",
+      "title": "Rithm Capital Corp. stock outperforms competitors on strong trading day - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUUlvR2ZFMVltNGJFVVVseWhjdkFNaTBGbDZnTkxCWGJsS0dNOHNQdTBQNmJtOUpQSHJnTkp0NFZZajFtaWJrMl9BbERKOTRXUkJiS1V0YXp5VjJqY1AybXVydE9RTHkyamswLUE5R21oLTh0M0ZZc1B4MlB6V0lSZ0wzUWhEUk9QM3lCd2tXUVRCU1hpMlAyV190a2JEOWVnYUVFZ0tTblZlLUF1X3ZzOWZnWVNZaUFQWTZiR0JMNVRCbHN6dG9pT3VOSDBtVkNVbk1QZmRGUkNhQUpLVl9XSWN3?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Fri, 18 Dec 2026 22:28:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
     {
       "id": "d6faceea95c9f4c5",
       "at": "2026-12-18T12:41:58Z",
@@ -1677,60 +1779,6 @@
   ],
   "inbox": [
     {
-      "id": "0100b982ec5fafc5",
-      "title": "``` {\"took\":642,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.585905,\"hits\":[{\"_index\u2026",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "a74b613da610703c",
-      "title": "``` {\"took\":564,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.710102,\"hits\":[{\"_index\u2026",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "a6d20fc0660fbfd7",
-      "title": "Is United Wholesale\u2019s Tale Indicative Of The Wholesale Market? - National Mortgage Professional",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTS14dHB1RGk2SmwyLThUaHRjSWVnRkxwcUNnUU0weGRxQzlOY0pyVm82VU1NaFRVVnJGNF9JbEZEUlBrVmc0M1Vub2UyTThVM1NnWldaTlVkZU8wdmE4b2tjS0lwZ09mWDVlRmlvc2J5Y1YxUkV5NEQxYXBXRlpFRE50U3FEbV9hWkI4cGMwRC11N3FHN1pWY3l6bEw?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "efc8a6126300c0f0",
-      "title": "Oaktree invests $1.5B in United Wholesale Mortgage as Ishbia scrambles - The Real Deal",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdENHRlVmODlEdjZORWlSdEtLTExKQ1p5YW9sd0FtXzM3UWJ6N3BDd0hfM2FZSjVXN1ItWnBSaEppTVZDZjNpdzJfMElJbEpRWWFKVjAyNU9hcklhVDU4ZjFDX0xGREwzZ0JncnFCTXhlZVp2YUE0ZzNFcE1LVjNvOC1XQUtiSmNKUVRKdTA1aWxScFlWSnV2V2tMdw?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "b10d5050fe9e30b7",
-      "title": "Akshay Bhatia lines up a shot on the 14th green during final round of Rocket Mortgage Classic at Detroit Golf Club in Detroit on Sunday, June 30, 2024. - Arizona Daily Star",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12N29WR2xwQmQ0X1VOOV9MZjJNMHhEcXp3bTBoWkpkTDB5OEh4NE14c3BER3ktaEY5RVZlNkdzREh2NFNQVmIwWVBVcVB3QTFSTDJuenZvTU1nc1p0OE92ZHQ0UE5RcWtoUC1QOWtEOW5uMm5u?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "5d521c4eff49459c",
-      "title": "``` {\"took\":576,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.585539,\"hits\":[{\"_index\u2026",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "9909b6f73177c8b7",
-      "title": "``` {\"took\":507,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.711288,\"hits\":[{\"_index\u2026",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "242116e9377ce919",
-      "title": "[Inventory](https://altosresearch.com/solutions_overview)870,936\u25bc 14,403 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
-      "url": "https://www.housingwire.com/?s=United+Wholesale+Mortgage",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "9d74d5848f3cbb9f",
-      "title": "[Inventory](https://altosresearch.com/solutions_overview)870,936\u25bc 14,403 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
-      "url": "https://www.housingwire.com/?s=Cenlar",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
       "id": "b6303f4739672fe7",
       "title": "``` {\"took\":18,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.586178,\"hits\":[{\"_index\"\u2026",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
@@ -2274,6 +2322,60 @@
       "id": "d6faceea95c9f4c5",
       "title": "Rithm Capital Corp. Declares Fourth Quarter 2026 Common and Preferred Dividends - www.marketscreener.com",
       "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNcUN5N3lfMFRvcFFwUkZzTXZMazBTVkh1VEJlM2lsVzRfdkp4ZThZa2xzS19TR3VMUW8yemUxT0FzVFJJOWxieXdrRm8tQ2JxeTlzZF9pZGJhamJZdU5kdHE2ZHcxNmlTOVgyRS1GWk9kS1lCdFRyWU9rYTlCZ3hKSjNaUnJ2dU9QVGRqSlI4SVdDYVU3WXpQSmNBa1hKWUdqbE1WUFBXbzdEY28xSTJ0a2tzMGZ4bWpvWTY4M3dMREt1WjQtZTE2ZURZMHdFX0dZYXAxSWVFQjZiYjY3VGFlQU8yazYwY2xjZHdJM0pHbTFNVDVQNGJ4eTYtMTQ4ZU52c2tSYU5GQkt0RU5ReVJqWHlsS1JVeG13ZWFJWE94RTltcExhUW84eGlmN1EwdmtLXy1pMWV0RnhES0NLMVk0WExsT2k?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "527e9b6cc5572aa7",
+      "title": "Rithm Capital Corp. stock outperforms competitors on strong trading day - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUUlvR2ZFMVltNGJFVVVseWhjdkFNaTBGbDZnTkxCWGJsS0dNOHNQdTBQNmJtOUpQSHJnTkp0NFZZajFtaWJrMl9BbERKOTRXUkJiS1V0YXp5VjJqY1AybXVydE9RTHkyamswLUE5R21oLTh0M0ZZc1B4MlB6V0lSZ0wzUWhEUk9QM3lCd2tXUVRCU1hpMlAyV190a2JEOWVnYUVFZ0tTblZlLUF1X3ZzOWZnWVNZaUFQWTZiR0JMNVRCbHN6dG9pT3VOSDBtVkNVbk1QZmRGUkNhQUpLVl9XSWN3?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "1c034036b80043a3",
+      "title": "Rithm Capital Keeps Quarterly Dividend at $0.25 a Share, Payable Jan. 29, 2027, to Holders of Record Dec. 31 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUdjU3V4eEUxOEw5aFBQejZfbkdNZ2FYaWRUM3lldHJkbC12YnBZbk1OYUpBcktjZjBKbG1LVFpySG1GOGxwR0xuWkwteEFGdEkwOVZqYkF6QWJlamRIZVJVTmJ1TkhEeDJNZ1N6cE0wNG1VVHdDa2FxNXBOU3AtWU5ONXlYQVl5SjdfbDlSaGp5MlpaNjg1OW9yd2NGTDQ?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "a0cda4bf2c3fadc2",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)835,583\u25bc 11,803 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=United+Wholesale+Mortgage",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "652fad9987c36ff8",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)835,583\u25bc 11,803 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=Cenlar",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "f03248e68afd738b",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)835,583\u25bc 11,803 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=Shellpoint",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "6fc1a4b796d7db92",
+      "title": "[Inventory](https://altosresearch.com/solutions_overview)835,583\u25bc 11,803 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
+      "url": "https://www.housingwire.com/?s=NewRez",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "7893a5cfed6c5087",
+      "title": "``` {\"took\":185,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.58565,\"hits\":[{\"_index\"\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "fcd0bd33eac84983",
+      "title": "``` {\"took\":186,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.71625,\"hits\":[{\"_index\"\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "091f754a70b8b022",
+      "title": "``` {\"took\":295,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5735,\"relation\":\"eq\"},\"max_score\":18.920471,\"hits\":[{\"_ind\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
