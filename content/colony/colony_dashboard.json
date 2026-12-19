@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:17:49Z",
+  "updated": "2026-12-19T12:18:10Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -18,7 +18,7 @@
     "total": 0
   },
   "analyst": {
-    "last_run": "2026-12-19T05:19:17Z",
+    "last_run": "2026-12-19T12:18:10Z",
     "new_defects": 0,
     "critical": 11,
     "major": 2,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-17T06:37:43Z",
-      "agent": "recruiter",
-      "text": "The recruiter run status is listed as HELD. No records indicate composed, followups, or sent actions.",
-      "kind": "hold"
-    },
     {
       "at": "2026-12-17T08:58:35Z",
       "agent": "guard",
@@ -270,6 +264,12 @@
       "at": "2026-12-19T12:17:49Z",
       "agent": "hunter",
       "text": "Public records searches across CFPB, Google News, CourtListener, and multiple Texas county clerks yielded zero new records due to HTTP errors and login walls. The fast path skippe\u2026",
+      "kind": "ok"
+    },
+    {
+      "at": "2026-12-19T12:18:10Z",
+      "agent": "analyst",
+      "text": "The recent public records analyst run identified 11 critical items and 2 major items. No new items or receipts were recorded during this assessment.",
       "kind": "ok"
     }
   ],
