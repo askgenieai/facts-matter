@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:38:13Z",
+  "updated": "2026-12-19T19:57:31Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-17T15:36:01Z",
-      "agent": "guard",
-      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-17T15:36:03Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 37 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-19T19:57:31Z",
+      "agent": "recruiter",
+      "text": "The recruiter interaction resulted in a held status with no composed, sent, or follow-up communications recorded in the public data.",
+      "kind": "hold"
     }
   ],
   "upgrades": {
