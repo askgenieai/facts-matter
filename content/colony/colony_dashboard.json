@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:23:50Z",
+  "updated": "2026-12-19T21:24:08Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -18,7 +18,7 @@
     "total": 0
   },
   "analyst": {
-    "last_run": "2026-12-19T17:11:08Z",
+    "last_run": "2026-12-19T21:24:07Z",
     "new_defects": 0,
     "critical": 11,
     "major": 2,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-17T20:04:49Z",
-      "agent": "guard",
-      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-17T20:04:52Z",
       "agent": "analyst",
@@ -270,6 +264,12 @@
       "at": "2026-12-19T21:23:50Z",
       "agent": "hunter",
       "text": "Public record searches across CFPB, Google News, CourtListener, and county clerks returned zero new records due to HTTP errors and search walls. The hunt script was skipped via th\u2026",
+      "kind": "ok"
+    },
+    {
+      "at": "2026-12-19T21:24:08Z",
+      "agent": "analyst",
+      "text": "The analyst run identified 11 critical items and 2 major items. There are 0 new entries and 0 receipts.",
       "kind": "ok"
     }
   ],
