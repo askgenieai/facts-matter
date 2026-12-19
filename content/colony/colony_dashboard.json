@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T08:12:28Z",
+  "updated": "2026-12-19T12:17:49Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-19T05:19:00Z",
+    "last_run": "2026-12-19T12:17:48Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-17T05:58:11Z",
-      "agent": "analyst",
-      "text": "An analyst run identified 11 critical items and 2 major items, with zero new items or receipts recorded. Public records reflect these totals without further contact or volume deta\u2026",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-17T06:37:43Z",
       "agent": "recruiter",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 37 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-19T12:17:49Z",
+      "agent": "hunter",
+      "text": "Public records searches across CFPB, Google News, CourtListener, and multiple Texas county clerks yielded zero new records due to HTTP errors and login walls. The fast path skippe\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
