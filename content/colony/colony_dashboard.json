@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:26:15Z",
+  "updated": "2026-12-20T14:50:55Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-18T12:54:29Z",
-      "agent": "hunter",
-      "text": "Public records searches yielded no new entries across CFPB, Google News, CourtListener, and targeted county clerk databases. Several queries encountered timeouts, HTTP errors, or \u2026",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-18T12:54:53Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "The analyst run identified 11 critical items and 2 major items, with zero new items or receipts recorded. Public records reflect no additional details or contacts for this review.",
       "kind": "ok"
+    },
+    {
+      "at": "2026-12-20T14:50:55Z",
+      "agent": "recruiter",
+      "text": "recruiter tools finished; Gemini skipped (RuntimeError)",
+      "kind": "hold"
     }
   ],
   "upgrades": {
