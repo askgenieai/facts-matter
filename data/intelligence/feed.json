@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T21:39:36Z",
-  "last_scan": "2026-12-19T21:39:36Z",
+  "updated": "2026-12-20T00:58:23Z",
+  "last_scan": "2026-12-20T00:58:23Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,30 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 2,
   "items": [
+    {
+      "id": "62d5518863a6c579",
+      "at": "2026-12-20T00:58:23Z",
+      "title": "``` {\"took\":17,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5735,\"relation\":\"eq\"},\"max_score\":18.92048,\"hits\":[{\"_index…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "1f03b06643ea75c2",
+      "at": "2026-12-20T00:58:23Z",
+      "title": "``` {\"took\":57,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.716259,\"hits\":[{\"_index\"…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
     {
       "id": "8a5fbff5b5629b1a",
       "at": "2026-12-19T12:01:17Z",
@@ -1823,18 +1845,6 @@
   ],
   "inbox": [
     {
-      "id": "10ad1c8e3cb46b9f",
-      "title": "Borrower sues Shellpoint after one autopay allegedly wrecked his credit - Mortgage Professional America",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYmFndm5iNjZNMHJHQTIyWnlVNHg3SGZLLUhLNGdURHVuVGx4M1VBa2dvb2ROUFZDNW9hVzJxQnFaQkQydnZjdGJ0Yi0tcXliNU1scVpIRUxTa1gxUk53QnYwWlNtMzlUY3lpLVJqZDNLYzZ1Rno5c3RWV2FnVXdObk94V3pYNVVsRkFNLXZZMnF2M3BDd2FRMWkwR3J1LWVaRVZRc2oxaE1EbEwxUzBCeFBJajNVY00za2N0b0swZHVaLWlPSWw4N2ZEUVQ2aVBPVzNLUg?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "947d8b32658c170e",
-      "title": "Newrez servicing arm sued in New Jersey over alleged RESPA violations - HousingWire",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45WGRhRklyaVItMVExTm1RQU50c1ZDa2tzbDBza3NVVmY3Z1NqS1d4V29PaUF2R1N4REJEWGt5MnhQYmtWSEF3MmU5V1hDdVlndlVsbDljVEtZdmZub0JYUllqMVh2Q3pBMEpGdThncm1GVm5TQi1Gbg?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
       "id": "e843b22caf25d4f8",
       "title": "Idaho joins $15.5M multistate settlement with mortgage servicer NewRez - Idaho Business Review",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGN1enVKTXUxV2QyQ3FSRW5WYXVMa3RfZF9SZkRWZG16d21BRE1SdWlhZVVfbkozcGVTSGFsRV9sUkZPZC1ZbmFtRmw3eXZTZ3dLQVVDM1o3SEdQV1U2UmJQTFNMbVRRV2pCdlNxS0NxcXRYbkhKOFRQVVFhT2xHY2c1VWh4dVFZcnVGVElpdXU2V0l5LWpkZG9kSnBBQXR6ZktzdA?oc=5",
@@ -2420,6 +2430,18 @@
       "id": "8a5fbff5b5629b1a",
       "title": "Rithm Capital Corp. stock outperforms competitors on strong trading day - MarketWatch",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY2oyMTNJU2cyc0xGQWVnTzFwRUttclBSRHZPREY5dW9OdEUtY3FjSG5KVDVnLXlueXR0b250TXFoNEcxd2JhVkIyNXlBZG5zd1FwWlV5d3RlVm1RdXI2YWlCWFFDYmpOR2Q0UHlMMGJOWTV4Z2k3djU5UDdTaWR4X3BoV0w0ZG9GYUxOb3NqRXFFTXpSUVFVbnhEUzUyWXM4THc1enRPLW52MnhrbkxST2lBdTBCdXJfdm5TRnZWbk1GUE5GN1Z4aXB3?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "1f03b06643ea75c2",
+      "title": "``` {\"took\":57,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.716259,\"hits\":[{\"_index\"…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "62d5518863a6c579",
+      "title": "``` {\"took\":17,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5735,\"relation\":\"eq\"},\"max_score\":18.92048,\"hits\":[{\"_index…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
