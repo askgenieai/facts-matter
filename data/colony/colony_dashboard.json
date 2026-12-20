@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:17:49Z",
+  "updated": "2026-12-20T21:39:48Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-20T12:25:51Z",
+    "last_run": "2026-12-20T21:39:47Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-18T19:55:38Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 37 packed",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-18T20:49:09Z",
       "agent": "recruiter",
@@ -271,6 +265,12 @@
       "agent": "recruiter",
       "text": "The recruiter run-in record shows a status of HELD. No messages were composed, followed up, or sent.",
       "kind": "hold"
+    },
+    {
+      "at": "2026-12-20T21:39:48Z",
+      "agent": "hunter",
+      "text": "The hunt run yielded no new public records due to HTTP errors and search walls across county clerk and court databases. Automated crawling was skipped via the fast path.",
+      "kind": "ok"
     }
   ],
   "upgrades": {
