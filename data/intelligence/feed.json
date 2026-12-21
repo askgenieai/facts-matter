@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T06:12:43Z",
-  "last_scan": "2026-12-21T06:12:43Z",
+  "updated": "2026-12-21T15:11:54Z",
+  "last_scan": "2026-12-21T15:11:54Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,31 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 2,
   "items": [
+    {
+      "id": "ac2891955644a9bc",
+      "at": "2026-12-21T15:11:54Z",
+      "title": "Rocket Mortgage Home Equity Loan Review 2026 - NerdWallet",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFpKdUFydGNfN1dLNVhyMkNwa05wWXlGTXpGZmNXMDVYQU1XS3QxYVBWRElrbkp4ZlhuckJ6SU9SWTNULW1NUVdCZlUtd3JzakNnWTE5UVdVQVh1cGE0VkdBSnI5eGlxLTVwQ2pWZGVuVnpGaFdaeE5sOXBUWUpZRw?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "8beb048ef9b9de45",
+      "at": "2026-12-21T15:11:54Z",
+      "title": "Cenlar FSB Can’t Escape Force-Placed Insurance Lawsuit - Top Class Actions",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTkkzaDR2UnhSM2JtZmxlVWNteThvTV96dndoS185ejBqXzZWbDJBblJGXzFueTVUeUNLMWdOakRoQWs4NkdtblZlWWJWX0p6YzFTMmZLYnR2VmNHeTExSVFkWWhLNGhBcGlhZ29xME5OT3QzRlplUlFDSV8zVWdmMExsTjZiTzlhU185dXRwUDMxZUlKX0ZuYXRxeTUzV0htYkJObkUtWTBYRWpCQmVVUVc5Z1I4NHlGRlZVVzdWZw?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Fri, 18 Dec 2026 15:00:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE",
+      "outreach_worthy": true
+    },
     {
       "id": "784583a7dca0a20c",
       "at": "2026-12-21T05:37:59Z",
@@ -1889,18 +1912,6 @@
   ],
   "inbox": [
     {
-      "id": "c40572dd05858a74",
-      "title": "Washington State DFI Enters Consent Order with Mortgage Servicer Newrez LLC - Big Country News |",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVJJOXpuaThxV0VZTTN2ZVZEVkNoSjFtSW9ia0p5Mk0zNmVBcXdJT01MZ3RJZWV2UC1nV1ZIVS1QSDhCVGRBWUJtZmVqeVNJY2VLS24wQ2dreHBvamdQX0I5YzhJWWYyRVFjSlRNYl83R2E1aDZmUUZmd2lvd0JmNE1aSmJFb1B5SEVRMVRHT2xEeWVwZmVLbGd2ZjlPX1ZOOEI3dmkzWDZUeDhHSVdtM0FXcjltNXdG?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "8f8327a776dc9595",
-      "title": "Washington State Targets Newrez With $4.2M Penalty Over Servicing Violations - National Mortgage Professional",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTU5vb1M3OWNkcEZIeVZ3NWl1Z2U3d3B6M0pRN09nRVpSZ2laSHVldW1GY0d6Y0NiRVdjYm56RFdVWUx4QW9BWWx1MFRLX0hZTkxGMU83UmNVeFZwVVZ4T0lzY2FvbFh0NFpoeW94bkFYZjFlQkY5eVdWUFc2RjdPSWl5bVBZdG5FbTQ4TmNTNVV0VnJ1MERrRm16QVo2dS1LMjhKTlhJVEJNUThCOGhicVNoLTVZUQ?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
       "id": "150c0c2a437e00b0",
       "title": "eXp Realty and Newrez Unveil Revenos Mortgage™, a New Joint Venture - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQUROZWNubXlpcFhiMFZjM0VUaEdmczFzd1FLSWpBRjAzU2xETTIxWDZ5d1B4dkxMX0tfYTFSS0UzSWhZODR3dFdKQ182VGRXMzcyNU5feHhmUElkdGdVNENERTdNeWE1X2YxNi1fQk5WX0pudWZuTUFEWjB1VHkzYXEwVEV3eThWSFk4Sl96QzFKNDhIRFhaX1pn?oc=5",
@@ -2486,6 +2497,18 @@
       "id": "784583a7dca0a20c",
       "title": "``` {\"took\":42,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5735,\"relation\":\"eq\"},\"max_score\":18.92048,\"hits\":[{\"_index…",
       "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "8beb048ef9b9de45",
+      "title": "Cenlar FSB Can’t Escape Force-Placed Insurance Lawsuit - Top Class Actions",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTkkzaDR2UnhSM2JtZmxlVWNteThvTV96dndoS185ejBqXzZWbDJBblJGXzFueTVUeUNLMWdOakRoQWs4NkdtblZlWWJWX0p6YzFTMmZLYnR2VmNHeTExSVFkWWhLNGhBcGlhZ29xME5OT3QzRlplUlFDSV8zVWdmMExsTjZiTzlhU185dXRwUDMxZUlKX0ZuYXRxeTUzV0htYkJObkUtWTBYRWpCQmVVUVc5Z1I4NHlGRlZVVzdWZw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "ac2891955644a9bc",
+      "title": "Rocket Mortgage Home Equity Loan Review 2026 - NerdWallet",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFpKdUFydGNfN1dLNVhyMkNwa05wWXlGTXpGZmNXMDVYQU1XS3QxYVBWRElrbkp4ZlhuckJ6SU9SWTNULW1NUVdCZlUtd3JzakNnWTE5UVdVQVh1cGE0VkdBSnI5eGlxLTVwQ2pWZGVuVnpGaFdaeE5sOXBUWUpZRw?oc=5",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
