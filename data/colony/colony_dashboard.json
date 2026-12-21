@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T01:38:53Z",
+  "updated": "2026-12-21T05:46:05Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-20T21:39:47Z",
+    "last_run": "2026-12-21T05:46:02Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-19T05:19:00Z",
-      "agent": "hunter",
-      "text": "Public records searches for the specified entities yielded no new records due to HTTP errors and search walls across Dallas, Collin, Denton, Tarrant, and Rockwall counties. CourtL\u2026",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-19T05:19:17Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 37 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-21T05:46:05Z",
+      "agent": "hunter",
+      "text": "The public records search returned zero new records across CFPB, Google News, CourtListener, and county clerk sources. Several regional county and entity searches encountered HTTP\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
