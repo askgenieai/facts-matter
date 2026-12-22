@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:56:16Z",
+  "updated": "2026-12-22T14:09:42Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-22T00:41:25Z",
+    "last_run": "2026-12-22T14:09:42Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-20T05:07:57Z",
-      "agent": "hunter",
-      "text": "Public records searches yielded no new results due to connection errors across multiple county clerk and court databases. The automated search script also skipped the crawl using \u2026",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-20T05:08:16Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 38 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-22T14:09:42Z",
+      "agent": "hunter",
+      "text": "Public record sources returned no new records due to query timeouts, search walls, and HTTP errors across CFPB, Google News, CourtListener, and county clerk databases. The hunt ex\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
