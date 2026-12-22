@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T14:32:34Z",
-  "last_scan": "2026-12-22T14:32:34Z",
+  "updated": "2026-12-22T15:53:33Z",
+  "last_scan": "2026-12-22T15:53:33Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,19 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 1,
   "items": [
+    {
+      "id": "7e8c12005e35eb5e",
+      "at": "2026-12-22T15:53:33Z",
+      "title": "Rithm Capital Corp. Market Cap \u2013 LSX:A12DW2 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kSWlhUjJGbkZJbS02Zy0tTDY2dXI4RDhpdXA4VVlwTHdKQTNnZ1ZDb0JlUUtFR1BMWWVEa0VnaVgyMDgwV0FnbXJxLTFYQk5mY1E1QVBidUw1elJSQndDbENQSGYwOUVsSzRjMWFBZWNNY3h5eXM5cg?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Tue, 22 Dec 2026 14:46:00 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
     {
       "id": "0b7cc0da59ec9ffc",
       "at": "2026-12-22T06:45:16Z",
@@ -1934,12 +1945,6 @@
   ],
   "inbox": [
     {
-      "id": "891b9d7001f90785",
-      "title": "Arkansas joins $15.5 million settlement with mortgage servicer NewRez - KATV",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRFh6MUVRNDBaOVE4ajNVeVdrVzkzSzhweTVodFdGNnNhUWFzSDZYWWNlRXdEaGxqNXo3Q2dfNkJubDlrSDBMcmVVYmhrV3FfbVNsbkJreEdhNmZaREI3YVNTQnZlSTIxcDFtdkRDb1BQNXBpOFRPbko2bGVEVGk4aFdOQzE0ZUZxclduZEVqQ0dvUnlnV3JPaU1yMA?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
       "id": "eec89c906a1855aa",
       "title": "Undercovered Dozen: Rithm Capital, Canadian Natural Resources, Arista Networks, And More - Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRkRjV1J6bUtmUGpmTlplRWJPM240Ym9RSXZZS2luSEtVSjhqUTYwTGFWZTdRR2dJdkRlV19UNVpmVEl2azhFNk8zUUxqNHJBSTlkR0xISl8xMXkwMk9hdFRKV0xJMEJ4THhsM0ZJMFk2aTFBcjVEdXVUcVNUQVZjVnI0U1pndXc2S09iNFloRVRHU1A3M0RvaWZUOHk0cGdYamRPdXNLZ3RDcW9RdURuNGgtOHVtVlFfTGVER1lXaFZ5bXBU?oc=5",
@@ -2531,6 +2536,12 @@
       "id": "0b7cc0da59ec9ffc",
       "title": "``` {\"took\":523,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5736,\"relation\":\"eq\"},\"max_score\":18.92083,\"hits\":[{\"_inde\u2026",
       "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "7e8c12005e35eb5e",
+      "title": "Rithm Capital Corp. Market Cap \u2013 LSX:A12DW2 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kSWlhUjJGbkZJbS02Zy0tTDY2dXI4RDhpdXA4VVlwTHdKQTNnZ1ZDb0JlUUtFR1BMWWVEa0VnaVgyMDgwV0FnbXJxLTFYQk5mY1E1QVBidUw1elJSQndDbENQSGYwOUVsSzRjMWFBZWNNY3h5eXM5cg?oc=5",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
