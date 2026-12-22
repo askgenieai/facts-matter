@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:40:48Z",
+  "updated": "2026-12-22T23:11:46Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-22T14:09:42Z",
+    "last_run": "2026-12-22T23:11:45Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-20T10:57:47Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 37 packed",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-20T12:25:53Z",
       "agent": "hunter",
@@ -271,6 +265,12 @@
       "agent": "recruiter",
       "text": "The recruitment run status is HELD. No messages were composed, followed up, or sent in the public record.",
       "kind": "hold"
+    },
+    {
+      "at": "2026-12-22T23:11:46Z",
+      "agent": "hunter",
+      "text": "Public records searches across CFPB, Google News, CourtListener, and multiple Texas county clerks yielded no new records due to HTTP errors and login walls. The fast path skipped \u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {

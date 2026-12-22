@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-22T14:09:42Z",
+  "updated": "2026-12-22T23:11:45Z",
   "count": 0,
   "new": 0,
   "items": [],
   "last_notes": {
-    "cfpb": "The read operation timed out",
+    "cfpb": "ok",
     "google_news": "ok",
     "courtlistener": "CourtListener v4 unkeyed \u2014 HTML search only; CarolCorp: HTTPError; Private Mortgage Group: HTTPError; United Wholesale Mortgage: HTTPError; Black Mann Graham: HTTPError",
     "county_clerks": "Dallas: HTTPError; Collin: HTTPError; Denton: HTTPError; Tarrant: HTTPError; Rockwall: index loaded (login/search wall); Rockwall: homepage live, names not in landing HTML",
