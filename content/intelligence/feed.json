@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T00:59:30Z",
-  "last_scan": "2026-12-22T00:59:30Z",
+  "updated": "2026-12-22T06:45:16Z",
+  "last_scan": "2026-12-22T06:45:16Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,30 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 2,
   "items": [
+    {
+      "id": "0b7cc0da59ec9ffc",
+      "at": "2026-12-22T06:45:16Z",
+      "title": "``` {\"took\":523,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5736,\"relation\":\"eq\"},\"max_score\":18.92083,\"hits\":[{\"_inde\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "21fe86fbd8272109",
+      "at": "2026-12-22T06:45:16Z",
+      "title": "``` {\"took\":777,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.716652,\"hits\":[{\"_index\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
     {
       "id": "ac2891955644a9bc",
       "at": "2026-12-21T15:11:54Z",
@@ -1912,18 +1934,6 @@
   ],
   "inbox": [
     {
-      "id": "150c0c2a437e00b0",
-      "title": "eXp Realty and Newrez Unveil Revenos Mortgage\u2122, a New Joint Venture - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQUROZWNubXlpcFhiMFZjM0VUaEdmczFzd1FLSWpBRjAzU2xETTIxWDZ5d1B4dkxMX0tfYTFSS0UzSWhZODR3dFdKQ182VGRXMzcyNU5feHhmUElkdGdVNENERTdNeWE1X2YxNi1fQk5WX0pudWZuTUFEWjB1VHkzYXEwVEV3eThWSFk4Sl96QzFKNDhIRFhaX1pn?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "cd0e99cc68411e9c",
-      "title": "eXp Realty and Newrez launch Revenos Mortgage - HousingWire",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QMmZzdVA0bHBvZmJuMl9CV0pnaWhJU3ZtT3ZNV0ZKOFdYX2Y2MUhJOEZaZ1JOUmxfYWd0RU1jWDJiLWZucGFlVnBQcXRGWDRiWnlnbXRPSU9OeURydEVBSVVBR0pmWndKSDJIRzFvLV9ON3pxaXZr?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
       "id": "891b9d7001f90785",
       "title": "Arkansas joins $15.5 million settlement with mortgage servicer NewRez - KATV",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRFh6MUVRNDBaOVE4ajNVeVdrVzkzSzhweTVodFdGNnNhUWFzSDZYWWNlRXdEaGxqNXo3Q2dfNkJubDlrSDBMcmVVYmhrV3FfbVNsbkJreEdhNmZaREI3YVNTQnZlSTIxcDFtdkRDb1BQNXBpOFRPbko2bGVEVGk4aFdOQzE0ZUZxclduZEVqQ0dvUnlnV3JPaU1yMA?oc=5",
@@ -2509,6 +2519,18 @@
       "id": "ac2891955644a9bc",
       "title": "Rocket Mortgage Home Equity Loan Review 2026 - NerdWallet",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFpKdUFydGNfN1dLNVhyMkNwa05wWXlGTXpGZmNXMDVYQU1XS3QxYVBWRElrbkp4ZlhuckJ6SU9SWTNULW1NUVdCZlUtd3JzakNnWTE5UVdVQVh1cGE0VkdBSnI5eGlxLTVwQ2pWZGVuVnpGaFdaeE5sOXBUWUpZRw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "21fe86fbd8272109",
+      "title": "``` {\"took\":777,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.716652,\"hits\":[{\"_index\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "0b7cc0da59ec9ffc",
+      "title": "``` {\"took\":523,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5736,\"relation\":\"eq\"},\"max_score\":18.92083,\"hits\":[{\"_inde\u2026",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
