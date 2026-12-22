@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T23:10:31+00:00",
-  "active_id": "carolcorp",
+  "updated": "2026-12-22T06:53:36+00:00",
+  "active_id": "uwm",
   "smtp_ready": false,
   "cadence_hours": 8,
   "agents": [
@@ -33,7 +33,7 @@
       "name": "CarolCorp Agent",
       "short": "CarolCorp",
       "url": "carolcorp/",
-      "status": "composing",
+      "status": "idle",
       "target": {
         "org": "California Attorney General — Housing Strike Force"
       },
@@ -63,7 +63,7 @@
       "name": "UWM Agent",
       "short": "UWM",
       "url": "uwm/",
-      "status": "idle",
+      "status": "composing",
       "target": {
         "org": "Consumer Financial Protection Bureau — Press"
       },
@@ -210,13 +210,9 @@
     }
   ],
   "last_scan": {
-    "at": "2026-12-21T23:10:31+00:00",
+    "at": "2026-12-22T06:53:36+00:00",
     "added": 0,
     "errors": [
-      {
-        "url": "https://www.calbar.ca.gov/contact-us",
-        "error": "HTTPSConnectionPool(host='www.calbar.ca.gov', port=443): Max retries exceeded with url: /contact-us (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.calbar.ca.gov', port=443) at 0x7f5722f1d400>, 'Connection to www.calbar.ca.gov timed out. (connect timeout=20)'))"
-      },
       {
         "url": "https://www.hudoig.gov/about-hud-oig/contact-oig",
         "error": "403 Client Error: Forbidden for url: https://www.hudoig.gov/about-hud-oig/contact-oig"
