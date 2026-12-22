@@ -3,7 +3,7 @@
   "last": {
     "cfpb": "2026-12-22T06:44:09Z",
     "county_clerks": "2026-12-22T20:51:25Z",
-    "news": "2026-12-22T15:53:33Z",
+    "news": "2026-12-22T21:28:13Z",
     "pmg_site": "2026-12-22T20:51:26Z",
     "pmg_domain": "2026-12-22T20:51:26Z",
     "sec_edgar": "2026-12-22T06:45:16Z",
@@ -15,7 +15,7 @@
     "facebook": "2026-12-22T06:44:16Z",
     "nextdoor": "2026-12-22T06:44:16Z",
     "bbb": "2026-12-22T06:44:32Z",
-    "industry_news": "2026-12-22T15:53:47Z",
+    "industry_news": "2026-12-22T21:28:29Z",
     "pacer": "2026-12-22T20:51:26Z",
     "pacer_34868": "2026-12-22T15:54:04Z"
   },
@@ -40,7 +40,7 @@
       "apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
     }
   },
-  "updated": "2026-12-22T20:51:26Z",
+  "updated": "2026-12-22T21:28:29Z",
   "crawl4ai_installed": true,
   "tinyfish_keyed": false
 }
