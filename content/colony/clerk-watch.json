@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:51:13Z",
+  "updated": "2026-12-22T04:28:50Z",
   "note": "Colony polls these clerk indexes. Native email-alert signup needs an operator login inside the portal. No clerk account was created.",
   "counties": [
     "Dallas",
@@ -23,7 +23,7 @@
     "FBLIC",
     "SN Servicing Corporation"
   ],
-  "checks": 54,
+  "checks": 55,
   "new": 0,
   "walled": 20,
   "instruments": [
@@ -173,56 +173,6 @@
     }
   ],
   "events": [
-    {
-      "id": "e21772d45f022f73",
-      "at": "2026-12-07T16:27:41Z",
-      "county": "Dallas",
-      "url": "https://dallas.tx.publicsearch.us/",
-      "status": 403,
-      "walled": true,
-      "kind": "change",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "c0afb659344d6e62",
-      "at": "2026-12-07T16:27:41Z",
-      "county": "Collin",
-      "url": "https://collin.tx.publicsearch.us/",
-      "status": 403,
-      "walled": true,
-      "kind": "change",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "123b0269ff233d51",
-      "at": "2026-12-07T16:27:42Z",
-      "county": "Denton",
-      "url": "https://denton.tx.publicsearch.us/",
-      "status": 403,
-      "walled": true,
-      "kind": "change",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "e6312d4945c66839",
-      "at": "2026-12-07T16:27:42Z",
-      "county": "Tarrant",
-      "url": "https://tarrant.tx.publicsearch.us/",
-      "status": 403,
-      "walled": true,
-      "kind": "change",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "30d53025de27f061",
-      "at": "2026-12-07T16:27:43Z",
-      "county": "Rockwall",
-      "url": "https://www.rockwallcountytexas.com/113/Property-Records",
-      "status": 200,
-      "walled": false,
-      "kind": "ok",
-      "error": ""
-    },
     {
       "id": "3649173c0bde28a2",
       "at": "2026-12-08T05:17:04Z",
@@ -2172,33 +2122,83 @@
       "walled": false,
       "kind": "ok",
       "error": ""
+    },
+    {
+      "id": "42d0a1d7541f801c",
+      "at": "2026-12-22T04:28:48Z",
+      "county": "Dallas",
+      "url": "https://dallas.tx.publicsearch.us/",
+      "status": 403,
+      "walled": true,
+      "kind": "change",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "1db2677dc73aead2",
+      "at": "2026-12-22T04:28:49Z",
+      "county": "Collin",
+      "url": "https://collin.tx.publicsearch.us/",
+      "status": 403,
+      "walled": true,
+      "kind": "change",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "050f6b5fb75e8a4f",
+      "at": "2026-12-22T04:28:49Z",
+      "county": "Denton",
+      "url": "https://denton.tx.publicsearch.us/",
+      "status": 403,
+      "walled": true,
+      "kind": "change",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "d53fd3e43023ce78",
+      "at": "2026-12-22T04:28:49Z",
+      "county": "Tarrant",
+      "url": "https://tarrant.tx.publicsearch.us/",
+      "status": 403,
+      "walled": true,
+      "kind": "change",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "5373c7ee41e7a185",
+      "at": "2026-12-22T04:28:50Z",
+      "county": "Rockwall",
+      "url": "https://www.rockwallcountytexas.com/113/Property-Records",
+      "status": 200,
+      "walled": false,
+      "kind": "ok",
+      "error": ""
     }
   ],
   "hashes": {
     "Dallas": {
-      "hash": "4fe655195986b9c1ee55b48b",
+      "hash": "18e9ec43749721b1accf20aa",
       "status": 403,
-      "at": "2026-12-21T23:51:11Z"
+      "at": "2026-12-22T04:28:48Z"
     },
     "Collin": {
-      "hash": "3992b7f232012a3cc74e6b99",
+      "hash": "f99e5fd88e7dc25e19059d2b",
       "status": 403,
-      "at": "2026-12-21T23:51:11Z"
+      "at": "2026-12-22T04:28:49Z"
     },
     "Denton": {
-      "hash": "dbccbc2484bc5f6623972a87",
+      "hash": "3d1d537031a3c0e764bf5c82",
       "status": 403,
-      "at": "2026-12-21T23:51:12Z"
+      "at": "2026-12-22T04:28:49Z"
     },
     "Tarrant": {
-      "hash": "3a560d2b77d053469d41e499",
+      "hash": "6472bdbabb40a8c67eb5a044",
       "status": 403,
-      "at": "2026-12-21T23:51:12Z"
+      "at": "2026-12-22T04:28:49Z"
     },
     "Rockwall": {
       "hash": "cf134d1b40ceeb5a78140865",
       "status": 200,
-      "at": "2026-12-21T23:51:13Z"
+      "at": "2026-12-22T04:28:50Z"
     }
   },
   "alerted": 0
