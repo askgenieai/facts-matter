@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:27:09Z",
+  "updated": "2026-12-23T06:07:03Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-22T23:11:45Z",
+    "last_run": "2026-12-23T06:07:02Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-20T19:40:44Z",
-      "agent": "guard",
-      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-20T19:40:45Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 38 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-23T06:07:03Z",
+      "agent": "hunter",
+      "text": "Public records searches for CFPB, Google News, and CourtListener returned zero new items. County clerk database checks across Dallas, Collin, Denton, Tarrant, and Rockwall encount\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
