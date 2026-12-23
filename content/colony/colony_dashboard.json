@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:07:03Z",
+  "updated": "2026-12-23T06:07:26Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -18,7 +18,7 @@
     "total": 0
   },
   "analyst": {
-    "last_run": "2026-12-22T23:12:05Z",
+    "last_run": "2026-12-23T06:07:21Z",
     "new_defects": 0,
     "critical": 11,
     "major": 2,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-20T19:40:45Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 37 packed",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-20T20:17:49Z",
       "agent": "recruiter",
@@ -270,6 +264,12 @@
       "at": "2026-12-23T06:07:03Z",
       "agent": "hunter",
       "text": "Public records searches for CFPB, Google News, and CourtListener returned zero new items. County clerk database checks across Dallas, Collin, Denton, Tarrant, and Rockwall encount\u2026",
+      "kind": "ok"
+    },
+    {
+      "at": "2026-12-23T06:07:26Z",
+      "agent": "analyst",
+      "text": "The public records analyst run identified 11 critical items and 2 major items. There are 0 new items and 0 receipts recorded.",
       "kind": "ok"
     }
   ],
