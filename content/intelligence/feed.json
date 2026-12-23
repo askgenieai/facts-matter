@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T14:15:41Z",
-  "last_scan": "2026-12-23T14:15:41Z",
+  "updated": "2026-12-23T17:16:56Z",
+  "last_scan": "2026-12-23T17:16:56Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,30 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 2,
   "items": [
+    {
+      "id": "ac4f668f12541efc",
+      "at": "2026-12-23T17:16:56Z",
+      "title": "UBS maintains Rithm Capital at Buy, lowers price target to $11.50 from $14 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORGxCTnVTeHVPTDFneTJWenpIdDJQQk1IV2tJSjZSQ1lpVWV0OXlDVXljNkp4MklWdTBfQkZycGQ4em90S2l5alMwYTFuUVhCdEFnUVRzLUZ4TDlsOGVKdzNlaFJOVFBVUXZ4SHc4OW9lTWdSQUVJSTIyeVRjOGc2cUhIc05DNTdES29lb1VienBBSVFjcHdhbnNIbmJicXF3UHdiWks1ZjcyQTM1aEFoSVljTGNja1FjcTZlXzNOQWk2YmhxQUwzdTU2VnpEUQ?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Wed, 23 Dec 2026 14:51:49 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
+    {
+      "id": "75093de4e3bbcdb4",
+      "at": "2026-12-23T17:16:56Z",
+      "title": "UBS Group Has Lowered Expectations for Rithm Capital (NYSE:RITM) Stock Price - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOemZWZDBKUE5JVkRDN1l6a0dBbHFKUW9BRjhINy1TRXNHQjhDeTZLQkx3UXNJZFFaY1BaWnlNQm9DbmJMczZvcXZhY0RScXBJV3BfUk1Xa3d1S09jamxCcEswTnVyMzFwdW5xUUdfamszVjZ1Sk1NaHVLWlFzVHliQ3h3RjRjdGt6czNfSldxXzhKcjFNbHBQSU9oNm5BV3VUd1YxMWdHd0Rwb1NlczZacUFXd3NkRUFTSWs2MFd3TkUwSHdhMG4yeXhuelhrMjFDMmc?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Wed, 23 Dec 2026 15:04:40 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
     {
       "id": "e6dcb3cc1484a817",
       "at": "2026-12-23T08:53:20Z",
@@ -2033,18 +2055,6 @@
   ],
   "inbox": [
     {
-      "id": "27552a6e184c17d1",
-      "title": "Newrez Launches Personal Loans, Powered by Upgrade, Giving Homeowners More Ways to Achieve Their Financial Goals - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODlfUk9ERjR2alVhME5aUjdjYWh0VHlLd2V6M0JLakxRdjltaGptUTc1X0VLMnRXUnhnZDllWU9nRVVscGdPd2x5QjNrTEJ2UF9Ubl9iNzJqTy00UUg4aUg1SDlPY0lDbjR3TFM5azNxVmc3RTRMUmhubVBwa3pkbUxCSkdjWURmRkZYb3plaURySm81ZnB1N3RacHIwdk5nT2tYSkRJd2ZxQ2pzR2FKR2hEOWlpSV81aVJB?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "7524167ba22dcaa4",
-      "title": "Rithm Capital: Income Investors Are About To Get Burned (NYSE:RITM) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdWhCcjl4cnNUUm5IaHV6UWQtUGZFaXc3MmU1dUFOaEZxZktjcWlVbnQxNmdUUzBMM3p0VnpOV2xfblM4VjJKQXRPelg3VmtfQk41cFpYVG1mdTRhQllxQUVSeEk2bzl2c2R0VGw3S3UybjJGMTZGQzdfWlEybllreHdFd2JkcjFrQ3Z4NDFKTTFTdEQ4WmRGZFVxVQ?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
       "id": "c96f7a9fd0faa1c9",
       "title": "BBB hit: Shellpoint",
       "url": "https://www.bbb.org/search?find_country=USA&find_text=Shellpoint",
@@ -2630,6 +2640,18 @@
       "id": "e6dcb3cc1484a817",
       "title": "``` {\"took\":578,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5736,\"relation\":\"eq\"},\"max_score\":18.921179,\"hits\":[{\"_ind\u2026",
       "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "75093de4e3bbcdb4",
+      "title": "UBS Group Has Lowered Expectations for Rithm Capital (NYSE:RITM) Stock Price - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOemZWZDBKUE5JVkRDN1l6a0dBbHFKUW9BRjhINy1TRXNHQjhDeTZLQkx3UXNJZFFaY1BaWnlNQm9DbmJMczZvcXZhY0RScXBJV3BfUk1Xa3d1S09jamxCcEswTnVyMzFwdW5xUUdfamszVjZ1Sk1NaHVLWlFzVHliQ3h3RjRjdGt6czNfSldxXzhKcjFNbHBQSU9oNm5BV3VUd1YxMWdHd0Rwb1NlczZacUFXd3NkRUFTSWs2MFd3TkUwSHdhMG4yeXhuelhrMjFDMmc?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "ac4f668f12541efc",
+      "title": "UBS maintains Rithm Capital at Buy, lowers price target to $11.50 from $14 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORGxCTnVTeHVPTDFneTJWenpIdDJQQk1IV2tJSjZSQ1lpVWV0OXlDVXljNkp4MklWdTBfQkZycGQ4em90S2l5alMwYTFuUVhCdEFnUVRzLUZ4TDlsOGVKdzNlaFJOVFBVUXZ4SHc4OW9lTWdSQUVJSTIyeVRjOGc2cUhIc05DNTdES29lb1VienBBSVFjcHdhbnNIbmJicXF3UHdiWks1ZjcyQTM1aEFoSVljTGNja1FjcTZlXzNOQWk2YmhxQUwzdTU2VnpEUQ?oc=5",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
