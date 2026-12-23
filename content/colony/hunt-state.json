@@ -2,21 +2,21 @@
   "engine": "Crawl4AI",
   "last": {
     "cfpb": "2026-12-23T08:52:32Z",
-    "county_clerks": "2026-12-23T14:51:13Z",
+    "county_clerks": "2026-12-23T20:39:04Z",
     "news": "2026-12-23T17:16:56Z",
-    "pmg_site": "2026-12-23T17:17:19Z",
-    "pmg_domain": "2026-12-23T17:17:45Z",
+    "pmg_site": "2026-12-23T20:39:06Z",
+    "pmg_domain": "2026-12-23T20:39:13Z",
     "sec_edgar": "2026-12-23T08:53:20Z",
     "nmls": "2026-12-21T15:12:31Z",
     "texas_sos": "2026-12-23T08:53:22Z",
     "reddit": "2026-12-23T17:16:53Z",
-    "courtlistener": "2026-12-23T14:51:06Z",
+    "courtlistener": "2026-12-23T20:38:55Z",
     "google_reviews": "2026-12-23T08:52:32Z",
     "facebook": "2026-12-23T08:52:32Z",
     "nextdoor": "2026-12-23T08:52:32Z",
     "bbb": "2026-12-23T08:52:49Z",
     "industry_news": "2026-12-23T17:17:15Z",
-    "pacer": "2026-12-23T14:51:56Z",
+    "pacer": "2026-12-23T20:39:13Z",
     "pacer_34868": "2026-12-23T17:17:45Z"
   },
   "hashes": {
@@ -27,11 +27,11 @@
     "pmg_site": "9e56ead5282b94f4ae848367",
     "pmg_apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)",
     "pmg_apex_logged": "1",
-    "pmg_domain": "efdf3879bf0450eacb977359",
+    "pmg_domain": "39f2f914fc9c1b98941822ec",
     "pmg_domain_snap": {
       "ips": [
-        "3.33.251.168",
-        "15.197.225.128"
+        "15.197.225.128",
+        "3.33.251.168"
       ],
       "ssl_not_after": "Mar 14 07:03:38 2027 GMT",
       "ssl_issuer": "SSL Corporation",
@@ -40,7 +40,7 @@
       "apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
     }
   },
-  "updated": "2026-12-23T17:17:45Z",
+  "updated": "2026-12-23T20:39:13Z",
   "crawl4ai_installed": true,
   "tinyfish_keyed": false
 }
