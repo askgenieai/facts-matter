@@ -2,21 +2,21 @@
   "engine": "Crawl4AI",
   "last": {
     "cfpb": "2026-12-22T06:44:09Z",
-    "county_clerks": "2026-12-22T20:51:25Z",
+    "county_clerks": "2026-12-23T08:41:48Z",
     "news": "2026-12-23T02:18:58Z",
-    "pmg_site": "2026-12-23T02:19:43Z",
-    "pmg_domain": "2026-12-23T02:19:44Z",
+    "pmg_site": "2026-12-23T08:41:56Z",
+    "pmg_domain": "2026-12-23T08:42:04Z",
     "sec_edgar": "2026-12-22T06:45:16Z",
     "nmls": "2026-12-21T15:12:31Z",
     "texas_sos": "2026-12-22T06:45:18Z",
     "reddit": "2026-12-23T02:18:54Z",
-    "courtlistener": "2026-12-22T20:51:16Z",
+    "courtlistener": "2026-12-23T08:41:40Z",
     "google_reviews": "2026-12-22T06:44:16Z",
     "facebook": "2026-12-22T06:44:16Z",
     "nextdoor": "2026-12-22T06:44:16Z",
     "bbb": "2026-12-22T06:44:32Z",
     "industry_news": "2026-12-23T02:19:16Z",
-    "pacer": "2026-12-22T20:51:26Z",
+    "pacer": "2026-12-23T08:42:04Z",
     "pacer_34868": "2026-12-23T02:19:44Z"
   },
   "hashes": {
@@ -27,7 +27,7 @@
     "pmg_site": "9e56ead5282b94f4ae848367",
     "pmg_apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)",
     "pmg_apex_logged": "1",
-    "pmg_domain": "39f2f914fc9c1b98941822ec",
+    "pmg_domain": "d30a36b9efbc556545c62f41",
     "pmg_domain_snap": {
       "ips": [
         "15.197.225.128",
@@ -36,11 +36,17 @@
       "ssl_not_after": "Mar 14 07:03:38 2027 GMT",
       "ssl_issuer": "SSL Corporation",
       "ssl_subject": "www.privatemortgagegroup.com",
-      "subdomains": [],
+      "subdomains": [
+        "www.privatemortgagegroup.com",
+        "*.privatemortgagegroup.com",
+        "privatemortgagegroup.com",
+        "email.mail.privatemortgagegroup.com",
+        "email.privatemortgagegroup.com"
+      ],
       "apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
     }
   },
-  "updated": "2026-12-23T02:19:44Z",
+  "updated": "2026-12-23T08:42:04Z",
   "crawl4ai_installed": true,
   "tinyfish_keyed": false
 }
