@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T17:23:12+00:00",
-  "active_id": "mccarthy",
+  "updated": "2026-12-24T23:07:37+00:00",
+  "active_id": "bmg",
   "smtp_ready": false,
   "cadence_hours": 8,
   "agents": [
@@ -93,7 +93,7 @@
       "name": "McCarthy Holthus Agent",
       "short": "McCarthy",
       "url": "uwm/mccarthy-holthus/",
-      "status": "composing",
+      "status": "idle",
       "target": {
         "org": "California Attorney General — Press Office"
       },
@@ -123,7 +123,7 @@
       "name": "BMG Agent",
       "short": "BMG",
       "url": "uwm/bmg-national-pattern/",
-      "status": "idle",
+      "status": "composing",
       "target": {
         "org": "California Attorney General — Press Office"
       },
@@ -210,7 +210,7 @@
     }
   ],
   "last_scan": {
-    "at": "2026-12-24T17:23:12+00:00",
+    "at": "2026-12-24T23:07:37+00:00",
     "added": 0,
     "errors": [
       {
