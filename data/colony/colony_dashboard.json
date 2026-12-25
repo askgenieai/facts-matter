@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:51:26Z",
+  "updated": "2026-12-25T15:59:08Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-23T10:37:13Z",
-      "agent": "guard",
-      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-23T10:37:15Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 39 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-25T15:59:08Z",
+      "agent": "recruiter",
+      "text": "recruiter tools finished; Gemini skipped (RuntimeError)",
+      "kind": "hold"
     }
   ],
   "upgrades": {
