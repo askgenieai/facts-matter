@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:59:08Z",
+  "updated": "2026-12-25T20:57:40Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -26,24 +26,12 @@
     "receipts": 0
   },
   "guard": {
-    "last_run": "2026-12-25T15:51:26Z",
+    "last_run": "2026-12-25T20:57:40Z",
     "changes": 4,
-    "alerts": 1,
+    "alerts": 0,
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-23T10:37:15Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 38 packed",
-      "kind": "scan"
-    },
-    {
-      "at": "2026-12-23T13:55:01Z",
-      "agent": "hunter",
-      "text": "Public records search yielded no new records across CFPB, Google News, CourtListener, and county clerk sources. The hunt was skipped via the fast path due to index and connection \u2026",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-23T13:55:23Z",
       "agent": "analyst",
@@ -271,6 +259,18 @@
       "agent": "recruiter",
       "text": "recruiter tools finished; Gemini skipped (RuntimeError)",
       "kind": "hold"
+    },
+    {
+      "at": "2026-12-25T20:57:37Z",
+      "agent": "guard",
+      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-25T20:57:40Z",
+      "agent": "analyst",
+      "text": "EDGAR watch 0 new / 39 packed",
+      "kind": "scan"
     }
   ],
   "upgrades": {
