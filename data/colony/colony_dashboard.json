@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:57:07Z",
+  "updated": "2026-12-25T06:10:01Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-24T22:59:29Z",
+    "last_run": "2026-12-25T06:09:57Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-22T23:11:46Z",
-      "agent": "hunter",
-      "text": "Public records searches across CFPB, Google News, CourtListener, and multiple Texas county clerks yielded no new records due to HTTP errors and login walls. The fast path skipped \u2026",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-22T23:12:06Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 39 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-25T06:10:01Z",
+      "agent": "hunter",
+      "text": "Public records searches returned zero new items across CFPB, Google News, CourtListener, and county clerk sources. Several municipal and court databases encountered HTTP errors or\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
