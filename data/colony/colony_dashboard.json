@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T20:57:40Z",
+  "updated": "2026-12-25T21:36:30Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-23T13:55:23Z",
-      "agent": "analyst",
-      "text": "The recent analyst run recorded eleven critical items and two major items. No new items or receipts were logged during this period.",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-23T15:59:27Z",
       "agent": "recruiter",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 39 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-25T21:36:30Z",
+      "agent": "recruiter",
+      "text": "Recruitment activity shows a held status with zero compositions, followups, and sends recorded in the public record. No additional metrics are available.",
+      "kind": "hold"
     }
   ],
   "upgrades": {
