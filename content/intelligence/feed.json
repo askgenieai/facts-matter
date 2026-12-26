@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T05:50:59Z",
-  "last_scan": "2026-12-26T05:50:59Z",
+  "updated": "2026-12-26T06:33:44Z",
+  "last_scan": "2026-12-26T06:33:44Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,7 +12,7 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 4,
+  "new_findings": 0,
   "items": [
     {
       "id": "3cb3c9779c1f1b09",
