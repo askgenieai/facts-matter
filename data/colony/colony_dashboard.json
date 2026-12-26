@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:39:52Z",
+  "updated": "2026-12-26T06:49:55Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -26,24 +26,12 @@
     "receipts": 0
   },
   "guard": {
-    "last_run": "2026-12-26T00:47:22Z",
+    "last_run": "2026-12-26T06:49:55Z",
     "changes": 4,
     "alerts": 0,
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-23T23:03:14Z",
-      "agent": "analyst",
-      "text": "An analyst run identified 11 critical items and 2 major items, with zero new items or receipts recorded. Public records reflect no additional findings.",
-      "kind": "ok"
-    },
-    {
-      "at": "2026-12-24T02:48:53Z",
-      "agent": "guard",
-      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-24T02:48:55Z",
       "agent": "analyst",
@@ -271,6 +259,18 @@
       "agent": "recruiter",
       "text": "The recruiter run-in record shows a status of HELD. No messages were composed, followed up, or sent.",
       "kind": "hold"
+    },
+    {
+      "at": "2026-12-26T06:49:53Z",
+      "agent": "guard",
+      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
+      "kind": "scan"
+    },
+    {
+      "at": "2026-12-26T06:49:55Z",
+      "agent": "analyst",
+      "text": "EDGAR watch 0 new / 39 packed",
+      "kind": "scan"
     }
   ],
   "upgrades": {
