@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T07:53:02Z",
+  "updated": "2026-12-27T13:25:59Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-27T05:51:28Z",
+    "last_run": "2026-12-27T13:25:58Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-25T01:57:07Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 39 packed",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-25T06:10:01Z",
       "agent": "hunter",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 39 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-27T13:25:59Z",
+      "agent": "hunter",
+      "text": "Public records searches yielded zero new entries across CFPB, Google News, CourtListener, and county clerk systems due to HTTP errors and login walls. The automated hunt script sk\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
