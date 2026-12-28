@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T06:26:55Z",
-  "last_scan": "2026-12-28T06:26:55Z",
+  "updated": "2026-12-28T07:19:42Z",
+  "last_scan": "2026-12-28T07:19:42Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,18 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 3,
+  "new_findings": 1,
   "items": [
+    {
+      "id": "328b552068e2fbb0",
+      "at": "2026-12-28T07:19:42Z",
+      "title": "SN Servicing fined for failing to maintain New York zombie homes - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjFaTHg4S1N3UDFyQmpyMnFub2dTWEtUc3NIVjB4bWswQllBa3k4aXVIamRrZ0ZaUlNTSmNfNmk5N1JSZ2ViNG9HbGdJR25yQ0hVNUxfQVFaYV9VbkJNX2FuU2FlTG9tQVVwZ0Rkb2pOU1llZnRFN1JnRXpSbl9qVGJkbDByTW1vZUpQYmU2WWR3NVViWnU1WV8yNjdEQW55RERGLWhWRHdMc1FN?oc=5",
+      "source": "Google News",
+      "query": "SN Servicing",
+      "published": "Mon, 21 Jan 2019 08:00:00 GMT",
+      "kind": "alert"
+    },
     {
       "id": "35ac8d1fff7b1cfe",
       "at": "2026-12-28T06:26:55Z",
@@ -2223,26 +2233,9 @@
       "published": "Wed, 11 Feb 2026 08:00:00 GMT",
       "kind": "alert",
       "engine": "LIVE"
-    },
-    {
-      "id": "96e30ce3f8a9b95a",
-      "at": "2026-11-28T20:47:30Z",
-      "title": "PennyMac Strikes Deal For Cenlar's Subservicing Business - National Mortgage Professional",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVTN0TVFVenJqZzdYZ2NmUzNRUGsxSmYzdllrdV9NSUx0N3BxdlRLbWtvSUkxNFgtcnN0QUlDYlQ4UVZBb2tVSFdJOVgwNWx6YmlwUTNqUEJOdWJMUGtJcHJmbHRoYjdhb0lTV2VMQ2tFMWE1TWhEVnpMSEFSZlJZQUdZZFlLUlBjWUdMRXZNdUhQOVNONkRpSEl2cjZPdw?oc=5",
-      "source": "Google News",
-      "query": "Cenlar",
-      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
-      "kind": "alert",
-      "engine": "LIVE"
     }
   ],
   "inbox": [
-    {
-      "id": "8615725dd4d0c597",
-      "title": "Keefe, Bruyette & Woods maintains Rithm Capital at Outperform, lowers price target to $12 from $13 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORm1JM3RkYWF6aUxrVUFSNTNwX1E2YWV6YldOU2tjWnN5NEp2RUZKMlBOX09uOHZXZlhMS3hqWi0yUktKejRzQzhfRHJVd3hTYkVsQjgtTlhYb21mX01nN3dPaHNCYmJjSDRIbVJoZ3p3MTdOaVJ0OW96WXpBSVp2ODZaeUk5dWJ2TmpUaEtBMmkyNWstSHJjbTcwTUlWV3JIVENSWlU1WjNXWVNWVFpwQ05PN2lkUjNqamlPVFVVeDdjLWNPUXplZS1GOEdRbHNLaUlVWWF2WE95UjNOOGZWeWFYVG83T0tTRkE?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
     {
       "id": "a6139aef22186731",
       "title": "``` {\"took\":544,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.585928,\"hits\":[{\"_index\u2026",
@@ -2836,6 +2829,12 @@
       "title": "``` {\"took\":850,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5736,\"relation\":\"eq\"},\"max_score\":18.921583,\"hits\":[{\"_ind\u2026",
       "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "328b552068e2fbb0",
+      "title": "SN Servicing fined for failing to maintain New York zombie homes - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjFaTHg4S1N3UDFyQmpyMnFub2dTWEtUc3NIVjB4bWswQllBa3k4aXVIamRrZ0ZaUlNTSmNfNmk5N1JSZ2ViNG9HbGdJR25yQ0hVNUxfQVFaYV9VbkJNX2FuU2FlTG9tQVVwZ0Rkb2pOU1llZnRFN1JnRXpSbl9qVGJkbDByTW1vZUpQYmU2WWR3NVViWnU1WV8yNjdEQW55RERGLWhWRHdMc1FN?oc=5",
+      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
   "note": "Google News hits are kept only when the headline names the entity. Clerk PDFs are staged here and go on the wall by hand.",
