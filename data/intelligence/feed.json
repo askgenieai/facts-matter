@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T22:55:43Z",
-  "last_scan": "2026-12-28T22:55:43Z",
+  "updated": "2026-12-29T02:58:13Z",
+  "last_scan": "2026-12-29T02:58:13Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,52 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 4,
   "items": [
+    {
+      "id": "4a3c05069b0b845f",
+      "at": "2026-12-29T02:58:13Z",
+      "title": "Rithm Capital Corp. stock underperforms Monday when compared to competitors - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVkJLa1NwZzNYMTg4dm0wTVJSeWlEWVJULTc2V21tNTVYUDBrNjhiOUp2U2JkckNkTU8zNUZmeDdXb3lKbWZvR2RhXzVfd2hpR1N4ZGszV1QwS0w3ZEJDNXVoUURYckMxWElCMGFOZ2pyQk5nbDhDT0E0NkZ2TkhFME5XZU5ab292a3p3Zmt2el93VmlNRjhlR05LUVhBWjZQRGxZRG5XN0VDc2NIMW5pWW9CNXB5eDYzZi1wOWFOM3ZTZzNUVkg2S2lMcGp6UUo4ckRwUHhYYzFjWUlZRkx2a3hDUmlxcHc?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Mon, 28 Dec 2026 22:31:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "ab97d8ccf9ebc0f9",
+      "at": "2026-12-29T02:58:10Z",
+      "title": "Pennymac to acquire Cenlar, adding $740B in subservicing - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWx3YXNvWk44YTZLOTIta2p0WFY3ZmZMOWVpaGNING10RjRXWTJZUE1aT2xGc0pXV3BnUzZIaGd6RkZXRHgwODI2V01QTHlPWXIyMXdzb0hZUFBFX29lV3puYmZFb3hGY0tpVUgwZG9zOTB2YVdqeWoxeDRGcjFzTXFTV2xmWTdBN3dnXw?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "b34b9c3539f29d8f",
+      "at": "2026-12-29T02:58:10Z",
+      "title": "Pennymac to acquire Cenlar assets in major subservicing move - Scotsman Guide",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmxrWGRFWjZtNUt5c3ZIdTNTbEV6OGJZZXpsbjRTamhQbEJOVlVYV1M0LWZPcVZiV3ZFVHloN1o1SzBQSkJaTnY0U3BSZTdJQ2VVd3RSUzh0WlRiSUNZazVlY0piaXFUa1NCdnpaSWZzb3RURXAwTjVacXNJRXNnSVBFVS1YNUtzcm4xdlNuMjdTZlhtZEpMRUV4M2M?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "96e30ce3f8a9b95a",
+      "at": "2026-12-29T02:58:10Z",
+      "title": "PennyMac Strikes Deal For Cenlar's Subservicing Business - National Mortgage Professional",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVTN0TVFVenJqZzdYZ2NmUzNRUGsxSmYzdllrdV9NSUx0N3BxdlRLbWtvSUkxNFgtcnN0QUlDYlQ4UVZBb2tVSFdJOVgwNWx6YmlwUTNqUEJOdWJMUGtJcHJmbHRoYjdhb0lTV2VMQ2tFMWE1TWhEVnpMSEFSZlJZQUdZZFlLUlBjWUdMRXZNdUhQOVNONkRpSEl2cjZPdw?oc=5",
+      "source": "Google News",
+      "query": "Cenlar",
+      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
     {
       "id": "cbf7dd7eed194044",
       "at": "2026-12-28T19:01:25Z",
@@ -2189,77 +2233,9 @@
       "published": "Thu, 26 Nov 2026 22:49:21 GMT",
       "kind": "alert",
       "engine": "LIVE"
-    },
-    {
-      "id": "84fd368fa06da44d",
-      "at": "2026-11-28T20:47:31Z",
-      "title": "New York Fines Rocket Mortgage and Mr. Cooper $6.75M for Cybersecurity Violations - Insurance Journal",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xbUs2NjVoNmdiQ1NUN0dCclN3NW53ZHg1djUtdGNqR2xiUFB5b3RQTEt4Tzd1TVJYMGxabi1GLWJnMHUyY3pTU2ZWaE1OV1hwMUlzNzhZU0lKR1VWMTI3SnZBSXc3RnhMWUlIcm9WdHNLUQ?oc=5",
-      "source": "Google News",
-      "query": "Rocket Mortgage",
-      "published": "Wed, 25 Nov 2026 06:03:54 GMT",
-      "kind": "alert",
-      "engine": "LIVE"
-    },
-    {
-      "id": "8b39857afad86e4a",
-      "at": "2026-11-28T20:47:31Z",
-      "title": "How Rocket Mortgage simplifies business continuity from planning to response - Everbridge",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcFQ4S0gxeVl5RE5RNDBkOGZYT2pJZng2Z19ENG54NUxmZEJzNTJBY3BIcWdLcVV6V3hQX3ZqZlFKZlNRaklYUEgtUnpPOWhZbUlKRW5waUNBN0lLYTNBUEpkRTZWS0NlN29qYnJfeWpwekZHaU0xRFdLbmRzY0ZncGhrdFJSQ3hzSlNXTHN1ZzVlTVF6TUROT1J1X0xldEhUQngtelZvUFJvWFlpeEpTT1ltTQ?oc=5",
-      "source": "Google News",
-      "query": "Rocket Mortgage",
-      "published": "Mon, 23 Nov 2026 22:47:43 GMT",
-      "kind": "alert",
-      "engine": "LIVE"
-    },
-    {
-      "id": "e652ad1ed5850804",
-      "at": "2026-11-28T20:47:30Z",
-      "title": "Pennymac’s $740bn Cenlar servicing move aims to keep pace with Rocket and UWM - Mortgage Professional America",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2dLNkR3bDBFVThxajE3LW9vaDE0dlRoLUtSWmNXREtQNVhHTllkWHNsRGs4d1lnTEhWMjI3WmJsSjdjdm1QSVg3OFVPbUdCNUdoTHI4M2p2bV9KQUx1ZFFRS3QwZzdMN3U5eHFGTngtNV9YbmtlWThMTlEzN0NDVnF0bGs3V2dmR3BBRC1jckh5VGZIT2RoYi10ZU9JcDUxbUpWWWFTdHcyVFBmTHloUlVQbmxxLUttVV9obVdKOFN1WGkxSFc4?oc=5",
-      "source": "Google News",
-      "query": "Cenlar",
-      "published": "Fri, 13 Feb 2026 08:00:00 GMT",
-      "kind": "alert",
-      "engine": "LIVE"
-    },
-    {
-      "id": "ab97d8ccf9ebc0f9",
-      "at": "2026-11-28T20:47:30Z",
-      "title": "Pennymac to acquire Cenlar, adding $740B in subservicing - HousingWire",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWx3YXNvWk44YTZLOTIta2p0WFY3ZmZMOWVpaGNING10RjRXWTJZUE1aT2xGc0pXV3BnUzZIaGd6RkZXRHgwODI2V01QTHlPWXIyMXdzb0hZUFBFX29lV3puYmZFb3hGY0tpVUgwZG9zOTB2YVdqeWoxeDRGcjFzTXFTV2xmWTdBN3dnXw?oc=5",
-      "source": "Google News",
-      "query": "Cenlar",
-      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
-      "kind": "alert",
-      "engine": "LIVE"
     }
   ],
   "inbox": [
-    {
-      "id": "e3b76f59b9ea6e11",
-      "title": "``` {\"took\":576,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.714214,\"hits\":[{\"_index…",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "e043cb3103f8858e",
-      "title": "``` {\"took\":802,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5734,\"relation\":\"eq\"},\"max_score\":18.919142,\"hits\":[{\"_ind…",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "5a84fc18b88b3d6d",
-      "title": "[Inventory](https://altosresearch.com/solutions_overview)847,386▼ 23,550 [30-yr Fixed Rate](https://www.housingwire.com…",
-      "url": "https://www.housingwire.com/?s=United+Wholesale+Mortgage",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "bcb10adda9d61b79",
-      "title": "[Inventory](https://altosresearch.com/solutions_overview)847,386▼ 23,550 [30-yr Fixed Rate](https://www.housingwire.com…",
-      "url": "https://www.housingwire.com/?s=Cenlar",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
     {
       "id": "7045afcb81da26fb",
       "title": "[Inventory](https://altosresearch.com/solutions_overview)847,386▼ 23,550 [30-yr Fixed Rate](https://www.housingwire.com…",
@@ -2834,6 +2810,30 @@
       "id": "cbf7dd7eed194044",
       "title": "United Wholesale Mortgage plunges 35% after suspending dividend and raising capital - CNBC",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbjVYclNSZ2o4VHhEQ05qdnl3RklOakZSZnJmV0FiY2NSendiVjZ2bURKT01XQVhhaF9Uc2pRX0k4RTIwaldrVFh0V2lpbmFOTUcycTVWQ3paMDMtcE04cEtxUmprSm5vZE1rZVYzenpNd1hzekJGbW5fd2k0Vm5meHZjRm96SGpFOUUwMnU2cF9VdWszamJZV1FtYzNVZ2tVN2UzMEV0a2VrNmNBTDhaSVMtR2vSAboBQVVfeXFMTUxFUEIzVFhVTlhpMzQyQXRMYW8wT2tsZGlPb0duZjVHeUJ5dlkxemVxcGNEeEJKWGtlZXJhVS1mOU5QUDNBQ2RMUU5wdWFfbTNjRzQ1TzhENlI1Q2ZJdER0b0JrclV4S3pNR05NSElzbXd3aENHWEFKN2xUemlGSjZqVzhPYUlUX3hMbjFJNVN6d3E0MHYyWjRHMjJyQmJNaXFNSzRmZXN0S2tBc0dLYWV2MkpoQjNGNVJR?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "96e30ce3f8a9b95a",
+      "title": "PennyMac Strikes Deal For Cenlar's Subservicing Business - National Mortgage Professional",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVTN0TVFVenJqZzdYZ2NmUzNRUGsxSmYzdllrdV9NSUx0N3BxdlRLbWtvSUkxNFgtcnN0QUlDYlQ4UVZBb2tVSFdJOVgwNWx6YmlwUTNqUEJOdWJMUGtJcHJmbHRoYjdhb0lTV2VMQ2tFMWE1TWhEVnpMSEFSZlJZQUdZZFlLUlBjWUdMRXZNdUhQOVNONkRpSEl2cjZPdw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "b34b9c3539f29d8f",
+      "title": "Pennymac to acquire Cenlar assets in major subservicing move - Scotsman Guide",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmxrWGRFWjZtNUt5c3ZIdTNTbEV6OGJZZXpsbjRTamhQbEJOVlVYV1M0LWZPcVZiV3ZFVHloN1o1SzBQSkJaTnY0U3BSZTdJQ2VVd3RSUzh0WlRiSUNZazVlY0piaXFUa1NCdnpaSWZzb3RURXAwTjVacXNJRXNnSVBFVS1YNUtzcm4xdlNuMjdTZlhtZEpMRUV4M2M?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "ab97d8ccf9ebc0f9",
+      "title": "Pennymac to acquire Cenlar, adding $740B in subservicing - HousingWire",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWx3YXNvWk44YTZLOTIta2p0WFY3ZmZMOWVpaGNING10RjRXWTJZUE1aT2xGc0pXV3BnUzZIaGd6RkZXRHgwODI2V01QTHlPWXIyMXdzb0hZUFBFX29lV3puYmZFb3hGY0tpVUgwZG9zOTB2YVdqeWoxeDRGcjFzTXFTV2xmWTdBN3dnXw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "4a3c05069b0b845f",
+      "title": "Rithm Capital Corp. stock underperforms Monday when compared to competitors - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVkJLa1NwZzNYMTg4dm0wTVJSeWlEWVJULTc2V21tNTVYUDBrNjhiOUp2U2JkckNkTU8zNUZmeDdXb3lKbWZvR2RhXzVfd2hpR1N4ZGszV1QwS0w3ZEJDNXVoUURYckMxWElCMGFOZ2pyQk5nbDhDT0E0NkZ2TkhFME5XZU5ab292a3p3Zmt2el93VmlNRjhlR05LUVhBWjZQRGxZRG5XN0VDc2NIMW5pWW9CNXB5eDYzZi1wOWFOM3ZTZzNUVkg2S2lMcGp6UUo4ckRwUHhYYzFjWUlZRkx2a3hDUmlxcHc?oc=5",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],

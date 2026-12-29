@@ -3,21 +3,21 @@
   "last": {
     "cfpb": "2026-12-28T06:25:29Z",
     "county_clerks": "2026-12-28T19:01:25Z",
-    "news": "2026-12-28T19:01:28Z",
-    "pmg_site": "2026-12-28T19:01:54Z",
-    "pmg_domain": "2026-12-28T19:02:06Z",
+    "news": "2026-12-29T02:58:13Z",
+    "pmg_site": "2026-12-29T02:58:36Z",
+    "pmg_domain": "2026-12-29T02:58:37Z",
     "sec_edgar": "2026-12-28T06:26:55Z",
     "nmls": "2026-12-28T19:02:09Z",
     "texas_sos": "2026-12-28T06:26:58Z",
-    "reddit": "2026-12-28T19:01:08Z",
-    "courtlistener": "2026-12-28T19:01:15Z",
+    "reddit": "2026-12-29T02:58:01Z",
+    "courtlistener": "2026-12-29T02:58:09Z",
     "google_reviews": "2026-12-28T06:25:37Z",
     "facebook": "2026-12-28T06:25:37Z",
     "nextdoor": "2026-12-28T06:25:37Z",
     "bbb": "2026-12-28T06:25:56Z",
-    "industry_news": "2026-12-28T19:01:46Z",
+    "industry_news": "2026-12-29T02:58:29Z",
     "pacer": "2026-12-28T19:02:09Z",
-    "pacer_34868": "2026-12-28T19:02:09Z"
+    "pacer_34868": "2026-12-29T02:58:37Z"
   },
   "hashes": {
     "pmg_https": "up",
@@ -27,26 +27,20 @@
     "pmg_site": "9e56ead5282b94f4ae848367",
     "pmg_apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)",
     "pmg_apex_logged": "1",
-    "pmg_domain": "f43a9fa391da4b22a556bd93",
+    "pmg_domain": "39f2f914fc9c1b98941822ec",
     "pmg_domain_snap": {
       "ips": [
-        "3.33.251.168",
-        "15.197.225.128"
+        "15.197.225.128",
+        "3.33.251.168"
       ],
       "ssl_not_after": "Mar 14 07:03:38 2027 GMT",
       "ssl_issuer": "SSL Corporation",
       "ssl_subject": "www.privatemortgagegroup.com",
-      "subdomains": [
-        "*.privatemortgagegroup.com",
-        "privatemortgagegroup.com",
-        "email.mail.privatemortgagegroup.com",
-        "www.privatemortgagegroup.com",
-        "email.privatemortgagegroup.com"
-      ],
+      "subdomains": [],
       "apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
     }
   },
-  "updated": "2026-12-28T19:02:09Z",
+  "updated": "2026-12-29T02:58:37Z",
   "crawl4ai_installed": true,
   "tinyfish_keyed": false
 }
