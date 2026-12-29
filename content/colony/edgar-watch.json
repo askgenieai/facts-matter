@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-28T21:13:50Z",
-  "checks": 82,
-  "new": 51,
+  "updated": "2026-12-29T03:48:01Z",
+  "checks": 83,
+  "new": 52,
   "filings": [
     {
       "id": "48cf0f64865a9877",
@@ -414,15 +414,21 @@
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
       "kind": "filing",
       "operator": "sms"
+    },
+    {
+      "id": "1c47f4b50ef0c11f",
+      "cik": "0001818874",
+      "name": "UWM Holdings Corporation",
+      "form": "4",
+      "accession": "0002032458-26-000036",
+      "filed": "2026-12-28",
+      "description": "FORM 4",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874",
+      "kind": "filing",
+      "operator": "sms"
     }
   ],
   "events": [
-    {
-      "at": "2026-12-02T23:26:48Z",
-      "new": 12,
-      "errors": 0,
-      "alerts": 0
-    },
     {
       "at": "2026-12-03T22:12:11Z",
       "new": 0,
@@ -896,6 +902,12 @@
       "new": 0,
       "errors": 0,
       "alerts": 0
+    },
+    {
+      "at": "2026-12-29T03:48:01Z",
+      "new": 1,
+      "errors": 0,
+      "alerts": 1
     }
   ]
 }
