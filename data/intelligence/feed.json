@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T07:09:31Z",
-  "last_scan": "2026-12-30T07:09:31Z",
+  "updated": "2026-12-30T19:32:52Z",
+  "last_scan": "2026-12-30T19:32:52Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,52 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 0,
+  "new_findings": 4,
   "items": [
+    {
+      "id": "d26dd35b2597ecd4",
+      "at": "2026-12-30T19:32:52Z",
+      "title": "``` {\"took\":589,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":70,\"relation\":\"eq\"},\"max_score\":23.55613,\"hits\":[{\"_index\"…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
+      "source": "SEC EDGAR",
+      "query": "GSMBS 2021-PJ8",
+      "published": "",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "62954c014f521470",
+      "at": "2026-12-30T19:31:45Z",
+      "title": "Rithm Capital's Sector Comparative Analysis - Part 2 (Includes Q1 + Q2 2027 Dividend Projection) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeWp5YnFLajhQSks5NFNsSE5ra2M2cktRVEx6cGpKUUdjNlR2YzFBcXE0NW1vWk5sSFRjd3U2a2ZyNVVUOVdCZDFISldZcFR4OXJqcUs4WFZaUlp2TzRmRE5vQ2NadTdScTNmVFJmQzNqLU9Md21FM2hPYXlMY3NWdjVZVmxPZVFoU2ZsWjlMcGg5eDJFVWUzTDlaTTdxWTBpQVZsTkFjTEQtNTBoQnZhUURtUmZBZzQwcGc?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Wed, 30 Dec 2026 15:19:29 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "c7ab8717ea82574c",
+      "at": "2026-12-30T19:31:45Z",
+      "title": "11.5% Dividend Yield Is A 'Strong Buy' From Rithm Capital Preferred Share (Rating Upgrade) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0VzTjBPY2U0SG8xMjhiVnM4UkE2Snd3RkxZVzRKUzZfaGFINEJzRFpPdEc0Y1ZPVXVZV0NhcG9kWDA5dHdKbmRDNVlVWVg0eFk0dmpYeWtoc1BLamY3WlFyVGVJc1NWcXBFQmZkV3VreEpsTDNCdV90cjlyWHZDN0FKRnZmUGJXb3BxSk5ZeGd0VkZjWmZlbkdPMnlPTTU4b3h6RXk2b1k5M08yblNDbHpXNjZETkV2UjZ2VXI2cEVOSzR3cmc?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Wed, 30 Dec 2026 13:10:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
+    {
+      "id": "ea2de60b458bfabd",
+      "at": "2026-12-30T19:31:43Z",
+      "title": "Rocket Mortgage Review 2026 - NerdWallet",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82NjBOZFM2dzZnclctc3hQSXZ0ai1mOHA4QUJ4bXJjN3hUdnhiaFVuWHRycDh0UUdwc1dhWG1VYWlyNE1MdjVNbzV6WnJfZzhCZzkwNFdBREM5SFNINEhySnprMXc1MXFvQjlDTw?oc=5",
+      "source": "Google News",
+      "query": "Rocket Mortgage",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "kind": "alert",
+      "engine": "LIVE"
+    },
     {
       "id": "6d4f5c432562ff01",
       "at": "2026-12-29T12:32:41Z",
@@ -2189,77 +2233,9 @@
       "published": "2026-11-29T02:19:50Z",
       "kind": "watch",
       "engine": "urllib"
-    },
-    {
-      "id": "pmg-wayback-20261129021950",
-      "at": "2026-11-29T02:19:50Z",
-      "title": "Wayback snapshot of www.privatemortgagegroup.com at 20261129021950 (7 hours after 13:20 CST package delivery)",
-      "url": "https://web.archive.org/web/20261129021950/https://www.privatemortgagegroup.com/",
-      "source": "Wayback Machine",
-      "query": "www.privatemortgagegroup.com",
-      "published": "20261129021950",
-      "kind": "watch",
-      "engine": "savepagenow"
-    },
-    {
-      "id": "pmg-compare-20261127-20261129",
-      "at": "2026-11-29T02:19:50Z",
-      "title": "Compare vs Nov 27 23:02:30 UTC — no content change. Homepage text, pages, and links match. Cloudflare email hashes rotate.",
-      "url": "https://web.archive.org/web/20261127230230/https://www.privatemortgagegroup.com/",
-      "source": "PMG site watch",
-      "query": "www.privatemortgagegroup.com",
-      "published": "20261127230230",
-      "kind": "watch",
-      "engine": "diff"
-    },
-    {
-      "id": "pmg-apex-tls-infra",
-      "at": "2026-11-29T02:19:50Z",
-      "title": "INFRASTRUCTURE — apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
-      "url": "https://www.privatemortgagegroup.com/",
-      "source": "PMG site watch",
-      "query": "privatemortgagegroup.com",
-      "published": "2026-11-29T02:19:50Z",
-      "kind": "note",
-      "engine": "openssl"
-    },
-    {
-      "id": "760358bd6b56b0f7",
-      "at": "2026-11-28T20:49:09Z",
-      "title": "INFRASTRUCTURE — apex privatemortgagegroup.com TLS alert 80. www is online. Not a takedown.",
-      "url": "https://www.privatemortgagegroup.com/",
-      "source": "PMG site watch",
-      "query": "privatemortgagegroup.com",
-      "published": "",
-      "kind": "note",
-      "engine": "LIVE"
     }
   ],
   "inbox": [
-    {
-      "id": "0a2263cc7c12d641",
-      "title": "KBW Maintains Rithm Capital(RITM.US) With Buy Rating, Cuts Target Price to $12 - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVFluMUlieDJZSkVlNERkbGZTTGtvS0luYzkzTEdZc0Q2T1hNLWxKZHhVVXZwQUFESG5RcDM1dDBGd000R3R0UEpmQWZLSVRoVW5jR3h1bUl4ajcyUlhWY2FJTnpyM1R6Y2FIcnBHU1l0TXdHaFFzb3pWUXI4T25VTW1xWlhLRVo3NXRSeGFzb2d0cm9ObDNDRWlobFZTdXN5dkZyRlBhMTdaQQ?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "b61037dea2bdf4a7",
-      "title": "``` {\"took\":15,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.586077,\"hits\":[{\"_index\"…",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "1bf3fed708d9c88c",
-      "title": "``` {\"took\":45,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5734,\"relation\":\"eq\"},\"max_score\":18.91916,\"hits\":[{\"_index…",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "648150dce1bb1a96",
-      "title": "POST-NOTICE MODIFICATION — www.privatemortgagegroup.com changed after 13:20 CST Nov 28 package delivery",
-      "url": "https://www.privatemortgagegroup.com/",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
     {
       "id": "d8f2ead99fb26eb5",
       "title": "NewRez reaches $15.5M settlement over improper home insurance charges - The Herald-Mail",
@@ -2834,6 +2810,30 @@
       "id": "6d4f5c432562ff01",
       "title": "``` {\"took\":610,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5736,\"relation\":\"eq\"},\"max_score\":18.92202,\"hits\":[{\"_inde…",
       "url": "https://efts.sec.gov/LATEST/search-index?q=NewRez",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "ea2de60b458bfabd",
+      "title": "Rocket Mortgage Review 2026 - NerdWallet",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82NjBOZFM2dzZnclctc3hQSXZ0ai1mOHA4QUJ4bXJjN3hUdnhiaFVuWHRycDh0UUdwc1dhWG1VYWlyNE1MdjVNbzV6WnJfZzhCZzkwNFdBREM5SFNINEhySnprMXc1MXFvQjlDTw?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "c7ab8717ea82574c",
+      "title": "11.5% Dividend Yield Is A 'Strong Buy' From Rithm Capital Preferred Share (Rating Upgrade) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0VzTjBPY2U0SG8xMjhiVnM4UkE2Snd3RkxZVzRKUzZfaGFINEJzRFpPdEc0Y1ZPVXVZV0NhcG9kWDA5dHdKbmRDNVlVWVg0eFk0dmpYeWtoc1BLamY3WlFyVGVJc1NWcXBFQmZkV3VreEpsTDNCdV90cjlyWHZDN0FKRnZmUGJXb3BxSk5ZeGd0VkZjWmZlbkdPMnlPTTU4b3h6RXk2b1k5M08yblNDbHpXNjZETkV2UjZ2VXI2cEVOSzR3cmc?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "62954c014f521470",
+      "title": "Rithm Capital's Sector Comparative Analysis - Part 2 (Includes Q1 + Q2 2027 Dividend Projection) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeWp5YnFLajhQSks5NFNsSE5ra2M2cktRVEx6cGpKUUdjNlR2YzFBcXE0NW1vWk5sSFRjd3U2a2ZyNVVUOVdCZDFISldZcFR4OXJqcUs4WFZaUlp2TzRmRE5vQ2NadTdScTNmVFJmQzNqLU9Md21FM2hPYXlMY3NWdjVZVmxPZVFoU2ZsWjlMcGg5eDJFVWUzTDlaTTdxWTBpQVZsTkFjTEQtNTBoQnZhUURtUmZBZzQwcGc?oc=5",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "d26dd35b2597ecd4",
+      "title": "``` {\"took\":589,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":70,\"relation\":\"eq\"},\"max_score\":23.55613,\"hits\":[{\"_index\"…",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],

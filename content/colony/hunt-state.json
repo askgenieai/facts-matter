@@ -1,28 +1,28 @@
 {
   "engine": "Crawl4AI",
   "last": {
-    "cfpb": "2026-12-29T12:31:41Z",
-    "county_clerks": "2026-12-28T19:01:25Z",
-    "news": "2026-12-29T12:32:08Z",
-    "pmg_site": "2026-12-29T12:32:32Z",
-    "pmg_domain": "2026-12-29T12:32:32Z",
-    "sec_edgar": "2026-12-29T12:32:41Z",
+    "cfpb": "2026-12-30T19:31:11Z",
+    "county_clerks": "2026-12-30T19:31:41Z",
+    "news": "2026-12-30T19:31:45Z",
+    "pmg_site": "2026-12-30T19:32:44Z",
+    "pmg_domain": "2026-12-30T19:32:45Z",
+    "sec_edgar": "2026-12-30T19:32:52Z",
     "nmls": "2026-12-28T19:02:09Z",
-    "texas_sos": "2026-12-29T12:32:42Z",
-    "reddit": "2026-12-29T12:30:59Z",
-    "courtlistener": "2026-12-29T12:31:48Z",
-    "google_reviews": "2026-12-29T12:31:48Z",
-    "facebook": "2026-12-29T12:31:48Z",
-    "nextdoor": "2026-12-29T12:31:48Z",
-    "bbb": "2026-12-29T12:32:05Z",
-    "industry_news": "2026-12-29T12:32:24Z",
-    "pacer": "2026-12-28T19:02:09Z",
-    "pacer_34868": "2026-12-29T12:32:42Z"
+    "texas_sos": "2026-12-30T19:32:54Z",
+    "reddit": "2026-12-30T19:30:17Z",
+    "courtlistener": "2026-12-30T19:31:18Z",
+    "google_reviews": "2026-12-30T19:31:18Z",
+    "facebook": "2026-12-30T19:31:18Z",
+    "nextdoor": "2026-12-30T19:31:18Z",
+    "bbb": "2026-12-30T19:31:32Z",
+    "industry_news": "2026-12-30T19:32:01Z",
+    "pacer": "2026-12-30T19:32:54Z",
+    "pacer_34868": "2026-12-30T19:32:54Z"
   },
   "hashes": {
     "pmg_https": "up",
-    "pmg_wayback": "20261229080817",
-    "pmg_wayback_url": "https://web.archive.org/web/20261229080817/https://www.privatemortgagegroup.com/",
+    "pmg_wayback": "20261230193227",
+    "pmg_wayback_url": "https://web.archive.org/web/20261230193227/https://www.privatemortgagegroup.com/",
     "pmg_baseline_wayback": "20261127230230",
     "pmg_site": "9e56ead5282b94f4ae848367",
     "pmg_apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)",
@@ -40,7 +40,7 @@
       "apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
     }
   },
-  "updated": "2026-12-29T12:32:42Z",
+  "updated": "2026-12-30T19:32:54Z",
   "crawl4ai_installed": true,
   "tinyfish_keyed": false
 }

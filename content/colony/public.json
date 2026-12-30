@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-29T12:32:42Z",
+  "updated": "2026-12-30T19:32:54Z",
   "hunter": {
-    "last_scan": "2026-12-29T12:32:42Z",
+    "last_scan": "2026-12-30T19:32:54Z",
     "scans_logged": 56,
-    "leads_found_week": 84,
+    "leads_found_week": 75,
     "research_leads": 45,
     "contactable_leads": 0,
     "sources": {
       "reddit": 0,
-      "cfpb": 9,
+      "cfpb": 15,
       "courtlistener": 0,
       "google_reviews": 0,
       "facebook": 0,
       "nextdoor": 0,
       "bbb": 0,
       "county_clerks": 0,
-      "news": 0,
+      "news": 2,
       "industry_news": 0,
       "pmg_site": 0,
       "pmg_domain": 0,
-      "sec_edgar": 3,
+      "sec_edgar": 1,
       "nmls": 0,
       "texas_sos": 0,
       "pacer": 0,
@@ -93,6 +93,71 @@
     }
   },
   "scans": [
+    {
+      "at": "2026-12-30T19:32:54Z",
+      "hits": 18,
+      "research": 18,
+      "contactable": 0,
+      "engine": "Crawl4AI",
+      "sources": {
+        "reddit": 0,
+        "cfpb": 15,
+        "courtlistener": 0,
+        "google_reviews": 0,
+        "facebook": 0,
+        "nextdoor": 0,
+        "bbb": 0,
+        "county_clerks": 0,
+        "news": 2,
+        "industry_news": 0,
+        "pmg_site": 0,
+        "pmg_domain": 0,
+        "sec_edgar": 1,
+        "nmls": 0,
+        "texas_sos": 0,
+        "pacer": 0,
+        "pacer_34868": 0
+      },
+      "notes": {
+        "reddit": "skipped public JSON (403) \u2014 set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET; r/mortgage: HTTP 403; r/realestate: HTTP 403; r/legaladvice: HTTP 403",
+        "cfpb": "ok",
+        "courtlistener": "skipped \u2014 CourtListener v4 needs COURTLISTENER_TOKEN; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403; NewRez: HTTP 403; Shellpoint Mortgage Servicing: HTTP 403; Colbert v. NewRez: HTTP 403; Maletick v. NewRez: HTTP 403; Murray v. NewRez: HTTP 403",
+        "google_reviews": "skipped \u2014 set GOOGLE_PLACES_API_KEY",
+        "facebook": "skipped \u2014 Graph search is closed; needs a page token",
+        "nextdoor": "skipped \u2014 no public API",
+        "bbb": "ok",
+        "county_clerks": "Dallas: index loaded, no target names on landing page; Collin: index loaded, no target names on landing page; Denton: index loaded, no target names on landing page; Tarrant: index loaded, no target names on landing page; Rockwall: index loaded, no target names on landing page; engine Crawl4AI",
+        "news": "ok",
+        "industry_news": "ok",
+        "pmg_site": "engine urllib; ONLINE www; apex TLS infra (not a takedown); wayback 20261230193227; no content change",
+        "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=0; no change",
+        "sec_edgar": "CIK 0001974172 forms=2",
+        "nmls": "not due",
+        "texas_sos": "engine Crawl4AI; landing page loaded; name search is a form",
+        "pacer": "skipped \u2014 PACER is a paid login system; CourtListener is the public docket path",
+        "pacer_34868": "skipped \u2014 CourtListener v4 needs COURTLISTENER_TOKEN; PACER is a paid login",
+        "private": "lead bodies not persisted on Actions; set COLONY_LEADS_WEBHOOK or run on the Mac",
+        "tinyfish": "backup idle \u2014 set TINYFISH_API_KEY (free at agent.tinyfish.ai)"
+      },
+      "ran": [
+        "reddit",
+        "cfpb",
+        "courtlistener",
+        "google_reviews",
+        "facebook",
+        "nextdoor",
+        "bbb",
+        "county_clerks",
+        "news",
+        "industry_news",
+        "pmg_site",
+        "pmg_domain",
+        "sec_edgar",
+        "texas_sos",
+        "pacer",
+        "pacer_34868"
+      ]
+    },
     {
       "at": "2026-12-29T12:32:42Z",
       "hits": 12,
@@ -2679,35 +2744,6 @@
         "pmg_site",
         "pmg_domain",
         "pacer_34868"
-      ]
-    },
-    {
-      "at": "2026-12-18T08:03:08Z",
-      "hits": 0,
-      "research": 0,
-      "contactable": 0,
-      "engine": "Crawl4AI",
-      "sources": {
-        "courtlistener": 0,
-        "county_clerks": 0,
-        "pmg_site": 0,
-        "pmg_domain": 0,
-        "pacer": 0
-      },
-      "notes": {
-        "courtlistener": "skipped \u2014 CourtListener v4 needs COURTLISTENER_TOKEN; United Wholesale Mortgage: HTTP 403; Cenlar FSB: HTTP 403; Black Mann Graham: HTTP 403; NewRez: HTTP 403; Shellpoint Mortgage Servicing: HTTP 403; Colbert v. NewRez: HTTP 403; Maletick v. NewRez: HTTP 403; Murray v. NewRez: HTTP 403",
-        "county_clerks": "Dallas: Blocked by anti-bot protection: Cloudflare JS challenge; Collin: Blocked by anti-bot protection: Cloudflare JS challenge; Denton: Blocked by anti-bot protection: Cloudflare JS challenge; Tarrant: Blocked by anti-bot protection: Cloudflare JS challenge; Rockwall: index loaded, no target names on landing page; engine Crawl4AI",
-        "pmg_site": "engine urllib; ONLINE www; apex TLS infra (not a takedown); wayback 20261218051313; no content change",
-        "pmg_domain": "apex TLS infra (not a takedown); ips=2 sans=0; no change",
-        "pacer": "skipped \u2014 PACER is a paid login system; CourtListener is the public docket path",
-        "tinyfish": "backup idle \u2014 set TINYFISH_API_KEY (free at agent.tinyfish.ai)"
-      },
-      "ran": [
-        "courtlistener",
-        "county_clerks",
-        "pmg_site",
-        "pmg_domain",
-        "pacer"
       ]
     }
   ],
