@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:37:48Z",
+  "updated": "2026-12-30T07:17:29Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-27T13:25:59Z",
-      "agent": "hunter",
-      "text": "Public records searches yielded zero new entries across CFPB, Google News, CourtListener, and county clerk systems due to HTTP errors and login walls. The automated hunt script sk\u2026",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-27T13:26:16Z",
       "agent": "analyst",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "The analyst run identified 11 critical items and 2 major items. No new items or receipts were recorded.",
       "kind": "ok"
+    },
+    {
+      "at": "2026-12-30T07:17:29Z",
+      "agent": "recruiter",
+      "text": "The recruiter run status is listed as HELD based on public records. No compositions, followups, or transmissions occurred.",
+      "kind": "hold"
     }
   ],
   "upgrades": {
