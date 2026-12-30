@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T02:51:15+00:00",
-  "active_id": "rocket",
+  "updated": "2026-12-30T12:02:06+00:00",
+  "active_id": "shellpoint",
   "smtp_ready": false,
   "cadence_hours": 8,
   "agents": [
@@ -9,7 +9,7 @@
       "name": "Shellpoint / NewRez Agent",
       "short": "Shellpoint",
       "url": "uwm/shellpoint/",
-      "status": "idle",
+      "status": "composing",
       "target": {
         "org": "CFPB consumer complaint portal — Consumer Financial Protection Bureau"
       },
@@ -183,7 +183,7 @@
       "name": "Rocket Mortgage Agent",
       "short": "Rocket",
       "url": "rocket/",
-      "status": "composing",
+      "status": "idle",
       "target": {
         "org": "California Attorney General — Press Office"
       },
@@ -210,16 +210,12 @@
     }
   ],
   "last_scan": {
-    "at": "2026-12-30T02:51:15+00:00",
+    "at": "2026-12-30T12:02:06+00:00",
     "added": 0,
     "errors": [
       {
         "url": "https://www.hudoig.gov/about-hud-oig/contact-oig",
         "error": "403 Client Error: Forbidden for url: https://www.hudoig.gov/about-hud-oig/contact-oig"
-      },
-      {
-        "url": "https://www.dob.texas.gov/contact-us",
-        "error": "HTTPSConnectionPool(host='www.dob.texas.gov', port=443): Max retries exceeded with url: /contact-us (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dob.texas.gov', port=443) at 0x7fc7f83c7fb0>, 'Connection to www.dob.texas.gov timed out. (connect timeout=20)'))"
       },
       {
         "url": "https://www.tarrantda.com/",
