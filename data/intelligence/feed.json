@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T17:54:20Z",
-  "last_scan": "2026-12-31T17:54:20Z",
+  "updated": "2026-12-31T20:09:41Z",
+  "last_scan": "2026-12-31T20:09:41Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -14,6 +14,26 @@
   ],
   "new_findings": 2,
   "items": [
+    {
+      "id": "0ff87ae5ef51aac7",
+      "at": "2026-12-31T20:09:41Z",
+      "title": "Wayback snapshot of www.privatemortgagegroup.com at 20240412183928",
+      "url": "https://web.archive.org/web/20240412183928/https://privatemortgagegroup.com/",
+      "source": "Wayback CDX",
+      "query": "www.privatemortgagegroup.com",
+      "published": "20240412183928",
+      "kind": "alert"
+    },
+    {
+      "id": "8c2d917576717f74",
+      "at": "2026-12-31T20:09:41Z",
+      "title": "Wayback snapshot of www.privatemortgagegroup.com at 20240224235721",
+      "url": "https://web.archive.org/web/20240224235721/https://privatemortgagegroup.com/",
+      "source": "Wayback CDX",
+      "query": "www.privatemortgagegroup.com",
+      "published": "20240224235721",
+      "kind": "alert"
+    },
     {
       "id": "05c513fd85dceddb",
       "at": "2026-12-31T17:54:20Z",
@@ -2215,42 +2235,9 @@
       "published": "Thu, 12 Feb 2026 08:00:00 GMT",
       "kind": "alert",
       "engine": "LIVE"
-    },
-    {
-      "id": "7890f43ecb63e052",
-      "at": "2026-11-29T20:46:36Z",
-      "title": "PennyMac Acquires Cenlar’s Subservicing Business - themortgagepoint.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcW9SRi1CZjFRNDlBMk4tOVdqZlpncFVFdkdMQXNETmxvWmt6YnAzSlZObl9vU0JiT1VVVVdEUENWaFF5SUZSelFyX1g1c1RnaW13RzBsTkJGNlNTS3B5NmdZWmtaZ1pfMEtfQkEzQnpWSHRVRnZ3VEtvamQxd0N0Q2o2R1lGX1dFT0VGbDN5OHJTdw?oc=5",
-      "source": "Google News",
-      "query": "Cenlar",
-      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
-      "kind": "alert",
-      "engine": "LIVE"
-    },
-    {
-      "id": "d4f7dfed29d88860",
-      "at": "2026-11-29T15:50:53Z",
-      "title": "Wayback snapshot of www.privatemortgagegroup.com at 20250929004344",
-      "url": "https://web.archive.org/web/20250929004344/https://privatemortgagegroup.com/",
-      "source": "Wayback CDX",
-      "query": "www.privatemortgagegroup.com",
-      "published": "20250929004344",
-      "kind": "alert"
     }
   ],
   "inbox": [
-    {
-      "id": "b9bcd219e3e09854",
-      "title": "``` {\"took\":229,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":69,\"relation\":\"eq\"},\"max_score\":23.585896,\"hits\":[{\"_index…",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22GSMBS%202021-PJ8%22",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
-    {
-      "id": "686713694f167755",
-      "title": "``` {\"took\":64,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":90,\"relation\":\"eq\"},\"max_score\":26.714998,\"hits\":[{\"_index\"…",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=Schneider%20GSMBS",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
     {
       "id": "a9db24631f11df00",
       "title": "``` {\"took\":272,\"timed_out\":false,\"_shards\":{\"total\":50,\"successful\":50,\"skipped\":0,\"failed\":0},\"hits\":{\"total\":{\"value\":5735,\"relation\":\"eq\"},\"max_score\":18.91971,\"hits\":[{\"_inde…",
@@ -2838,6 +2825,18 @@
       "title": "Rithm Capital (RITM) Dividend Analysis - GuruFocus",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMHo3Q2NaTl92RTk0bV9rOEhQMHRIWmRfbUVaUjJ5NlZ3MTNta19ZTE5QS0xpRXVUTHVFMGUyUjNrcWtCVjJIUWZnaUI0UXN4TVNJbEdaZU11bjZQZFV5bFg4VUJkcnZtNmVZd0V4eWlTbDVXMFp0Y2w5QzBMM0JHbw?oc=5",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "8c2d917576717f74",
+      "title": "Wayback snapshot of www.privatemortgagegroup.com at 20240224235721",
+      "url": "https://web.archive.org/web/20240224235721/https://privatemortgagegroup.com/",
+      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "0ff87ae5ef51aac7",
+      "title": "Wayback snapshot of www.privatemortgagegroup.com at 20240412183928",
+      "url": "https://web.archive.org/web/20240412183928/https://privatemortgagegroup.com/",
+      "note": "Staged. Drop the clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
   "note": "Google News hits are kept only when the headline names the entity. Clerk PDFs are staged here and go on the wall by hand.",
