@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:41:16Z",
+  "updated": "2026-12-31T16:45:32Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-28T10:51:31Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 39 packed",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-28T19:26:46Z",
       "agent": "recruiter",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 40 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-31T16:45:32Z",
+      "agent": "recruiter",
+      "text": "Public records show the recruiter run status is HELD. No composed, followup, or sent communications are recorded in the data.",
+      "kind": "hold"
     }
   ],
   "upgrades": {
