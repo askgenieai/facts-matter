@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:50:23Z",
+  "updated": "2026-12-31T19:54:25Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2026-12-31T06:30:51Z",
+    "last_run": "2026-12-31T19:54:21Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-28T21:13:50Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 39 packed",
-      "kind": "scan"
-    },
     {
       "at": "2026-12-28T22:32:54Z",
       "agent": "hunter",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 40 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2026-12-31T19:54:25Z",
+      "agent": "hunter",
+      "text": "Public record checks across multiple agency, news, court, and county clerk sources yielded zero new records due to connection errors and search walls. The automated hunt script wa\u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
