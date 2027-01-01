@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-31T22:21:49Z",
+  "updated": "2027-01-01T02:56:27Z",
   "hashes": {
     "pmg_www": {
-      "hash": "c764b2ab4be4e14c880562dc",
+      "hash": "4442e6c085f8226b6a2fe579",
       "status": 200,
       "length": 45895,
-      "at": "2026-12-31T22:21:44Z"
+      "at": "2027-01-01T02:56:26Z"
     },
     "nmls_244917": {
-      "hash": "cc0b4e42510d49c6decd4641",
-      "status": 404,
-      "length": 355,
-      "at": "2026-12-31T22:21:45Z"
+      "hash": "a1edcb99fb51849df47d66f7",
+      "status": 403,
+      "length": 5651,
+      "at": "2027-01-01T02:56:26Z"
     },
     "nmls_2524161": {
-      "hash": "3a08a587757915a67cf99efe",
+      "hash": "b3f3942e18577ac7da21f73e",
       "status": 403,
-      "length": 5626,
-      "at": "2026-12-31T22:21:45Z"
+      "length": 5641,
+      "at": "2027-01-01T02:56:26Z"
     },
     "ekd": {
-      "hash": "c0b7eb47d1f61babf29535e9",
+      "hash": "e1989b1ddc4ad9579ab6390b",
       "status": 200,
       "length": 289432,
-      "at": "2026-12-31T22:21:46Z"
+      "at": "2027-01-01T02:56:27Z"
     },
     "thompsoncoe": {
-      "hash": "bfff7b8d700d7d9d2b45dfb0",
+      "hash": "cb239399481b8ba376009f6f",
       "status": 200,
       "length": 196486,
-      "at": "2026-12-31T22:21:47Z"
+      "at": "2027-01-01T02:56:27Z"
     },
     "mccarthy": {
       "hash": "",
       "status": 0,
       "length": 0,
-      "at": "2026-12-31T22:21:49Z"
+      "at": "2027-01-01T02:56:27Z"
     },
     "dc-26-22025": {
-      "hash": "84e6b238bdb37cbdca118ac1",
-      "at": "2026-12-31T22:21:49Z"
+      "hash": "77eed295be95c8aee58055a2",
+      "at": "2027-01-01T02:56:27Z"
     }
   }
 }
