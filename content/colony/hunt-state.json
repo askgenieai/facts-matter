@@ -3,21 +3,21 @@
   "last": {
     "cfpb": "2027-01-01T06:50:36Z",
     "county_clerks": "2027-01-01T06:51:06Z",
-    "news": "2027-01-01T06:51:10Z",
-    "pmg_site": "2027-01-01T06:51:30Z",
-    "pmg_domain": "2027-01-01T06:51:31Z",
+    "news": "2027-01-01T16:41:43Z",
+    "pmg_site": "2027-01-01T16:42:08Z",
+    "pmg_domain": "2027-01-01T16:42:09Z",
     "sec_edgar": "2027-01-01T06:51:38Z",
     "nmls": "2026-12-28T19:02:09Z",
     "texas_sos": "2027-01-01T06:51:41Z",
-    "reddit": "2027-01-01T06:50:29Z",
-    "courtlistener": "2027-01-01T06:50:43Z",
+    "reddit": "2027-01-01T16:41:32Z",
+    "courtlistener": "2027-01-01T16:41:39Z",
     "google_reviews": "2027-01-01T06:50:43Z",
     "facebook": "2027-01-01T06:50:43Z",
     "nextdoor": "2027-01-01T06:50:43Z",
     "bbb": "2027-01-01T06:50:59Z",
-    "industry_news": "2027-01-01T06:51:22Z",
+    "industry_news": "2027-01-01T16:42:00Z",
     "pacer": "2027-01-01T06:51:41Z",
-    "pacer_34868": "2027-01-01T06:51:41Z"
+    "pacer_34868": "2027-01-01T16:42:09Z"
   },
   "hashes": {
     "pmg_https": "up",
@@ -27,7 +27,7 @@
     "pmg_site": "67a06fdc9c099cb5e172db03",
     "pmg_apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)",
     "pmg_apex_logged": "1",
-    "pmg_domain": "d30a36b9efbc556545c62f41",
+    "pmg_domain": "f959be35f6cfd986ee06eb6a",
     "pmg_domain_snap": {
       "ips": [
         "15.197.225.128",
@@ -37,16 +37,16 @@
       "ssl_issuer": "SSL Corporation",
       "ssl_subject": "www.privatemortgagegroup.com",
       "subdomains": [
-        "www.privatemortgagegroup.com",
         "*.privatemortgagegroup.com",
         "privatemortgagegroup.com",
         "email.mail.privatemortgagegroup.com",
+        "www.privatemortgagegroup.com",
         "email.privatemortgagegroup.com"
       ],
       "apex_tls": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
     }
   },
-  "updated": "2027-01-01T06:51:41Z",
+  "updated": "2027-01-01T16:42:09Z",
   "crawl4ai_installed": true,
   "tinyfish_keyed": false
 }
