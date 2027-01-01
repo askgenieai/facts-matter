@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:24:27Z",
+  "updated": "2027-01-01T19:57:12Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -7,7 +7,7 @@
     "status": "HELD"
   },
   "hunter": {
-    "last_run": "2027-01-01T07:00:06Z",
+    "last_run": "2027-01-01T19:57:12Z",
     "new_targets": 0,
     "sources": {
       "cfpb": 0,
@@ -32,12 +32,6 @@
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-29T20:01:06Z",
-      "agent": "analyst",
-      "text": "Public records indicate an analyst run with 11 critical items and 2 major items, totaling 13 recorded issues. No new or receipt items were found in this run.",
-      "kind": "ok"
-    },
     {
       "at": "2026-12-30T00:51:34Z",
       "agent": "guard",
@@ -271,6 +265,12 @@
       "agent": "analyst",
       "text": "EDGAR watch 0 new / 40 packed",
       "kind": "scan"
+    },
+    {
+      "at": "2027-01-01T19:57:12Z",
+      "agent": "hunter",
+      "text": "This hunter run yielded zero new public records across CFPB, Google News, CourtListener, and county clerk sources. Several data sources experienced timeouts or HTTP errors during \u2026",
+      "kind": "ok"
     }
   ],
   "upgrades": {
