@@ -3,7 +3,7 @@
   "status": "ACTIVE",
   "cadence_hours": 1,
   "pace_label": "Accelerated — about every hour",
-  "next_send": "2027-01-01T08:02:05Z",
+  "next_send": "2027-01-01T17:45:09Z",
   "week": 4,
   "smtp_ready": false,
   "tiers": [
