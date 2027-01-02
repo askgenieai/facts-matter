@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T23:36:44Z",
-  "last_scan": "2027-01-01T23:36:44Z",
+  "updated": "2027-01-02T06:06:48Z",
+  "last_scan": "2027-01-02T06:06:48Z",
   "queries": [
     "CarolCorp Inc",
     "PMG LLC",
@@ -12,8 +12,19 @@
     "HOInvest400",
     "privatemortgagegroup.com"
   ],
-  "new_findings": 5,
+  "new_findings": 6,
   "items": [
+    {
+      "id": "85cc1a59885b6232",
+      "at": "2027-01-02T06:06:48Z",
+      "title": "Rithm Capital Corp. (RITM-PC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEZnZxODJQRWRzWTlGMXhWdVFkWS1rZ2NHeG5oQk1SeV9JOXhNeUFUeDVhNXI2LTd2WnBQWXVtNzZFcTRESGhmRjVSSzJyTnRJWURRQ3ZR?oc=5",
+      "source": "Google News",
+      "query": "Rithm Capital",
+      "published": "Fri, 01 Jan 2027 22:31:28 GMT",
+      "kind": "alert",
+      "engine": "Crawl4AI"
+    },
     {
       "id": "c7dc24b37595a19d",
       "at": "2027-01-01T23:36:44Z",
@@ -2220,27 +2231,9 @@
       "published": "",
       "kind": "alert",
       "engine": "LIVE"
-    },
-    {
-      "id": "7a3f5866e3e9ca71",
-      "at": "2026-11-29T22:42:40Z",
-      "title": "[Inventory](https://altosresearch.com/solutions_overview)885,339\u25bc 9,353 [30-yr Fixed Rate](https://www.housingwire.com/\u2026",
-      "url": "https://www.housingwire.com/?s=Cenlar",
-      "source": "industry press",
-      "query": "UWM Cenlar CarolCorp",
-      "published": "",
-      "kind": "alert",
-      "engine": "LIVE",
-      "outreach_worthy": true
     }
   ],
   "inbox": [
-    {
-      "id": "265a1f68123c7f2f",
-      "title": "Rithm Capital\u2019s Updated Sector Comparative Analysis \u2013 Part 1 (As Of 12/11/2026) (RITM) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObXJZOUFIX0xPWVhhN1dzbGxQeFljNmdvZXRhSllhMVpfc001alMwd18yMW5GWFNZVUZPSGFVZXBUU2dQSzNfRXZ0ZlJPWHEzNHdhNHpwa2N3VGxRQjZfUGpmQXdCdWxja21OazlIQlhESmlySHJwUU1sc2lnUUM1VDQydHNvNnAyU2pXdFZzSnpHN3BMdy1jdUNnVHJxZw?oc=5",
-      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
-    },
     {
       "id": "1d82be21ae895b21",
       "title": "United Wholesale Mortgage Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
@@ -2833,6 +2826,12 @@
       "id": "c7dc24b37595a19d",
       "title": "[Inventory](https://altosresearch.com/solutions_overview)794,283\u25bc 20,130 [30-yr Fixed Rate](https://www.housingwire.com\u2026",
       "url": "https://www.housingwire.com/?s=NewRez",
+      "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
+    },
+    {
+      "id": "85cc1a59885b6232",
+      "title": "Rithm Capital Corp. (RITM-PC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEZnZxODJQRWRzWTlGMXhWdVFkWS1rZ2NHeG5oQk1SeV9JOXhNeUFUeDVhNXI2LTd2WnBQWXVtNzZFcTRESGhmRjVSSzJyTnRJWURRQ3ZR?oc=5",
       "note": "Hunter staged this for review. Drop a clerk PDF into files/ and run npm run rebuild to put it on the wall."
     }
   ],
