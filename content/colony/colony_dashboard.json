@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T07:09:49Z",
+  "updated": "2027-01-02T10:55:42Z",
   "status": "LIVE",
   "llm": "gemini-3.5-flash-lite",
   "recruiter": {
@@ -26,24 +26,12 @@
     "receipts": 0
   },
   "guard": {
-    "last_run": "2027-01-02T03:47:14Z",
+    "last_run": "2027-01-02T10:55:42Z",
     "changes": 4,
-    "alerts": 1,
+    "alerts": 0,
     "pmg": "ONLINE \u2014 MONITORING"
   },
   "events": [
-    {
-      "at": "2026-12-30T15:22:32Z",
-      "agent": "analyst",
-      "text": "EDGAR watch 0 new / 40 packed",
-      "kind": "scan"
-    },
-    {
-      "at": "2026-12-30T16:31:34Z",
-      "agent": "recruiter",
-      "text": "The recruiter record shows a status of HELD with zero composed, follow-up, or sent items. No further public records are available.",
-      "kind": "hold"
-    },
     {
       "at": "2026-12-30T19:37:50Z",
       "agent": "hunter",
@@ -271,6 +259,18 @@
       "agent": "recruiter",
       "text": "recruiter tools finished; Gemini skipped (RuntimeError)",
       "kind": "hold"
+    },
+    {
+      "at": "2027-01-02T10:55:40Z",
+      "agent": "guard",
+      "text": "Clerk watch 5 counties \u00b7 0 new \u00b7 20 walled",
+      "kind": "scan"
+    },
+    {
+      "at": "2027-01-02T10:55:42Z",
+      "agent": "analyst",
+      "text": "EDGAR watch 0 new / 40 packed",
+      "kind": "scan"
     }
   ],
   "upgrades": {
